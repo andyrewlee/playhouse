@@ -1,7 +1,7 @@
 import { describe, expect, test } from "bun:test"
 import type { Screen } from "@playhouse/curriculum"
 import { COURSE } from "../../course/data"
-import { ladderLine, namesToSay, spokenLine } from "./rules"
+import { ladderLine, namesToSay, soundCardFor, spokenLine, tilesAreSounds } from "./rules"
 
 const choose = (say: string, ...pictures: string[]): Screen => ({
 	type: "choose",
@@ -40,6 +40,33 @@ describe("what the app says aloud", () => {
 			if (s.type === "choose")
 				expect(namesToSay(s).length === 0 || line.length > s.say.length).toBe(true)
 		}
+	})
+
+	test("letters are only called sounds when they are: not in bike, pie or explain", () => {
+		for (const word of ["cat", "drum", "sled"]) expect(tilesAreSounds([...word])).toBe(true)
+		expect(tilesAreSounds(["sh", "i", "p"])).toBe(true)
+		for (const word of [
+			"bike",
+			"pie",
+			"tree",
+			"book",
+			"cloud",
+			"explain",
+			"forty",
+			"duck",
+			"ship",
+			"car",
+			"find",
+		])
+			expect(tilesAreSounds([...word])).toBe(false)
+		const build = (word: string): Screen => ({
+			type: "build-word",
+			say: "Spell it.",
+			word,
+			letters: [...word],
+		})
+		expect(soundCardFor(build("cat"), () => undefined)).toContain("/k/")
+		expect(soundCardFor(build("bike"), () => undefined)).toBeUndefined()
 	})
 
 	test("after a miss on a rhyme the child is asked to listen, not to look", () => {

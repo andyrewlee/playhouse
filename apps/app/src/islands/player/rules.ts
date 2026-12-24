@@ -305,6 +305,39 @@ export function ladderLine(screen: Screen, step: number, label?: string, lead?: 
 export const isSoundScreen = (screen: Screen) =>
 	screen.type === "blend" || screen.type === "build-word"
 
+/** Letters that make one sound together, so split over two tiles neither tile is a sound. */
+const TEAMS = new Set(["sh", "ch", "th", "wh", "ck", "ng", "ph", "qu", "kn", "wr", "mb", "gh"])
+const VOWEL = /^[aeiou]$/
+
+/**
+ * Whether each tile of a word stands for its own usual sound, as in "cat" and "sh-i-p". Not in "bike",
+ * "pie", "book" or "explain": reading those tile by tile would teach /e/ at the end of bike.
+ */
+export function tilesAreSounds(tiles: readonly string[]): boolean {
+	if (tiles.filter((t) => VOWEL.test(t)).length !== 1 || VOWEL.test(tiles.at(-1) ?? ""))
+		return false
+	if (tiles.some((t, i) => (t.length > 1 && !TEAMS.has(t)) || (t === "y" && i > 0))) return false
+	for (let i = 1; i < tiles.length; i++) {
+		const [a, b] = [tiles[i - 1]!, tiles[i]!]
+		if (TEAMS.has(a + b) || a === b || (VOWEL.test(a) && /^[rwy]/.test(b))) return false
+	}
+	return !/ild|ind|old|olt|ost|alk|all/.test(tiles.join(""))
+}
+
+/** Tiles whose sound is written another way. */
+const SAID_AS: Readonly<Record<string, string>> = { x: "ks", ck: "k", ph: "f", wh: "w" }
+
+/** The tiles that spell a build-word screen's word, when each is a sound to say; else none. */
+function tileSounds(word: string, letters: readonly string[]): string[] {
+	const tiles = letters.length
+		? (spellWithTiles(word, letters) ?? []).map((i) => letters[i]!)
+		: word.split("")
+	if (!tilesAreSounds(tiles)) return []
+	return tiles.map((t, i) =>
+		t === "c" ? (/^[eiy]/.test(tiles[i + 1] ?? "") ? "s" : "k") : (SAID_AS[t] ?? t),
+	)
+}
+
 /** The sounds a grown-up models on a blend or build-word screen, from the prompt, the parts or the tiles. */
 export function soundCardFor(
 	screen: Screen,
@@ -316,9 +349,7 @@ export function soundCardFor(
 		: screen.type === "blend"
 			? screen.parts
 			: screen.type === "build-word"
-				? screen.letters.length
-					? (spellWithTiles(screen.word, screen.letters) ?? []).map((i) => screen.letters[i]!)
-					: screen.word.split("")
+				? tileSounds(screen.word, screen.letters)
 				: []
 	return sounds.length
 		? soundsParentCard(

@@ -668,10 +668,14 @@
 	.sp-count-item.counted {
 		background: #fff3c4;
 	}
+	/* The picture is sized by its tile, which shrinks when a row of ten has to fit a phone. */
 	.sp-count-item .pic-emoji,
 	.sp-count-item .pic-svg {
-		width: calc(var(--tap) * 0.8);
-		font-size: calc(var(--tap) * 0.6);
+		width: calc(var(--item, var(--tap)) * 0.8);
+		font-size: calc(var(--item, var(--tap)) * 0.6);
+	}
+	.sp-count-item .pic-emoji {
+		text-align: center;
 	}
 	.sp-count-badge {
 		position: absolute;
@@ -1079,21 +1083,28 @@
 		align-items: center;
 	}
 	.sp-count-array {
+		--gap: clamp(3px, calc(40px / var(--cols, 4)), 12px);
+		--item: min(var(--tap), calc((100vw - 40px) / var(--cols, 4) - var(--gap)));
 		display: grid;
+		gap: var(--gap);
 		justify-content: center;
 		max-width: 100%;
 	}
 	.sp-count-array .sp-count-item {
 		min-width: 0;
 		min-height: 0;
-		width: min(var(--tap), calc((100vw - 48px) / var(--cols, 4) - 12px));
+		width: var(--item);
 		aspect-ratio: 1;
+		padding: 0;
+		border-width: clamp(1px, calc(var(--item) * 0.06), 4px);
+		border-radius: calc(var(--item) * 0.25);
 	}
 	.sp-count-dice {
 		gap: var(--child-gap);
 	}
 	.sp-die {
 		--cell: min(var(--tap), calc((100vw - 110px) / 3));
+		--item: var(--cell);
 		display: grid;
 		grid-template-columns: repeat(3, var(--cell));
 		grid-template-rows: repeat(3, var(--cell));
