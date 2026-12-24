@@ -106,7 +106,7 @@ const s = stylex.create({
 	results: { paddingLeft: "1.2em", display: "grid", gap: 8, marginBlock: 12, marginInline: 0 },
 	unit: { marginBlock: 12 },
 	ages: { marginBlock: 12 },
-	answer: { flexGrow: 1, flexShrink: 1, flexBasis: 100 },
+	answer: { flexGrow: 1, flexShrink: 1, flexBasis: 90, minWidth: "max-content", paddingInline: 10 },
 })
 
 const levelName = (l: LevelId) => LEVEL_NAMES[l]
@@ -245,7 +245,8 @@ export const SetupPage = Html.component({
 	view: (h, model) =>
 		sx(h.div, undefined, ps.page).children(
 			h.h1("Set up"),
-			sx(h.p, undefined, ps.muted).children("Two quick questions. You can change it any time."),
+			model.step === "level" &&
+				sx(h.p, undefined, ps.muted).children("Two quick questions. You can change it any time."),
 			model.step === "level" && LevelStep(h, model),
 			model.step === "check" && CheckStep(h, model),
 			model.step === "result" && ResultStep(h, model),
@@ -325,7 +326,7 @@ function CheckStep(h: Html.H<SetupPageMessage>, model: SetupPageModel) {
 			),
 			sx(h.div, undefined, ps.card, s.item).children(
 				sx(h.p, undefined, ps.eyebrow).children(
-					`${strandLabel(item.strand)} · ${tried + 1} tried so far · ${item.wholeLevel ? `the end of ${levelName(courseLesson(item.lessonId)!.level)}` : `from the lesson "${fillText(courseLesson(item.lessonId)?.title ?? "", "")}"`}`,
+					`${strandLabel(item.strand)} · question ${tried + 1} · ${item.wholeLevel ? `the end of ${levelName(courseLesson(item.lessonId)!.level)}` : `from the lesson "${fillText(courseLesson(item.lessonId)?.title ?? "", "")}"`}`,
 				),
 				sx(h.h3, undefined, s.ask)
 					.ref(ItemHeading)

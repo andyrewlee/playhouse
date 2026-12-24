@@ -25,6 +25,10 @@
 	#root {
 		height: 100%;
 	}
+	/* AppShell clips its card and leaves the scrolling to the app. */
+	[data-shell-region="main"] {
+		overflow-y: auto;
+	}
 	html,
 	body {
 		background: var(--background);
@@ -101,5 +105,18 @@
 	}
 	[hidden]:where(:not([hidden="until-found"])) {
 		display: none !important;
+	}
+}
+
+/* On paper the whole page prints, not the part that was on screen. Outside the layers, so it wins over the frame's own. */
+@media print {
+	html,
+	body,
+	#root,
+	#root :has(#main) {
+		display: block;
+		height: auto;
+		max-height: none;
+		overflow: visible;
 	}
 }

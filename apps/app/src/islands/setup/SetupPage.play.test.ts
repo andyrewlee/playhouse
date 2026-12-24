@@ -29,10 +29,10 @@ describe("Setup page on TestHost (HtmlPlay)", () => {
 				})
 				yield* play.click(button("Try the quick check"))
 				yield* play.click(button("Easily"))
-				yield* play.expect(Locator.text("2 tried so far", { exact: false })).toExist()
+				yield* play.expect(Locator.text("question 2", { exact: false })).toExist()
 				yield* TestClock.adjust(checkMinutes("k1") * 60_000)
 				// The time is up, but the item on screen still gets its answer.
-				yield* play.expect(Locator.text("2 tried so far", { exact: false })).toExist()
+				yield* play.expect(Locator.text("question 2", { exact: false })).toExist()
 				yield* play.click(button("Not yet"))
 				yield* play
 					.expect(

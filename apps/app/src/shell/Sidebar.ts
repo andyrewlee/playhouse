@@ -31,13 +31,13 @@ interface Place {
 }
 
 const LEARN: ReadonlyArray<Place> = [
+	{ label: "Today", path: "today", heads: ["today", "setup", "words", "mix", "book"] },
 	{
 		label: "Library",
 		path: "library",
 		heads: ["library", "lessons", "search", "lesson", "level", "unit", "practice", "free"],
 	},
 	{ label: "Games", path: "games", heads: ["games"] },
-	{ label: "Today", path: "today", heads: ["today", "setup", "words", "mix", "book"] },
 	{ label: "The year", path: "year", heads: ["year"] },
 	{ label: "Books, art and music", path: "together", heads: ["together"] },
 	{

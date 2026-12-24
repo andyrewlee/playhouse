@@ -295,10 +295,8 @@ export function openRoute(route: AppRoute, reads: Reads, once: Once): Opened {
 	const { settings } = reads
 	switch (route._tag) {
 		case "Index":
-			// A family that has started lands on today's lesson; a first visit sees what there is.
-			return setupOf(settings).done
-				? plain(once("page", () => todayPage()))
-				: plain(page(LibraryPage, libraryProps({}, null)))
+			// A family that has started lands on today's list; a first visit gets the welcome there.
+			return plain(once("page", () => todayPage()))
 		case "Today":
 			return plain(once("page", () => todayPage()))
 		case "Setup":

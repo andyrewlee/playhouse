@@ -43,7 +43,7 @@ describe("Today page view (HtmlScene)", () => {
 		run(
 			Effect.gen(function* () {
 				const s = yield* scene(DEFAULT_SETTINGS)
-				s.expect(HtmlLocator.role("heading", { name: "Welcome! How old is your child?" }))
+				s.expect(HtmlLocator.role("heading", { name: "Start here: how old is your child?" }))
 					.toExist()
 					.expect(HtmlLocator.role("group", { name: "Child's age" }))
 					.toExist()
@@ -62,7 +62,7 @@ describe("Today page view (HtmlScene)", () => {
 				const s = yield* scene(setUp("k1"))
 				const first = corePlan("k1")[0]!
 				const path = `lesson/${encodeURIComponent(first.id)}`
-				s.expect(HtmlLocator.role("heading", { name: "Welcome! How old is your child?" }))
+				s.expect(HtmlLocator.role("heading", { name: "Start here: how old is your child?" }))
 					.toBeAbsent()
 					.expect(HtmlLocator.role("heading", { name: "Today", level: 1 }))
 					.toExist()

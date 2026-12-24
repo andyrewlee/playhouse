@@ -109,15 +109,15 @@ afterAll(async () => {
 })
 
 describe("first run", () => {
-	test("the library is the landing page, and Today's welcome picks a level by age", async () => {
+	test("a first visit lands on the welcome, which says what this is and picks a level by age", async () => {
 		localStorage.clear()
 		sessionStorage.clear()
 		await mount()
 		const nav = document.querySelector('nav[aria-label="Main"]')!
 		expect([...nav.querySelectorAll("a")].map((a) => a.textContent)).toEqual([
+			"Today",
 			"Library",
 			"Games",
-			"Today",
 			"The year",
 			"Books, art and music",
 			"Progress",
@@ -129,18 +129,16 @@ describe("first run", () => {
 			"How to teach",
 			"Settings",
 		])
-		expect(nav.querySelector('[aria-current="page"]')?.textContent).toBe("Library")
-		expect(document.querySelector("h1")?.textContent).toBe("Library")
-		await goTo("today")
+		expect(nav.querySelector('[aria-current="page"]')?.textContent).toBe("Today")
 		expect(byName("Hand to child")).toBeTruthy()
-		expect(document.querySelector("h1")?.textContent).toBe("Today")
-		expect(document.body.textContent).toContain("How old is your child?")
+		expect(document.querySelector("h1")?.textContent).toStartWith("Teach your child at home")
+		expect(document.body.textContent).toContain("how old is your child?")
 
 		await click(byName("4"))
 		const saved = JSON.parse(localStorage.getItem(SETTINGS)!)
 		expect(saved.current.level).toBe("k2")
 		expect(saved.setup).toMatchObject({ done: true, age: 4 })
-		expect(document.body.textContent).not.toContain("How old is your child?")
+		expect(document.body.textContent).not.toContain("how old is your child?")
 		expect(now()).toBe(title(mod.planOrder("k2")[0]!.id))
 	})
 

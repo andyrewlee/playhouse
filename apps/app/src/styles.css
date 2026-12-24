@@ -498,6 +498,12 @@
 		width: clamp(var(--tap), 20vw, 200px);
 		height: clamp(var(--tap), 20vw, 200px);
 	}
+	/* A number of two digits or more widens its tile: it never breaks across lines. */
+	.sp-choices .sp-choice:has(.pic-glyph) {
+		width: auto;
+		min-width: clamp(var(--tap), 20vw, 200px);
+		max-width: 100%;
+	}
 	.sp-choice.dim {
 		opacity: 0.4;
 	}
@@ -536,6 +542,7 @@
 		font-weight: 800;
 		color: var(--kid-purple);
 		line-height: 1;
+		white-space: nowrap;
 	}
 	.pic-word,
 	.pic-text {

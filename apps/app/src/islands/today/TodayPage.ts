@@ -95,7 +95,8 @@ export const TodayPageEvents = UiSchema.TaggedEnum({
 const PHONE = "@media (max-width: 480px)"
 
 const styles = stylex.create({
-	welcome: { marginBottom: 24 },
+	welcome: { marginBlock: 20 },
+	lead: { fontSize: "1.1rem", lineHeight: 1.5, maxWidth: "62ch", marginBlock: 8, marginInline: 0 },
 	welcomeLinks: {
 		display: "flex",
 		flexWrap: "wrap",
@@ -286,6 +287,8 @@ export const TodayPageNoDeps = Html.component({
 	},
 	view: (h) => {
 		const { settings, attempts, played, selfChecks, log } = h.reads
+		// Before there is a child to plan for, the welcome is the whole page.
+		if (!setupOf(settings).done) return sx(h.div, "today-page", ps.page).children(Welcome(h))
 		const now = new Date(h.props.now)
 		const level = settings.current.level
 		const setup = setupOf(settings)
@@ -303,14 +306,15 @@ export const TodayPageNoDeps = Html.component({
 		const pct = g.total ? Math.round((g.done / g.total) * 100) : 0
 
 		return sx(h.div, "today-page", ps.page).children(
-			setup.done ? null : Welcome(h),
-
 			sx(h.div, undefined, styles.head).children(
 				sx(h.p, undefined, ps.eyebrow).children(
 					now.toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric" }),
 				),
 				sx(h.h1, undefined, styles.h1).children(name ? `Today with ${name}` : "Today"),
 			),
+			setup.age && log.length + attempts.length + Object.keys(played).length === 0
+				? JustStarted(h, level, setup.age, setup.placedOn !== undefined)
+				: null,
 			COURSE.samples.has(level)
 				? Callout(
 						h,
@@ -331,7 +335,7 @@ export const TodayPageNoDeps = Html.component({
 						]).attr("role", "note"),
 					)
 				: null,
-			DayList(h, day, name),
+			DayList(h, day, name, reviewGame(attempts, level, today, { lessons: plan, seeds }) !== null),
 			sx(h.p, undefined, ps.small, ps.muted).children(
 				'Tears, a sick day or "I\'m not doing it"? ',
 				h.a.attr("href", "#/help?at=help-stuck").children("What to do on a hard day"),
@@ -460,35 +464,70 @@ export const TodayPageNoDeps = Html.component({
 	},
 })
 
-/** The first-run welcome: the child's age picks a level to start with. */
+/** The first page a new family sees: what this is, and the child's age, which picks a level to start with. */
 function Welcome(h: H) {
 	const ages = setupAges()
-	return sx(h.section, undefined, ps.card, styles.welcome)
-		.attr("aria-labelledby", "welcome-title")
-		.children(
-			h.h2.id("welcome-title").children("Welcome! How old is your child?"),
-			sx(h.p, undefined, ps.muted).children(
-				"We'll pick a level to start with. You can change it any time in Settings.",
-			),
-			sx(h.div, undefined, ps.ages)
-				.attrs({ role: "group", "aria-label": "Child's age" })
-				.children(
-					ages.map((a) =>
-						Button(h, { size: "lg", style: ps.age })
-							.key(String(a))
-							.on("click", TodayPageMessage.ClickedAge({ age: a }))
-							.children(a === ages.at(-1) ? `${a} or older` : String(a)),
-					),
+	return h.div.children(
+		h.h1("Teach your child at home, from age 3 to Grade 8"),
+		sx(h.p, undefined, styles.lead).children(
+			"Playhouse is a free, complete school program. Each day it gives you a short list: what to teach, the words to say, and what to have ready. You do the teaching, together with your child. You don't need to have taught before.",
+		),
+		sx(h.section, undefined, ps.card, styles.welcome)
+			.attr("aria-labelledby", "welcome-title")
+			.children(
+				h.h2.id("welcome-title").children("Start here: how old is your child?"),
+				sx(h.p, undefined, ps.muted).children(
+					"We'll pick a level to start with. You can change it any time.",
 				),
-			sx(h.p, undefined, styles.welcomeLinks).children(
-				sx(h.a, undefined, ps.tapLink)
-					.attr("href", "#/setup")
-					.children(`Not sure? Try the short "Where should we start?" check`),
-				Button(h, { tone: "primary", emphasis: "ghost", size: "sm" })
-					.on("click", TodayPageMessage.ClickedSkipSetup())
-					.children("Skip for now"),
+				sx(h.div, undefined, ps.ages)
+					.attrs({ role: "group", "aria-label": "Child's age" })
+					.children(
+						ages.map((a) =>
+							Button(h, { size: "lg", style: ps.age })
+								.key(String(a))
+								.on("click", TodayPageMessage.ClickedAge({ age: a }))
+								.children(a === ages.at(-1) ? `${a} or older` : String(a)),
+						),
+					),
+				sx(h.p, undefined, styles.welcomeLinks).children(
+					sx(h.a, undefined, ps.tapLink)
+						.attr("href", "#/setup")
+						.children(`Not sure? Try the short "Where should we start?" check`),
+				),
 			),
-		)
+		sx(h.p, undefined, styles.welcomeLinks).children(
+			sx(h.a, undefined, ps.tapLink)
+				.attr("href", "#/library")
+				.children("Look at the lessons first"),
+			sx(h.a, undefined, ps.tapLink).attr("href", "#/help").children("How it works"),
+			Button(h, { tone: "primary", emphasis: "ghost", size: "sm" })
+				.on("click", TodayPageMessage.ClickedSkipSetup())
+				.children("Skip for now"),
+		),
+	)
+}
+
+/** Until the first thing is done: which level was picked, how to change it, and what to read first. */
+function JustStarted(h: H, level: LevelId, age: number, checked: boolean) {
+	return sx(h.div, undefined, ps.header).children(
+		Callout(
+			h,
+			{
+				tone: "info",
+				title: checked
+					? `You're starting in ${LEVEL_NAMES[level]}`
+					: `We picked ${LEVEL_NAMES[level]}, the usual level for age ${age}`,
+			},
+			[
+				"New to teaching? ",
+				h.a.attr("href", "#/help").children("Read this first"),
+				". It takes about 10 minutes. ",
+				checked ? "If the level feels wrong, " : "If your child might be ahead or behind, ",
+				h.a.attr("href", "#/setup").children(checked ? "change it" : "take the short check"),
+				".",
+			],
+		).attr("role", "note"),
+	)
 }
 
 /** The page a habit opens: its game, or this week's ideas and books. */
@@ -521,7 +560,7 @@ function line(b: Block, name: string): { title: string; about: string; path?: st
 }
 
 /** The day's list: a box to tick for each thing, the next one open and the rest one line each. */
-function DayList(h: H, day: SchoolDay, name: string) {
+function DayList(h: H, day: SchoolDay, name: string, canReview: boolean) {
 	const { blocks } = day.plan
 	const done = blocks.filter((b) => b.done).length
 	const all = done === blocks.length
@@ -567,7 +606,7 @@ function DayList(h: H, day: SchoolDay, name: string) {
 											),
 									sx(h.span, undefined, ps.small, ps.muted).children(`${about} · ${minutes} min`),
 								),
-								open ? NowPart(h, b, name) : null,
+								open ? NowPart(h, b, name, canReview) : null,
 							),
 						)
 				}),
@@ -607,7 +646,18 @@ const READY_ASKS: Readonly<Record<string, string>> = {
 }
 
 /** The open line: what it is for, its buttons and what to have ready. */
-function NowPart(h: H, b: Block, name: string) {
+function NowPart(h: H, b: Block, name: string, canReview: boolean) {
+	if (b.kind === "habit" && b.habit.id === "practice" && !canReview)
+		return [
+			h.p
+				.key("text")
+				.children(
+					"A round of math facts. There are no old lessons to review yet: they join in here once you've taught a few.",
+				),
+			sx(h.div, undefined, ps.actions, styles.actions)
+				.key("actions")
+				.children(pageButton(h, "Math facts", "facts")),
+		]
 	if (b.kind !== "step") {
 		const { path } = line(b, name)
 		return [

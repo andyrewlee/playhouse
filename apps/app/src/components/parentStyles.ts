@@ -279,7 +279,7 @@ export const ps = stylex.create({
 	},
 	/** The age buttons on Today's welcome and Setup (was .age-buttons). */
 	ages: { display: "flex", flexWrap: "wrap", gap: 10, marginBlock: 12, marginInline: 0 },
-	age: { flexGrow: 1, flexShrink: 1, flexBasis: 90 },
+	age: { flexGrow: 1, flexShrink: 1, flexBasis: 90, minWidth: "max-content" },
 	/** Tailwind's my-3, for a Callout between paragraphs. */
 	my3: { marginBlock: "0.75rem" },
 	/** A list with no bullets or indent. */

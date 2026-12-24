@@ -20,7 +20,6 @@ import { Html } from "effect/ui/html"
 import { levelsForPage } from "../course/parts"
 import { touchedSet } from "../parent/plan"
 import { hrefOf } from "../router"
-import { setupOf } from "../state/setup"
 import { Attempts, Played, Settings } from "../islands/atoms"
 import { BreakReminder } from "./BreakReminder"
 import { LevelGate } from "./LevelGate"
@@ -149,8 +148,8 @@ export const App = Html.component({
 				sidebar: Sidebar(h, {
 					key: query,
 					props: {
-						// the bare address opens Today for a family that has started (RoutePage.ts)
-						head: p[0] ?? (setupOf(settings).done ? "today" : "library"),
+						// the bare address opens Today (RoutePage.ts)
+						head: p[0] ?? "today",
 						query,
 					},
 					onEmit: requested,
