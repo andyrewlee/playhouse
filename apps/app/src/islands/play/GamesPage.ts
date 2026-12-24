@@ -78,29 +78,22 @@ export const GamesPage = Html.component({
 		const games = movingGames(lesson)
 		if (h.props.child)
 			return sx(h.div, "child-games", kid.screen).children(
-				KidTop(h, name, GamesMessage.HeldGrownUps()),
+				KidTop(h, name, GamesMessage.HeldGrownUps(), GamesMessage.ClickedHome()),
 				games.length === 0 &&
 					KidCalm(h, {
 						title: "No games for this lesson.",
 						line: "Let's play away from the screen!",
 					}),
-				KidTiles(h, [
-					...games.map((game, i) => ({
+				KidTiles(
+					h,
+					games.map((game, i) => ({
 						key: game.id,
 						label: game.spec.title,
 						icon: iconOf(game),
 						color: COLORS[i % COLORS.length]!,
 						onPress: GamesMessage.ClickedGame({ id: game.id }),
 					})),
-					// The child's own way back: "Grown-ups" takes a press and hold.
-					{
-						key: "home",
-						label: "Back to the start",
-						icon: "🏠",
-						color: COLORS[games.length % COLORS.length]!,
-						onPress: GamesMessage.ClickedHome(),
-					},
-				]),
+				),
 			)
 		const lessons = planOrder(lesson.level).filter((each) => each.id === lesson.id || canMove(each))
 		return sx(h.div, undefined, ps.page).children(

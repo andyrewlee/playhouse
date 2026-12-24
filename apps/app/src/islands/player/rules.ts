@@ -262,6 +262,10 @@ export function namesToSay(screen: Screen): string[] {
 	return names.every((n) => said.includes(n.toLowerCase())) ? [] : names
 }
 
+/** Names as one-word sentences, so speech leaves a gap between them. */
+const sentences = (names: ReadonlyArray<string>) =>
+	names.map((n) => `${n[0]!.toUpperCase()}${n.slice(1)}.`).join(" ")
+
 /** What a screen says aloud: a story page's line, the done screen's goodbye, a build-word's word. */
 export function spokenLine(screen: Screen, page: number): string {
 	if (screen.type === "story") return screen.pages[page]?.say ?? screen.say
@@ -270,8 +274,7 @@ export function spokenLine(screen: Screen, page: number): string {
 	if (screen.type === "build-word" && !new RegExp(`\\b${screen.word}\\b`, "i").test(screen.say))
 		return `${screen.say} The word is ${screen.word}.`
 	const names = namesToSay(screen)
-	if (names.length > 0)
-		return `${screen.say} ${names.map((n) => `${n[0]!.toUpperCase()}${n.slice(1)}.`).join(" ")}`
+	if (names.length > 0) return `${screen.say} ${sentences(names)}`
 	return screen.say
 }
 
@@ -287,7 +290,12 @@ const heardBack = (label: string) =>
 export function ladderLine(screen: Screen, step: number, label?: string, lead?: string): string {
 	const h = screen.hints ?? []
 	const heard = lead ? `${lead} ` : label ? heardBack(label) : ""
-	const narrow = NARROW_HINTS[screen.type]
+	const names = namesToSay(screen)
+	// By ear, the narrower question is to listen again, not to look again.
+	const narrow =
+		names.length > 0
+			? [`Say each name out loud and listen. ${sentences(names)}`]
+			: NARROW_HINTS[screen.type]
 	if (step === 1) return `${heard}${h[0] ?? narrow?.[0] ?? `Let's try again. ${screen.say}`}`
 	if (step === 2) return `${heard}${h[1] ?? narrow?.[1] ?? "Let's make it easier."}`
 	return h[2] ?? (isSpoken(screen) ? SPOKEN_HINTS[2] : "Here it is. You tap it.")

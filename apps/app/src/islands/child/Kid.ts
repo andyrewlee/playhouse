@@ -89,6 +89,16 @@ export const kid = stylex.create({
 	},
 	calmMark: { fontSize: "clamp(4rem, 14vw, 7rem)" },
 	text: { lineHeight: 1.45 },
+	home: {
+		minWidth: 60,
+		minHeight: 60,
+		borderRadius: 999,
+		borderStyle: "none",
+		backgroundColor: "#ececf1",
+		fontSize: 28,
+		lineHeight: 1,
+		cursor: "pointer",
+	},
 })
 
 /** A tile's colour. */
@@ -103,9 +113,15 @@ export interface KidTile<M> {
 	readonly onPress: M
 }
 
-/** "Hi, Sam!" (or "Let's play!") and the grown-ups' press-and-hold way out. */
-export const KidTop = <M>(h: Html.H<M>, name: string, onGrownUps: M) =>
+/** "Hi, Sam!" (or "Let's play!") and the grown-ups' press-and-hold way out; `onHome` adds the child's own way back. */
+export const KidTop = <M>(h: Html.H<M>, name: string, onGrownUps: M, onHome?: M) =>
 	sx(h.div, undefined, kid.top).children(
+		onHome === undefined
+			? null
+			: sx(h.button, undefined, kid.home, kidFocus.ring)
+					.attrs({ type: "button", "aria-label": "Back to the start" })
+					.on("click", onHome)
+					.children("🏠"),
 		sx(h.h1, undefined, kid.hello).children(name ? `Hi, ${name}!` : "Let's play!"),
 		// kid-hold: the child screens' thicker focus ring (styles.css), on a button styled there.
 		HoldButton(h, { label: "Grown-ups", look: "hold-btn kid-hold", onHold: onGrownUps }),

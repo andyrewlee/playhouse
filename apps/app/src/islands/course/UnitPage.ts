@@ -39,6 +39,7 @@ type Unit = NonNullable<ReturnType<typeof courseUnit>>
 
 const styles = stylex.create({
 	row: { paddingBlock: 12 },
+	key: { marginBlock: "0 12px" },
 	rowMain: { display: "flex", alignItems: "center", gap: 14, minWidth: 0 },
 	/** The lesson's place in the unit, in a small round badge. */
 	num: {
@@ -143,7 +144,7 @@ export const UnitPage = Html.component({
 			SampleNote(h, unit.level),
 			WarmupCard(h, unit, warmups[unit.id]),
 			sx(h.h2, undefined, ps.sectionTitle).children("Lessons"),
-			sx(h.p, undefined, ps.small, ps.muted).children(
+			sx(h.p, undefined, ps.small, ps.muted, styles.key).children(
 				"Emerging: just begun. Developing: gets it with some help. Secure: gets it alone, on different days. Slipping: was secure, needs a refresher.",
 			),
 			sx(h.ul, undefined, ps.stack).children(

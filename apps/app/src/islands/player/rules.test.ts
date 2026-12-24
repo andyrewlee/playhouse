@@ -42,6 +42,12 @@ describe("what the app says aloud", () => {
 		}
 	})
 
+	test("after a miss on a rhyme the child is asked to listen, not to look", () => {
+		expect(ladderLine(choose("Which one rhymes with goat?", "boat", "dog"), 1, "dog")).toBe(
+			"That's dog. Say each name out loud and listen. Boat. Dog.",
+		)
+	})
+
 	test("a wrong answer is said back as a sentence, whether it is a word or a sentence", () => {
 		const s: Screen = { type: "listen", say: "Listen.", hints: ["Touch the bell."] }
 		expect(ladderLine(s, 1, "7")).toBe("That's 7. Touch the bell.")
