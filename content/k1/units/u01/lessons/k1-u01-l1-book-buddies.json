@@ -35,23 +35,23 @@
       {
         "title": "Book Buddies",
         "skill_ids": ["print-book-handling"],
-        "instruction_for_parent": "Each box shows one picture twice, once upside down. Ask: Which one is right way up? Your child points and colors it.",
+        "instruction_for_parent": "Each box shows one picture twice, once upside down. Ask: Which one is right way up? Your child points and puts a crayon mark by it.",
         "layout": "pairs",
         "items": [
           {
             "pictures": ["book", "book"],
             "orientation": ["upright", "upside-down"],
-            "task": "color the book that is right way up"
+            "task": "mark the book that is right way up"
           },
           {
             "pictures": ["teddy", "teddy"],
             "orientation": ["upside-down", "upright"],
-            "task": "color the teddy that is right way up"
+            "task": "mark the teddy that is right way up"
           },
           {
             "pictures": ["dog", "dog"],
             "orientation": ["upside-down", "upright"],
-            "task": "color the dog that is right way up"
+            "task": "mark the dog that is right way up"
           }
         ]
       }

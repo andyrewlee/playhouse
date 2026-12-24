@@ -8,7 +8,7 @@
 
 ## Why this matters
 
-Counting has two parts that grow separately: saying the number words in order, like a song, and touching each object once, with one number word for each. Many 3-year-olds can say "1, 2, 3, 4, 5" but still skip or double-touch objects. Saying the words in order leads to the Common Core Kindergarten standard K.CC.A.1, counting to 100 by the end of K3. Touching each object once leads to K.CC.B.4.a, pairing each object with one and only one number word.
+Counting has two parts that grow separately: saying the number words in order, like a song, and touching each object once, with one number word for each. Many 3-year-olds can say "1, 2, 3, 4, 5" but still skip or double-touch objects. Saying the words in order leads to the Common Core Kindergarten standard K.CC.A.1, counting to 100 by the end of Kindergarten. Touching each object once leads to K.CC.B.4.a, pairing each object with one and only one number word.
 
 The evidence: at about 3, children typically recite to 10 and count small lines one by one, with "how many" coming next. Counting real things the child can see is the kind of parent number talk most linked to learning what number words mean. Keep objects to 3 to 5 for now.
 
@@ -56,7 +56,7 @@ Then do the screens together. Your child sings along, then taps each duck and fi
 
 **Mat counting.** Put 3 counters in the first 3 boxes of the mat. **Say: Touch each one and count.** If your child skips one, touch it with them: **Say: This one wants a number too.** Then they put one counter in each box while you count together to 3. Each box gets one, like one fish in each little pond. Later, fill all 5 boxes and count to 5.
 
-**Count and Touch page.** Each row has 3 pictures. Your child touches each one as you count together, then colors them. **Say: You touched each duck one time.**
+**Count and Touch page.** Each row has 3 pictures. Your child touches each one as you count together, then makes one crayon mark under each. **Say: You touched each duck one time.**
 
 End by counting real things: touch and count your child's toes on one foot, 1 to 5.
 

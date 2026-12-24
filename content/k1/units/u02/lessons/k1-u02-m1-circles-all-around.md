@@ -8,9 +8,9 @@
 
 ## Why this matters
 
-Naming shapes starts geometry, and spatial skill is linked to math from age 3. At 3, children learn shapes as whole pictures, starting with the typical circle, square and triangle. In K3 your child reaches the Common Core Kindergarten standard of naming shapes whatever their size or turn (K.G.A.2).
+Naming shapes starts geometry, and spatial skill is linked to math from age 3. At 3, children learn shapes as whole pictures, starting with the typical circle, square and triangle. In Kindergarten your child reaches the Common Core standard of naming shapes whatever their size or turn (K.G.A.2).
 
-Children learn shapes best from many examples in different sizes, colors and turns, plus clear non-examples. So you show a circle turned (it looks the same) and an oval that is NOT a circle, and check only the usual kind at K1. Guided play beat free play and direct teaching for shape learning, so today is a hunt.
+Children learn shapes best from many examples in different sizes, colors and turns, plus clear non-examples. So you show a circle turned (it looks the same) and an oval that is NOT a circle, and check only the usual kind at Pre-K 3. Guided play beat free play and direct teaching for shape learning, so today is a hunt.
 
 ## Materials
 
@@ -61,7 +61,7 @@ On your turns, bring a trick now and then: a square napkin, the oval paper, a ba
 
 The hunt ends when the basket holds 5 circles. Your child picks the biggest one, holds it up like a steering wheel and "drives" the basket back to the table.
 
-Back at the table, do the **Circle Hunt page**: in each pair your child colors the circle. Say the name each time: **Say: Circle! Not a circle.** Past 10 minutes? Take a 1-minute freeze dance break.
+Back at the table, do the **Circle Hunt page**: in each pair your child colors the circle (in the last row, the pictures, they put a crayon mark by it). Say the name each time: **Say: Circle! Not a circle.** Past 10 minutes? Take a 1-minute freeze dance break.
 
 ### 5. Talk about it (1-2 min, sessions A and B)
 

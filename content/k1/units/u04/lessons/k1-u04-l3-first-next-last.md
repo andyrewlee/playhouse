@@ -9,7 +9,7 @@
 
 ## Why this matters
 
-Stories happen in order. Lining up "first, next, last" shows your child that a story has a beginning, middle and end, and they start to tell it in their own words. In Unit 7 they tell 1 or 2 things that happened or act a story out; in K2 and K3 they retell longer stories with key details. This builds toward the Common Core Kindergarten standard of retelling familiar stories with key details (RL.K.2).
+Stories happen in order. Lining up "first, next, last" shows your child that a story has a beginning, middle and end, and they start to tell it in their own words. In Unit 7 they tell 1 or 2 things that happened or act a story out; in Pre-K 4 and Kindergarten they retell longer stories with key details. This builds toward the Common Core Kindergarten standard of retelling familiar stories with key details (RL.K.2).
 
 Talking about books together grows vocabulary, and the effect is largest at ages 2 to 4. Recalling a story from memory alone is hard at 3, so most recall prompts wait for age 4 and up. Here your child leans on picture cards instead. Hearing the same story several times helps young children keep its words, which is why Goldilocks was last week's book of the week.
 

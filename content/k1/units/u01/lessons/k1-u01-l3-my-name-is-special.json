@@ -39,16 +39,16 @@
       {
         "title": "Find My Name",
         "skill_ids": ["print-own-name"],
-        "instruction_for_parent": "Each row shows your child's name and one other name in big uppercase. Ask: Which one says your name? They color their name. The last box shows their name two ways: just say both say their name.",
+        "instruction_for_parent": "Each row shows your child's name and one other name in big uppercase. Ask: Which one says your name? They put a crayon mark by their name. The last box shows their name two ways: just say both say their name.",
         "layout": "pairs",
         "items": [
-          {"names": ["{{child_name}}", "decoy-short"], "task": "color your name"},
-          {"names": ["decoy-long", "{{child_name}}"], "task": "color your name"},
-          {"names": ["{{child_name}}", "decoy-other"], "task": "color your name"},
+          {"names": ["{{child_name}}", "decoy-short"], "task": "mark your name"},
+          {"names": ["decoy-long", "{{child_name}}"], "task": "mark your name"},
+          {"names": ["{{child_name}}", "decoy-other"], "task": "mark your name"},
           {
             "names": ["{{child_name}}", "{{child_name}}"],
             "case": ["upper", "as-written"],
-            "task": "both say your name: color both"
+            "task": "both say your name: mark both"
           }
         ]
       }

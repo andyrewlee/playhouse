@@ -24,7 +24,7 @@ Unit 1 was exposure only. From this unit on, jot each "Check for understanding" 
 
 ## Movement game: freeze dance in a named pose
 
-Use it as the warm-up of every lesson and as the 1-minute break when a session runs past 10 minutes. Dance to music; when the music stops, call a pose ("Freeze like a star!") and everyone freezes. Each lesson suggests poses that fit its theme. Stopping on a signal is a K1 self-control skill, and it grows best with repeated play that gets a little harder.
+Use it as the warm-up of every lesson and as the 1-minute break when a session runs past 10 minutes. Dance to music; when the music stops, call a pose ("Freeze like a star!") and everyone freezes. Each lesson suggests poses that fit its theme. Stopping on a signal is a Pre-K 3 self-control skill, and it grows best with repeated play that gets a little harder.
 
 | Step | What it looks like |
 |---|---|
@@ -81,7 +81,7 @@ The Number Road game starts in week 6 as a math review session and is played **o
 
 Read the week's book at least 3 times, with talk each time. Use the PEER loop: **P**rompt your child with a card question, **E**valuate (warmly accept or gently fix), **E**xpand their words a little ("Yes, the moon, out the window"), then **R**epeat the prompt so they can say it again. Teach each target word four ways: say it, give the kid-friendly meaning, point to the picture, and use it today.
 
-| Week | Book | Target words | K1 prompt card |
+| Week | Book | Target words | Pre-K 3 prompt card |
 |---|---|---|---|
 | 5 | Goodnight Moon by Margaret Wise Brown | **hush**: a soft word that means "be very quiet" (whisper it). **mittens**: warm gloves with one pocket for all your fingers. | Completion: "Goodnight room. Goodnight..." (*moon*). Open-ended: "What do you see in this room?" and "What do you say goodnight to?" Who/what/where: "Who is in the big bed?" and "Where is the moon?" |
 | 6 | Owl Babies by Martin Waddell | **branch**: the part of a tree that sticks out like an arm, where birds sit. **swooped**: flew down fast and smooth (show it with your arm). | Completion: "I want my..." (*mommy*). Open-ended: "What is happening here?" and "What do you think the owl babies will do?" Who/what/where: "Who came back?" and "Where are the owl babies sitting?" **"How does she feel?" pause:** when the babies wait in the dark, point to Sarah: "How does she feel?" Accept any answer, then name it: "She looks sad. She misses her mommy." When Mother Owl comes back: "How does she feel now?" |

@@ -9,7 +9,7 @@
 
 ## Why this matters
 
-Matching is the root of sorting. To match, your child must look closely and notice what makes two things alike. Next week they sort by color, and later by shape and size. In K3 this grows into the Common Core Kindergarten standard K.MD.B.3: sorting objects into groups, counting each group and comparing the counts.
+Matching is the root of sorting. To match, your child must look closely and notice what makes two things alike. Next week they sort by color, and later by shape and size. In Kindergarten this grows into the Common Core standard K.MD.B.3: sorting objects into groups, counting each group and comparing the counts.
 
 The evidence: sorting and classifying by one feature at a time is the path to that standard. Math grows best along a step-by-step path, starting where the child is. Guided play, where you set up the game, follow your child's lead and nudge with questions, beats plain telling for some early math outcomes.
 
@@ -56,7 +56,7 @@ Then do the screens together. Your child taps or drags the picture that matches.
 
 **Sock twins.** Back to the basket. Your child pairs up all the socks, and each pair they find gets rolled into a ball and tossed into the basket. **Say: You looked at the stripes to find the twin.**
 
-**Find the Twin page.** Each box has one picture on the left and two on the right. Your child points to the one that is the same and colors it.
+**Find the Twin page.** Each box has one picture on the left and two on the right. Your child points to the one that is the same and puts a crayon mark by it.
 
 End by counting the sock pairs together: "One pair, two pairs, three pairs!"
 

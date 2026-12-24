@@ -28,7 +28,7 @@ Lines in bold that start with Say: are things you can say out loud. Food games: 
 - **Where:** indoors or on a picnic blanket outside
 - **Manipulative:** optional: rhyme-cards
 
-**Why:** At K1 your child only judges rhymes; making up rhymes waits for K2. Judging with a thumb is quick and errorless with your help.
+**Why:** At Pre-K 3 your child only judges rhymes; making up rhymes waits for Pre-K 4. Judging with a thumb is quick and errorless with your help.
 
 **Materials:** a puppet or teddy, a picnic blanket, a basket with 6 play foods or snack boxes, and rhyme pairs to say (cake and snake, bee and tree, cat and hat), or the rhyme-cards.
 
@@ -100,7 +100,7 @@ Lines in bold that start with Say: are things you can say out loud. Food games: 
 - **Where:** kitchen
 - **Manipulative:** optional: shape-cards
 
-**Why:** Sorting by one feature (here, shape) is a good K1 challenge, and it grows into the Kindergarten sorting standard.
+**Why:** Sorting by one feature (here, shape) is a good Pre-K 3 challenge, and it grows into the Kindergarten sorting standard.
 
 **Materials:** bread or tortillas, round crackers, square crackers, a rectangle cracker or cheese slice, a grown-up knife or cookie cutters, 3 plates labeled with a drawn circle, square and triangle.
 
@@ -136,7 +136,7 @@ Lines in bold that start with Say: are things you can say out loud. Food games: 
 - **Where:** indoors (rainy day) or outdoors; gross motor
 - **Manipulative:** shape-cards (or paper shapes you cut)
 
-**Why:** Throwing is a K1 gross motor skill, and sorting by shape adds a thinking job to the throw.
+**Why:** Throwing is a Pre-K 3 gross motor skill, and sorting by shape adds a thinking job to the throw.
 
 **Materials:** 3 laundry baskets or boxes, each with a paper circle, square or triangle taped on the front; shape-cards or paper shapes; a few beanbags or rolled socks.
 
@@ -172,7 +172,7 @@ Lines in bold that start with Say: are things you can say out loud. Food games: 
 - **Where:** kitchen or the grocery store; gross motor at the end
 - **Manipulative:** letter-cards (M and S)
 
-**Why:** Finding letters in real print helps your child learn letter names. Say every letter the same three ways: name, sound, keyword ("M, /mmm/, moon"). Teaching names and sounds together worked better than sounds alone, and letters like M and S, whose names hold their sound, are easier to learn. The name is the K1 skill; the sound is play and is never checked.
+**Why:** Finding letters in real print helps your child learn letter names. Say every letter the same three ways: name, sound, keyword ("M, /mmm/, moon"). Teaching names and sounds together worked better than sounds alone, and letters like M and S, whose names hold their sound, are easier to learn. The name is the Pre-K 3 skill; the sound is play and is never checked.
 
 **Materials:** the M and S letter-cards, a small bag, food boxes and cans from your cupboard.
 
@@ -316,7 +316,7 @@ Lines in bold that start with Say: are things you can say out loud. Food games: 
 - **Where:** indoors (tape) or outdoors (chalk); gross motor
 - **Manipulative:** optional: stroke-cards (plus), playdough-mats (cross)
 
-**Why:** The cross comes after vertical lines, horizontal lines and the circle in the usual pre-writing order, at around age 4, so at K1 it is play and exposure, not a goal. Walking it big first, then making it with a finger, then a crayon on big paper, follows that order.
+**Why:** The cross comes after vertical lines, horizontal lines and the circle in the usual pre-writing order, at around age 4, so at Pre-K 3 it is play and exposure, not a goal. Walking it big first, then making it with a finger, then a crayon on big paper, follows that order.
 
 **Materials:** painter's tape or chalk, a toy car, crayons and paper. Optional: a tray of flour.
 
@@ -352,7 +352,7 @@ Lines in bold that start with Say: are things you can say out loud. Food games: 
 - **Where:** indoors
 - **Manipulative:** optional: counters, counting-mats (plate mat)
 
-**Why:** Giving a number on request is the K1 step on the way to knowing what a number means. Pretend play with a role is great practice for planning and memory too.
+**Why:** Giving a number on request is the Pre-K 3 step on the way to knowing what a number means. Pretend play with a role is great practice for planning and memory too.
 
 **Materials:** a pile of play food or real fruit, a basket, a toy cash register or box, 3 paper scraps, a cup, a few pretend coins.
 

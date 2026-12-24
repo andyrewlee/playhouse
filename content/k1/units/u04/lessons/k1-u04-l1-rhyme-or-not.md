@@ -9,9 +9,9 @@
 
 ## Why this matters
 
-Rhyme is step 4 on the sound ladder: listening, words, syllables, then rhyme. Hearing that "cake" and "snake" end the same teaches your child to listen inside words. In K2 they will make rhymes and hear first sounds; in K3 they will blend sounds to read. This builds toward the Common Core Kindergarten standard of recognizing and producing rhymes (RF.K.2.a). At K1 we only ask them to recognize one.
+Rhyme is step 4 on the sound ladder: listening, words, syllables, then rhyme. Hearing that "cake" and "snake" end the same teaches your child to listen inside words. In Pre-K 4 they will make rhymes and hear first sounds; in Kindergarten they will blend sounds to read. This builds toward the Common Core Kindergarten standard of recognizing and producing rhymes (RF.K.2.a). At Pre-K 3 we only ask them to recognize one.
 
-Hearing the sounds in words is one of the two strongest early predictors of later reading, alongside knowing letters, and it can be taught. Rhyme is an on-ramp, not the end goal. By the end of K1 a child gets rhyme-or-not right about 7 times in 10, so misses now are normal.
+Hearing the sounds in words is one of the two strongest early predictors of later reading, alongside knowing letters, and it can be taught. Rhyme is an on-ramp, not the end goal. By the end of Pre-K 3 a child gets rhyme-or-not right about 7 times in 10, so misses now are normal.
 
 ## Materials
 
@@ -63,7 +63,7 @@ Open the app and sit beside your child. They tap a thumb after each pair; say ea
 
 *Likely:* your child tries moon next to every guest. Good listening! Say each pair and let them hear the match.
 
-**Printable.** Name both pictures in each row out loud. Your child colors the thumbs up for a rhyme and the thumbs down if not.
+**Printable.** Name both pictures in each row out loud. Your child puts a crayon mark by the thumbs up for a rhyme and the thumbs down if not.
 
 **Real things.** End with a real spoon. **Say: "Spoon... moon! Can you find Chef another buddy for spoon?"** A fork? **Say: "Spoon, fork. Not a rhyme, but a good helper!"**
 
@@ -96,7 +96,7 @@ Session B: **Say: "Who found a buddy at the picnic?"** End on a win: **Say: "You
 
 - Swap in non-food guests and buddies: frog and log, mouse and house, cat and hat.
 - Add one sneaky "not" that starts like a guest: cake and cup.
-- Let your child hold Chef and run the bag. If they make a rhyme on their own ("cake, bake!"), enjoy it, but don't ask for one. That is K2 work.
+- Let your child hold Chef and run the bag. If they make a rhyme on their own ("cake, bake!"), enjoy it, but don't ask for one. That is Pre-K 4 work.
 
 ## Computer science twist
 

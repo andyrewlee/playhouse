@@ -37,13 +37,13 @@
       {
         "title": "Find the Twin",
         "skill_ids": ["md-sort-classify"],
-        "instruction_for_parent": "In each box, point to the picture on the left. Ask: Which one is the same? Your child points to the match on the right and colors it.",
+        "instruction_for_parent": "In each box, point to the picture on the left. Ask: Which one is the same? Your child points to the match on the right and puts a crayon mark by it.",
         "layout": "grid",
         "items": [
-          {"pictures": ["apple", "apple", "car"], "task": "color the twin"},
-          {"pictures": ["dog", "fish", "dog"], "task": "color the twin"},
-          {"pictures": ["sock", "sock", "hat"], "task": "color the twin"},
-          {"pictures": ["star", "moon", "star"], "task": "color the twin"}
+          {"pictures": ["apple", "apple", "car"], "task": "mark the twin"},
+          {"pictures": ["dog", "fish", "dog"], "task": "mark the twin"},
+          {"pictures": ["sock", "sock", "hat"], "task": "mark the twin"},
+          {"pictures": ["star", "moon", "star"], "task": "mark the twin"}
         ]
       }
     ]

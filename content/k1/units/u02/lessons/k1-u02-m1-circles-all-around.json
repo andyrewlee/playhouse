@@ -41,7 +41,7 @@
       {
         "title": "Circle Hunt",
         "skill_ids": ["geo-shapes-2d-name", "geo-shapes-in-world"],
-        "instruction_for_parent": "Point to each pair. Ask: Which one is a circle? Your child colors the circle. Say its name each time. The oval and the turned square are not circles.",
+        "instruction_for_parent": "Point to each pair. Ask: Which one is a circle? Your child colors the circle. In the last row, they put a crayon mark by it. Say its name each time. The oval and the turned square are not circles.",
         "layout": "pairs",
         "items": [
           {
@@ -51,7 +51,7 @@
           },
           {"shapes": ["square-turned", "circle-small"], "task": "color the circle"},
           {"shapes": ["oval", "circle"], "sizes": ["large", "large"], "task": "color the circle"},
-          {"pictures": ["clock", "book"], "task": "color the one that is a circle"}
+          {"pictures": ["clock", "book"], "task": "mark the one that is a circle"}
         ]
       }
     ]

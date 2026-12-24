@@ -8,7 +8,7 @@
 
 ## Why this matters
 
-Reading starts with hearing: noticing and comparing sounds. Last week's "same and different" was with eyes; now it is with ears. Today is the bottom rung of the sound ladder: everyday sounds, same or different. Next come clapping words and syllables and hearing rhyme (rest of K1), then first sounds in K2 and blending sounds into words in K3. That top step is the Common Core Kindergarten standard RF.K.2.d: hearing the single sounds in spoken words. Listening for sounds is where it starts.
+Reading starts with hearing: noticing and comparing sounds. Last week's "same and different" was with eyes; now it is with ears. Today is the bottom rung of the sound ladder: everyday sounds, same or different. Next come clapping words and syllables and hearing rhyme (rest of Pre-K 3), then first sounds in Pre-K 4 and blending sounds into words in Kindergarten. That top step is the Common Core Kindergarten standard RF.K.2.d: hearing the single sounds in spoken words. Listening for sounds is where it starts.
 
 The evidence: hearing the sounds inside words is one of the two strongest early predictors of reading, alongside knowing letters. Sound work moves from big sounds toward small ones, and these early steps are an on-ramp. Waiting to hear both sounds before answering is also self-control practice, which 3-year-olds manage with an adult's support.
 
@@ -59,7 +59,7 @@ Start with very different sounds (pot lid and rice). Make about half the pairs t
 
 **Movement break (1 min).** Freeze dance with a twist: your child dances while you shake the rice and freezes when you bang the pot lid.
 
-**Sound Pairs page.** Point to each pair and make each sound with your voice ("moo... moo"). Your child says same or different and colors the pairs that sound the same.
+**Sound Pairs page.** Point to each pair and make each sound with your voice ("moo... moo"). Your child says same or different and puts a crayon mark between the pairs that sound the same.
 
 End by naming each real sound maker as it goes back in the basket: spoons, rice, pot.
 
@@ -117,7 +117,7 @@ You are Grandma, sitting behind a chair or around a corner, so your child can on
 - **Your child says "same" every time.** Many 3-year-olds lean on one answer. Make two very different sounds and show them right away.
 - **Your child names the object instead.** "Spoon!" is great listening. Say: "Yes, spoons. Were they the same?"
 - **You play with the TV on.** Background noise makes this much harder. Turn it off and close a window.
-- **You turn it into letter sounds.** At K1 this is everyday sounds only.
+- **You turn it into letter sounds.** At Pre-K 3 this is everyday sounds only.
 
 ## Check for understanding
 

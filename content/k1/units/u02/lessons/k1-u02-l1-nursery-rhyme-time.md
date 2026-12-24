@@ -9,7 +9,7 @@
 
 ## Why this matters
 
-Hearing that words sound alike at the end is an early step in sound awareness, hearing the sounds inside words. Sound awareness and letter knowledge are the two early skills that best predict later reading. At K1 your child hears and enjoys rhyme; K2 adds making rhymes, and K3 meets the Common Core Kindergarten standard of recognizing and producing rhymes (RF.K.2.a). Joining in shared rhymes also builds the habit of taking part in read-alouds (RL.K.10).
+Hearing that words sound alike at the end is an early step in sound awareness, hearing the sounds inside words. Sound awareness and letter knowledge are the two early skills that best predict later reading. At Pre-K 3 your child hears and enjoys rhyme; Pre-K 4 adds making rhymes, and Kindergarten meets the Common Core standard of recognizing and producing rhymes (RF.K.2.a). Joining in shared rhymes also builds the habit of taking part in read-alouds (RL.K.10).
 
 Your pause is a "completion prompt," a dialogic reading prompt that gets your child talking. Dialogic reading grows spoken vocabulary most at ages 2 to 4. Keep the same four rhymes all week: three-year-olds kept new words a week later when they heard the same story again.
 
@@ -100,7 +100,7 @@ On your turn to finish, your child says the line and stops, and you fill in the 
 
 - Pause at two rhyming words in one rhyme ("are" and "sky").
 - Add Jack and Jill and pause at "hill."
-- Swap roles for a whole rhyme: your child says Hickory Dickory and you pause. Making up new rhymes waits for K2.
+- Swap roles for a whole rhyme: your child says Hickory Dickory and you pause. Making up new rhymes waits for Pre-K 4.
 
 ## Computer science twist
 

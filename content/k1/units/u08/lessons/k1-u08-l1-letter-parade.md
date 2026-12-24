@@ -8,7 +8,7 @@
 
 ## Why this matters
 
-Knowing letter names and hearing sounds in words are the two early skills that best predict later reading. Today your child's letters come out mixed up, so they pull each name from memory. In Pre-K 4 every letter gets its sound as a real skill, and by the end of Kindergarten they name all 26 capital and small letters, the Common Core Kindergarten standard for naming letters (RF.K.1.d).
+Knowing letter names and hearing sounds in words are the two early skills that best predict later reading. Today your child's letters come out mixed up, so they pull each name from memory. In Pre-K 4 every letter gets its sound as a real skill, and by the end of Kindergarten they name all 26 capital and small letters, the Common Core standard for naming letters (RF.K.1.d).
 
 Children learn their own name letters earliest, so those lead and give easy wins. Saying a letter's name and sound together helps children learn both, so you say "M, /mmm/, moon," but only the name is checked. Remembering helps young children learn when they mostly succeed, so we mix only practiced letters and keep two-card choices ready.
 

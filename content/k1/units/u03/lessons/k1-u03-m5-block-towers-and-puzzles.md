@@ -9,7 +9,7 @@
 
 ## Why this matters
 
-This is spatial thinking: seeing where things are and how pieces fit. At 3, children place single pieces and do simple puzzles; putting shapes together comes around 4. In K2 your child fills shape outlines; by K3 they meet Common Core K.G.A.1 (describe where things are with words like next to and under) and K.G.B.6 (put shapes together to make larger shapes).
+This is spatial thinking: seeing where things are and how pieces fit. At 3, children place single pieces and do simple puzzles; putting shapes together comes around 4. In Pre-K 4 your child fills shape outlines; by Kindergarten they meet Common Core K.G.A.1 (describe where things are with words like next to and under) and K.G.B.6 (put shapes together to make larger shapes).
 
 Spatial skills can be trained, the gains last and spread, and spatial training improved math. At 3, block-building went with math skill, and children whose parents used fewer spatial words lagged. Guided play beat free play for spatial words, so play beside your child and say "on top", "next to" and "under" a lot.
 

@@ -124,13 +124,13 @@ The cards named like `this` are on the unit page, under the cards to print.
 - **A little help:** makes one after you choose the two colors with your child.
 - **Not yet:** a random row, even with two colors chosen.
 - **Formats:** App: build a pattern and hear it. Hands-on: Pattern designer. Everyday: makes up a clap-stomp or bead pattern in play.
-- **What next:** Secure: let your child make patterns for you to copy. Not yet twice: go back to extending your pattern (What Comes Next?).
+- **What next:** Secure: let your child make patterns for you to copy. Not yet twice: go back to adding to a pattern you start (What Comes Next?).
 
 ## 7. My Name Marks (`k1-u08-l4`, week 32)
 
 - **Skill:** Makes their own marks to stand for their name, then names the letters on their name card.
 - **Builds toward:** RF.K.1.d, L.K.1.a · **Skill ids:** wr-own-name, abc-letter-names-upper
-- **Materials:** paper; a fat crayon; your child `name-cards` card.
+- **Materials:** paper; a fat crayon; your child's name card (`name-cards`).
 - **One try:** 1 "sign your work" on a drawing, then naming the letters on your child's name card. No copying from the card and no correcting their marks.
 
 **Game: Sign your work.** Your child "signs" a drawing like an artist.
@@ -150,7 +150,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 
 - **Skill:** Compares groups and objects using more, fewer, bigger, longer and heavier.
 - **Builds toward:** K.CC.C.6, K.MD.A.2 · **Skill ids:** cc-compare-groups, md-compare-direct
-- **Materials:** `more-fewer-cards`, `big-little-cards`, `long-short-strips`, a can and a sock.
+- **Materials:** 4 pairs: groups of 2 and 6 blocks (or `more-fewer-cards`); a big and a little spoon (or `big-little-cards`); two strips, one much longer (`long-short-strips`); a full can and a sock.
 - **One try:** 4 comparisons, one of each: more, bigger, longer, heavier, in mixed order.
 
 **Game: Compare challenge.**
@@ -171,11 +171,11 @@ The cards named like `this` are on the unit page, under the cards to print.
 - **Materials:** a sock, a shoe, a jacket, a toothbrush, a cup, and one silly thing (a spoon).
 - **One try:** 2 routines, each with one silly step to find and fix.
 
-**Game: Robot gets dressed.** Lay out the steps with real things, one swapped for a silly thing.
+**Game: Robot gets dressed.** Lay out the sock, the shoe and the spoon, with the jacket close by. The spoon is the silly step.
 
 1. **Say: "Beep! Here are my getting-dressed steps. Which step is silly?"**
 2. **Say: "How do we fix it?"** *Your child swaps in the right thing.*
-3. Do it again with brushing teeth.
+3. Do it again with brushing teeth: lay out the spoon and the cup, with the toothbrush close by.
 4. **Say: "You found the silly step and fixed it. That's debugging!"**
 
 - **On their own:** finds and fixes the silly step in both routines, with no hints.
@@ -195,10 +195,10 @@ These two games put two of this unit's skills together in one task. Play each on
 - **Skill:** Finds and fixes the silly step in a pattern the robot made, then counts the pieces.
 - **Builds toward:** PK.CS, MP7, K.CC.B.5 · **Skill ids:** cs-debug-steps, pat-extend, cc-how-many
 - **Draws on:** `k1-u08-c1` Find the Silly Step, `k1-u08-m3` Pattern Maker, `k1-u08-m1` Count and Show
-- **Materials:** 5 blocks or snacks in two kinds; a toy robot.
+- **Materials:** 3 red and 2 blue blocks (or snacks in two kinds); a toy robot.
 - **One try:** 1 fix and 1 count.
 
-**Game: Robot's pattern.** Lay out red, blue, red, red, so the 4th piece is the silly step.
+**Game: Robot's pattern.** Lay out red, blue, red, red, so the 4th piece is the silly step. Keep the last blue one close by.
 
 1. **Say: "Robot made a red, blue pattern. One step is silly. Can you find it and fix it?"** *Your child swaps the 4th piece for blue.*
 2. **Say: "How many pieces in Robot's pattern now?"** *Four!*

@@ -124,7 +124,7 @@ How to read each activity: "Lessons" are the lesson ids it supports. "Manipulati
 
 **Make it easier:** Keep every card face up the whole game and take turns finding twins. Use only 2 pairs.
 
-**Make it harder:** Use 4 pairs face down. That's plenty at K1.
+**Make it harder:** Use 4 pairs face down. That's plenty at Pre-K 3.
 
 **Safety:** None special.
 

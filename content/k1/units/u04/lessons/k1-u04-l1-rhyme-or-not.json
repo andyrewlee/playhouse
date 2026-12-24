@@ -41,13 +41,13 @@
       {
         "title": "Rhyme or Not?",
         "skill_ids": ["pa-rhyme-recognize"],
-        "instruction_for_parent": "Name both pictures in each row slowly. Ask: Do they sound alike at the end? Your child colors thumbs up for a rhyme or thumbs down if not.",
+        "instruction_for_parent": "Name both pictures in each row slowly. Ask: Do they sound alike at the end? Your child puts a crayon mark by thumbs up for a rhyme or thumbs down if not.",
         "layout": "pairs",
         "items": [
-          {"pictures": ["cake", "snake"], "rhyme": true, "task": "color thumbs up or thumbs down"},
-          {"pictures": ["spoon", "moon"], "rhyme": true, "task": "color thumbs up or thumbs down"},
-          {"pictures": ["cake", "milk"], "rhyme": false, "task": "color thumbs up or thumbs down"},
-          {"pictures": ["pear", "bear"], "rhyme": true, "task": "color thumbs up or thumbs down"}
+          {"pictures": ["cake", "snake"], "rhyme": true, "task": "mark thumbs up or thumbs down"},
+          {"pictures": ["spoon", "moon"], "rhyme": true, "task": "mark thumbs up or thumbs down"},
+          {"pictures": ["cake", "milk"], "rhyme": false, "task": "mark thumbs up or thumbs down"},
+          {"pictures": ["pear", "bear"], "rhyme": true, "task": "mark thumbs up or thumbs down"}
         ]
       }
     ]

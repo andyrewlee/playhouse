@@ -39,12 +39,12 @@
       {
         "title": "Sound Pairs",
         "skill_ids": ["sl-listen-comprehend"],
-        "instruction_for_parent": "Point to each pair and make each sound with your voice. Ask: Same or different? Your child colors the pairs that sound the same.",
+        "instruction_for_parent": "Point to each pair and make each sound with your voice. Ask: Same or different? Your child puts a crayon mark between the pairs that sound the same.",
         "layout": "pairs",
         "items": [
-          {"pictures": ["cow", "cow"], "task": "same: color it"},
+          {"pictures": ["cow", "cow"], "task": "same: mark it"},
           {"pictures": ["dog", "duck"], "task": "different: just say it"},
-          {"pictures": ["bell", "bell"], "task": "same: color it"},
+          {"pictures": ["bell", "bell"], "task": "same: mark it"},
           {"pictures": ["drum", "car"], "task": "different: just say it"}
         ]
       }

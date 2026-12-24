@@ -58,7 +58,7 @@ Then do the screens together. Your child taps the book that is right way up, the
 
 Then your child "reads" to Teddy, one page at a time, while you name things. If two pages flip: **Say: Oops, two pages are stuck together. Let's peel one off.**
 
-**Book Buddies page.** Each box shows a picture two ways. Your child points to the one that is right way up and colors it.
+**Book Buddies page.** Each box shows a picture two ways. Your child points to the one that is right way up and puts a crayon mark by it.
 
 End by shelving the books front side out, naming each cover as it goes up: "Elephant book! Bear book!"
 

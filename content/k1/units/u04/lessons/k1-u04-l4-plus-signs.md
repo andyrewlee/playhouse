@@ -10,7 +10,7 @@
 
 ## Why this matters
 
-Children learn to draw strokes in a typical order: vertical line, horizontal line, circle, then cross. The cross usually comes around age 4, so for a young 3-year-old it is exposure only: we show it and play with it, but we don't check it. The K1 targets are the vertical line, the horizontal line and the closed circle, copied from a model by the end of the year. Later the cross becomes part of letters like T, E and H. This builds toward the Common Core Kindergarten standard of printing letters (L.K.1.a, which this supports).
+Children learn to draw strokes in a typical order: vertical line, horizontal line, circle, then cross. The cross usually comes around age 4, so for a young 3-year-old it is exposure only: we show it and play with it, but we don't check it. The Pre-K 3 targets are the vertical line, the horizontal line and the closed circle, copied from a model by the end of the year. Later the cross becomes part of letters like T, E and H. This builds toward the Common Core Kindergarten standard of printing letters (L.K.1.a, which this supports).
 
 Kindergartners who can copy the basic shapes copy letters better. Each stroke goes body, finger, crayon, then copying a model, with shapes at least 5 to 8 cm and no lines to stay on. Tracing is brief, because making their own marks teaches more.
 

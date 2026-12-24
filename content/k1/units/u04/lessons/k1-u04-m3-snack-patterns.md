@@ -9,7 +9,7 @@
 
 ## Why this matters
 
-A pattern is something that repeats in a way we can predict: red, blue, red, blue. Seeing what repeats is a key way of thinking in math, called looking for structure. Today your child copies a simple AB pattern with your model right next to theirs. In Unit 5 they will extend a pattern and fix a missing piece; in K2 they will try ABB patterns; in K3 they will name the part that repeats. Common Core Kindergarten has no pattern standard, but this builds the math practice of looking for and using structure (MP7), and later patterns in counting.
+A pattern is something that repeats in a way we can predict: red, blue, red, blue. Seeing what repeats is a key way of thinking in math, called looking for structure. Today your child copies a simple AB pattern with your model right next to theirs. In Unit 5 they will extend a pattern and fix a missing piece; in Pre-K 4 they will try ABB patterns; in Kindergarten they will name the part that repeats. Common Core Kindergarten has no pattern standard, but this builds the math practice of looking for and using structure (MP7), and later patterns in counting.
 
 Repeating-pattern skill in preschool predicts later math, even beyond other early math skills. Children usually recognize a simple pattern at 3 and copy and extend AB patterns around 4, so copying with the model right beside your child is the right step now. Saying the pattern out loud as you build helps them hear the repeat.
 
@@ -96,7 +96,7 @@ Session B: **Say: "What was hiding under the cups? Say your train with me."** En
 
 - Copy a 6-piece model with no cups, all at once.
 - Copy the pattern a little farther away, not right underneath.
-- Copy with new materials: spoon, cup, spoon, cup. Stay with AB patterns. ABB waits for K2.
+- Copy with new materials: spoon, cup, spoon, cup. Stay with AB patterns. ABB waits for Pre-K 4.
 
 ## Computer science twist
 
@@ -117,7 +117,7 @@ Show the loop card: apple, star. Each time you clap, your child builds the card 
 - **Your child puts the pieces in any order.** They may think the job is "use apples and stars." Point to each model piece: "What is this one? Find the same."
 - **Your child makes all apples.** They may like apples best! Say, "Look. Apple, then star. What comes after apple in my train?"
 - **Your child can't keep their place.** Cover all but one model piece with your hand, then slide your hand along.
-- **You build too far away.** At K1 the copy goes right under the model. Distance makes it much harder.
+- **You build too far away.** At Pre-K 3 the copy goes right under the model. Distance makes it much harder.
 - **You praise with a treat.** Eating the train is part of the play, not a prize. Praise what your child did: "You matched every piece."
 
 ## Check for understanding

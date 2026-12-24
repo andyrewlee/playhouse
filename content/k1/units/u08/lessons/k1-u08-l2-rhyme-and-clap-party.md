@@ -8,7 +8,7 @@
 
 ## Why this matters
 
-Hearing sounds inside words is one of two early skills that best predict reading. This year your child climbed the first rungs of that ladder: listening, words, syllables (the beats in "mon-key") and rhyme. Today they use rhyme and beats in one game. In Pre-K 4 they make their own rhymes and hear first sounds, and in Kindergarten they blend and split sounds, the Common Core Kindergarten standards on rhymes and syllables (RF.K.2.a, RF.K.2.b).
+Hearing sounds inside words is one of two early skills that best predict reading. This year your child climbed the first rungs of that ladder: listening, words, syllables (the beats in "mon-key") and rhyme. Today they use rhyme and beats in one game. In Pre-K 4 they make their own rhymes and hear first sounds, and in Kindergarten they blend and split sounds, the Common Core standards on rhymes and syllables (RF.K.2.a, RF.K.2.b).
 
 Sound games work best with one or two skills at a time, so we use just these two, both played many times before. Your child judges rhymes and claps beats. They never have to make up a rhyme, and 3-beat words are just for fun with you. Remembering helps when they mostly succeed, so model freely.
 

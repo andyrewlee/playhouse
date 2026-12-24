@@ -9,7 +9,7 @@
 
 ## Why this matters
 
-Sorting puts two ideas together: knowing shapes and grouping things that match. Sorting all three shapes your child met in Units 2 and 3 makes them look closely at what makes each one itself. In K2 they name shapes in odd turns, and in K3 they describe sides and corners. This builds toward two Common Core Kindergarten standards: naming shapes whatever their size or turn (K.G.A.2) and sorting objects into groups (K.MD.B.3).
+Sorting puts two ideas together: knowing shapes and grouping things that match. Sorting all three shapes your child met in Units 2 and 3 makes them look closely at what makes each one itself. In Pre-K 4 they name shapes in odd turns, and in Kindergarten they describe sides and corners. This builds toward two Common Core Kindergarten standards: naming shapes whatever their size or turn (K.G.A.2) and sorting objects into groups (K.MD.B.3).
 
 Three-year-olds usually know the classic circle, square and triangle; rectangles come later, so today the rectangle is just a hello. Showing only upright shapes teaches that a tipped triangle isn't one, so we show turned shapes and a few not-shapes, but check only the usual position. Guided play beat free play and direct teaching for shape learning.
 
@@ -122,7 +122,7 @@ Without saying your rule, sort 4 cards onto two plates: circles on one plate, sh
 
 **What to do:** On Friday or in a second sitting, mix 2 circles, 2 squares and 2 triangles in their usual position, plus 1 rectangle. Put out 3 labeled plates. **Say: "Can you sort these?"** Then hold up the rectangle and a square: **"Which is the rectangle?"**
 
-**Got it:** On their own, they sort the 6 shapes correctly (fixing a slip themselves is fine). Pointing to the rectangle is a bonus at K1.
+**Got it:** On their own, they sort the 6 shapes correctly (fixing a slip themselves is fine). Pointing to the rectangle is a bonus at Pre-K 3.
 
 **Not yet:** Your child mixes up two groups, often squares and triangles. Play Picky Plates with just those two in review sessions.
 

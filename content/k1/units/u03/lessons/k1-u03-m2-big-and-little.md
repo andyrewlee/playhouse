@@ -8,7 +8,7 @@
 
 ## Why this matters
 
-Your child's first measurement lesson: size is something we compare, and big and little are opposites. In K2 they compare length, weight and capacity. By K3 they meet Common Core K.MD.A.1 (describe what we can measure) and K.MD.A.2 (compare two objects and say which has more of something).
+Your child's first measurement lesson: size is something we compare, and big and little are opposites. In Pre-K 4 they compare length, weight and capacity. By Kindergarten they meet Common Core K.MD.A.1 (describe what we can measure) and K.MD.A.2 (compare two objects and say which has more of something).
 
 Children first notice size around 3, then compare two things side by side, then line things up in order. Experts advise that order and lots of math words; math talk at home goes with stronger math. Lining up three bears is a with-you taste of ordering.
 
@@ -16,7 +16,7 @@ Children first notice size around 3, then compare two things side by side, then 
 
 - 2 stuffed animals of very different sizes.
 - Big-and-Little cards (to print): the same picture at very different sizes.
-- Printable (to print; Color the Big One, and Three Bears to cut out).
+- Printable (to print; Mark the Big One, and Three Bears to cut out).
 - Crayons, a big and a little bowl (or two shoes); red and green paper circles; 4 feelings faces.
 
 ## Before you start
@@ -56,7 +56,7 @@ No screen today? Do the same with the big-little cards.
 
 - **Bear Breakfast (the game).** Put the big-little cards face down in pairs on the floor, with the big animal and its big bowl on one side and the little animal and its little bowl on the other. Take turns. On your turn, choose a pair and flip both cards. The flipper holds them side by side and says which is bigger, then feeds the big card to the big animal's bowl and the little card to the little one's: "Yum!" On some of your turns, feed them the wrong way round so your child can catch it. When every card is gone, both animals pat their tummies, and whoever flipped the last pair chooses which animal gets carried to bed first.
 - **Three bears in a row.** With the paper bears, help your child line them up little to big. **Say: Which one is littlest? Which comes next?** This is with your help.
-- **Color the Big One.** Page 1: big ones in rows 1 and 2, little ones in rows 3 and 4.
+- **Mark the Big One.** Page 1: your child puts a crayon mark by the big ones in rows 1 and 2, little ones in rows 3 and 4.
 - **Shoe compare.** End with real things: your shoe next to your child's. **Say: Whose shoe is bigger?**
 
 Past 10 minutes? Play one minute of Red Light, Green Light.

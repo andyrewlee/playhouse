@@ -42,13 +42,13 @@
       {
         "title": "M and S Cookies",
         "skill_ids": ["abc-letter-names-upper"],
-        "instruction_for_parent": "Point to the letter on each cookie and say its name, sound and keyword with your child: M, mmm, moon. S, sss, sun. They color each cookie any color they like.",
+        "instruction_for_parent": "Point to the letter on each cookie and say its name, sound and keyword with your child: M, mmm, moon. S, sss, sun. They dot crayon crumbs around each cookie, any color they like.",
         "layout": "grid",
         "items": [
-          {"letter": "M", "pictures": ["cookie"], "task": "color the M cookie"},
-          {"letter": "S", "pictures": ["cookie"], "task": "color the S cookie"},
-          {"letter": "S", "pictures": ["cookie"], "task": "color the S cookie"},
-          {"letter": "M", "pictures": ["cookie"], "task": "color the M cookie"}
+          {"letter": "M", "pictures": ["cookie"], "task": "dot crumbs by the M cookie"},
+          {"letter": "S", "pictures": ["cookie"], "task": "dot crumbs by the S cookie"},
+          {"letter": "S", "pictures": ["cookie"], "task": "dot crumbs by the S cookie"},
+          {"letter": "M", "pictures": ["cookie"], "task": "dot crumbs by the M cookie"}
         ]
       }
     ]

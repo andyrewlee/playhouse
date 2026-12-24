@@ -8,7 +8,7 @@
 
 ## Why this matters
 
-The horizontal line is the second pre-writing stroke. Children usually master vertical line, horizontal line, circle, then cross, and need these before letters. The across line is part of capital letters like E, F, H, L and T, so this supports the Common Core Kindergarten standard of printing letters (L.K.1.a, supports), a K3 goal. Kindergartners who could copy the basic shapes copied letters much better.
+The horizontal line is the second pre-writing stroke. Children usually master vertical line, horizontal line, circle, then cross, and need these before letters. The across line is part of capital letters like E, F, H, L and T, so this supports the Common Core Kindergarten standard of printing letters (L.K.1.a, supports), a Kindergarten goal. Kindergartners who could copy the basic shapes copied letters much better.
 
 Children move first and write later, so each stroke goes body, then finger, then crayon on big paper with no lines, then copying your model. Tracing is a short first step you fade fast. Do not fix your child's grip at 3; most children reach a fingers-and-thumb grip around 4.
 

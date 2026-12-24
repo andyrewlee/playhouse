@@ -9,7 +9,7 @@
 
 ## Why this matters
 
-Counting has rules children learn one by one: one number per thing, the same order every time, and the last number tells how many. Many 3-year-olds say "1, 2, 3, 4, 5" but still skip or double-touch. In K2 your child counts 10 scattered things; in K3 they meet Common Core K.CC.B.4.a (one number for each object) and K.CC.B.4.b (the last number tells how many).
+Counting has rules children learn one by one: one number per thing, the same order every time, and the last number tells how many. Many 3-year-olds say "1, 2, 3, 4, 5" but still skip or double-touch. In Pre-K 4 your child counts 10 scattered things; in Kindergarten they meet Common Core K.CC.B.4.a (one number for each object) and K.CC.B.4.b (the last number tells how many).
 
 The typical path is one-to-one counting of short lines at about 3, then counting 5 and saying how many at about 4. Counting real things, touching each one, then saying the total again ("1, 2, 3. Three cows!") is the number talk that helps most, and more number talk at home predicted later grasp of number words.
 

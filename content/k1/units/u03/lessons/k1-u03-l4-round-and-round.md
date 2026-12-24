@@ -9,7 +9,7 @@
 
 ## Why this matters
 
-Vertical line, horizontal line, circle, cross: the first pre-writing strokes, in the order most children learn them. A closed circle is the base of O, C and G. In K2 your child adds the cross and square; in K3 they print letters, Common Core L.K.1.a, which this lesson supports.
+Vertical line, horizontal line, circle, cross: the first pre-writing strokes, in the order most children learn them. A closed circle is the base of O, C and G. In Pre-K 4 your child adds the cross and square; in Kindergarten they print letters, Common Core L.K.1.a, which this lesson supports.
 
 Most 3-year-olds can draw a circle when shown how. Children who copy basic shapes copy letters better. Each stroke goes big body movement, then finger in sand, then playdough, then crayon on big paper, then copying from a model. Tracing alone helps least, so the finger tracing here is only a short step.
 

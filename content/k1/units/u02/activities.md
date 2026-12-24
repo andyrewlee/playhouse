@@ -210,7 +210,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 - **Where:** indoors or outdoors; gross motor
 - **Manipulative:** none
 
-**Why:** Hearing that talk is made of separate words is an early step on the sound ladder. At K1 this is exposure: your child claps along with you, and counting the words is a K2 job.
+**Why:** Hearing that talk is made of separate words is an early step on the sound ladder. At Pre-K 3 this is exposure: your child claps along with you, and counting the words is a Pre-K 4 job.
 
 **Materials:** none. Three blocks are optional.
 
@@ -282,7 +282,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 - **Where:** indoors (great rainy-day choice) or outdoors; gross motor, energetic
 - **Manipulative:** none
 
-**Why:** Following a 2-step direction is a K1 self-regulation target, and position words get practice with your child's whole body.
+**Why:** Following a 2-step direction is a Pre-K 3 self-regulation target, and position words get practice with your child's whole body.
 
 **Materials:** a big cardboard box or laundry basket, a table, cushions, a blanket.
 

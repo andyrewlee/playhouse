@@ -78,7 +78,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 1. **Say: "Put Teddy next to the box."** Then behind, then in front of.
 2. **Say: "Click! Teddy is behind the box. Great photo!"**
 
-- **On their own:** 3 of 3 right.
+- **On their own:** at least 2 of 3 right, with no pointing from you.
 - **A little help:** right after you show it once with another toy.
 - **Not yet:** puts Teddy anywhere, or mixes up behind and in front even after a model. That one depends on where you look from, so it often comes last.
 - **Formats:** App: drag Teddy to the place. Hands-on: photo shoot or `position-cards`. Everyday: "I'm hiding behind the door!"
@@ -107,20 +107,20 @@ The cards named like `this` are on the unit page, under the cards to print.
 
 - **Skill:** Sorts objects into 2 groups, counts each group and says which has more.
 - **Builds toward:** K.MD.B.3 · **Skill ids:** md-sort-classify, md-data-represent
-- **Materials:** `counters` in 2 colors; `color-sort-mats`.
-- **One try:** a mixed pile of 2 and 5 (each group 5 or fewer, clearly different).
+- **Materials:** 5 apple counters and 2 star counters (`counters`), mixed in one pile, or 5 of one toy and 2 of another; 2 bowls.
+- **One try:** 1 sort, 2 counts and 1 "which has more?"
 
-**Game: Garden sort.** Red flowers and blue flowers.
+**Game: Treasure sort.** Apples in one bowl, stars in the other.
 
-1. **Say: "Let's put the red flowers here and the blue flowers here."**
-2. **Say: "How many red? How many blue?"**
+1. **Say: "Let's put the apples in this bowl and the stars in that bowl."**
+2. **Say: "How many apples? How many stars?"**
 3. **Say: "Which has more?"**
 4. **Say: "You sorted them, counted them and found which has more!"**
 
 - **On their own:** sorts right, counts both groups right and picks the one with more.
 - **A little help:** all three after you help line each group up to count.
 - **Not yet:** the sort or the counts fall apart, even with lining up.
-- **Formats:** App: sort, then tap which has more. Hands-on: Garden sort. Everyday: sorts and counts their cars or blocks and tells you which has more.
+- **Formats:** App: sort, then tap which has more. Hands-on: Treasure sort. Everyday: sorts and counts their cars or blocks and tells you which has more.
 - **What next:** Secure: sort and count laundry or toys. Not yet twice: sort first, count on another day.
 
 ## 7. Fair Share Snack (`k1-u07-m5`, week 27)
@@ -186,13 +186,13 @@ The cards named like `this` are on the unit page, under the cards to print.
 
 - **Skill:** Sorts things into two groups by one rule and shows a pretend robot more examples when it guesses wrong.
 - **Builds toward:** PK.CS, K.MD.B.3 · **Skill ids:** cs-teach-robot, md-sort-classify
-- **Materials:** 2 baskets, a few fruits and toys (with a red ball); a box with eyes for the robot.
+- **Materials:** 2 baskets, 2 fruits and 2 toys, a red ball; a box with eyes for the robot.
 - **One try:** 4 things sorted by the rule, then 1 robot mistake to fix.
 
 **Game: Teach the box robot.** Fruit in one basket, toys in the other.
 
 1. **Say: "Robot is learning. Show it where each one goes."** *Your child sorts 4 things.*
-2. Robot voice: **"Beep! Red and round. The ball is fruit!"**
+2. Put the red ball in the fruit basket. Robot voice: **"Beep! Red and round. The ball is fruit!"**
 3. **Say: "Is the robot right? What can we show it?"**
 4. **Say: "You taught the robot with one more example."**
 
@@ -274,7 +274,7 @@ In each try box write the date, the format (A app, H hands-on, E everyday) and t
 | Which One Rhymes? (`k1-u07-l1`): 3 of 4 sets, 2 choices | | | | | | | |
 | Shape Hunt (`k1-u07-m1`): 3 of 3 finds + 2 in the house | | | | | | | |
 | Letter Hunt (`k1-u07-l2`): 2 your child knows + 1 you ask for | | | | | | | |
-| Next To, Behind, In Front (`k1-u07-m2`): 3 of 3 | | | | | | | |
+| Next To, Behind, In Front (`k1-u07-m2`): 2 of 3 | | | | | | | |
 | Beginning, Middle, End (`k1-u07-l3`): tells or acts out 1 or 2 things | | | | | | | |
 | Sort and Count (`k1-u07-m3`): sorts, counts, picks more | | | | | | | |
 | Fair Share Snack (`k1-u07-m5`): one at a time, same on both | | | | | | | |

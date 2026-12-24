@@ -1,10 +1,10 @@
-# Unit 1: All About Me (K1, weeks 1 to 4)
+# Unit 1: All About Me (Pre-K 3, weeks 1 to 4)
 
 ## The big idea
 
 This unit starts with the thing your child knows best: themselves. Their name, their eyes and hands, their socks, their favorite books. Every lesson uses that familiar world to plant a first seed of reading or math. They learn how a book works, how to listen closely, how to find their own name, and how to make a line from top to bottom. In math they spot things that are the same, sort by color, see one and two at a glance, and count to 5 with one touch for each thing.
 
-None of this is "school" yet. It is short, joyful play with you beside your child. Each skill is a small first step on a path that ends with Common Core Kindergarten reading and math at the end of K3.
+None of this is "school" yet. It is short, joyful play with you beside your child. Each skill is a small first step on a path that ends with Common Core Kindergarten reading and math at the end of Kindergarten.
 
 **Unit 1 is a settling-in month: exposure only.** Play, notice and enjoy. Each lesson still has a Check for understanding, but in this unit you just jot what you see. Nothing is scored, and if something is too hard, step back to plain play.
 
@@ -63,7 +63,7 @@ Move up a step only after your child freezes in time about 4 times in 5, over a 
 
 - **10-second check-in in every warm-up.** Show 4 faces (happy, sad, mad, scared), drawn on a card or made together in a mirror. **Say: How do you feel?** Your child points, makes the face or says the word. Every answer is accepted. This month, name happy often: **Say: You're smiling. You look happy!**
 - **Sad or mad?** **Say: Thanks for telling me.** Offer a breath, or "tell your grown-up" if it happened somewhere else. Feelings are allowed; you can still set limits on actions.
-- **Flower-and-candle breathing, once a day while calm.** Smell the flower (breathe in slowly through the nose), blow out the candle (breathe out slowly through the mouth). Every lesson ends with one breath together, so your child practices it calm before they ever need it. It is the K1 calm-down tool for units 1 and 2; the Turtle Technique starts in unit 3 (Daily routines in the level guide).
+- **Flower-and-candle breathing, once a day while calm.** Smell the flower (breathe in slowly through the nose), blow out the candle (breathe out slowly through the mouth). Every lesson ends with one breath together, so your child practices it calm before they ever need it. It is the Pre-K 3 calm-down tool for units 1 and 2; the Turtle Technique starts in unit 3 (Daily routines in the level guide).
 - **Why:** knowing feeling words at 3 to 4 predicts getting along with others in kindergarten.
 
 ## Book of the week
@@ -72,9 +72,9 @@ Read the week's book at least 3 times, with talk each time. Hearing the same sto
 
 **Target words:** say the word, give the kid-friendly meaning, point to it in the picture, and use it once today in real life.
 
-**PEER, on every prompt:** **P**rompt your child with a question; **E**valuate (say "Yes!" or gently give the answer); **E**xpand (repeat their words and add one or two); **R**epeat (they say the longer version back). At K1, stick to completion, open-ended and who, what or where prompts; save "remember when" and "what would you do" prompts for K2.
+**PEER, on every prompt:** **P**rompt your child with a question; **E**valuate (say "Yes!" or gently give the answer); **E**xpand (repeat their words and add one or two); **R**epeat (they say the longer version back). At Pre-K 3, stick to completion, open-ended and who, what or where prompts; save "remember when" and "what would you do" prompts for Pre-K 4.
 
-| Week | Book | Target words | K1 prompt card |
+| Week | Book | Target words | Pre-K 3 prompt card |
 |---|---|---|---|
 | 1 | *From Head to Toe* by Eric Carle | **stomp**: step down hard and loud; **wiggle**: move a little, fast, side to side; **clap**: hit your hands together to make a sound | Completion: "Can you do it? I can ___!" (do it). Open-ended: "What is happening on this page?" and "Which animal would you like to be? Show me." Who: "Who is clapping?" (the seal). What: "What does the elephant do?" (stomps). |
 | 2 | *Brown Bear, Brown Bear, What Do You See?* by Bill Martin Jr. and Eric Carle | **red**: the color of a strawberry; **yellow**: the color of a banana; **looking**: using your eyes to see | Completion: "Brown Bear, Brown Bear, what do you ___?" (see). Open-ended: "What do you see on this page?" and "Tell me about this animal." Who: "Who is looking at the brown bear?" (the red bird). What: "What color is the duck?" (yellow). |

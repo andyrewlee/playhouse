@@ -49,13 +49,13 @@
       {
         "title": "Find the Square",
         "skill_ids": ["geo-shapes-2d-name", "geo-shapes-in-world"],
-        "instruction_for_parent": "Point to each pair. Ask: Which one is the square? Your child colors the square. The tipped square is still a square. The long rectangle is not.",
+        "instruction_for_parent": "Point to each pair. Ask: Which one is the square? Your child colors the square. In the last row, they put a crayon mark by it. The tipped square is still a square. The long rectangle is not.",
         "layout": "pairs",
         "items": [
           {"shapes": ["square", "circle"], "sizes": ["large", "large"], "task": "color the square"},
           {"shapes": ["circle", "square-turned"], "task": "color the square"},
           {"shapes": ["rectangle", "square-small"], "task": "color the square"},
-          {"pictures": ["clock", "window"], "task": "color the one that is a square"}
+          {"pictures": ["clock", "window"], "task": "mark the one that is a square"}
         ]
       }
     ]

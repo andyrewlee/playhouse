@@ -9,7 +9,7 @@
 
 ## Why this matters
 
-Seeing "two" at a glance, without counting, is called subitizing. It is one of the earliest number skills: children typically name groups of 1 and 2 from about age 2, and see up to 4 at a glance by about 4. It helps children understand that a number word means "how many". In K2 and K3 this grows into the Common Core Kindergarten standards K.CC.B.4 (connecting counting to how many) and K.CC.B.5 (counting to answer "how many?").
+Seeing "two" at a glance, without counting, is called subitizing. It is one of the earliest number skills: children typically name groups of 1 and 2 from about age 2, and see up to 4 at a glance by about 4. It helps children understand that a number word means "how many". In Pre-K 4 and Kindergarten this grows into the Common Core standards K.CC.B.4 (connecting counting to how many) and K.CC.B.5 (counting to answer "how many?").
 
 The evidence: parents who often count and name small groups the child can see have children who better understand what number words mean. So your most important tool today is your voice: "Two shoes! One cup!" Use dice-style and line dot patterns before scattered ones, and keep looks short, 1 to 2 seconds.
 
@@ -58,7 +58,7 @@ Then do the screens together. Dots appear for a moment and your child taps one o
 
 **Your child's turn.** They hide counters on the plate and flash it to you. Once, say "One!" when there are 2, and let them set you straight.
 
-**One or Two page.** Each box shows 1 or 2 pictures. Your child says how many and colors them.
+**One or Two page.** Each box shows 1 or 2 pictures. Your child says how many and makes one crayon mark by each picture.
 
 End by naming real things on your child's body: two hands, two feet, one mouth.
 

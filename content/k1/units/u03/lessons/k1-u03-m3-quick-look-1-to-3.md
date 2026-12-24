@@ -9,7 +9,7 @@
 
 ## Why this matters
 
-Seeing a small amount and knowing "three!" without counting is called subitizing (sue-BIT-eyes-ing). It supports knowing what number words mean and, later, early adding. In K2 your child sees 4 and 5 at a glance; in K3 they use ten-frames. This builds toward Common Core K.CC.B.4 and K.CC.B.5: connect counting to how many.
+Seeing a small amount and knowing "three!" without counting is called subitizing (sue-BIT-eyes-ing). It supports knowing what number words mean and, later, early adding. In Pre-K 4 your child sees 4 and 5 at a glance; in Kindergarten they use ten-frames. This builds toward Common Core K.CC.B.4 and K.CC.B.5: connect counting to how many.
 
 Children typically name 1 and 2 instantly around 2, and up to 4 around 4, so 1 to 3 is the right step now. Flash for about 1 to 2 seconds so your child sees the group instead of counting, and use dice and line patterns before scattered ones. Asking "How did you see it?" grows their thinking. Practice works best when they mostly succeed, so mix easy 1s and 2s with the 3s.
 

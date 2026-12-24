@@ -8,7 +8,7 @@
 
 ## Why this matters
 
-Sorting means putting things into groups by one feature. It grows out of last week's matching: now your child asks "Is this the same color?" about many things. Color comes first because it is easy to see. Later they sort by shape and size, and in K3 they meet the Common Core Kindergarten standard K.MD.B.3: sorting objects into groups, counting each group and telling which has more. Naming groups ("red things", "fruit") also grows their word knowledge.
+Sorting means putting things into groups by one feature. It grows out of last week's matching: now your child asks "Is this the same color?" about many things. Color comes first because it is easy to see. Later they sort by shape and size, and in Kindergarten they meet the Common Core standard K.MD.B.3: sorting objects into groups, counting each group and telling which has more. Naming groups ("red things", "fruit") also grows their word knowledge.
 
 The evidence: sorting and classifying by one feature, then counting the groups, is the path to that standard. Your job is to set up the play, follow your child's lead and nudge with questions, which is how guided play works. This week's book, *Brown Bear, Brown Bear, What Do You See?*, is full of colors to point at.
 

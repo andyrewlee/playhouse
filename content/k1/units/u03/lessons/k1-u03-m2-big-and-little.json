@@ -37,22 +37,22 @@
   "printableSpec": {
     "pages": [
       {
-        "title": "Color the Big One",
+        "title": "Mark the Big One",
         "skill_ids": ["md-compare-direct", "md-attributes-describe"],
-        "instruction_for_parent": "Point to each pair. Your child colors the big one in rows 1 and 2, and the little one in rows 3 and 4.",
+        "instruction_for_parent": "Point to each pair. Your child puts a crayon mark by the big one in rows 1 and 2, and the little one in rows 3 and 4.",
         "layout": "pairs",
         "items": [
-          {"pictures": ["dog", "dog"], "sizes": ["large", "small"], "task": "color the big one"},
-          {"pictures": ["cat", "cat"], "sizes": ["small", "large"], "task": "color the big one"},
+          {"pictures": ["dog", "dog"], "sizes": ["large", "small"], "task": "mark the big one"},
+          {"pictures": ["cat", "cat"], "sizes": ["small", "large"], "task": "mark the big one"},
           {
             "pictures": ["fish", "fish"],
             "sizes": ["large", "small"],
-            "task": "color the little one"
+            "task": "mark the little one"
           },
           {
             "pictures": ["duck", "duck"],
             "sizes": ["small", "large"],
-            "task": "color the little one"
+            "task": "mark the little one"
           }
         ]
       },

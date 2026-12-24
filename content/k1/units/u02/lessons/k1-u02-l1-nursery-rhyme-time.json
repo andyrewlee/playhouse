@@ -39,21 +39,21 @@
       {
         "title": "Rhyme Picture Cards",
         "skill_ids": ["pa-rhyme-produce", "rc-engage-read-aloud"],
-        "instruction_for_parent": "Cut the 4 cards apart. Your child turns one over and you say that rhyme together. Say it again and pause so they fill in the rhyming word. Then they color the card.",
+        "instruction_for_parent": "Cut the 4 cards apart. Your child turns one over and you say that rhyme together. Say it again and pause so they fill in the rhyming word. Then they color a corner of the card.",
         "layout": "cut-out",
         "items": [
           {
             "pictures": ["star"],
             "label": "Twinkle, Twinkle, Little Star",
-            "task": "say the rhyme, then color"
+            "task": "say the rhyme, then color a corner"
           },
           {
             "pictures": ["clock", "mouse"],
             "label": "Hickory Dickory Dock",
-            "task": "say the rhyme, then color"
+            "task": "say the rhyme, then color a corner"
           },
-          {"pictures": ["egg"], "label": "Humpty Dumpty", "task": "say the rhyme, then color"},
-          {"pictures": ["cake"], "label": "Pat-a-Cake", "task": "say the rhyme, then color"}
+          {"pictures": ["egg"], "label": "Humpty Dumpty", "task": "say the rhyme, then color a corner"},
+          {"pictures": ["cake"], "label": "Pat-a-Cake", "task": "say the rhyme, then color a corner"}
         ]
       }
     ]

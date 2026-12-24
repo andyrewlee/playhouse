@@ -8,9 +8,9 @@
 
 ## Why this matters
 
-Your child's name is usually the first word a child "reads". Finding it teaches a big idea: the same letters, in the same order, always say the same word. That is the Common Core Kindergarten standard RF.K.1.b. Their name letters ({{name_letters}}) also become the first letters they learn by name, leading to RF.K.1.d, naming all the letters, in K3.
+Your child's name is usually the first word a child "reads". Finding it teaches a big idea: the same letters, in the same order, always say the same word. That is the Common Core Kindergarten standard RF.K.1.b. Their name letters ({{name_letters}}) also become the first letters they learn by name, leading to RF.K.1.d, naming all the letters, in Kindergarten.
 
-The evidence: knowing letters is one of the strongest early predictors of reading, and children know the first letter of their own name better than other letters. Seeing your child's name written the usual way, with small letters after the big one, lets them notice that letters come in big and small forms, the K1 step toward lowercase. Young children keep new things best when they meet them on many different days, so their name shows up all week in small doses.
+The evidence: knowing letters is one of the strongest early predictors of reading, and children know the first letter of their own name better than other letters. Seeing your child's name written the usual way, with small letters after the big one, lets them notice that letters come in big and small forms, the Pre-K 3 step toward lowercase. Young children keep new things best when they meet them on many different days, so their name shows up all week in small doses.
 
 ## Materials
 
@@ -57,7 +57,7 @@ Show the card with your child's name as normally written. **Say: Look at this ca
 
 **Name twin hunt.** Tape the second copy of your child's name card somewhere easy, like the fridge door, while they cover their eyes. Hand them the first copy. **Say: This card's twin is hiding in the kitchen. Can you find it?** When they find it, they hold their card right next to it to check, letter by letter. Then they hide it for you, and you find it.
 
-**Find My Name page.** Each row has your child's name and another name. They point to theirs and color it. In the last box, both cards say their name, two ways.
+**Find My Name page.** Each row has your child's name and another name. They point to theirs and put a crayon mark by it. In the last box, both cards say their name, two ways.
 
 End by naming real things: find your child's name on their cup, door or drawings together.
 

@@ -9,7 +9,7 @@
 
 ## Why this matters
 
-Syllables are the beats inside a word, step 3 of the K1 sounds-in-words ladder: listening, words, syllables, rhyme. In K2 your child blends and splits syllables. By K3 they meet Common Core RF.K.2.b: count, say, blend and split the syllables in spoken words.
+Syllables are the beats inside a word, step 3 of the Pre-K 3 sounds-in-words ladder: listening, words, syllables, rhyme. In Pre-K 4 your child blends and splits syllables. By Kindergarten they meet Common Core RF.K.2.b: count, say, blend and split the syllables in spoken words.
 
 Hearing sounds inside words is one of the two best early predictors of reading, with letter knowledge. Syllables are an on-ramp, not the goal, so keep it light. Separate practice days matter more than repeats, so the review days count.
 

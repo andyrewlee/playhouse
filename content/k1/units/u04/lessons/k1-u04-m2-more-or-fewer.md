@@ -10,7 +10,7 @@
 
 ## Why this matters
 
-Comparing amounts starts a big idea: numbers can be bigger or smaller. Children first compare by looking when groups are very different, like 2 and 6; matching one to one comes next, then counting to compare. At K1 your child does the first step on their own and the matching with you. In Unit 6 they will match to see if groups are the same, and in K2 and K3 they will match and count to compare. This builds toward the Common Core Kindergarten standard of telling whether one group is greater than, less than or equal to another (K.CC.C.6).
+Comparing amounts starts a big idea: numbers can be bigger or smaller. Children first compare by looking when groups are very different, like 2 and 6; matching one to one comes next, then counting to compare. At Pre-K 3 your child does the first step on their own and the matching with you. In Unit 6 they will match to see if groups are the same, and in Pre-K 4 and Kindergarten they will match and count to compare. This builds toward the Common Core Kindergarten standard of telling whether one group is greater than, less than or equal to another (K.CC.C.6).
 
 A common trap is being fooled by spread: a long row of a few things looks like more. So today the snacks are the same size, spaced the same, and the groups are clearly different. Talking about amounts of real things your child can see is the kind of number talk linked to stronger number sense later.
 
@@ -118,8 +118,8 @@ Put 2 apples on Bear's plate and 5 on Bunny's. Your child says who has more. The
 - **Your child picks the longer row, even with fewer.** Spread-out things look like more. Keep rows spaced the same and say, "Let's match them. Who has extras?"
 - **Your child says "less."** Fine for now. Model the word: "Yes, fewer snacks."
 - **Your child tries to count.** Counting is great, but with 6 they may lose track. Say, "Nice counting! Let's also give them partners."
-- **You use groups that are too close.** 4 and 5 is K2 work. Keep the difference big.
-- **You expect your child to match alone.** Matching one to one is a K2 skill. At K1 you do it together.
+- **You use groups that are too close.** 4 and 5 is Pre-K 4 work. Keep the difference big.
+- **You expect your child to match alone.** Matching one to one is a Pre-K 4 skill. At Pre-K 3 you do it together.
 
 ## Check for understanding
 

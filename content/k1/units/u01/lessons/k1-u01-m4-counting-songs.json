@@ -39,12 +39,12 @@
       {
         "title": "Count and Touch",
         "skill_ids": ["cc-one-to-one", "cc-rote-count"],
-        "instruction_for_parent": "Each row has 3 pictures in a line. Your child touches each one as you count together: one, two, three. Then they color them.",
+        "instruction_for_parent": "Each row has 3 pictures in a line. Your child touches each one as you count together: one, two, three. Then they make one crayon mark under each.",
         "layout": "sequence",
         "items": [
-          {"pictures": ["duck", "duck", "duck"], "count": 3, "task": "touch and count, then color"},
-          {"pictures": ["fish", "fish", "fish"], "count": 3, "task": "touch and count, then color"},
-          {"pictures": ["star", "star", "star"], "count": 3, "task": "touch and count, then color"}
+          {"pictures": ["duck", "duck", "duck"], "count": 3, "task": "touch and count, then one mark under each"},
+          {"pictures": ["fish", "fish", "fish"], "count": 3, "task": "touch and count, then one mark under each"},
+          {"pictures": ["star", "star", "star"], "count": 3, "task": "touch and count, then one mark under each"}
         ]
       }
     ]

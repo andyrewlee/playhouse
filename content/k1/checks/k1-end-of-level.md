@@ -32,7 +32,7 @@ Two or three short games a day, between other play, is plenty. Mornings or after
 - **Benchmark:** Stays engaged in a 5 to 10 minute shared book with talk; answers simple who, what and where questions about pictures.
 - **Builds toward:** RL.K.1, RL.K.3, RL.K.10, SL.K.2
 - **Draws on:** `k1-u01-l1` Book Buddies, `k1-u02-l1` Nursery Rhyme Time, `k1-u03-l3` Who and Where?
-- **Game: Cozy reading.** Read the book of the week the way you always do, with lots of talk. Pause on busy pictures: **Say: "Who is this?" "What is she doing?" "Where is she now?"** Answer your child's comments and add a little. Watch the clock without them seeing it.
+- **Game: Cozy reading.** Read the book of the week the way you always do, with lots of talk. Pause on busy pictures: **Say: "Who is this?" "What are they doing?" "Where are they now?"** Answer your child's comments and add a little. Watch the clock without them seeing it.
 - **L1a on their own:** stays with the book (looking, listening, talking) for at least 5 minutes with your back-and-forth.
 - **L1b on their own:** 3 of 4 who, what and where questions answered with words or by pointing.
 - **A little help:** answers after a choice ("In the garden or in bed?"). **Not yet:** wanders off after a page or two, or doesn't answer even with a choice. A tired day can do this: try another day.
@@ -208,7 +208,7 @@ Two or three short games a day, between other play, is plenty. Mornings or after
 - **Benchmark:** Sorts by one attribute; copies, extends and fixes AB patterns.
 - **Builds toward:** K.MD.B.3, MP7
 - **Draws on:** `k1-u01-m1` Same or Different, `k1-u01-m2` Color Sort, `k1-u04-m1` Shape Sort, `k1-u07-m3` Sort and Count, `k1-u04-m3` Snack Patterns, `k1-u05-m3` What Comes Next?, `k1-u08-m3` Pattern Maker
-- **Game: Tidy-up, then pattern train.** Sort 8 things into 2 groups by color or shape. Then copy your 6-piece AB row, add the next 2 to a row, and fill a gap.
+- **Game: Tidy-up, then pattern train.** Use 12 blocks, 6 red and 6 blue. Sort 8 of them, 4 of each, into 2 bowls. Then copy your 6-piece AB row, add the next 2 to a row, and fill a gap.
 - **M10a on their own:** at least 7 of 8 sorted.
 - **M10b on their own:** an exact copy (fixes they make themselves count).
 - **M10c on their own:** adds the next 2 correctly.
@@ -231,7 +231,7 @@ Two or three short games a day, between other play, is plenty. Mornings or after
 - **Benchmark:** Uses in, on, under, next to, behind and in front of.
 - **Builds toward:** K.G.A.1, L.K.1.e
 - **Draws on:** `k1-u02-m3` In, On, Under, `k1-u03-m5` Block Towers and Puzzles, `k1-u07-m2` Next To, Behind, In Front
-- **Game: Teddy's photo shoot.** **Say: "Put Teddy in the box... under... on... next to... behind... in front of."** Mix the order. Then hide Teddy: **"Where is Teddy?"**
+- **Game: Teddy's photo shoot.** **Say: "Put Teddy in the box... under... on... next to... behind... in front of."** Mix the order, and turn the box upside down for on and under. Then hide Teddy: **"Where is Teddy?"**
 - **M12a on their own:** in, on and under right, and says one word.
 - **M12b on their own:** next to, behind and in front of right, judged from where they sit.
 - **A little help:** after you show it once. **Not yet:** puts Teddy anywhere, even after a model.
@@ -393,7 +393,7 @@ The rows above check one benchmark at a time. The mixed review checks that your 
 - **Builds toward:** K.G.B.6, K.G.A.1, L.K.1.e · **Skill ids:** geo-compose-shapes, geo-position-words, lv-prepositions
 - **Draws on:** `k1-u08-m2` Shape Pictures, `k1-u03-m5` Block Towers and Puzzles, `k1-u07-m2` Next To, Behind, In Front
 
-**Game: Build a house.** A paper square and a triangle (from `shape-cards`), and a small circle for a sun.
+**Game: Build a house.** A square, a triangle for the roof and a small circle for the sun, all cut from paper.
 
 1. **Say: "Can you make a house with these shapes?"** *Your child puts the triangle on top of the square.*
 2. **Say: "Where did the triangle go?"** *On top!*

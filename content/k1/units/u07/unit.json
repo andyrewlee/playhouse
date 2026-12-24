@@ -53,7 +53,7 @@
     {
       "id": "k1-u07-check-k1-u07-m2",
       "prompt": "You need: a teddy and a box. One try: 3 placements in mixed order: next to, behind, in front of. Sit beside your child, so behind and in front look the same to you both. Game: Teddy's photo shoot. Teddy needs to stand in the right place for the picture. 1. Say: \"Put Teddy next to the box.\" 2. Say: \"Now put Teddy behind the box.\" 3. Say: \"Now put Teddy in front of the box.\" 4. After each one, take a pretend photo. Say: \"Click! Teddy is behind the box. Great photo!\"",
-      "lookFor": "On their own: 3 of 3 right. A little help: right after you show it once with another toy.",
+      "lookFor": "On their own: at least 2 of 3 right, with no pointing from you. A little help: right after you show it once with another toy.",
       "ifNotYet": "Not yet looks like: puts Teddy anywhere, or mixes up behind and in front even after a model. That one depends on where you look from, so it often comes last. Secure: use the words at tidy-up. Not yet twice: use their own body first (\"Stand behind the chair\").",
       "milestone": "Places toys next to, behind and in front of things when asked.",
       "skills": ["geo-position-words"],

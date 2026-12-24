@@ -9,7 +9,7 @@
 
 ## Why this matters
 
-"Who" asks about characters and "where" about the setting, a first step in understanding stories. In K2 your child retells events in order. By K3 they meet Common Core RL.K.1, RL.K.3 and SL.K.2: answer questions about key details, and name characters and settings.
+"Who" asks about characters and "where" about the setting, a first step in understanding stories. In Pre-K 4 your child retells events in order. By Kindergarten they meet Common Core RL.K.1, RL.K.3 and SL.K.2: answer questions about key details, and name characters and settings.
 
 Dialogic reading (you ask, your child talks, you build on their words) grew spoken vocabulary more than plain reading aloud, most at ages 2 to 4. Back-and-forth turns matter most, and 3-year-olds kept new words when the same story was repeated. Naming how a character feels builds emotion knowledge, which at 3 to 4 predicts later social skill.
 
@@ -22,7 +22,7 @@ Dialogic reading (you ask, your child talks, you build on their words) grew spok
 ## Before you start
 
 - **Learn PEER**: **P**rompt ("Who is this?"), **E**valuate ("Yes!"), **E**xpand (your child says *Duck*, you say "A little duck in the pond"), **R**epeat the prompt so they try the longer words.
-- **Use three K1 prompt types:** completion ("The duck swims in the ___"), who/what/where questions, and open-ended ("Tell me about this page"). Save recall and "Have you ever...?" prompts for age 4 and up.
+- **Use three Pre-K 3 prompt types:** completion ("The duck swims in the ___"), who/what/where questions, and open-ended ("Tell me about this page"). Save recall and "Have you ever...?" prompts for age 4 and up.
 - In this book Little Duck is a "she".
 
 ## Teach it

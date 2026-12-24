@@ -9,7 +9,7 @@
 
 ## Why this matters
 
-When we talk, words run together. Hearing that speech is made of separate words is an early step on the sound awareness ladder, after listening and before syllables and rhyme. It grows into the Common Core Kindergarten standard of counting and clapping the parts of spoken words (RF.K.2.b). At K1 this is exposure: your child claps along with you. Counting words in a sentence is a K2 goal.
+When we talk, words run together. Hearing that speech is made of separate words is an early step on the sound awareness ladder, after listening and before syllables and rhyme. It grows into the Common Core Kindergarten standard of counting and clapping the parts of spoken words (RF.K.2.b). At Pre-K 3 this is exposure: your child claps along with you. Counting words in a sentence is a Pre-K 4 goal.
 
 Sound awareness teaching helps preschoolers most when it targets one or two skills at a time. Word games are an on-ramp to the sound skills that link to reading, not an end in themselves, so keep it quick and joyful. Every chant uses one-beat words, so a clap for a word never fights with the beats inside a longer word.
 
@@ -118,7 +118,7 @@ The bear is a robot that is learning to listen. Your child says a family chant t
 - **Your child claps a steady beat that doesn't stop** (clap-clap-clap-clap through the whole chant). They are keeping a rhythm, not marking words. **Say: Stop hands. Hi... Mom.** Freeze between words like freeze dance, then go again.
 - **Your child claps the beats inside a word** ("kit-ty" gets two). That is syllable clapping, coming in unit 3. Pick one-beat words today and let it go.
 - **Your child hears "I love you" as one word, "Iloveyou."** Spoken words really do run together. Say it like a slow robot with a big gap, and clap in the gaps.
-- **Parent mistake: asking "how many words?"** Counting words is a K2 goal. Today your child only claps along.
+- **Parent mistake: asking "how many words?"** Counting words is a Pre-K 4 goal. Today your child only claps along.
 - **Parent mistake: writing the words or adding prizes.** This lesson is spoken only, and the fun of clapping is the reward.
 
 ## Check for understanding

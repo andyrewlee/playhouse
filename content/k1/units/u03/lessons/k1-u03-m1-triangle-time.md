@@ -9,7 +9,7 @@
 
 ## Why this matters
 
-Naming shapes is the start of geometry. At 3, children learn the "picture-perfect" triangle first and accept turned or thin ones around 4. If your child only sees flat-bottomed triangles, they may decide that is the only kind, so they see big, small and tipped ones from day one, plus not-triangles (a gap, round corners). We check only the usual position at K1. In K2 they name triangles in any turn; by K3 they meet Common Core K.G.A.2: name shapes whatever their size or turn.
+Naming shapes is the start of geometry. At 3, children learn the "picture-perfect" triangle first and accept turned or thin ones around 4. If your child only sees flat-bottomed triangles, they may decide that is the only kind, so they see big, small and tipped ones from day one, plus not-triangles (a gap, round corners). We check only the usual position at Pre-K 3. In Pre-K 4 they name triangles in any turn; by Kindergarten they meet Common Core K.G.A.2: name shapes whatever their size or turn.
 
 Spatial skills can be trained, and the gains last. Parents' spatial words go with stronger math, so say "corner" and "side" a lot. Guided play beat both free play and direct teaching for shape learning, so this lesson is a build and a hunt.
 

@@ -10,7 +10,7 @@
 
 ## Why this matters
 
-Knowing letter names is one of the strongest early predictors of later reading. Your child already knows the first letter of their name, the letter children learn best of all. Now they meet M and S, the first letters they will use for sounds in K2 and read in words like "Sam" in K3. This builds toward the Common Core Kindergarten standard of naming upper and lowercase letters (RF.K.1.d). The sound is playful exposure at K1 and is never scored; letter sounds are taught in K2.
+Knowing letter names is one of the strongest early predictors of later reading. Your child already knows the first letter of their name, the letter children learn best of all. Now they meet M and S, the first letters they will use for sounds in Pre-K 4 and read in words like "Sam" in Kindergarten. This builds toward the Common Core Kindergarten standard of naming upper and lowercase letters (RF.K.1.d). The sound is playful exposure at Pre-K 3 and is never scored; letter sounds are taught in Pre-K 4.
 
 Why name, sound and keyword together? Teaching a letter's name and sound together beat teaching the sound alone, and letters like M and S, whose names hold their sound ("em," "ess"), are learned more easily. Brief lessons with spaced review help letters stick.
 
@@ -68,7 +68,7 @@ If your child says the sound instead of the name, smile. **Say: "Yes, S says /ss
 
 **Pantry hunt.** **Say: "Munch wants a snack with a big M or S on it. Can you find one?"** Your child names it; you add the sound and keyword.
 
-**Printable.** Your child colors the M and S cookies while you both name each letter.
+**Printable.** Your child dots crayon crumbs around the M and S cookies while you both name each letter.
 
 ### 5. Talk about it (1-2 min, session A and session B)
 
@@ -100,7 +100,7 @@ Session B: **Say: "What did Munch eat for lunch?"** End on a win: **Say: "You ca
 
 - Add a second letter from your child's name as a fourth card on the lunch counter.
 - Hunt for M and S in the book of the week or on a cereal box, then feed what your child finds to Munch.
-- Keep it to uppercase. Lowercase waits for K2.
+- Keep it to uppercase. Lowercase waits for Pre-K 4.
 
 ## Computer science twist
 
@@ -121,7 +121,7 @@ Show your child the password card, M, then slide it face down under Munch. Munch
 - **Your child calls S "snake."** It does look like one! Say, "S, /sss/, sun. Its name is S."
 - **Your child mixes up M and W.** W is an upside-down M. Say, "M has its pointy tops up."
 - **Your child says "mmm" when asked the name.** They remembered the sound! Say, "Yes, M says /mmm/. Its name is M."
-- **You quiz the sounds.** "What does S say?" is K2 work. You say the sounds; your child doesn't have to.
+- **You quiz the sounds.** "What does S say?" is Pre-K 4 work. You say the sounds; your child doesn't have to.
 - **You add a sound to the end.** "Muh" and "suh" are harder to blend later. Keep them pure: "mmm," "sss."
 
 ## Check for understanding

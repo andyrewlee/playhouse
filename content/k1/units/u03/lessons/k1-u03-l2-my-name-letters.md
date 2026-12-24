@@ -9,9 +9,9 @@
 
 ## Why this matters
 
-Your child already finds their name. Now they look inside it: their first letter's name, and letters in a set order. In K2 they learn more names and sounds; by K3 they meet Common Core RF.K.1.d: recognize and name all upper- and lowercase letters.
+Your child already finds their name. Now they look inside it: their first letter's name, and letters in a set order. In Pre-K 4 they learn more names and sounds; by Kindergarten they meet Common Core RF.K.1.d: recognize and name all upper- and lowercase letters.
 
-Letter knowledge strongly predicts reading. Children know their own first letter best and know more capitals, so K1 starts there. Name and sound taught together beat sound alone, so you say both, but at K1 the sound is just for fun. Brief lessons with spaced review help, and tiles skip the hand demands of writing.
+Letter knowledge strongly predicts reading. Children know their own first letter best and know more capitals, so Pre-K 3 starts there. Name and sound taught together beat sound alone, so you say both, but at Pre-K 3 the sound is just for fun. Brief lessons with spaced review help, and tiles skip the hand demands of writing.
 
 ## Materials
 

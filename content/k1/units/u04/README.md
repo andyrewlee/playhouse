@@ -4,7 +4,7 @@
 
 Food is something {{child_name}} knows and loves, so it makes a perfect home for new learning. In this unit they listen for rhymes, meet the letters M and S, put a story in order and play with crosses like a baker. In math they sort snacks by shape, find which plate has more, copy snack patterns and count out exactly 3 for a hungry teddy. They also learn the feeling word **scared** and keep practicing the Turtle. Every activity is short, playful and built so they succeed most of the time.
 
-Each skill is an early step toward a Common Core Kindergarten standard, which your child will reach in K3. The lesson files explain the why and give you a word-for-word script.
+Each skill is an early step toward a Common Core Kindergarten standard, which your child will reach in Kindergarten. The lesson files explain the why and give you a word-for-word script.
 
 ## How a week runs
 
@@ -20,7 +20,7 @@ One short sitting a day, 10 to 15 minutes. The app's Today page gives you one pa
 
 Week numbers in this guide are the plan's pace, not dates. If a week slips, the app keeps your place and the unit still ends with its check.
 
-About three-quarters of every session is review. Items come back on a growing schedule: later the same day, then 1 day, 3 days, 7 days and 14 days later, never longer at K1 until the skill is secure. Do the most overdue items first and add at most one new thing a session.
+About three-quarters of every session is review. Items come back on a growing schedule: later the same day, then 1 day, 3 days, 7 days and 14 days later, never longer at Pre-K 3 until the skill is secure. Do the most overdue items first and add at most one new thing a session.
 
 ## The 8 lessons, in teaching order, plus one extension
 
@@ -47,7 +47,7 @@ This is the warm-up for every lesson and the 1-minute break when a session runs 
 3. **Cards only:** Hold up the cards without saying the words.
 4. **Your child holds the cards** and you move.
 
-Move up one step only after your child gets it right about 4 times in 5. Keep the colors' meanings the same all game; switching them is K2 work.
+Move up one step only after your child gets it right about 4 times in 5. Keep the colors' meanings the same all game; switching them is Pre-K 4 work.
 
 ## Feelings focus: scared, and the Turtle
 
@@ -55,7 +55,7 @@ Move up one step only after your child gets it right about 4 times in 5. Keep th
 
 **This month's word is scared.** Name it when it happens: "The thunder was loud. You felt scared. That makes sense." Then help: a hug, a turtle, or staying close. Noticing, naming and accepting a feeling, then helping with what to do, is called emotion coaching.
 
-**The Turtle, once a day while calm** (under a minute): notice the feeling, stop, tuck into your shell and take 3 big breaths, then come out and think with a grown-up. Practice at bedtime, so it's ready when your child's upset. At K1 they won't calm down alone yet; you do it with them.
+**The Turtle, once a day while calm** (under a minute): notice the feeling, stop, tuck into your shell and take 3 big breaths, then come out and think with a grown-up. Practice at bedtime, so it's ready when your child's upset. At Pre-K 3 they won't calm down alone yet; you do it with them.
 
 **The unit's "How does she feel?" pause** is in Goldilocks: when the bears find her, stop and ask. Your child practices it in the week 14 read-aloud and again when they act the story out in First, Next, Last.
 
@@ -68,7 +68,7 @@ Read the same book at least 3 times that week, and make it a talking read at lea
 **For each target word:** say it, give the kid-friendly meaning, point to the picture, and use it today.
 **Each prompt is a PEER loop:** Prompt your child, Evaluate what they say, Expand it by a few words, then Repeat: they say the longer version.
 
-| Week | Book | Target words | K1 prompt card |
+| Week | Book | Target words | Pre-K 3 prompt card |
 |---|---|---|---|
 | 13 | Green Eggs and Ham (Dr. Seuss) | **try**: taste or do something to see if you like it. **green**: the color of grass and leaves. | Completion: "I do not like green eggs and ___." (ham) Open-ended: "What is happening here?" "Would you try them?" Who/what/where: "Who has the plate of green eggs?" (Sam) "Where are they now?" (point to the page) Feelings pause: "Sam's friend tried them! How does Sam's friend feel now?" |
 | 14 | Goldilocks and the Three Bears (traditional tale) | **porridge**: a warm, soft breakfast you eat with a spoon. **just right**: not too much and not too little. **scared**: the feeling when something might hurt you or surprise you. | Completion: "This porridge is too ___!" (hot) Open-ended: "What do you think will happen when the bears come home?" "Tell me about the three bowls." Who/what/where: "Who sat in the little chair?" "Where is Goldilocks sleeping?" Feelings pause: "The bears found her! How does she feel?" (scared) "What could she do?" |

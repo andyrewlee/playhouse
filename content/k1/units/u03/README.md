@@ -38,13 +38,13 @@ The unit check, played as games during normal play, is on the unit's page.
 
 ## Movement game: Red Light, Green Light
 
-Every warm-up and movement break this unit. Hold up a big green card: your child walks toward you. Hold up a big red card: they stop. Keep the meanings the same all game (swapping them is a K2 game). Each lesson gives it an animal twist: walk like a fox, stomp like an elephant, hop like a frog, carry a block. Make it a little harder only after they stop on red about 4 times in 5: walk, then tiptoe fast, then hop or run, then shorter flashes of the red card. Stop-and-go games build the self-control school asks for, and they get harder in small steps.
+Every warm-up and movement break this unit. Hold up a big green card: your child walks toward you. Hold up a big red card: they stop. Keep the meanings the same all game (swapping them is a Pre-K 4 game). Each lesson gives it an animal twist: walk like a fox, stomp like an elephant, hop like a frog, carry a block. Make it a little harder only after they stop on red about 4 times in 5: walk, then tiptoe fast, then hop or run, then shorter flashes of the red card. Stop-and-go games build the self-control school asks for, and they get harder in small steps.
 
 ## Feelings focus: mad, and the Turtle Technique
 
 - **Feelings check-in (10 seconds, every warm-up).** Show 4 faces (happy, sad, mad, scared), drawn on a card or made in a mirror. **Say: How do you feel?** Every answer is fine. Sad or mad gets a thank-you and an offer: turtle breaths, a hug, or "tell me about it."
 - **This unit's word is mad.** Make mad faces in the mirror. Name it when you see it: "Your tower fell. You feel mad. That makes sense."
-- **The Turtle Technique, new this unit.** Four steps from the Pyramid Model's Tucker Turtle story: notice the feeling, stop, tuck into your shell and take 3 breaths, come out and think. Tell the turtle story in Clap the Animal Names (week 9), then practice once a day while your child is calm, under a minute, often at bedtime. In a real upset you do it with them; calming down alone is not expected at K1. Full script in Daily routines in the level guide.
+- **The Turtle Technique, new this unit.** Four steps from the Pyramid Model's Tucker Turtle story: notice the feeling, stop, tuck into your shell and take 3 breaths, come out and think. Tell the turtle story in Clap the Animal Names (week 9), then practice once a day while your child is calm, under a minute, often at bedtime. In a real upset you do it with them; calming down alone is not expected at Pre-K 3. Full script in Daily routines in the level guide.
 - **Read-aloud pause.** Once a week in the book of the week, and in Little Duck's Walk (week 11), stop on a face: "How does she feel?"
 - No stickers, prizes, points or streaks for learning or for calming down. Name what your child did: "You took three turtle breaths".
 
@@ -84,7 +84,7 @@ More animal books for any day: *Dear Zoo* by Rod Campbell, *Goodnight, Gorilla* 
 
 ## Review list
 
-New skills enter review the day they are taught and come back the same day, then 1, 3, 7 and 14 days later, never longer at K1 until secure. Most overdue first, about three-quarters of each session, one new item at most. The app keeps this schedule; on paper, tick the boxes on each printable and pick from this pool.
+New skills enter review the day they are taught and come back the same day, then 1, 3, 7 and 14 days later, never longer at Pre-K 3 until secure. Most overdue first, about three-quarters of each session, one new item at most. The app keeps this schedule; on paper, tick the boxes on each printable and pick from this pool.
 
 | Skill (id) | From | One-minute review game |
 |---|---|---|

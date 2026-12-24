@@ -39,13 +39,13 @@
       {
         "title": "One or Two",
         "skill_ids": ["cc-subitize"],
-        "instruction_for_parent": "Point to each box. Ask: How many? Your child says one or two and colors the pictures. Point to their own body: two hands, one nose.",
+        "instruction_for_parent": "Point to each box. Ask: How many? Your child says one or two and makes one crayon mark by each picture. Point to their own body: two hands, one nose.",
         "layout": "grid",
         "items": [
-          {"pictures": ["hand", "hand"], "count": 2, "task": "say how many and color"},
-          {"pictures": ["nose"], "count": 1, "task": "say how many and color"},
-          {"pictures": ["shoe", "shoe"], "count": 2, "task": "say how many and color"},
-          {"pictures": ["ball"], "count": 1, "task": "say how many and color"}
+          {"pictures": ["hand", "hand"], "count": 2, "task": "say how many, one mark for each"},
+          {"pictures": ["nose"], "count": 1, "task": "say how many, one mark for each"},
+          {"pictures": ["shoe", "shoe"], "count": 2, "task": "say how many, one mark for each"},
+          {"pictures": ["ball"], "count": 1, "task": "say how many, one mark for each"}
         ]
       }
     ]

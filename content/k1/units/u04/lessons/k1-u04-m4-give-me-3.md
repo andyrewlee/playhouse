@@ -9,7 +9,7 @@
 
 ## Why this matters
 
-Counting OUT a set when asked, like "Give me 3," is harder than counting a set that is there. Your child has to remember the number, say one number word per object and stop. That uses two counting principles: one number per object, and the last number tells how many. It shows they know number words mean amounts, not just a song. In K2 they will count out more, and in K3 up to 20. This builds toward the Common Core Kindergarten standard of counting out a given number of objects (K.CC.B.5).
+Counting OUT a set when asked, like "Give me 3," is harder than counting a set that is there. Your child has to remember the number, say one number word per object and stop. That uses two counting principles: one number per object, and the last number tells how many. It shows they know number words mean amounts, not just a song. In Pre-K 4 they will count out more, and in Kindergarten up to 20. This builds toward the Common Core Kindergarten standard of counting out a given number of objects (K.CC.B.5).
 
 Children usually make a set of up to 4 on request around age 4, so 3 is the main goal and 4 is a stretch. Three-year-olds often skip or double-count even when they can say the numbers. Counting real things your child can see, then saying the total again, is the kind of parent number talk linked to understanding what numbers mean.
 
@@ -123,7 +123,7 @@ Teddy orders: "2 apples and 1 star, please." Your child serves them one at a tim
 
 **What to do:** On Friday or in a second sitting, put about 8 counters in a pile. **Say: "Can you put 3 on the plate for Teddy?"** Then put them back and ask for 4.
 
-**Got it:** On their own, they put exactly 3 on the plate, stop, and say "3" when you ask how many. Getting 4 is a bonus at K1.
+**Got it:** On their own, they put exactly 3 on the plate, stop, and say "3" when you ask how many. Getting 4 is a bonus at Pre-K 3.
 
 **Not yet:** Your child grabs a handful or keeps going. Play Just-Right Diner with 2s in the next review sessions, and model the stop.
 
