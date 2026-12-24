@@ -1052,6 +1052,9 @@
 		font-size: var(--child-font);
 		font-weight: 600;
 	}
+	.sp .sp-spot .sp-spot-placed:has(.pic-text, .pic-word) {
+		align-self: center;
+	}
 	/* A spot with words shows what was put there under them, not on top. */
 	.sp .sp-spot:has(.sp-spot-placed .pic-text, .sp-spot-placed .pic-word) {
 		display: flex;
