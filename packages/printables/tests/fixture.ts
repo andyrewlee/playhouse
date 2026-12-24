@@ -52,6 +52,7 @@ export const ALL_SPECS = {
 	cutting: { kind: "cutting", line: "wavy" },
 	"draw-me": { kind: "draw-me" },
 	questions: PRINTABLE_KINDS.questions.example,
+	fresh: PRINTABLE_KINDS.fresh.example,
 	flashcards: { kind: "flashcards", set: "letters-upper" },
 	manipulative: { kind: "manipulative", item: "ten-frame-mat" },
 } satisfies { [K in PrintableSpec["kind"]]: Extract<PrintableSpec, { kind: K }> }

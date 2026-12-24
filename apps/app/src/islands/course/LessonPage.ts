@@ -10,7 +10,7 @@
  */
 import type { CourseLesson, LevelId } from "@playhouse/curriculum"
 import { canMove } from "../../course/movinggames"
-import { LEVEL_IDS } from "@playhouse/curriculum"
+import { freshFor, LEVEL_IDS } from "@playhouse/curriculum"
 import { Button } from "@playhouse/uicontext/Button"
 import * as stylex from "@stylexjs/stylex"
 import { Effect, Schema } from "effect"
@@ -347,6 +347,12 @@ export const LessonPageNoDeps = Html.component({
 					h.a
 						.attr("href", `#/games/${enc(lesson.id)}`)
 						.children("Play this lesson as a moving game"),
+				),
+			freshFor(found) &&
+				sx(h.p, undefined, ps.header).children(
+					h.a
+						.attr("href", `#/${lessonPath(lesson.id)}/more`)
+						.children("More problems like these, easier or harder, to print or do here"),
 				),
 			QuestionsCard(h, lesson, name),
 			lesson.prek && lesson.prek.length > 0 && PrekList(h, lesson.prek),

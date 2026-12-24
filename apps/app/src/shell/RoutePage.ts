@@ -67,6 +67,7 @@ import {
 	settingsPage,
 	soundsPage,
 	factsPage,
+	freshPage,
 	todayPage,
 	togetherPage,
 	weeklyPage,
@@ -407,6 +408,10 @@ export function openRoute(route: AppRoute, reads: Reads, once: Once): Opened {
 		case "LessonPlay":
 		case "LessonsLessonPlay":
 			return lessonPlay(route.params.id, reads, once)
+		case "LessonMore": {
+			const { id } = route.params
+			return plain(once("page", () => freshPage(id)))
+		}
 		case "PracticeHome":
 			return plain(page(PracticeHome, {}))
 		case "Practice":

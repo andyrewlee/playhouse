@@ -124,6 +124,17 @@ export type PageItem =
 	| { type: "trace"; words: string[] }
 
 /** A page (or more) of a family's own questions, on anything, for any level. */
+/** New problems for one math skill (fresh.ts). The same skill, step and seed always print the same page. */
+export interface FreshPage {
+	kind: "fresh"
+	skill: string
+	/** 1 easier, 2 like the lesson, 3 harder. */
+	step: 1 | 2 | 3
+	seed: number
+	/** How many problems; 10 when left out. */
+	count?: number
+}
+
 export interface QuestionPage {
 	kind: "questions"
 	title: string
@@ -191,6 +202,7 @@ export type PrintableSpec =
 			items?: string[]
 	  }
 	| QuestionPage
+	| FreshPage
 
 export type PrintableKind = PrintableSpec["kind"]
 

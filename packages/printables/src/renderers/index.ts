@@ -37,6 +37,7 @@ import {
 	sizeMatch,
 } from "./visual"
 import { flashcards } from "./flashcards"
+import { fresh } from "./fresh"
 import { questions } from "./questions"
 import { manipulative } from "./manipulatives"
 
@@ -74,6 +75,7 @@ export const RENDERERS: { [K in PrintableKind]: Renderer<K> } = {
 	flashcards,
 	manipulative,
 	questions,
+	fresh,
 }
 
 export function renderSpec(ctx: PageCtx, spec: PrintableSpec): void {

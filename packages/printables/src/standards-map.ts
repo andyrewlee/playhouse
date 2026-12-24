@@ -23,6 +23,7 @@ export const KIND_CODES: Record<PrintableKind, string[]> = {
 	"cvc-build": ["RF.K.2d", "L.K.2c", "L.K.2d"],
 	"sight-words": ["RF.K.3c", "L.K.1a"],
 	questions: [],
+	fresh: [],
 	"read-sentences": ["RF.K.4", "RF.K.1a", "RF.K.1c", "RF.K.3c"],
 	add: ["K.OA.1", "K.OA.2", "K.OA.5"],
 	subtract: ["K.OA.1", "K.OA.2", "K.OA.5"],

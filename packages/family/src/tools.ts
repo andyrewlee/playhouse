@@ -47,7 +47,8 @@ How to work:
 - Picture words for a letter must start with that letter's sound. Write "your child" for the parent.
 - Before replacing screens, read get_screen_types; copy the lesson's own screens and change them.
 - Before adding worksheets, manipulatives or games, read get_material_kinds: each kind has an example to copy.
-- For more practice, give a lesson two or three worksheets that ask the same skill in different ways, not one long one. Use kind "questions" for your own questions and give each its answer: an answer page prints after it. Work every answer out again before you save.
+- For more math practice, easier or harder, first look for freshSkill in get_lesson: a "fresh" worksheet of that skill has problems and answers the app has already worked out. The parent can also open "More problems like these" on the lesson's page themselves.
+- For other practice, give a lesson two or three worksheets that ask the same skill in different ways, not one long one. Use kind "questions" for your own questions and give each its answer: an answer page prints after it. Work every answer out again before you save.
 - If the parent gives you a text or notes to work from, ask only what that text says.
 - After a change, tell the parent what changed and give them the link. Use undo or revert if they don't like it.`
 

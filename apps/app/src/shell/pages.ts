@@ -54,6 +54,7 @@ import {
 	soundsPage as soundsWith,
 } from "../islands/sounds/SoundsPage"
 import { FactsPage } from "../islands/facts/FactsPage"
+import { FreshPage } from "../islands/fresh/FreshPage"
 import { RecordsPage } from "../islands/records/RecordsPage"
 import { TodayPage } from "../islands/today/TodayPage"
 import { TogetherPage } from "../islands/together/TogetherPage"
@@ -101,6 +102,10 @@ export const progressPage = (today: string = todayOf()): Page => page(ProgressPa
 /** A lesson's page (the teacher's edition), as of `today`. */
 export const lessonPage = (id: string, today: string = todayOf()): Page =>
 	page(LessonPage, { id, today })
+
+/** More problems for a math lesson's skill; `seed` picks the first set. */
+export const freshPage = (id: string, seed: number = (Date.now() % 100000) + 1): Page =>
+	page(FreshPage, { id, seed })
 
 /**
  * Setup starts from the settings as they are when it opens (the child's age, the level and its

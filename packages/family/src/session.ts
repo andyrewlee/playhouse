@@ -34,6 +34,7 @@ import {
 	pictureExists,
 	PICTURE_NAMES,
 	PLAY_BLOCKS,
+	freshFor,
 	PRINTABLE_KINDS,
 	PrintableSpecSchema,
 	problemsWith,
@@ -369,6 +370,8 @@ export class FamilySession {
 			vocabulary: l.vocabulary,
 			coursePrintables: l.printablePdfs,
 			coursePages,
+			// the skill for a "fresh" worksheet, when the app can make new problems for this lesson
+			freshSkill: freshFor(l)?.id,
 			familyWorksheets: l.pages?.map((p) => ({ page: p, says: describeSpec(p) })),
 			games: l.games
 				? l.games.map((g) => ({ game: g, says: describeSpec(g) }))

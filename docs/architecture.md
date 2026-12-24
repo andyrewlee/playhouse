@@ -113,6 +113,8 @@ Tests in `packages/content/tests` import the real `content/` directly (not cours
 
 **To add a printable.** A course-wide printable goes in `packages/printables/src` and is wired into `print.ts`. A level's own student pages are drawn by that level's Python tools into `content/<level>/printables/` and merged in lesson order.
 
+**To add a skill to "More like this".** `packages/curriculum/src/fresh.ts` makes new problems for a math lesson from a skill, a step (easier, like the lesson, harder) and a seed; the skills are in `src/fresh/grade1.ts` to `grade8.ts`, each naming the lessons it belongs to. Give a lesson one only when it is that lesson's own skill. Every kind of problem also needs a second way to work it out in `tests/fresh-solver.ts`. `islands/fresh/FreshPage.ts` is the page (`#/lesson/<id>/more`), and the `fresh` worksheet kind prints the same problems for agents.
+
 **To add a worksheet kind for agents.** `PrintableSpec` in `packages/curriculum/src/types.ts`, its schema and example in `specs.ts`, and a renderer in `packages/printables/src/renderers`. The `questions` kind already takes a family's own questions, pictures and math tools, and prints an answer page.
 
 **To change lessons for one kid.** Their parent's agent does it through the tools in `packages/family`. The change is a `FamilyEdits` for that kid, kept in the family's Durable Object. The app fetches it (`account/Sync.ts`), keeps it on the device and lays it over the outline and level parts as they load; the server draws that kid's own worksheets when they are opened. Agents read the course's own worksheet pages as written, from a file for each unit that `tools/server-files.ts` puts beside the server.

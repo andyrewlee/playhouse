@@ -7,6 +7,7 @@
  */
 import { PICTURES, type PictureName } from "@playhouse/art"
 import * as Schema from "effect/Schema"
+import { FRESH_COUNT, freshSkill, MAX_FRESH } from "./fresh"
 import { VisualSchema } from "./visual"
 import type { PlaySpec } from "./play"
 import type { LessonKind, LessonSpec, PrintableKind, PrintableSpec } from "./types"
@@ -193,6 +194,16 @@ export const PrintableSpecSchema = Schema.Union([
 		items: list(PageItemSchema, 1, 30),
 		answerPage: opt(Schema.Boolean),
 	}),
+	kind("fresh", {
+		skill: Schema.String.check(
+			Schema.makeFilter((id: string) =>
+				freshSkill(id) ? undefined : `there is no skill "${id}": get_lesson gives a lesson's own`,
+			),
+		),
+		step: Schema.Literals([1, 2, 3]),
+		seed: whole(1, 999_999),
+		count: opt(whole(1, MAX_FRESH)),
+	}),
 	kind("manipulative", {
 		item: ManipulativeKindSchema,
 		numbers: opt(list(whole(0, 100), 1, 30)),
@@ -370,6 +381,10 @@ export const PRINTABLE_KINDS: {
 			],
 		},
 	},
+	fresh: {
+		about: `New math problems with an answer page, made and worked out by the app: the kind to use for more of a lesson's own math. "skill" is freshSkill in get_lesson; a lesson without one has none. step 1 is easier, 2 is like the lesson, 3 is harder. seed is any whole number from 1 to 999999: the same one always prints the same page, another one gives new problems. count is 1 to ${MAX_FRESH}, or ${FRESH_COUNT} when left out.`,
+		example: { kind: "fresh", skill: "g5-add-mixed", step: 2, seed: 41 },
+	},
 	manipulative: {
 		about:
 			"A cut-out manipulative: mats, cards, tiles, counters, number lines and more (item lists them all).",
@@ -459,6 +474,11 @@ export function describeSpec(spec: PrintableSpec | LessonSpec | PlaySpec): strin
 			0,
 		)
 		return `${spec.title} (${asked} ${asked === 1 ? "question" : "questions"})`
+	}
+	if (spec.kind === "fresh") {
+		const step = { 1: ", easier", 2: "", 3: ", harder" }[spec.step]
+		const count = spec.count ?? FRESH_COUNT
+		return `${freshSkill(spec.skill)?.name ?? "More practice"}${step} (${count} new ${count === 1 ? "problem" : "problems"})`
 	}
 	const about =
 		(PRINTABLE_KINDS as Record<string, { about: string }>)[spec.kind]?.about ??

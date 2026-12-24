@@ -1,5 +1,12 @@
 import { beforeEach, describe, expect, test } from "bun:test"
-import { applyFamily, parseFamily, type Course, type PLAY_BLOCKS } from "@playhouse/curriculum"
+import {
+	applyFamily,
+	freshFor,
+	parseFamily,
+	type Course,
+	type PLAY_BLOCKS,
+	type PrintableSpec,
+} from "@playhouse/curriculum"
 import course from "@playhouse/content/course.json"
 import { renderPages } from "@playhouse/printables/draw-pages"
 import { FamilySession, familyPicturesIn, materialKinds, NotSaved } from "../src/session"
@@ -323,6 +330,21 @@ describe("FamilySession", () => {
 		}
 		expect(view.coursePages).toEqual({ pages: ["as written"] })
 		expect(view.familyWorksheets[0]!.says).toBe("Rex counts (1 question)")
+	})
+
+	test("gives a math lesson new problems for its own skill, with the seed kept", async () => {
+		const lesson = COURSE.levels.flatMap((l) => l.units.flatMap((u) => u.lessons)).find(freshFor)!
+		const { freshSkill } = s.getLesson(lesson.id) as { freshSkill: string }
+		const page = { kind: "fresh", skill: freshSkill, step: 3, seed: 41 }
+		await expect(s.setWorksheets(lesson.id, [{ ...page, skill: "nope" }])).rejects.toThrow(
+			/no skill "nope"/,
+		)
+		await expect(s.setWorksheets(lesson.id, [{ ...page, seed: undefined }])).rejects.toThrow(/seed/)
+		await expect(s.setWorksheets(lesson.id, [{ ...page, count: 13 }])).rejects.toThrow(/1 to 12/)
+		expect(await s.setWorksheets(lesson.id, [page])).toStartWith("Saved.")
+		expect(fileOf(s).lessons[lesson.id]!.worksheets!.pages).toEqual([page as PrintableSpec])
+		const view = s.getLesson(lesson.id) as { familyWorksheets: { says: string }[] }
+		expect(view.familyWorksheets[0]!.says).toEndWith(", harder (10 new problems)")
 	})
 
 	test("changes a level's guide, lists it, and undoes it", () => {

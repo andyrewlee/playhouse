@@ -58,6 +58,7 @@ export const AppRoute = Route.union({
 	ComputerPlay: Route.make("/computer-play"),
 	Lesson: Route.make("/lesson/:id", { ...id, ...at }),
 	LessonPlay: Route.make("/lesson/:id/play", id),
+	LessonMore: Route.make("/lesson/:id/more", id),
 	LessonsLesson: Route.make("/lessons/:id", id),
 	LessonsLessonPlay: Route.make("/lessons/:id/play", id),
 	PracticeHome: Route.make("/practice"),
