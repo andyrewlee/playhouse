@@ -3,6 +3,7 @@
  * plain data (blocks, and inline pieces), so whatever draws it never sees raw HTML. Any HTML in the
  * source stays plain text. It reads headings, paragraphs, bullet and numbered lists, block quotes,
  * tables, rules, bold, italic, inline code and links (http, https, mailto and relative links only).
+ * A paragraph keeps its line ends ("\n"): in the course they are verses, scripts and addresses.
  *
  * The Effect UI pages draw it with islands/shared/Markdown.ts, the lesson player's questions panel
  * (islands/player/Panels.ts) included.
@@ -107,7 +108,7 @@ export function parseBlocks(md: string): Block[] {
 			const buf: string[] = []
 			while (i < lines.length && /^\s*>/.test(lines[i]!))
 				buf.push(lines[i++]!.replace(/^\s*>\s?/, ""))
-			blocks.push({ kind: "quote", text: buf.join(" ") })
+			blocks.push({ kind: "quote", text: buf.join("\n").trim() })
 			continue
 		}
 		const bullet = /^\s*[-*+]\s+/
@@ -119,7 +120,10 @@ export function parseBlocks(md: string): Block[] {
 				const l = lines[i]!
 				if (re.test(l)) items.push(l.replace(re, ""))
 				else if (bullet.test(l) || num.test(l)) items.push(l.replace(bullet, "").replace(num, ""))
-				else if (items.length) items[items.length - 1] += ` ${l.trim()}`
+				else if (items.length) {
+					const end = / {2}$/.test(lines[i - 1]!) ? "\n" : " "
+					items.push(items.pop()!.trimEnd() + end + l.trim())
+				}
 				i++
 			}
 			blocks.push({ kind: re === bullet ? "ul" : "ol", items })
@@ -135,7 +139,7 @@ export function parseBlocks(md: string): Block[] {
 		) {
 			buf.push(lines[i++]!.trim())
 		}
-		blocks.push({ kind: "p", text: buf.join(" ") })
+		blocks.push({ kind: "p", text: buf.join("\n") })
 	}
 	return blocks
 }

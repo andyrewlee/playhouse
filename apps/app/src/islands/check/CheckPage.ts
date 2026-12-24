@@ -69,6 +69,7 @@ const styles = stylex.create({
 	day: { cursor: "pointer", fontWeight: 700, paddingBlock: 8 },
 	answers: { marginTop: 10, marginInline: 0, marginBottom: 6 },
 	nextStep: {
+		whiteSpace: "pre-line",
 		backgroundColor: "var(--secondary)",
 		borderRadius: 12,
 		paddingBlock: 8,

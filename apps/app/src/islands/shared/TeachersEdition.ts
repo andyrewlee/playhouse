@@ -20,7 +20,12 @@ import { Inline } from "./Markdown"
 
 const styles = stylex.create({
 	mono: { fontFamily: "ui-monospace, SFMono-Regular, Menlo, monospace" },
-	guide: { marginBlock: 8, marginInline: 0 },
+	/** Some prompts and notes run over several lines. */
+	guide: {
+		whiteSpace: "pre-line",
+		marginBlock: 8,
+		marginInline: 0,
+	},
 })
 
 /** A standard code as a small chip in a mono face, its wording (when known) on hover or long-press. */

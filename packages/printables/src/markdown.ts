@@ -133,8 +133,9 @@ export function parseBlocks(md: string): Block[] {
 		) {
 			para.push(lines[i++]!.trim())
 		}
-		const text = para.join(" ")
-		out.push(SAY.test(text) ? { t: "say", lines: [text] } : { t: "para", text })
+		// A paragraph keeps its lines: in the course they are verses, scripts and addresses.
+		const text = para.join("\n")
+		out.push(SAY.test(text) ? { t: "say", lines: para } : { t: "para", text })
 	}
 	return out
 }
@@ -202,7 +203,7 @@ export function renderMarkdown(
 				}
 				break
 			case "para":
-				f.rich(parseInline(b.text), { size })
+				for (const line of b.text.split("\n")) f.rich(parseInline(line), { size })
 				f.space(6)
 				break
 			case "say":

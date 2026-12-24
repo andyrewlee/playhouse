@@ -21,6 +21,8 @@ const styles = stylex.create({
 	nextHeading: { marginTop: 20 },
 	/** The kit's reset takes every gap and list marker away, which would run a guide's paragraphs together. */
 	after: { marginTop: "0.75em" },
+	/** A verse, a script or an address keeps its lines. */
+	lines: { whiteSpace: "pre-line" },
 	list: { paddingLeft: 22 },
 	bullets: { listStyleType: "disc" },
 	numbers: { listStyleType: "decimal" },
@@ -157,7 +159,7 @@ export const Markdown = <M>(h: Html.H<M>, text: string, baseLevel = 3) => {
 						.children(Inline(h, b.text, true))
 				}
 				case "p":
-					return sx(h.p, undefined, gap)
+					return sx(h.p, undefined, styles.lines, gap)
 						.key(key)
 						.children(Inline(h, b.text, true))
 				case "ul":
@@ -172,13 +174,13 @@ export const Markdown = <M>(h: Html.H<M>, text: string, baseLevel = 3) => {
 						.key(key)
 						.children(
 							b.items.map((t, j) =>
-								sx(h.li, undefined, j > 0 && styles.nextItem)
+								sx(h.li, undefined, styles.lines, j > 0 && styles.nextItem)
 									.key(String(j))
 									.children(Inline(h, t, true)),
 							),
 						)
 				case "quote":
-					return sx(h.blockquote, undefined, styles.quote)
+					return sx(h.blockquote, undefined, styles.quote, styles.lines)
 						.key(key)
 						.children(Inline(h, b.text, true))
 				case "hr":
