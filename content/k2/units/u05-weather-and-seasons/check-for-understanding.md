@@ -138,11 +138,11 @@ These two games put two skills from this unit into one task. Play them last, wit
 - **Got it:** Sorts B, U, K and b, j, names them, and says "3 and 2 make 5".
 - **Almost:** Sorts after you show where B goes, or says the parts after you count each pile with them.
 - **Not yet:** Mixes big and little, or can't give the two parts even after counting.
-- **Next step:** Play Big and Little Match one day and Hide and Seek 5 the next. Try the mix again next week.
+- **Next step:** Play Mitten Match Clothesline one day and Snowball Shake and Spill the next. Try the mix again next week.
 
 ### k2-u05-m2: Makes an ABB pattern with shapes and names the shapes
 **Lessons:** k2-u05-l08, k2-u05-l07 **Builds toward:** MP.7, K.G.2
-**Game:** "Shape Pattern." Shape cards: circles and hexagons (or triangles).
+**Game:** "Shape Pattern." Paper shapes: draw 5 circles and 10 hexagons on small slips of paper (the card set has only a few of each).
 **Say:** "Here's circle, hexagon, hexagon, circle, hexagon, hexagon. What comes next? Tell me the shapes as you go."
 - **Got it:** Keeps the ABB pattern going for 3 more cards and names circle and hexagon.
 - **Almost:** Extends it after you chant the pattern with them, or names the hexagon after counting its sides.

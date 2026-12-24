@@ -117,7 +117,7 @@ Your child rereads the article on their own and keeps the decoder chart nearby. 
 3. Why does a rectangular 9-volt battery have a voltage of 9 volts?
 4. What does the prefix milli- mean in milliamp? Name two other words from the article that use it.
 5. Tevita's tablet charger says 5 V and 3 A. How many watts does it deliver? Show the multiplication.
-6. Power bank A is 5,000 mAh and power bank B is 20,000 mAh. In theory, how long could each run a reading light that uses 500 mA?
+6. Power bank A is 6,000 mAh and power bank B is 15,000 mAh. In theory, how long could each run a reading light that uses 300 mA?
 7. Write what cell means in this article, then what it means in a biology book. Which clue in the article told you the first meaning?
 8. Malik's laptop charger says INPUT: 100 to 240 V ~ 50/60 Hz. What do the ~ and Hz tell him?
 9. Ingrid is packing for a flight in the United States. Her power bank says 26,800 mAh and has 3.7-volt cells. Find its watt-hours. May she carry it on the plane without special permission?
@@ -130,7 +130,7 @@ Your child rereads the article on their own and keeps the decoder chart nearby. 
 3. "inside are six small 1.5-volt cells joined end to end, and their pushes add up to 9 volts." 6 × 1.5 = 9.
 4. One thousandth. Millimeter and milliliter (also milliamp-hour).
 5. 5 × 3 = 15 W.
-6. A: 5,000 ÷ 500 = 10 hours. B: 20,000 ÷ 500 = 40 hours. In practice a little less, because some energy is lost as heat.
+6. A: 6,000 ÷ 300 = 20 hours. B: 15,000 ÷ 300 = 50 hours. In practice a little less, because some energy is lost as heat.
 7. In this article, a cell is a single unit that makes electricity, like one AA ("a single AA is a cell"). In biology, a cell is the smallest living unit of a living thing. Clue: "The word battery first meant a group of cells joined together."
 8. ~ means alternating current, the kind from a home outlet. Hz, hertz, means cycles per second: the current goes back and forth 50 or 60 times a second. So the charger works with outlets in different countries.
 9. 26,800 mAh = 26.8 amp-hours. 26.8 × 3.7 = 99.16, about 99 Wh. Yes: it is under 100 watt-hours.

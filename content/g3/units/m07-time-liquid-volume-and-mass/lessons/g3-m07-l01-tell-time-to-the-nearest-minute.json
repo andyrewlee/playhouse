@@ -29,8 +29,8 @@
   "checks": [
     {
       "id": "g3-m07-l01-c1",
-      "prompt": "Set the clock to 4:37 (short hand a bit past halfway from 4 to 5, long hand 2 marks past the 7). Say: 'What time is it? Write it like a digital clock.'",
-      "lookFor": "4:37. Your child counts by 5s to the 7 (35), then on by 1s (36, 37), and reads the hour as 4.",
+      "prompt": "Set the clock to 8:24 (short hand not quite halfway from 8 to 9, long hand 4 marks past the 4). Say: 'What time is it? Write it like a digital clock.'",
+      "lookFor": "8:24. Your child counts by 5s to the 4 (20), then on by 1s (21, 22, 23, 24), and reads the hour as 8.",
       "ifNotYet": "Play Mark Hunt (in this lesson's hands-on activities) for a few minutes a day for a week, saying 'fives, then ones' out loud, then set a new time.",
       "standards": ["3.MD.A.1"],
       "milestone": "3 of 3 checks right on one day."

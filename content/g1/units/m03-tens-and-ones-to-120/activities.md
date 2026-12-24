@@ -40,8 +40,8 @@ On your turn, choose to roll one die or two, and take that many loose sticks fro
 
 **You need:** digit cards 0 to 9 on index cards (two sets), the sign cards >, = and <, a tens and ones mat for each player
 
-Shuffle the digit cards face down. Players take turns drawing one card at a time. As soon as you draw a card, you must put it in the Tens or the Ones column of your mat, and it can't move. After two cards each, read both numbers. Your child puts the right sign card between them and reads the sentence aloud. The player with the greater number scores a point, and equal numbers score a point each. Play to 5 points. The choice is in the first card: is a 6 good enough for the tens, or will a bigger digit come?
+Shuffle the digit cards face down. Players take turns drawing one card at a time. As soon as you draw a card, you must put it in the Tens or the Ones column of your mat, and it can't move. A 0 can only go in the Ones (if your Ones spot is taken, draw again). After two cards each, read both numbers. Your child puts the right sign card between them and reads the sentence aloud. The player with the greater number scores a point, and equal numbers score a point each. Play to 5 points. The choice is in the first card: is a 6 good enough for the tens, or will a bigger digit come?
 
 **Make it easier:** Build both numbers with bundles and loose sticks before choosing the sign.
 
-**Make it harder:** Play "smallest wins": each player makes the least number they can, and the less number scores the point. A 0 can only go in the ones place, so 0 and 4 make 40.
+**Make it harder:** Play "smallest wins": each player makes the least number they can, and the lesser number scores the point. 0 and 4 can only make 40.

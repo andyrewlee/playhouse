@@ -91,7 +91,7 @@ On day 2, play Move-In Day (below), then do the worksheet. In the app your child
 
 **What is on the page (with answers):**
 
-1. Cut out the words. Read each one. Glue it in its family. (groups: -at / -an / -ap; cards: hat, can, map, sat, fan, nap)
+1. Cut out the words. Read each one. Glue it in its family. (groups: -at / -an / -ap; cards: hat, can, map, sat, fan, nap) Answer: -at: hat, sat. -an: can, fan. -ap: map, nap.
 2. Read the word. Draw a line to its picture. (left: van, bat, cap; right: cap (picture), van (picture), bat (picture))
 3. Your child reads “The man ran.” Read it. Draw it.
 4. Your child reads “I see a cat nap.” Read it. Draw it.
@@ -121,7 +121,7 @@ For each family your child puts every letter square in front of the strip, one a
 
 > **Say:** “Every real word gets a block on its family's tower. Which family is biggest? Do the tally marks say the same thing?”
 
-**Look for:** Your child reads every word before they add a block, keep silly words off the chart, and say the biggest family is the same in both charts because they show the same counts.
+**Look for:** Your child reads every word before they add a block, keeps silly words off the chart, and says the biggest family is the same in both charts because they show the same counts. Expect about 7 for -ap (cap, map, sap, rap, nap, tap, lap), 6 for -at (cat, hat, mat, sat, rat, vat) and 5 for -an (can, man, ran, tan, van).
 
 ## Common mistakes and fixes
 

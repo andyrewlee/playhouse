@@ -140,7 +140,7 @@ Shuffle the cards face down. On your turn, flip one and decide: call it or play 
 
 **You need:** the play bills, three dice, grid paper, a pencil for each player
 
-Each player starts with 3,000 in bills (three thousands). On your turn, roll three dice, arrange them into any three-digit number and pay it to the bank, breaking bills at the bank whenever a place runs short. Write the subtraction in columns as you pay. The first player to reach exactly 0 wins. If every number you could make costs more than you have, you skip that turn. Near the end the arranging matters a lot: you need a number that fits.
+Each player starts with 3,000 in bills (three thousands). On your turn, roll three dice, arrange them into any three-digit number and pay it to the bank, breaking bills at the bank whenever a place runs short. Write the subtraction in columns as you pay. The first player with less than 200 left wins. If every number you could make costs more than you have, you skip that turn. Near the end the arranging matters a lot: you need a number that fits.
 
 ## Connect to life
 

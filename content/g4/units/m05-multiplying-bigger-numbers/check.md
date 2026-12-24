@@ -15,14 +15,14 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 ## The check
 
-1. **Tens, hundreds and thousands (4.NBT.B.5, MP7).** "What is 8 × 500? What is 50 × 80? Tell me how you know." **Answer:** 4,000 and 4,000; 40 hundreds both times
+1. **Tens, hundreds and thousands (4.NBT.B.5, MP7).** "What is 6 × 500? What is 50 × 60? Tell me how you know." **Answer:** 3,000 and 3,000; 30 hundreds both times
 2. **Area model, two-digit times one-digit (4.NBT.B.5, MP4).** "Draw an area model for 7 × 64, find the product and write a matching equation." **Answer:** 420 + 28 = 448; 7 × 64 = 7 × 60 + 7 × 4
-3. **Four-digit times one-digit (4.NBT.B.5).** Write 5 × 2,618. "Find the product and show your partial products." **Answer:** 10,000 + 3,000 + 50 + 40 = 13,090
-4. **Area model, two-digit times two-digit (4.NBT.B.5, MP4).** "Draw an area model for 37 × 24 and find the product." **Answer:** 600 + 120 + 140 + 28 = 888
+3. **Four-digit times one-digit (4.NBT.B.5).** Write 4 × 3,628. "Find the product and show your partial products." **Answer:** 12,000 + 2,400 + 80 + 32 = 14,512
+4. **Area model, two-digit times two-digit (4.NBT.B.5, MP4).** "Draw an area model for 46 × 28 and find the product." **Answer:** 800 + 320 + 120 + 48 = 1,288
 5. **A zero in the big factor (4.NBT.B.5).** Write 9 × 4,076. "Find the product. What happens to the 0?" **Answer:** 36,000 + 0 + 630 + 54 = 36,684; the 0 part adds nothing
-6. **A smart way (4.NBT.B.5, MP7).** "Find 25 × 28 in a smart way. Tell me your way." **Answer:** 700, for example 25 × 4 × 7 = 100 × 7
+6. **A smart way (4.NBT.B.5, MP7).** "Find 25 × 32 in a smart way. Tell me your way." **Answer:** 800, for example 25 × 4 × 8 = 100 × 8
 7. **Finish Ana's way (4.NBT.B.5).** "Ana started 46 × 53 as 46 × 50 + 46 × 3. Finish it and tell me why it works." **Answer:** 2,300 + 138 = 2,438; 53 is 50 + 3
-8. **Kai's mistake (4.NBT.B.5).** "Kai says 6 × 4,000 = 2,400. Is Kai right?" **Answer:** No, 24,000; 6 × 4 thousands is 24 thousands
+8. **Kai's mistake (4.NBT.B.5).** "Kai says 7 × 6,000 = 4,200. Is Kai right?" **Answer:** No, 42,000; 7 × 6 thousands is 42 thousands
 9. **Mixed: theater seats (4.NBT.B.5, MP4, MP3).** "A theater has 32 rows with 28 seats in each row. Estimate first, then find the exact number with an area model. Is your answer reasonable?" **Answer:** About 900; exactly 896; reasonable
 10. **Mixed: Theo's way (4.NBT.B.5, MP7, MP3).** "Theo says 19 × 40 = 760, because 20 × 40 = 800 and 800 - 40 = 760. Is Theo's way right? Check it another way." **Answer:** Yes; 400 + 360 = 760
 
@@ -32,14 +32,14 @@ Date: ____________
 
 | Item | Standard | Answer | Got it, Almost or Not yet | Notes |
 | --- | --- | --- | --- | --- |
-| 1 | 4.NBT.B.5, MP7 | 4,000; 4,000 | | |
+| 1 | 4.NBT.B.5, MP7 | 3,000; 3,000 | | |
 | 2 | 4.NBT.B.5, MP4 | 448, with a model | | |
-| 3 | 4.NBT.B.5 | 13,090 | | |
-| 4 | 4.NBT.B.5, MP4 | 888, with a model | | |
+| 3 | 4.NBT.B.5 | 14,512 | | |
+| 4 | 4.NBT.B.5, MP4 | 1,288, with a model | | |
 | 5 | 4.NBT.B.5 | 36,684 | | |
-| 6 | 4.NBT.B.5, MP7 | 700, with a way | | |
+| 6 | 4.NBT.B.5, MP7 | 800, with a way | | |
 | 7 | 4.NBT.B.5 | 2,438 | | |
-| 8 | 4.NBT.B.5 | No, 24,000 | | |
+| 8 | 4.NBT.B.5 | No, 42,000 | | |
 | 9 | 4.NBT.B.5, MP4, MP3 | About 900; 896 | | |
 | 10 | 4.NBT.B.5, MP7, MP3 | Yes, 760 | | |
 

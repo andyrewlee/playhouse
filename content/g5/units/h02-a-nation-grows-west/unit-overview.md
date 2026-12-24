@@ -23,10 +23,11 @@ The unit takes about four weeks at one lesson a week, with three days of about 3
 
 Everything is paper or from around the house:
 
-- Paper, grid paper, pencils, colored pencils, about 30 small slips, 4 index cards and about 20 sticky notes
+- Paper, grid paper, pencils, colored pencils, about 35 small slips, 4 index cards and about 20 sticky notes
 - About 160 centimeters of string or taped paper for the timeline, and clothespins or tape
 - Dry beans, coins, a small bowl of rice or lentils, and a die
 - A calculator and a shoebox
+- Flour, water, salt and oil, if you make trail bread in lesson 2
 - A map of the United States that shows rivers
 - A chart of the Cherokee syllabary from a library book or a museum's website
 - A short article from a children's magazine

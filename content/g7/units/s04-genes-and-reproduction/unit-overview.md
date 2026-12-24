@@ -23,8 +23,8 @@ Then comes the question that people argue about most: is it genes, or is it how 
 
 ## Materials for the unit
 
-- A coin, two dice, about 30 small cards, about 45 slips of paper, colored pencils
-- Beads, pasta or paper squares in 8 colors, tape, 12 coins
+- A coin, two dice, about 45 small cards, about 45 slips of paper, colored pencils
+- Beads, pasta or paper squares in 9 colors, string, tape, 12 coins, a plate
 - 24 radish seeds and 24 lentils, four clear cups, cotton or paper towel
 - A bright window, a dark closet, a box
 - A millimeter ruler and graph paper

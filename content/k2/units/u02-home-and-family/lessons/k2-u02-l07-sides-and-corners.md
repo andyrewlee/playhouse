@@ -2,7 +2,7 @@
 
 ## At a glance
 
-In K1 your child learned the names circle, square, triangle and rectangle. Now your child becomes a shape detective: counting a shape's **sides** (the straight edges) and **corners** (where two sides meet) to tell what it is, even when it is tilted, skinny, big or tiny. Shapes that are open or have a curvy side are "not" shapes.
+In Pre-K 3 your child learned the names circle, square, triangle and rectangle. Now your child becomes a shape detective: counting a shape's **sides** (the straight edges) and **corners** (where two sides meet) to tell what it is, even when it is tilted, skinny, big or tiny. Shapes that are open or have a curvy side are "not" shapes.
 
 ## Objective
 
@@ -18,7 +18,7 @@ The Kindergarten standards ask children to name shapes "regardless of their orie
 - `shape-cards`: pick 2 triangles (one tall and skinny, one turned upside down), 2 squares (one turned on its point), 2 rectangles (one long and thin), 2 circles, and 3 "not" cards (an open shape, a shape with a curved side, a shape with round corners).
 - `sort-mats`: the 2-circle mat (or two bowls).
 - `numeral-cards` 0 to 5, for the warm-up and for showing counts.
-- 12 straws, craft sticks or uncooked spaghetti. Cut 4 of them shorter (for rectangles).
+- 12 straws, craft sticks or uncooked spaghetti. Cut 2 of them shorter (for the rectangle).
 - A small ball of play dough, rolled into tiny "corner balls."
 - A paper towel tube: the detective spyglass.
 - Day 2: painter's tape or sidewalk chalk.
@@ -27,7 +27,7 @@ The Kindergarten standards ask children to name shapes "regardless of their orie
 
 1. Pull four cards for the warm-up puzzle: a regular triangle sitting flat, the tall skinny triangle laid on its side so it points sideways, a square turned on its point, and a circle. Keep them face down in a row.
 2. Lay out the sort mat with two circles.
-3. Make about 8 tiny play dough balls for marking corners.
+3. Make about 12 tiny play dough balls for marking corners.
 4. Practice the two words. A **side** is a straight edge: run your finger along it. A **corner** is the point where two sides meet: tap it.
 
 ## Lesson script

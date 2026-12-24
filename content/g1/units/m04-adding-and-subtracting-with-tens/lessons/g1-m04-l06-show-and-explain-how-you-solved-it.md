@@ -54,7 +54,7 @@ About 5 minutes.
 
 ### Step 4. Swap: check my way (4 min)
 
-**Do:** Solve 57 + 9 on the chart yourself, out loud, but make a mistake: hop 9 boxes and land on 65. Write 57 + 9 = 65.
+**Do:** Solve 57 + 9 on the chart yourself, out loud, but make a mistake: say "1" while the toy is still on 57, so your 9 lands on 65. Write 57 + 9 = 65.
 
 **Say:** "I did it on the chart. Can you check my answer with a different tool?"
 

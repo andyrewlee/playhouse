@@ -56,11 +56,10 @@ Tick the score as you go.
   - ☐ **1**: Reaches 50 to 99, or needs the chart more than twice.
   - ☐ **0**: Stops before 50.
 
-**03.** On the missing-numbers hundred chart, point to two blanks: the one after 36 and the one after 59. 'What number is hiding here?'
+**03.** On the missing-numbers hundred chart, point to two blanks: the one after 45 and the one after 59. 'What number is hiding here?'
 - *You need:* missing-numbers hundred chart
 - *Your child:* Uses the counting pattern.
-- *Answer:* 37 and 60.
-- *App option:* a `missing-number` activity ('What number is missing?'). You still score it yourself.
+- *Answer:* 46 and 60.
 - *Score (tick one):*
   - ☐ **2**: Both right.
   - ☐ **1**: One right.
@@ -71,7 +70,7 @@ Tick the score as you go.
 
 **04.** 'Start at 27 and count to 35.'
 - *Your child:* Counts on from 27.
-- *Answer:* 28, 29, 30, 31, 32, 33, 34, 35.
+- *Answer:* 28, 29, 30, 31, 32, 33, 34, 35 (saying 27 first is fine).
 - *Score (tick one):*
   - ☐ **2**: Counts on correctly, including 29 to 30.
   - ☐ **1**: One slip your child fixes.
@@ -79,7 +78,7 @@ Tick the score as you go.
 
 **05.** 'Start at 58 and count to 63.'
 - *Your child:* Counts on across a new ten.
-- *Answer:* 59, 60, 61, 62, 63.
+- *Answer:* 59, 60, 61, 62, 63 (saying 58 first is fine).
 - *Score (tick one):*
   - ☐ **2**: Counts on correctly across 60.
   - ☐ **1**: Slips at 59 to 60 and fixes it.

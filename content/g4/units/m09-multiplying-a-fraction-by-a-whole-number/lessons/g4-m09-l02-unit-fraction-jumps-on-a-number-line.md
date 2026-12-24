@@ -23,7 +23,7 @@ About 10 minutes.
 - **Ask, don't tell:** "If each hop is 1/3, where will the toy be after 3 hops? Why is that the number 1?" "Which landings are whole numbers? What do you notice about their numerators?" "Is 7/3 closer to 2 or to 3? How do you know without the tape?"
 - **If your child is stuck:** Shrink it to one whole: "How many hops of 1/3 get from 0 to 1?" Then "So how many get to 2?" Hop the toy together, saying each landing out loud.
 - **When they get it right:** "Can you predict where 10 hops of 1/3 land before you hop?" "What if the hops were 1/4 instead? Would you need more hops or fewer to reach 2?"
-- **Come back to it:** In two days, ask "How many hops of 1/5 reach 2?" Next week, on a walk, ask "If each step is 1/4 of a block, how many steps go 3 blocks?"
+- **Come back to it:** In two days, ask "How many hops of 1/6 reach 2?" Next week, on a walk, ask "If each step is 1/4 of a block, how many steps go 3 blocks?"
 
 ## Day 1: Teach
 
@@ -125,9 +125,9 @@ Write a program on a card: "Start at 0. Repeat 4 times: hop 1/3. Then repeat 3 t
 
 ## Quick check
 
-1. "Where do 5 jumps of 1/6 land? Write it as a multiplication." **Answer:** 5/6 = 5 × 1/6
+1. "Where do 5 jumps of 1/12 land? Write it as a multiplication." **Answer:** 5/12 = 5 × 1/12
 2. "A track is marked in quarter miles. How many quarter-mile laps make 2 miles?" **Answer:** 8
-3. "Which two whole numbers is 10/3 between?" **Answer:** 3 and 4
+3. "Which two whole numbers is 11/3 between?" **Answer:** 3 and 4
 4. "Which lands on a whole number: 9/4 or 12/4?" **Answer:** 12/4 (it is 3)
 
 **Mastery:** 3 of 4 correct, including item 3. If not yet, hop one fraction a day on the floor tape, as in step 2, and check again.

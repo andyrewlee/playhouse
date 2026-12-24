@@ -137,7 +137,7 @@ Your child tells you the steps one at a time and you write them down. A good set
 
 **You need:** the basket of things, the paper bag, the tape line, 10 dried beans as points
 
-Put three things from the basket into the paper bag without looking. Each round, each player secretly picks one thing from the basket, and one more thing comes out of the bag at random. Push all three against the tape line and order them. The player whose thing lands in the middle wins a bean, so the choice matters: pick something too long or too short and you lose the round. To keep the bean, the winner says "Mine is longer than ___ and shorter than ___." First to 5 beans wins.
+Put three things from the basket into the paper bag without looking. Each round, each player secretly picks one thing from the basket, and one more thing comes out of the bag at random. Push all three against the tape line and order them. The player whose thing lands in the middle wins a bean, so the choice matters: pick something too long or too short and you lose the round. To keep the bean, the winner says "Mine is longer than ___ and shorter than ___." After each round, put the bag's thing back in the bag and the others back in the basket. First to 5 beans wins.
 
 ### In-Between Hunt (5 min)
 

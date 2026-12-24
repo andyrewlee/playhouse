@@ -25,7 +25,7 @@ The Kindergarten standards ask children to name shapes whatever their size or tu
 - **shape-cards**: a circle, a square and a triangle
 - **solid-shape-nets** (cube, cylinder and cone) for Day 2: an adult cuts them out ahead of time
 - **sort-mats** (the 3-circle mat), plus a fourth spot made from a sheet of paper
-- Household objects to sort: an orange, a cup, a die, a tissue box, a toilet-paper tube, a funnel, a marble or small ball
+- Household objects to sort: an orange, a cup, a die, a tissue box, a toilet-paper tube, a funnel, a tennis ball
 - Day 2: washable paint, a stamp pad or a crayon
 
 ## Before you start (2 minutes)
@@ -61,8 +61,8 @@ The Kindergarten standards ask children to name shapes whatever their size or tu
 
 ### You do: your child's turn (3 min)
 **Say:** "Welcome to the shape store! Please put things on the right shelf: spheres here, cylinders here, cubes here, cones here."
-**Do:** Put the ball, can, block and cone in the four spots of the sort mat (three circles and the sheet of paper) as labels. Hand your child the household objects one at a time: orange, cup, die, tissue box, toilet-paper tube, funnel, marble.
-**Listen for:** Each object named and shelved. "Got it" is 4 of 5 placed right. The funnel often goes in the "nothing" pile because it is upside down. Turn it point-up: "Flat circle? Point? It's a cone standing on its head." A tissue box is a long box, not a true cube; "close to a cube" is fine at K2. A cup is close to a cylinder.
+**Do:** Put the ball, can, block and cone in the four spots of the sort mat (three circles and the sheet of paper) as labels. Hand your child the household objects one at a time: orange, cup, die, tissue box, toilet-paper tube, funnel, tennis ball.
+**Listen for:** Each object named and shelved. "Got it" is 5 of 7 placed right. The funnel often goes in the "nothing" pile because it is upside down. Turn it point-up: "Flat circle? Point? It's a cone standing on its head." A tissue box is a long box, not a true cube; "close to a cube" is fine at Pre-K 4. A cup is close to a cylinder.
 **Say:** "Last one: is the circle card flat or solid? And the orange?"
 **Listen for:** "The circle is flat, the orange is solid." Ask "How do you know?" ("I can hold it.")
 

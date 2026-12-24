@@ -49,7 +49,7 @@ Five minutes. Set out letter tiles (o, a, i, d, g, m, p, t, h, l, c, n) and hide
 
 **Your child says or does:** Thumbs up for pot, dog and mop; down for pig and cat. If they say 'oh', the letter name, say "That's its name. Its sound is /o/. Open wide and say it short."
 
-### Step 3. Blend: drive the car over mop, log, top and cot (4 min)
+### Step 3. Blend: drive the car over mop, log, top and cot (3 min)
 
 **Do:** Build m-o-p, touch each tile as you say its sound, then sweep under the word. Then build log, top and cot. Your child drives the toy car slowly over each letter saying its sound, then zooms back and says the word fast.
 
@@ -61,7 +61,7 @@ Five minutes. Set out letter tiles (o, a, i, d, g, m, p, t, h, l, c, n) and hide
 
 ### Step 4. Build or spell: switch the vowel (3 min)
 
-**Do:** Build p-i-g and your child reads it. They swap the i for o (pog, a silly word), then change the g to t to make pot. Then build h-a-t, and they swap the a for o and fans their face.
+**Do:** Build p-i-g and your child reads it. They swap the i for o (pog, a silly word), then change the g to t to make pot. Then build h-a-t, and they swap the a for o and fan their face.
 
 > **Say:** "Change only the middle. What does it say now? Real word or silly word?"
 
@@ -96,7 +96,7 @@ On day 2, warm up with Open Wide: you say a word (box, sit, hot, cap, log) and y
 **What is on the page (with answers):**
 
 1. Trace o: start at the top, go around like a ball. Say /o/ each time. o o o o
-2. Circle the pictures with /o/ in the middle. (pictures: dog, pig, mop, cat, pot, lid)
+2. Circle the pictures with /o/ in the middle. (pictures: dog, pig, mop, cat, pot, lid) Answer: dog, mop, pot.
 3. Picture: dog, 3 sound boxes (d-o-g)
 4. Picture: mop, 3 sound boxes (m-o-p)
 5. Read the word. Draw a line to its picture. (left: log, top, cot; right: cot (picture), log (picture), top (picture))

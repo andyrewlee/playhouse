@@ -16,7 +16,7 @@
   "durationMin": 18,
   "sessions": 3,
   "materials": [
-    "pattern tiles in 2 colors (about 10 red circles and 10 blue circles, plus yellow squares and green triangles)",
+    "pattern tiles in 2 colors (7 red circles and 7 blue circles, plus yellow squares and green triangles)",
     "4 spoons and 4 forks",
     "a plastic cup",
     "socks and shoes from the closet",
@@ -132,7 +132,7 @@
       {"type": "listen", "say": "Clap, pat, clap, pat. Do it with me!", "word": "clap pat clap pat"},
       {
         "type": "pattern",
-        "say": "Square, triangle, square. What comes next?",
+        "say": "Square, triangle, square, triangle, square. What comes next?",
         "hints": ["What came after the square last time?"],
         "sequence": [
           "square-yellow",
@@ -154,8 +154,8 @@
       },
       {
         "type": "pattern",
-        "say": "Heart, star, heart, star. What comes next?",
-        "hints": ["Say it with me: heart, star, heart, star... what's next?"],
+        "say": "Heart, star, heart, star, heart. What comes next?",
+        "hints": ["Say it with me: heart, star, heart, star, heart... what's next?"],
         "sequence": ["heart-purple", "star-orange", "heart-purple", "star-orange", "heart-purple"],
         "options": ["star-orange", "heart-purple", "star-purple"],
         "answer": 0

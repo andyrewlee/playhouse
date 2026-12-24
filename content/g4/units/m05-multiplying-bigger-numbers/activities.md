@@ -16,7 +16,7 @@ Shuffle the digit cards and the unit cards in two piles. On your turn, draw two 
 
 **Make it easier:** Use only the tens card, and keep paper slips marked 10 and 100 out to build any product.
 
-**Make it harder:** Draw two unit cards and turn both digits into tens or hundreds: a 3, a 7, "tens" and "tens" is 30 × 70.
+**Make it harder:** Leave out the unit cards and turn both digits into tens: a 3 and a 7 make 30 × 70.
 
 ## Area Model Garden
 

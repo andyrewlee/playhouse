@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-- Do the check after the last lesson, on a day when your child is rested. It takes about 20 minutes, one-on-one. You can split it over two days: items 1 to 8 one day, items 9 to 16 the next.
+- Do the check after the last lesson, on a day when your child is rested. It takes about 30 minutes, one-on-one. You can split it over two days: items 1 to 8 one day, items 9 to 16 the next.
 - Call it a game, not a test: "Let's show off everything we learned about words." Sit side by side.
 - You need: paper, a pencil and index cards. Before you start, write each item's words or sentences in big, clear print, one item per card or strip. Copy Beaver Builders and Rain on the Roof (below) onto paper in large print.
 - Ask each item in your normal voice. You can repeat a question once.

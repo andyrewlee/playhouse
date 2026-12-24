@@ -714,7 +714,7 @@
     {
       "id": "g7-ready-77",
       "prompt": "'Trace Ruth Calloway's argument: the claim, each reason and the evidence for it. Is the reasoning sound? Is the evidence relevant and sufficient? Find two places where the argument is weak.'",
-      "lookFor": "Claim: the Pony Express was a failure. Reasons and evidence: it never paid (it lost money, and the company was sold off); it served only a few (the $5 price, mostly business mail); it was over quickly (eighteen months, beaten by the telegraph). Mostly relevant evidence. Weak spots: 'the telegraph would soon have carried the same news' is a guess, not evidence (in 1860 there was no telegraph across the country); 'Anyone who still calls it a success is simply in love with cowboy movies' attacks people instead of answering their reasons; it leaves out that the price later dropped to $1; it judges only by money, so the evidence is not sufficient for 'failure' in every sense.",
+      "lookFor": "Claim: the Pony Express was a failure. Reasons and evidence: it never paid (it lost money, and the company was sold off); it served only a few (the $5 price, mostly business mail); it was over quickly (eighteen months, beaten by the telegraph). Mostly relevant evidence. Weak spots: 'the telegraph would soon have carried the same news' is a guess, not evidence (in 1860 there was no telegraph across the country); 'Anyone who still calls it a success is simply in love with cowboy movies' attacks people instead of answering their reasons; it leaves out that the price later dropped to $1; it judges the Pony Express only as a business, so the evidence is not sufficient for 'failure' in every sense.",
       "ifNotYet": "Go back to unit R02, lesson 6 (Point of view and judging an argument). Map an argument on paper, claim at the top and reasons and evidence below, and put a question mark beside any reason with no evidence.",
       "standards": [
         "RI.7.8"
@@ -1160,7 +1160,7 @@
     {
       "id": "g7-ready-125",
       "prompt": "'Finish each one and say how the words are related: Hoofbeat is to horse as click is to ___. Swift is to sluggish as fresh is to ___. Mochila is to letters as wire is to ___.' Then write: When the wire was finished, the old way was defunct, as dead as last year's news. 'What does defunct mean? Which nearby word helped?'",
-      "lookFor": "Sounder (the sound each one makes). Weary or exhausted (opposites). Messages or signals (what each one carries). Defunct: no longer existing or working; the synonym dead nearby helped.",
+      "lookFor": "Sounder or telegraph (a sound and what makes it). Weary, exhausted or stale (opposites). Messages or signals (what each one carries). Defunct: no longer existing or working; the synonym dead nearby helped.",
       "ifNotYet": "Go back to unit L02, lesson 6 (Synonyms, antonyms and analogies). Make up analogies at dinner and have the other person name the relationship before finishing them.",
       "standards": [
         "L.7.5.b"
@@ -1226,7 +1226,7 @@
     },
     {
       "id": "g7-ready-132",
-      "prompt": "'In your telegraph piece, find two short sentences next to each other. Join them into one complex sentence with a word that shows how the ideas are related, such as because, although or as a result. What kind of sentence did you make, and what relationship does it show?'",
+      "prompt": "'In your telegraph piece, find two short sentences next to each other. Join them into one complex sentence with a word that shows how the ideas are related, such as because, although or when. What kind of sentence did you make, and what relationship does it show?'",
       "lookFor": "Joins the sentences correctly, for example: Because electric current grows weaker over long wires, relays were placed along the line. Names it as a complex sentence (one independent and one dependent clause) and the relationship (cause and effect).",
       "ifNotYet": "Go back to unit W01, lesson 6 (Transitions and conclusions in informative writing) and unit L01, lesson 2 (Simple, compound, complex and compound-complex sentences). Highlight pairs of choppy sentences in a draft and combine one pair a day.",
       "standards": [
@@ -1359,7 +1359,7 @@
     {
       "id": "g7-ready-146",
       "prompt": "'Compare what your Tap It Out times showed with what A Code of Clicks says. What did the simulation show you that the article only tells? What does the article tell you that the simulation could not?'",
-      "lookFor": "Simulation: JOB QUIZ took much longer than EAT TEA though both have six letters (89 beats against 37), so messages with common letters really are faster to send, which backs up the article's point about E. Article only: Morse and Vail made the code, the 1844 message, and skilled operators hearing whole words. Notes one way the simulation differs from a real telegraph, such as humming instead of clicks.",
+      "lookFor": "Simulation: JOB QUIZ took much longer than EAT TEA though it has only one more letter (89 beats against 37), so messages with common letters really are faster to send, which backs up the article's point about E. Article only: Morse and Vail made the code, the 1844 message, and skilled operators hearing whole words. Notes one way the simulation differs from a real telegraph, such as humming instead of clicks.",
       "ifNotYet": "Go back to unit R03, lesson 7 (Experiment and text on the same topic). After a simple experiment or a science video, fill in a three-column chart (only the experiment, both, only the text) with a text on the same topic.",
       "standards": [
         "RST.6-8.9"
@@ -1377,7 +1377,7 @@
     {
       "id": "g7-ready-148",
       "prompt": "'Put your Tap It Out times into a table, with each try and the average for both messages. Write one sentence with numbers that your table supports. Which step of the procedure makes your two averages fair to compare?'",
-      "lookFor": "A table with three tries and an average for each message, and a sentence such as 'JOB QUIZ took about twice as long as EAT TEA on average.' Steps 4 and 7 make it fair: the same beat lengths and rests for both messages, and three tries averaged. Watch for: does your child use the procedure's measurements to build the table and read it in words?",
+      "lookFor": "A table with three tries and an average for each message, and a sentence such as 'JOB QUIZ took more than twice as long as EAT TEA on average.' Steps 4 and 7 make it fair: the same beat lengths and rests for both messages, and three tries averaged. Watch for: does your child use the procedure's measurements to build the table and read it in words?",
       "ifNotYet": "Go back to unit R03, lessons 2 and 5 (Following a procedure exactly; Words, tables, graphs and diagrams). After a measuring job at home, make a table of the results together, write one sentence with a number and point to the cells that prove it.",
       "standards": [
         "RST.6-8.3",

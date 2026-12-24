@@ -53,7 +53,7 @@ About 10 minutes.
 
 ### Step 4. Record: write each share step (7 min)
 
-**Do:** Your child writes 7.2 ÷ 3 in the long division shape, putting the point in the answer straight above the point in 7.2 first. Next to each step they write what happened with the money. Then 2.4 ÷ 6 and 4.56 ÷ 4.
+**Do:** Show your child a way to set it out: write 7.2 with a line over it, 3 to its left, and the answer on top of the line, each digit straight above the place it shares. The answer's point goes in first, straight above the point in 7.2. Your child writes 7.2 ÷ 3 this way. Next to each step they write what happened with the money. Then 2.4 ÷ 6 and 4.56 ÷ 4.
 
 **Say:** "Write the unit beside each step: 7 ones, 12 tenths."
 

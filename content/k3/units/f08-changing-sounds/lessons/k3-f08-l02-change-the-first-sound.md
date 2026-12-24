@@ -89,9 +89,9 @@ On day 2, play Zap It Real (below) with no letters at all, because the oral skil
 
 **What is on the page (with answers):**
 
-1. Say cat. Change /k/ to /h/. Circle the new word. (pictures: hat, cat, cap)
-2. Say log. Change /l/ to /d/. Circle the new word. (pictures: log, dig, dog)
-3. Say fan. Change /f/ to /v/. Circle the new word. (pictures: fan, van, vet)
+1. Say cat. Change /k/ to /h/. Circle the new word. (pictures: hat, cat, cap) Answer: hat.
+2. Say log. Change /l/ to /d/. Circle the new word. (pictures: log, dig, dog) Answer: dog.
+3. Say fan. Change /f/ to /v/. Circle the new word. (pictures: fan, van, vet) Answer: van.
 4. Read the word. Draw a line to the picture. (left: bat, rat, hat; right: hat (picture), bat (picture), rat (picture))
 5. Picture: mug, 3 sound boxes (m-u-g)
 6. Your child reads “A cat sat on a hat.” Read it. Draw it.

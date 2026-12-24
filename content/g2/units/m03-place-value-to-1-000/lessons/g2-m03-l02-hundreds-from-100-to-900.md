@@ -6,7 +6,7 @@ Your child will show and write the hundreds numbers, 100, 200, 300 and on to 900
 
 ## Why it matters
 
-The hundreds numbers are the landmarks of the numbers to 1,000, the way 10, 20 and 30 were landmarks to 100. Knowing that 600 is 6 hundreds makes counting, adding and comparing big numbers much faster. The two zeros in a number like 600 are also the first time many children have to write a 0 that "holds a place", and getting comfortable with that now prevents mistakes like writing 6 for six hundred or 6100 for six hundred one.
+The hundreds numbers are the landmarks of the numbers to 1,000, the way 10, 20 and 30 were landmarks to 100. Knowing that 600 is 6 hundreds makes counting, adding and comparing big numbers much faster. The two zeros in a number like 600 are also the first time many children have to write a 0 that "holds a place", and getting comfortable with that now prevents mistakes like writing 6 for six hundred or 6001 for six hundred one.
 
 ## Prep
 
@@ -53,7 +53,7 @@ About 15 minutes, once.
 
 ### Step 4. Cover: ten tens on every hundred (5 min)
 
-**Do:** Put 3 hundred squares on the table. Your child covers each square with 10 tens strips, counting the strips as they go.
+**Do:** Put 3 hundred squares on the table. Your child covers each square with 10 tens strips, counting the strips as they go. You made 20 strips, so slide the first ten on to the third square and keep counting: 21, 22 and on to 30.
 
 **Say:** "How many tens did it take to cover one hundred? How many to cover all three?"
 

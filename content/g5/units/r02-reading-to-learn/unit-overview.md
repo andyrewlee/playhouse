@@ -26,7 +26,7 @@ Plan on two sessions of about 30 minutes for each lesson: day 1 teaches, day 2 p
 - The texts written into each lesson, copied or printed in large type
 - Index cards, sticky notes in three colors, highlighters in three colors, a red pencil, markers and pencils
 - A cereal box or juice carton with a sentence printed on it (lesson 1)
-- Ten small household things that sort into three groups, plus one odd one out, and three envelopes (lesson 2)
+- Nine small household things that sort into three groups, plus one odd one out, and three envelopes (lesson 2)
 - Small paper cups or egg carton cups and tape (lesson 2)
 - A small plastic bottle of fizzy water and a towel (lesson 3)
 - Scissors and a second copy of the earthquake texts to cut into sentence strips, plus a baking sheet, four tennis balls or oranges, small wooden blocks or sugar cubes and rubber bands (lesson 4)

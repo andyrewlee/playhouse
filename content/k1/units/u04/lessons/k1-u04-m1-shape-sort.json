@@ -82,15 +82,15 @@
       },
       {
         "type": "show",
-        "say": "Tipped: still a triangle. Gap: not a triangle.",
+        "say": "Tip it over. Still a triangle!",
         "hints": [
           "Watch again.",
           "Count the corners: 1, 2, 3.",
-          "Closed all around with 3 corners: a triangle!"
+          "Three corners, even tipped: a triangle!"
         ],
         "praise": "You looked closely at both shapes.",
-        "parentCard": "Tip a triangle card on the table, then show the gappy one you drew.",
-        "show": [{"token": "triangle-turned"}, {"token": "triangle-open"}]
+        "parentCard": "Then show the gappy one you drew. Ask: Is this one a triangle?",
+        "show": [{"shape": "triangle"}, {"shape": "triangle", "rotate": 180}]
       },
       {
         "type": "choose",
@@ -102,8 +102,8 @@
         ],
         "praise": "You found the square. Four corners!",
         "parentCard": "Count the corners with your child: 1, 2, 3, 4.",
-        "options": [{"shape": "square"}, {"shape": "triangle"}],
-        "answer": 0
+        "options": [{"shape": "triangle"}, {"shape": "square"}],
+        "answer": 1
       },
       {
         "type": "choose",

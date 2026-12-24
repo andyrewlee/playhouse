@@ -102,7 +102,7 @@
       "id": "g2-m01-check-m2",
       "prompt": "Say: 'Lily read 14 pages. Omar read 6 pages. How many more pages did Lily read? Solve it in your head and tell me the fact that helped.'",
       "lookFor": "8, with a fact such as '6 + 8 = 14' or '14 - 4 is 10, then 2 more back is 8'.",
-      "ifNotYet": "Revisit g2-m01-l02 and g2-m01-l05. Compare two cube towers within 20 each day for a week and ask 'What adding fact helps?' Try the item again in a week.",
+      "ifNotYet": "Revisit g2-m01-l02 and g2-m01-l05. Compare two brick or penny towers within 20 each day for a week and ask 'What adding fact helps?' Try the item again in a week.",
       "standards": ["2.OA.A.1", "2.OA.B.2"],
       "lessons": ["g2-m01-l02", "g2-m01-l05"]
     }

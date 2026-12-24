@@ -97,7 +97,7 @@ On day 2, play Roll and Build (below), then do the Build It, Draw It page. The a
 ## If your child is ready for more
 
 - Build a hexagon from 6 long sticks, then try one with 3 long and 3 short sticks: "Is it still a hexagon?"
-- Ask: "Can you build a triangle with one long stick and two short ones?" Let your child find out.
+- Ask: "Can you build a triangle with one long stick and two short ones?" Let your child find out. (No: the two short sticks only just reach, so it lies flat. Two long and one short works.)
 - Ask your child to draw a shape with 4 corners that is not a square or a rectangle.
 
 ## Computer science twist
@@ -145,7 +145,7 @@ Before your child builds, they look at the die and make a plan: what first, next
 
 **You need:** the long and short sticks in two piles, playdough balls, a die, the triangle, square, rectangle and hexagon cards
 
-Two players. On your turn, roll the die: 1, 2 or 3 means take a short stick; 4, 5 or 6 means take a long stick. Add it to a shape you are building, or keep it in your spare pile for later. A finished shape scores one point for each side, but only if it's closed and follows its card: any 3 sticks for a triangle, 4 matching sticks for a square, 2 long and 2 short for a rectangle, 6 matching sticks for a hexagon. First to 10 points wins. A quick triangle is easy points; a hexagon is worth more but takes many lucky rolls.
+Two players. On your turn, roll the die: 1, 2 or 3 means take a short stick; 4, 5 or 6 means take a long stick. Add it to a shape you are building, or keep it in your spare pile for later. A finished shape scores one point for each side, but only if it's closed and follows its card: 3 matching sticks, or 2 long and 1 short, for a triangle, 4 matching sticks for a square, 2 long and 2 short for a rectangle, 6 matching sticks for a hexagon. First to 10 points wins. A quick triangle is easy points; a hexagon is worth more but takes many lucky rolls.
 
 ### Chalk Shape Orders (6 min)
 

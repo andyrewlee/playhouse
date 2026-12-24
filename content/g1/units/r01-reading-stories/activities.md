@@ -8,7 +8,7 @@
 
 **You need:** a jar or cup, 12 paper slips, a pencil, any story you read together
 
-Write questions on the slips that work for any story: "Who is in the story?", "Where does it happen?", "What is the problem?", "How is it solved?", "Why did a character do something?", "What is the lesson?" and three "Retell the beginning (middle, end)" slips. After a read-aloud, take turns pulling a slip. Answer it and show the page that proves it, and you keep the slip. If you can't, put it back, and the other player may try it for a bonus: if they answer with proof, they keep it. When the jar is empty, the player holding more slips wins. Once a week, the winner writes a new question slip for the jar.
+Write questions on the slips that work for any story: "Who is in the story?", "Where does it happen?", "What is the problem?", "How is it solved?", "Why did a character do something?", "What is the lesson?" and three "Retell the beginning (middle, end)" slips. Make up the last three yourselves. After a read-aloud, take turns pulling a slip. Answer it and show the page that proves it, and you keep the slip. If you can't, put it back, and the other player may try it for a bonus: if they answer with proof, they keep it. When the jar is empty, the player holding more slips wins. Once a week, the winner writes a new question slip for the jar.
 
 **Make it easier:** Use only who, where and what slips.
 

@@ -2,7 +2,7 @@
 
 ## About Grade 2
 
-Grade 2 is for ages 7 to 8. It covers all 90 Common Core Grade 2 standards (27 math and 63 English language arts), in 17 units. Each lesson runs over two days: day 1 teaches with a script for you, day 2 practices with a short practice set, a hands-on activity and a game in the lessons app.
+Grade 2 is for ages 7 to 8. It covers all 90 Common Core Grade 2 standards (27 math and 63 English language arts), in 17 units. There are 4 science units and 4 history units as well. Each math and English lesson runs over two days: day 1 teaches with a script for you, day 2 practices with a short practice set, a hands-on activity and a game in the lessons app. Science and history lessons run over three days.
 
 ## A typical day
 

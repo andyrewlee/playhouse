@@ -188,7 +188,7 @@ First check yesterday's forecast against the sky. Then put away the notebook and
 
 **You need:** the notebook, a weather map, two pencils
 
-Each player writes a secret forecast for tomorrow: the high temperature, the wind direction at noon, and rain or no rain. Then put chips on each one: you have 10 in all, and you can split them any way you like. The next day, check the readings. For a temperature within 3 degrees, the right wind direction or the right answer on rain, you win back double your chips on that item. For a miss, you lose them. Play for five days. Most chips wins. Before each round, you have to give one reason for your boldest bet.
+Each player writes a secret forecast for tomorrow: the high temperature, the wind direction at noon, and rain or no rain. Then put chips on each one: you have 10 each day, and you can split them any way you like. The next day, check the readings. For a temperature within 3 degrees, the right wind direction or the right answer on rain, you score 1 point for each chip on that item. For a miss, you score nothing. Take your chips back and forecast again. Play for five days and add up the points. Most points wins. Before each round, you have to give one reason for your boldest bet.
 
 ### Balloon air mass (10 min)
 

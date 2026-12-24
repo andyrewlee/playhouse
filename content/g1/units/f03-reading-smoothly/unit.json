@@ -12,8 +12,8 @@
   "checks": [
     {
       "id": "g1-f03-check-01",
-      "prompt": "Write: 'Ben has a red kite. The wind is strong. The kite goes up and up!' Say: 'Read this to find out what Ben has and why it goes up.' Then cover it and ask both questions.",
-      "lookFor": "Reads the sentences and answers: a red kite, because the wind is strong.",
+      "prompt": "Write: 'Nell has on a big hat. The sun is hot. The hat keeps the sun off her nose.' Say: 'Read this to find out what Nell has on and why.' Then cover it and ask both questions.",
+      "lookFor": "Reads the sentences and answers: a big hat, because the sun is hot and the hat keeps it off her nose.",
       "ifNotYet": "Revisit g1-f03-l01. Play Question first with a sticky note and something to read from home for about a week, then redo this standard's items on a new day.",
       "standards": ["RF.1.4.a"],
       "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
@@ -39,8 +39,8 @@
     },
     {
       "id": "g1-f03-check-04",
-      "prompt": "Write: '\"Is it a fox?\" asked Meg. \"Help!\" yelled Meg.' 'Read these to me the way Meg would say them.'",
-      "lookFor": "Every word right, the voice going up at the question, and a loud, scared voice for Help!",
+      "prompt": "Write: '\"Did you see that?\" asked Tom. \"Run!\" yelled Kim.' 'Read these to me the way Tom and Kim would say them.'",
+      "lookFor": "Every word right, the voice going up at the question, and a loud, scared voice for Run!",
       "ifNotYet": "Revisit g1-f03-l04. Play End mark flip with the three end mark cards for about a week, then redo this standard's items on a new day.",
       "standards": ["RF.1.4.b"],
       "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
@@ -66,8 +66,8 @@
     },
     {
       "id": "g1-f03-check-07",
-      "prompt": "Write: 'A bee zipped past the snail. \"Zip, zip! I am quick!\" said the bee.' Your child reads it three times. Listen to the first and third readings.",
-      "lookFor": "The third reading is smoother than the first: no more than 1 stumble, a talking pace and a proud, fast voice for the bee.",
+      "prompt": "Write: 'A duck ran past the pup. \"Quack, quack! I am fast!\" said the duck.' Your child reads it three times. Listen to the first and third readings.",
+      "lookFor": "The third reading is at least as smooth as the first: no more than 1 stumble, a talking pace and a proud, fast voice for the duck.",
       "ifNotYet": "Revisit g1-f03-l05. Play Three-star reading with a short page for about a week, then redo this standard's items on a new day.",
       "standards": ["RF.1.4.b"],
       "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
@@ -75,8 +75,8 @@
     },
     {
       "id": "g1-f03-check-08",
-      "prompt": "Write: 'Jade looked on the steps. She spotted a drip of jam. Then she spotted a drip on the path.' Your child reads it. Ask: 'Where were the drips? What does spotted mean here?' If your child is not sure, ask only: 'Where could you find out?'",
-      "lookFor": "Goes back to the sentences, rereads and answers: on the steps and on the path; spotted means saw.",
+      "prompt": "Write: 'Tim lost his cap. It was not in the shed. Then he spotted it on a bench at the gate.' Your child reads it. Ask: 'Where was the cap? What does spotted mean here?' If your child is not sure, ask only: 'Where could you find out?'",
+      "lookFor": "Answers, going back to reread if needed: on a bench at the gate; spotted means saw.",
       "ifNotYet": "Revisit g1-f03-l06. Play Clue hunt with The Missing Cake for about a week, then redo this standard's items on a new day.",
       "standards": ["RF.1.4.c"],
       "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",

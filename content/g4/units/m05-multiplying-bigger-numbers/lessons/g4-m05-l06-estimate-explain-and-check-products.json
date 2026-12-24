@@ -26,24 +26,24 @@
   "checks": [
     {
       "id": "g4-m05-l06-c1",
-      "prompt": "Say: 'A school buys 14 boxes of pencils with 36 pencils in each box. Estimate first, then find the exact number. Show me how you know.'",
-      "lookFor": "An estimate such as 10 × 40 = 400 or 15 × 36 is a bit more than 500. The exact answer is 504, shown with an area model or an equation such as 10 × 36 + 4 × 36 = 360 + 144.",
+      "prompt": "Say: 'A school buys 16 boxes of pencils with 34 pencils in each box. Estimate first, then find the exact number. Show me how you know.'",
+      "lookFor": "An estimate such as 20 × 30 = 600 or 15 × 30 = 450. The exact answer is 544, shown with an area model or an equation such as 10 × 34 + 6 × 34 = 340 + 204.",
       "ifNotYet": "Write the estimate in a corner before every product for a week, then compare it with the exact answer. Then ask again.",
       "standards": ["4.NBT.B.5", "MP3"],
       "milestone": "All checks right on one day, each with an estimate and an explanation."
     },
     {
       "id": "g4-m05-l06-c2",
-      "prompt": "Say: 'Sam says 7 × 3,250 = 2,275. Is that reasonable? Find the right product.'",
-      "lookFor": "No. 7 × 3,000 = 21,000, so the product must be more than 21,000. It is 21,000 + 1,400 + 350 = 22,750.",
+      "prompt": "Say: 'Sam says 6 × 4,150 = 2,490. Is that reasonable? Find the right product.'",
+      "lookFor": "No. 6 × 4,000 = 24,000, so the product must be more than 24,000. It is 24,000 + 600 + 300 = 24,900.",
       "ifNotYet": "Practice rounding the big factor to the nearest thousand and multiplying, for a week, with one product a day. Then ask again.",
       "standards": ["4.NBT.B.5", "MP3"],
       "milestone": "All checks right on one day, each with an estimate and an explanation."
     },
     {
       "id": "g4-m05-l06-c3",
-      "prompt": "Say: 'Find 27 × 43. Then explain your answer two ways: with an equation and with an area model.'",
-      "lookFor": "1,161. For example 20 × 43 + 7 × 43 = 860 + 301, and an area model with 800 + 60 + 280 + 21.",
+      "prompt": "Say: 'Find 36 × 52. Then explain your answer two ways: with an equation and with an area model.'",
+      "lookFor": "1,872. For example 30 × 52 + 6 × 52 = 1,560 + 312, and an area model with 1,500 + 60 + 300 + 12.",
       "ifNotYet": "Draw the four-box model, then circle the two top boxes and the two bottom boxes to make the two-part equation. Practice one product a day for a week.",
       "standards": ["4.NBT.B.5"],
       "milestone": "All checks right on one day, each with an estimate and an explanation."

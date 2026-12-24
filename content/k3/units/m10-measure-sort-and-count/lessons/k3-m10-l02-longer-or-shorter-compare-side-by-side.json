@@ -112,7 +112,7 @@
     "screens": [
       {
         "type": "choose",
-        "say": "Listen. Think about the real things. Tap your answer. A pencil and a crayon are lined up at the starting line. Which one is longer? Which is longer?",
+        "say": "Listen. Think about the real things. Tap your answer. A pencil and a crayon are lined up at the starting line. Which one is longer?",
         "options": [{"picture": "pencil"}, {"picture": "crayon"}],
         "answer": 0,
         "hints": [
@@ -122,7 +122,7 @@
       },
       {
         "type": "choose",
-        "say": "A train and a car are lined up at the starting line. Which one is longer? Which is longer?",
+        "say": "A train and a car are lined up at the starting line. Which one is longer?",
         "options": [{"picture": "car"}, {"picture": "train"}],
         "answer": 1,
         "hints": [
@@ -132,7 +132,7 @@
       },
       {
         "type": "choose",
-        "say": "A giraffe and a horse stand side by side. Which one is taller? Which is taller?",
+        "say": "A giraffe and a horse stand side by side. Which one is taller?",
         "options": [{"picture": "giraffe"}, {"picture": "horse"}],
         "answer": 0,
         "hints": [
@@ -142,7 +142,7 @@
       },
       {
         "type": "choose",
-        "say": "A worm and a snake are lined up. Which one is shorter? Which is shorter?",
+        "say": "A worm and a snake are lined up. Which one is shorter?",
         "options": [{"picture": "snake"}, {"picture": "worm"}],
         "answer": 1,
         "hints": [

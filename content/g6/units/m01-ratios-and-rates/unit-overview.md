@@ -22,7 +22,7 @@ Your child does more of the talking in middle school: explaining which number go
 
 Everything is household or paper. Keep the beans, cards and grid paper in an envelope or box for the whole unit:
 
-- About 40 dry beans or buttons in two colors, and a bowl or paper plate
+- About 60 dry beans or buttons, 30 in each of two colors, a bowl and four paper plates
 - Measuring cups, a pitcher, small cups (all the same size) and water
 - Lemon juice or a drink mix, and a bag of flour or rice
 - Grid paper, a ruler and colored pencils in two colors

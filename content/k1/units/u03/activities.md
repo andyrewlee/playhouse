@@ -466,7 +466,7 @@ Seven of these are take-turns games with a clear finish, where you play too and 
 
 **Materials:** the number-road board, spinner, and two small toy animals as the pieces. For the theme, draw paw prints on the squares or a little barn at the 10 end.
 
-**Setup:** The road goes from your child left to them right. Both animals start just before square 1. "The animals are walking to the barn!"
+**Setup:** The road goes from your child's left to their right. Both animals start just before square 1. "The animals are walking to the barn!"
 
 **The Number Road rules (the same every time):**
 - The road is a straight line, 1 on the left and 10 on the right.

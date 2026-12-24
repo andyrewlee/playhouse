@@ -90,73 +90,55 @@
       {
         "type": "show",
         "say": "To round to the nearest ten, find the two tens your number sits between. Then pick the ten that is closer.",
-        "show": [{"text": "340"}, {"text": "347"}, {"text": "350"}]
+        "show": [{"text": "520"}, {"text": "526"}, {"text": "530"}]
       },
       {
         "type": "choose",
-        "say": "347 sits between which two tens?",
-        "options": [{"text": "340 and 350"}, {"text": "300 and 400"}, {"text": "347 and 357"}],
+        "say": "578 sits between which two tens?",
+        "options": [{"text": "570 and 580"}, {"text": "500 and 600"}, {"text": "578 and 588"}],
         "answer": 0,
-        "hints": [
-          "Tens end in 0. Which number ending in 0 comes just before 347?",
-          "347 is 34 tens and 7 ones. What is 34 tens? What is one more ten?"
-        ],
+        "hints": ["Tens end in 0. Which number ending in 0 comes just before 578?", "578 is 57 tens and 8 ones. What is 57 tens? What is one more ten?"],
         "praise": "You found the ten below and the ten above."
       },
       {
         "type": "number-line",
-        "say": "Which number is halfway between 340 and 350?",
-        "from": 340,
-        "to": 350,
+        "say": "Which number is halfway between 570 and 580?",
+        "from": 570,
+        "to": 580,
         "step": 1,
-        "missing": [345],
-        "options": [344, 345, 346],
-        "hints": [
-          "Count the steps from 340 to 350. How many steps is that?",
-          "Halfway means the same number of steps from each end. Take 5 steps from 340."
-        ]
+        "missing": [575],
+        "options": [574, 575, 576],
+        "hints": ["Count the steps from 570 to 580. How many steps is that?", "Halfway means the same number of steps from each end. Take 5 steps from 570."]
       },
       {
         "type": "choose",
-        "say": "Round 347 to the nearest ten.",
-        "options": [{"text": "340"}, {"text": "350"}, {"text": "300"}],
+        "say": "Round 578 to the nearest ten.",
+        "options": [{"text": "570"}, {"text": "580"}, {"text": "500"}],
         "answer": 1,
-        "hints": [
-          "347 is between 340 and 350. Is it past the halfway point, 345?",
-          "Count the steps from 347 to 340, then from 347 to 350. Which is fewer?"
-        ],
-        "praise": "347 is past halfway, so it rounds up."
+        "hints": ["578 is between 570 and 580. Is it past the halfway point, 575?", "Count the steps from 578 to 570, then from 578 to 580. Which is fewer?"],
+        "praise": "578 is past halfway, so it rounds up."
       },
       {
         "type": "choose",
-        "say": "Round 683 to the nearest ten.",
-        "options": [{"text": "690"}, {"text": "700"}, {"text": "680"}],
+        "say": "Round 234 to the nearest ten.",
+        "options": [{"text": "240"}, {"text": "200"}, {"text": "230"}],
         "answer": 2,
-        "hints": [
-          "683 is between 680 and 690. Where is the halfway point?",
-          "The ones digit is 3. Is 3 ones before or past the halfway point of 5?"
-        ]
+        "hints": ["234 is between 230 and 240. Where is the halfway point?", "The ones digit is 4. Is 4 ones before or past the halfway point of 5?"]
       },
       {
         "type": "choose",
-        "say": "Round 345 to the nearest ten.",
-        "options": [{"text": "340"}, {"text": "350"}],
+        "say": "Round 415 to the nearest ten.",
+        "options": [{"text": "410"}, {"text": "420"}],
         "answer": 1,
-        "hints": [
-          "345 is exactly halfway between 340 and 350. What is our rule for halfway?",
-          "When the ones digit is 5, we round up to the next ten."
-        ]
+        "hints": ["415 is exactly halfway between 410 and 420. What is our rule for halfway?", "When the ones digit is 5, we round up to the next ten."]
       },
       {
         "type": "choose",
-        "say": "Round 196 to the nearest ten.",
-        "options": [{"text": "190"}, {"text": "100"}, {"text": "200"}],
+        "say": "Round 397 to the nearest ten.",
+        "options": [{"text": "390"}, {"text": "300"}, {"text": "400"}],
         "answer": 2,
-        "hints": [
-          "196 is between 190 and the next ten. What ten comes after 190?",
-          "The ones digit is 6, past halfway. So round up to the next ten."
-        ],
-        "praise": "You rounded across a hundred. 19 tens and 1 more ten is 20 tens."
+        "hints": ["397 is between 390 and the next ten. What ten comes after 390?", "The ones digit is 7, past halfway. So round up to the next ten."],
+        "praise": "You rounded across a hundred. 39 tens and 1 more ten is 40 tens."
       },
       {
         "type": "sort",

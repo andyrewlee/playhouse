@@ -77,7 +77,7 @@ On day 2, play Spill and Claim (below), then do the page. The app has your child
 
 ### Worksheet: Ways to Make 5
 
-**How to run it:** Read your child's one line at a time. On each five frame they pick how many to make red, color the rest yellow and write both numbers. For the second frame, ask "Can you find a way you didn't use yet?"
+**How to run it:** Read to your child one line at a time. On each five frame they pick how many to make red, color the rest yellow and write both numbers. For the second frame, ask "Can you find a way you didn't use yet?"
 
 **What is on the page (with answers):**
 

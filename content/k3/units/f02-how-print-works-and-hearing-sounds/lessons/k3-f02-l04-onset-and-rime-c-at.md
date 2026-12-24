@@ -73,7 +73,7 @@ Five minutes. Pull picture cards for cat, hat, bat, rat, dog, log, frog, sun, so
 
 ### Step 6. Quick check: mystery word in the room (2 min)
 
-**Do:** Name three things in the room in two parts: /d/ ... oor, /b/ ... ed or /k/ ... up, and their own name, first sound then the rest. They blend each and point.
+**Do:** Name three things in the room in two parts: /d/ ... oor, /b/ ... ed or /k/ ... up, and their own name, first sound then the rest (if it starts with a vowel, as Ava does, use a friend's name). They blend each and point.
 
 > **Say:** "I spy a /d/ ... oor. Point to it! ... Now, who am I talking about?" (say your child's name in two parts)
 
@@ -81,18 +81,18 @@ Five minutes. Pull picture cards for cat, hat, bat, rat, dog, log, frog, sun, so
 
 ## Day 2: Practice
 
-On day 2, play Snail Says, then do the Snail Talk page together. In the app your child hears two parts and taps the picture they make, then talk like Slow Snail themselves, the same two moves as their two fists.
+On day 2, play Snail Says, then do the Snail Talk page together. In the app your child hears two parts and taps the picture they make, then talks like Slow Snail, the same two moves as their two fists.
 
 ### Worksheet: Snail Talk
 
-**How to run it:** Name all the pictures with your child's first. For each row, read the two parts like Slow Snail (with a one-second pause), for example '/b/ ... at'. They blend the parts and circle the picture. For the cut and sort, they say each picture's name in two parts and glue it under -at or -og (read the headings to them).
+**How to run it:** Name all the pictures with your child first. For each row, read the two parts like Slow Snail (with a one-second pause), for example '/b/ ... at'. They blend the parts and circle the picture. For the cut and sort, they say each picture's name in two parts and glue it under -at or -og (read the headings to them).
 
 **What is on the page (with answers):**
 
-1. Listen: /b/ ... at. Circle the picture. (pictures: bat, ball, bus)
-2. Listen: /s/ ... ock. Circle the picture. (pictures: sun, sock, snake)
-3. Listen: /m/ ... ap. Circle the picture. (pictures: mop, moon, map)
-4. Cut out the pictures. Glue each one under its ending. (groups: -at / -og; cards: cat picture, dog picture, hat picture, log picture, rat picture, frog picture)
+1. Listen: /b/ ... at. Circle the picture. (pictures: bat, ball, bus) Answer: bat.
+2. Listen: /s/ ... ock. Circle the picture. (pictures: sun, sock, snake) Answer: sock.
+3. Listen: /m/ ... ap. Circle the picture. (pictures: mop, moon, map) Answer: map.
+4. Cut out the pictures. Glue each one under its ending. (groups: -at / -og; cards: cat picture, dog picture, hat picture, log picture, rat picture, frog picture) Answer: -at: cat, hat, rat. -og: dog, log, frog.
 5. Draw something that ends with -at. Say it in two parts.
 
 ## If your child needs more support
@@ -108,7 +108,7 @@ On day 2, play Snail Says, then do the Snail Talk page together. In the app your
 
 ## Computer science twist
 
-*An optional harder version for a day your child blends and splits first sounds and endings with ease. No screen needed. A loop is a set of steps a computer repeats until it is told to stop. Here they run a word family loop with a new first sound each time, then reuses it with a new ending. It builds toward CSTA K-2 standard 1A-AP-10: programs with sequences and simple loops.*
+*An optional harder version for a day your child blends and splits first sounds and endings with ease. No screen needed. A loop is a set of steps a computer repeats until it is told to stop. Here they run a word family loop with a new first sound each time, then reuse it with a new ending. It builds toward CSTA K-2 standard 1A-AP-10: programs with sequences and simple loops.*
 
 ### The word family loop (5 min)
 

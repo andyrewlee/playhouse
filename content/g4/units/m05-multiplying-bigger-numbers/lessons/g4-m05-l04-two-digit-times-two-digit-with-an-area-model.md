@@ -16,7 +16,7 @@ About 10 minutes.
 - Scissors and four colored pencils.
 - Teddy, or any stuffed animal, and a sticky note.
 - Write 36 × 27 and 64 × 35 on a sheet of plain paper.
-- For the game: paper and a pencil for each player.
+- For the game: paper and a pencil for each player, and eight index cards with the products listed under Box Bingo.
 
 ## Questions to ask
 

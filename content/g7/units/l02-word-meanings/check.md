@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-- Do the check after the last lesson, on a day when your child is rested. There are 18 items, so run it over two sittings of about 15 minutes each: items 1 to 9 on one day and items 10 to 18 on the next.
+- Do the check after the last lesson, on a day when your child is rested. There are 18 items, so run it over three sittings of about 15 minutes each: items 1 to 6 on one day, items 7 to 12 on the next and items 13 to 18 on a third.
 - Call it a word challenge, not a test: "Let's see how many of our word tools you can use." Sit side by side.
 - You need: paper and a pencil; a student dictionary; the refuse and incense entries and the thesaurus entry for angry from lesson g7-l02-l03; the passage When the Sky Turned Black from lesson g7-l02-l04; your child's word log.
 - Read each item in your normal voice. You can repeat a prompt once. Your child answers out loud, and may jot notes first.

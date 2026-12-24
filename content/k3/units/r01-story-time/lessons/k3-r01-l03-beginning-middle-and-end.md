@@ -6,7 +6,7 @@ Your child learns that stories move in order: a beginning that sets things up, a
 
 ## Why it matters
 
-When a child expects a story to have a problem and a solution, your child listens for them, and that makes stories easier to follow and remember. It also gives them a simple structure to retell and to write with. In 1st grade they will be asked to retell stories with key details and to describe the major events using beginning, middle and end; in writing, they will tell events in order with a sense of closure.
+When a child expects a story to have a problem and a solution, they listen for them, and that makes stories easier to follow and remember. It also gives them a simple structure to retell and to write with. In 1st grade they will be asked to retell stories with key details and to describe the major events using beginning, middle and end; in writing, they will tell events in order with a sense of closure.
 
 ## The evidence
 
@@ -75,10 +75,10 @@ On day 2, reread the story. Your child draws one picture for each part on writin
 
 **What is on the page (with answers):**
 
-1. Beginning: What did Poppy want to do?
-2. Middle: What went wrong?
-3. End: How did the story end?
-4. Cut out the cards. Glue each one under Beginning, Middle or End. (groups: Beginning / Middle / End; cards: Splat! The eggs fall., Grandma loves the cake., Poppy has a big idea.)
+1. Beginning: What did Poppy want to do? Answer: Bake Grandma a surprise birthday cake.
+2. Middle: What went wrong? Answer: The eggs fell and made a mess.
+3. End: How did the story end? Answer: Grandma came home, ate the cake and loved it.
+4. Cut out the cards. Glue each one under Beginning, Middle or End. (groups: Beginning / Middle / End; cards: Splat! The eggs fall., Grandma loves the cake., Poppy has a big idea.) Answer: Beginning: Poppy has a big idea. Middle: Splat! End: Grandma loves the cake.
 
 ## If your child needs more support
 
@@ -109,10 +109,10 @@ Start a new story for your child: it's Grandma's birthday again, Poppy wants to 
 
 | If your child... | Try this |
 |---|---|
-| Tells only the last thing your child heard (the party) as the whole story. | Say the start yourself: "At the beginning, Poppy wanted..." and let them finish. Then: "And then what went wrong?" |
+| Tells only the last thing they heard (the party) as the whole story. | Say the start yourself: "At the beginning, Poppy wanted..." and let them finish. Then: "And then what went wrong?" |
 | Tells every tiny detail of the middle and never reaches the end. | Put your child's hand on the End card: "That's a lot of middle! What was the big problem? Now jump here." |
 | Thinks the beginning is just the first sentence or "once upon a time". | Ask "Who did we meet at the beginning, and what did she want?" The beginning sets up the want. |
-| Calls any small event the problem (flour on your child's nose). | Ask "Did that stop Poppy from making the cake?" A problem is what gets in the way of the want. |
+| Calls any small event the problem (flour on Poppy's nose). | Ask "Did that stop Poppy from making the cake?" A problem is what gets in the way of the want. |
 
 ## Check for understanding
 
@@ -124,7 +124,7 @@ Start a new story for your child: it's Grandma's birthday again, Poppy wants to 
 ## Quick check
 
 1. 'What did Poppy want to do at the beginning?' **Answer:** Bake a surprise cake for Grandma's birthday
-2. 'What was the problem in the middle?' **Answer:** Your child dropped the eggs / made a big mess
+2. 'What was the problem in the middle?' **Answer:** Poppy dropped the eggs / made a big mess
 3. 'How did the problem get fixed?' **Answer:** Ollie helped clean up and brought new eggs; Poppy went slowly
 4. 'How did the story end?' **Answer:** Grandma came home, got the surprise and said it was the best cake
 

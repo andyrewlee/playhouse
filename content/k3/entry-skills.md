@@ -1,26 +1,26 @@
-## What K3 expects on day one (the K2 to K3 handoff)
+## What Kindergarten expects on day one (the Pre-K 4 to Kindergarten handoff)
 
-These are the skills K2 ends with. They come in two lists for each strand:
+These are the skills Pre-K 4 ends with. They come in two lists for each strand:
 
-- **Secure when K3 starts:** K2 teaches these until they are solid. A child who finished K2 usually has them; K3's warm-ups only review them.
-- **Seen in K2, secured in K3:** K2 introduces these and your child may do them with help or some of the time, but K2 does not expect them to be solid. K3's warm-ups and early units teach them to mastery.
+- **Secure when Kindergarten starts:** Pre-K 4 teaches these until they are solid. A child who finished Pre-K 4 usually has them; Kindergarten's warm-ups only review them.
+- **Seen in Pre-K 4, secured in Kindergarten:** Pre-K 4 introduces these and your child may do them with help or some of the time, but Pre-K 4 does not expect them to be solid. Kindergarten's warm-ups and early units teach them to mastery.
 
-A child coming from somewhere else may have some of these and not others. Nothing here is a requirement to start K3.
+A child coming from somewhere else may have some of these and not others. Nothing here is a requirement to start Kindergarten.
 
 **How this changes the first weeks.** The warm-up units (M01 to M03 in math, F01 and F02 in phonics) and a few early lessons repeat these skills. For a child who already has them they become **quick review**, not new teaching. For a child who doesn't, they are taught in full, and a warm-up can be stretched. Give the [beginning diagnostic](assessments/diagnostic/k3-beginning-diagnostic.md) (about 20 minutes over two sittings) in the first days. Its "Where to start" box tells you, unit by unit, which lessons to compress, which to cut to a single quick-review session, and which to stretch.
 
 - **Quick review** means one short session instead of the usual teach day plus practice day: play the lesson's check-for-understanding as a game. If your child does it on their own, add the skill to the review box (see [daily-routines.md](daily-routines.md)) and move on. If they don't, teach the lesson as written.
-- **Expect the full warm-ups for many children, especially in phonics.** K2 secures only part of the alphabet: at least 18 uppercase and 15 lowercase letter names and 10 to 15 letter sounds, mostly from its first letter groups (m s a t, p i n c, o d g h). The rest of the letters and sounds, the short vowels and segmenting are K3's job, so F01 and F02 are usually taught in full, and stretched if your child is below K2's exit. Math is different: M01 repeats skills K2 secures, so it often compresses to about a week.
+- **Expect the full warm-ups for many children, especially in phonics.** Pre-K 4 secures only part of the alphabet: at least 18 uppercase and 15 lowercase letter names and 10 to 15 letter sounds, mostly from its first letter groups (m s a t, p i n c, o d g h). The rest of the letters and sounds, the short vowels and segmenting are Kindergarten's job, so F01 and F02 are usually taught in full, and stretched if your child is below Pre-K 4's exit. Math is different: M01 repeats skills Pre-K 4 secures, so it often compresses to about a week.
 - Mastery decides; the calendar is a guide. Weeks you save go to an earlier start on the next unit or to extra game days, never to cramming more into one day.
 - If your child is shaky on a skill, stay in that warm-up unit longer and play its games every day. The warm-ups exist to fill gaps.
 
-Not on either list, so K3 teaches them as written from the start: clapping syllables (k3-f01-l05), print concepts (k3-f02-l01 to k3-f02-l03), retelling (R01), position words (k3-m04-l01), comparing groups above 6 (M03) and comparing height, weight and capacity (M10). Counting to 30 (k3-m08-l01, week 25) is also real teaching, since K2 secures counting to 20; the daily counting routine builds toward it.
+Not on either list, so Kindergarten teaches them as written from the start: clapping syllables (k3-f01-l05), print concepts (k3-f02-l01 to k3-f02-l03), retelling (R01), position words (k3-m04-l01), comparing groups above 6 (M03) and comparing height, weight and capacity (M10). Counting to 30 (k3-m08-l01, week 25) is also real teaching, since Pre-K 4 secures counting to 20; the daily counting routine builds toward it.
 
 ### Literacy
 
-### Secure when K3 starts
+### Secure when Kindergarten starts
 - Names at least 18 uppercase and 15 lowercase letters.
-- Gives the sounds of 10 to 15 letters, mostly from K2's first letter groups (m s a t, p i n c, o d g h).
+- Gives the sounds of 10 to 15 letters, mostly from Pre-K 4's first letter groups (m s a t, p i n c, o d g h).
 - Produces rhymes (cat, hat, bat).
 - Isolates the first sound of a spoken word (sun starts with /s/).
 - Blends onset and rime (/c/ + /at/ is cat).
@@ -29,7 +29,7 @@ Not on either list, so K3 teaches them as written from the start: clapping sylla
 - Writes the letter for a word's first sound when your child knows that sound (s for sun).
 - Copies a cross and a square.
 
-### Seen in K2, secured in K3
+### Seen in Pre-K 4, secured in Kindergarten
 - Names all 26 uppercase and lowercase letters.
 - Gives the most common sound for each consonant and the short sound for each vowel.
 - Hears the short vowel in the middle of a spoken word (the /a/ in cat).
@@ -38,7 +38,7 @@ Not on either list, so K3 teaches them as written from the start: clapping sylla
 
 ### Math
 
-### Secure when K3 starts
+### Secure when Kindergarten starts
 - Counts aloud to 20.
 - Counts 10 objects in a line and 10 scattered, and knows the last number tells how many.
 - Counts out 7 objects from a bigger pile.
@@ -50,7 +50,7 @@ Not on either list, so K3 teaches them as written from the start: clapping sylla
 - Extends AB and ABB patterns.
 - Compares the length of two things (longer, shorter).
 
-### Seen in K2, secured in K3
+### Seen in Pre-K 4, secured in Kindergarten
 - Counts aloud past 30.
 - Writes numerals 0 to 5.
 - Knows the partners of 5 (4 and 1, 3 and 2, 5 and 0).
@@ -58,4 +58,4 @@ Not on either list, so K3 teaches them as written from the start: clapping sylla
 - Names the solid shapes cube, sphere, cone and cylinder.
 
 ### Sight words
-K3 teaches 34 high-frequency words: I, a, the, see, like, is, to, and, go, can, we, my, you, said, look, have, me, here, for, come, play, little, down, was, she, they, are, what, where, do, one, two, three, with.
+Kindergarten teaches 34 high-frequency words: I, a, the, see, like, is, to, and, go, can, we, my, you, said, look, have, me, here, for, come, play, little, down, was, she, they, are, what, where, do, one, two, three, with.

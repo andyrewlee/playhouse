@@ -48,7 +48,7 @@ Back at the table, sing "Hot Cross Buns" and make it big. **Say: "Rain goes down
 ### 3. Screen time (3-5 min, never over 7, session A)
 
 First, finger in the air: down, across. Then put your child's finger on the green dot of the plus card and trace it once together. **Say: "Down... stop. Across... stop. A plus!"**
-Open the app and sit beside your child. They watch a cross being made, then drag the down line and the across line onto a cookie. Move your arm with the animation. There is nothing to get wrong here; it is a fun preview.
+Open the app and sit beside your child. They see how a down line and an across line make a cross, tap the line that goes down and the line that goes across, then draw a round cookie with a finger. Move your arm down, then across, with them.
 
 ### 4. Play it (5-8 min, off screen, session B)
 

@@ -12,9 +12,9 @@ These games are for any day of the unit, on top of the lessons. Pick one or two 
 
 **You need:** two dice, grid paper, a pencil for each player
 
-Each player starts at 0. On your turn, roll both dice and choose the decimal they make in hundredths: a 3 and a 5 can be 0.35 or 0.53. Add it to your total in columns, decimal points lined up, while your partner checks the sum. The first player to reach 10 or more wins the race up. Then race back down: start at 10.00 and subtract each roll. If a roll is more than your total, you lose that turn. The first player below 0.50 wins.
+Each player starts at 8. On your turn, roll both dice and choose the decimal they make in hundredths: a 3 and a 5 can be 0.35 or 0.53. Add it to your total in columns, decimal points lined up, while your partner checks the sum. The first player to reach 10 or more wins the race up. Then race back down: start at 10.00 and subtract each roll. The first player to get below 8 wins.
 
-**Make it easier:** Use tenths only (roll one die, a 4 is 0.4) and race to 5.
+**Make it easier:** Use tenths only (roll one die, a 4 is 0.4), and race from 0 to 2.
 
 **Make it harder:** The roller may also make ones and tenths (3.5) instead of tenths and hundredths (0.35), and the race ends at exactly 20. Going over means you skip turns until a roll brings you back under. Talk about which choice helps most near the end.
 

@@ -19,7 +19,7 @@ The Kindergarten standards ask children to name all the letters (RF.K.1d) and gi
 - `picture-cards`: the n set (nest, nose, nut, nine, noodles) and the c set (cat, cake, cup, car, cow). Skip the "net" card for now (the picture looks like a soccer goal).
 - A real cookie or cracker, or a paper circle with a bite cut out of one side. (A bitten cookie is shaped like the letter c.)
 - A paper bag (the "letter bag").
-- Day 2: two sheets of paper and a marker.
+- Day 2: three sheets of paper and a marker.
 
 ## Before you start (2 minutes)
 
@@ -31,7 +31,7 @@ The Kindergarten standards ask children to name all the letters (RF.K.1d) and gi
 ## Lesson script
 
 ### Warm-up: quick review (2 min)
-**Do:** Bring out the cookie. Take one big bite from the side, chew slowly, and hold up what's left so the bite faces right.
+**Do:** Bring out the cookie. Take one big bite from the side, chew slowly, and hold up what's left so your child sees the bite on the right side, like a C.
 **Say:** "Look at my cookie now. It looks like a letter! What letter did I just make?"
 **Listen for:** "C!" or "a moon" or "O with a bite." Any answer is a good start. Say: "It looks like a letter we'll meet today. Hold that thought."
 **Do:** Shake the letter bag and pull p, i and t. "Name and sound?" (P, /p/. I, /i/. T, /t/.) This revisits k2-u02-l02 and k2-u01-l03.
@@ -57,7 +57,7 @@ The Kindergarten standards ask children to name all the letters (RF.K.1d) and gi
 > Nana says "No, no!" and taps her nose.
 > Cat curls up on a cup and dozes.
 
-**Listen for:** nose touches on Nana, nine, no and nose; bites on cookies, cat, comes, close, curls and cup.
+**Listen for:** nose touches on Nana, nine, know, no and nose; bites on cookies, cat, comes, close, curls and cup.
 **Do:** Lay the n and c cards face up. Sort 4 pictures together: say the name, stretch the first sound, and decide. "Nest. Nnnnest. Nose or cookie?" Your child puts it on n.
 
 ### You do: your child's turn (3 min)

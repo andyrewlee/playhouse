@@ -12,7 +12,7 @@ In Grade 3, your child made line plots in halves and fourths. Eighths make the m
 
 About 10 minutes.
 
-- Find a ruler with eighth-inch marks, and look at it yourself first: the longest marks are inches and the shortest are eighths.
+- Find a ruler with eighth-inch marks, and look at it yourself first. Count the small spaces in one inch. If there are 8, the shortest marks are eighths. If there are 16, the shortest marks are sixteenths: today you use only the marks that are longer than those, so go over the eighth marks between 2 and 3 with a colored pencil.
 - Pull 4 crayons of different lengths from the crayon box, some worn down.
 - On a long paper strip, draw a number line from 2 to 3 inches with 9 evenly spaced tick marks: 2, 2 1/8, 2 2/8, 2 3/8, 2 4/8, 2 5/8, 2 6/8, 2 7/8, 3. Leave room above it for Xs.
 - Write this list of crayon lengths (in inches) on paper: 2 1/8, 2 1/4, 2 1/4, 2 1/2, 2 1/2, 2 1/2, 2 5/8, 2 3/4, 2 3/4, 3.
@@ -38,7 +38,7 @@ About 10 minutes.
 
 ### Step 2. Count: eighths in one inch (4 min)
 
-**Do:** Your child counts the spaces from 2 to 3, touching each one. Then they find 1/2, 1/4 and 3/4 past 2.
+**Do:** Your child counts the eighth spaces from 2 to 3, touching each one (the ones you colored, if your ruler has sixteenths). Then they find 1/2, 1/4 and 3/4 past 2.
 
 **Say:** "How many tiny spaces make an inch? So what is one tiny space called? How many eighths is a half inch? A quarter inch?"
 

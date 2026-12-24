@@ -180,7 +180,7 @@ Close the book and put the map away. These are for remembering first and thinkin
 
 **You need:** the street map, snow, the plow, a die, 6 labels
 
-Take turns being the plow boss. Cover all 8 streets. On your turn, roll the die twice. The first roll is how hard you work: 1 or 2 clears one street, 3 to 6 clears two. The second is news: *1, the snow blows back onto a street the other player picks; 2, a baby is on the way, so the hospital street must be clear now or you lose a point; 3 to 6, all quiet.* A plow can only move onto a street that touches one already cleared. Score 2 points when you reach the hospital or the fire station, and 1 for any other label. When every label has been reached, the higher score wins. Do you rush to the hospital, or clear the streets that lead everywhere?
+Take turns being the plow boss. Cover all 8 streets. On your turn, roll the die twice. The first roll is how hard you work: 1 or 2 clears one street, 3 to 6 clears two. The second is news: *1, the snow blows back onto a street the other player picks; 2, a baby is on the way, so the hospital street must be clear now or you lose a point; 3 to 6, all quiet.* The first street of the game is the one with your house on it. After that, a plow can only move onto a street that touches one already cleared. Score 2 points when you reach the hospital or the fire station, and 1 for any other label. When every label has been reached, the higher score wins. Do you rush to the hospital, or clear the streets that lead everywhere?
 
 ### Name That Plow (6 min)
 

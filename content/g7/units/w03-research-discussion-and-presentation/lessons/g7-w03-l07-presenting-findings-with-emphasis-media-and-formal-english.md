@@ -174,7 +174,7 @@ Your child "runs" three calls out loud while you time them: explain("the sewers 
 1. "What makes a presentation focused and coherent?" **Answer:** Every section supports the claim and connects back to it, details that don't support it are cut, and the parts follow a clear order with links between them.
 2. "Name three ways to emphasize a salient point." **Answer:** Any three: say it's the most important point, pause before it, slow down and stress key words, highlight it in a visual, repeat it in the conclusion.
 3. "Why did the model presentation color the 1866 bar differently?" **Answer:** To emphasize the key finding: most 1866 deaths were where the new sewers weren't finished, which supports the claim.
-4. "You're asking the town council for a new crosswalk. Say this in formal English: 'Cars go, like, super fast there and it's kind of scary.'" **Answer:** For example: "Cars travel well above the speed limit on that street, and crossing is dangerous."
+4. "You're asking the town council for a new crosswalk. Say this in formal English: 'Cars go, like, super fast there and it's kind of scary.'" **Answer:** For example: "Cars travel very fast on that street, and crossing it is dangerous."
 5. "Explain to a 6-year-old why London built sewers, without saying anything false." **Answer:** For example: "London's river was full of dirty waste that smelled awful and made people sick, so workers built giant pipes to carry it away."
 
 **Mastery:** 4 of 5 correct, including item 2.

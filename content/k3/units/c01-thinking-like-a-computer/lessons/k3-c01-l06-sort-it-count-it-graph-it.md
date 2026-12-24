@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Print the picture graph mat. Make a mixed pile of three kinds of things with different amounts, where the kind with the fewest things takes up the most room: for example 6 big blocks, 3 toy animals and 8 crayons. Keep the pile in a bag or under a towel. Sit Teddy (or any stuffed animal) at the table. You also need paper and crayons, and for the game a small bag of colored cereal or fruit snacks and a cup.
+Five minutes. Print the picture graph mat. The squares on the mat are small. When things don't fit, your child puts a button or a coin in a square to stand for each one, so have about 20 ready. Make a mixed pile of three kinds of things with different amounts, where the kind with the fewest things takes up the most room: for example 6 big blocks, 3 toy animals and 8 crayons. Keep the pile in a bag or under a towel. Sit Teddy (or any stuffed animal) at the table. You also need paper and crayons, and for the game a small bag of colored cereal or fruit snacks and a cup.
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
@@ -29,7 +29,7 @@ Five minutes. Print the picture graph mat. Make a mixed pile of three kinds of t
 
 > **Say:** "Blocks, animals and crayons, all mixed up. Which kind do you think there is the most of? Just guess."
 
-**Your child says or does:** Very often "blocks", because they take up the most room. Write them guess on paper: "We'll check it."
+**Your child says or does:** Very often "blocks", because they take up the most room. Write their guess on paper: "We'll check it."
 
 ### Step 2. Sort: three piles on the table (3 min)
 
@@ -41,13 +41,13 @@ Five minutes. Print the picture graph mat. Make a mixed pile of three kinds of t
 
 ### Step 3. Line up: one thing in each square (4 min)
 
-**Do:** Before anything goes on the mat, bring in Teddy. Then your child puts each kind in its own column on the graph mat, one thing per square, starting on the bottom row.
+**Do:** Before anything goes on the mat, bring in Teddy. Then your child puts each kind in its own column on the graph mat, one thing per square (or one button for each thing), starting on the bottom row.
 
 > **Say:** "Teddy looked at the piles and says the blocks win, because their pile is the biggest. Is Teddy right? Let's put them on the graph and see."
 
 **Your child says or does:** Often agrees with Teddy at first. As the columns grow, the crayon column passes the blocks. "The crayons are taller!" A common slip is starting a column halfway up or leaving an empty square. Ask "Is it fair if this one starts in the middle?"
 
-*Tip:* One thing per square, all starting on the bottom line, is what makes a graph fair. Big blocks and skinny crayons each get one square.
+*Tip:* One thing per square, all starting on the bottom line, is what makes a graph fair. A big block and a skinny crayon each get one square.
 
 ### Step 4. Color: draw the graph and write the numbers (3 min)
 

@@ -70,7 +70,6 @@ Tick the score as you go.
 - *You need:* 8 counters, paper and pencil
 - *Your child:* Counts and writes the numeral.
 - *Answer:* 8.
-- *App option:* a `count-and-choose` activity ('How many cookies?'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Counts 8 and writes 8.
   - ☐ **1**: Counts 8 but needs a model card to write it.
@@ -124,7 +123,6 @@ Tick the score as you go.
 - *You need:* 8 counters
 - *Your child:* Counts an array.
 - *Answer:* 8.
-- *App option:* a `count-and-choose` activity ('How many balloons?'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **1**: Gets 8, counting row by row.
   - ☐ **0**: Not yet, or only with your help.
@@ -162,7 +160,6 @@ Tick the score as you go.
 **13.** 'I have 8 blocks. If I put one more on, how many will I have?' (Say it; don't show it.)
 - *Your child:* Says the number one more than 8.
 - *Answer:* 9.
-- *App option:* a `build-on-frame` activity ('Show 9 on the ten frame. That's one more than 8!'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Says 9 right away.
   - ☐ **1**: Counts up on fingers to get 9.
@@ -233,7 +230,7 @@ Tick the score as you go.
 - Count-and-label: count a handful of pasta, write the number on a sticky note, check together. Include an empty bowl for 0.
 - Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.
 
-**K.CC.B.4a** (Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%).)
+**K.CC.B.4a** (Secure (mastered): all 3 points.)
 - Revisit: k3-m02-l03, k3-m01-l02
 - Touch-and-say: count toys while your child moves each one from one plate to another, one number per toy.
 - Clap counting: one clap for each number as your child taps each object.

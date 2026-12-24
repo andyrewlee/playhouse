@@ -34,7 +34,7 @@ About 5 minutes.
 
 **Say:** "This carton holds 12 eggs. Twelve doesn't sound like ten at all. Is there a ten hiding in here? Prove it."
 
-**Your child:** Often "No, it's twelve!" Hand them the beans: "Put one bean in each cup and count. Stop when you get to 10." They fill two rows of 5 and see 2 empty cups left. Say, "So 12 is a ten and 2 more. The ten was hiding the whole time."
+**Your child:** Often "No, it's twelve!" Hand them the beans: "Put one bean in each cup and count. Stop when you get to 10." With 10 beans in, they see 2 empty cups left. Say, "So 12 is a ten and 2 more. The ten was hiding the whole time."
 
 ### Step 2. Fill: top frame first, then the extras (5 min)
 
@@ -97,7 +97,7 @@ In the app game, a ten shows up as a full ten frame. When a screen shows only nu
 
 - Say "1 ten and 13 ones." Your child builds it, spots that there's another ten hiding in the 13, and bands it: 23.
 - Go backwards: hold up 16 sticks with no bundle and ask your child to tell you, before banding, how many will be loose afterward.
-- Ask "Which teen numbers can you make with 1 bundle and the 6 loose sticks I'm holding?" (any from 10 to 16).
+- Ask "Which teen numbers can you make with 1 bundle and the 6 loose sticks I'm holding?" (11 to 16).
 
 ## Computer science twist
 
@@ -117,7 +117,7 @@ You are a robot that follows three steps: "1. Put down 1 bundle. 2. Put down the
 
 - **Writing teen numbers backwards (51 for 15).** "Fifteen" says the five first, so your child writes it first. Always lay the bundle on the left and write each digit under its sticks, so the 1 lands under the ten every time.
 - **Reading the 1 as "one thing".** Your child sees a 1 and thinks one stick. Hold the bundle right under the 1 on the card: "This 1 means one of these. How many sticks is that?"
-- **Not finding a ten in 11 and 12.** Their names give no hint. Build them on the egg carton or ten frames and ask "Is the top row full? So is there a ten?"
+- **Not finding a ten in 11 and 12.** Their names give no hint. Build them on the two ten frames and ask "Is the top frame full? So is there a ten?"
 - **Counting all the ones from 1 every time.** Your child hasn't yet trusted the ten. Cover the full frame with a hand and say "This is 10." Then count on: "11, 12, 13."
 
 ## Quick check

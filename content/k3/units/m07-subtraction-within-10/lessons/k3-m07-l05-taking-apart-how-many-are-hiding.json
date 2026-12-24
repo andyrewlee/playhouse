@@ -161,7 +161,7 @@
       },
       {
         "type": "equation",
-        "say": "Some are hiding. How many are under the bowl?",
+        "say": "This one is tricky! How many are under the bowl?",
         "a": 8,
         "b": 0,
         "op": "+",
@@ -171,13 +171,13 @@
         "resultFirst": true,
         "picture": "teddy",
         "hints": [
-          "The whole is 8. One part is 8. Hold up 8 fingers. How many more fingers make 8?",
-          "Count on from 8 up to 8, one finger for each number. How many fingers did you put up?"
+          "The whole is 8, and you can see 8. Is anyone missing?",
+          "If nobody is missing, how many are hiding?"
         ]
       },
       {
         "type": "choose",
-        "say": "8 crayons. Some in the box, some out. Which could be true? Which could be true for 8 crayons?",
+        "say": "8 crayons. Some are in the box, some are on the table. Which could be true?",
         "options": [
           {"text": "5 in the box, 3 on the table"},
           {"text": "5 in the box, 5 on the table"},

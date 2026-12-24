@@ -17,14 +17,14 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Ten minutes, mostly cutting. Cut a palm-sized triangle and square from a cereal box. On paper draw four shapes in a row: a triangle sitting on its bottom, a big upside-down triangle, a square standing on its point, and a small circle. From the shape cards pull 12: 3 ordinary triangles, 2 tipped triangles, 1 long thin triangle, 2 squares (one on its point), 2 circles, and 3 fakes (a triangle with a gap, a shape with a curved side, a squished square). Have a pencil and a blank sheet ready.
+Ten minutes, mostly cutting. Cut a palm-sized triangle and square from a cereal box. On paper draw four shapes in a row: a triangle sitting on its bottom, a big upside-down triangle, a square standing on its point, and a small circle. From the shape cards pull 12: 2 ordinary triangles, 2 tipped triangles, 1 long thin triangle, 2 squares (one on its point), 2 circles, and 3 fakes (a triangle with a gap, a shape with a curved side, a squished square). Have a pencil and a blank sheet ready.
 
 ## Questions to ask
 
 - **Warm-up:** Point to the four drawn shapes: "Which one doesn't belong? Why?" Any answer with a reason counts. Listen for whether your child talks about corners and sides or only about which way it points.
 - **Ask, don't tell:** "The triangle spun around. What changed? What stayed the same?" "Some people call this a diamond. Count its sides and corners. Is it still a square?" Then a mistake to catch: "Teddy says this is not a square anymore, it's a diamond. Is Teddy right?"
 - **If your child is stuck:** Put their finger on one side and slide it along: "One straight side. Keep going." Then tap each corner and count out loud with them. Show them, then let them do the next one themselves.
-- **When they get it right:** "How do you know it's a triangle, even upside down?" Then try it somewhere new: "Is a slice of pizza a triangle? Which way is it pointing?"
+- **When they get it right:** "How do you know it's a triangle, even upside down?" Then try it somewhere new: "Is a slice of round pizza really a triangle? Run your finger along the crust." (The crust curves, so not quite.)
 - **Come back to it:** Two days later, hold a cracker at a slant and ask what shape it is now. Next week, ask your child to draw a square that looks like it's standing on tiptoe.
 
 ## Day 1: Teach, step by step (about 15 minutes)
@@ -84,7 +84,7 @@ On day 2, play Prove It! (below), then do the Shape Detective page. In the app, 
 1. Color every triangle red. (shapes: triangle, square, triangle, circle, triangle, trapezoid)
 2. Color every square blue. (shapes: square, rhombus, square, rectangle, square)
 3. Color every circle yellow. (shapes: circle, hexagon, circle, triangle, circle)
-4. Circle the things shaped like a circle. (pictures: coin, clock, book, cookie, door)
+4. Circle the things shaped like a circle. (pictures: coin, clock, book, cookie, door; answer coin, clock, cookie)
 5. Draw a triangle that is upside down. Then draw a tiny triangle.
 
 ## If your child needs more support
@@ -151,7 +151,7 @@ Two players. On your turn, flip the top card, turn it any way you like, and say 
 
 **You need:** none
 
-Hunt the house for circles, squares and triangles that are not sitting the usual way: a crooked picture frame, a pizza slice pointing down, a square tile seen from the corner, a triangle of toast. Your child names each one and gives the proof: "3 sides, 3 corners, it's just upside down."
+Hunt the house for circles, squares and triangles that are not sitting the usual way: a crooked picture frame, a corner of a folded napkin pointing down, a square tile seen from the corner, a triangle of toast. Your child names each one and gives the proof: "3 sides, 3 corners, it's just upside down."
 
 ## Connect to life
 

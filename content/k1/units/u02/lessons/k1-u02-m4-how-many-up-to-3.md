@@ -132,6 +132,6 @@ Put 1, 2 or 3 toys on the mat. Your child counts them and says how many. Then th
 
 ## Everyday moments
 
-- **Meals:** "1, 2, 3. Three grapes!" When they are eaten: "None! All gone."
+- **Meals:** "1, 2, 3. Three crackers!" When they are eaten: "None! All gone."
 - **Stairs:** count 3 steps: "three steps!"
 - **Story time:** count the three bears in Goldilocks on each page, then ask how many bowls.

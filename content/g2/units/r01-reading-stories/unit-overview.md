@@ -27,7 +27,7 @@ Plan on two sessions of about 20 minutes for each lesson: day 1 teaches, day 2 p
 - Sheets of paper for the story pictures you draw (lesson 3 and the unit check)
 - A paper plate (lesson 4)
 - Two wooden spoons or pencils for tapping a beat (lesson 5)
-- A smooth stone and a pot or bowl (lesson 6)
+- A smooth stone, a pot or bowl, a carrot, an onion and a potato (lesson 6)
 - Two hula hoops or loops of yarn for overlapping circles, and a shoe (lesson 7)
 - A few picture books from home or the library
 

@@ -103,7 +103,7 @@ The app game mixes rounding places on one screen after another. Keep a highlight
 
 ## If your child is ready for more
 
-- Find a number that rounds to the same answer at the nearest ten, hundred and thousand. (Any number within 5 of a thousand works, such as 51,998 or 52,003.)
+- Find a number that rounds to the same answer at the nearest ten, hundred and thousand. (Any number from 5 below a thousand to 4 above it works, such as 51,998 or 52,003.)
 - Find the greatest and least whole numbers that round to 500,000 at the nearest hundred thousand. (450,000 and 549,999.)
 - Round 999,950 to the nearest hundred and to the nearest ten thousand. (1,000,000 both times.)
 

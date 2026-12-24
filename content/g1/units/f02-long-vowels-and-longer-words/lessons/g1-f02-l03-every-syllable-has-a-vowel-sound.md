@@ -13,14 +13,14 @@ Clapping syllables is a kindergarten skill done by ear. This lesson connects it 
 About 5 minutes.
 
 - Fourteen word cards: cat, fish, dog, rain, cake, boat, picnic, sunset, napkin, rabbit, basket, muffin, cupcake, banana.
-- Two more cards for the hook, written big: sheep and banana.
+- Two more cards for the hook, written big: splash and banana.
 - A crayon or highlighter, and a small bowl of buttons or dry beans.
 - Teddy or any stuffed animal, and a sheet of paper with Teddy's answers on it: seat 2, cake 2, rabbit 2, fish 1.
 - Try the chin trick yourself: put the back of your hand flat under your chin and say "picnic". Your chin drops once for each vowel sound.
 
 ## Questions to ask
 
-- **Warm-up:** Hold up the sheep and banana cards: "Which word do you think has more parts when you say it? Guess before you say them."
+- **Warm-up:** Hold up the splash and banana cards: "Which word do you think has more parts when you say it? Guess before you say them."
 - **Ask, don't tell:** "Look at picnic. Where are the vowels? How many vowel sounds will you hear?" "Boat has two vowel letters. Do you think it has two syllables? What will happen to your chin?" "Teddy says cake has two syllables because it has two vowels. Is Teddy right? How do you know?"
 - **If your child is stuck:** Color only the vowels. Then your child reads the word slowly with a hand under their chin and drops a button for each chin drop. Ask just one thing: "How many buttons?"
 - **When they get it right:** Ask "Show me the vowel sounds you counted." Then try somewhere new: "How many syllables are in the biggest word on the cereal box?"
@@ -28,13 +28,13 @@ About 5 minutes.
 
 ## Day 1: Teach
 
-### Step 1. Guess: sheep or banana? (3 min)
+### Step 1. Guess: splash or banana? (3 min)
 
-**Do:** Show the sheep and banana cards side by side. Don't say either word yet.
+**Do:** Show the splash and banana cards side by side. Don't say either word yet.
 
 **Say:** "Which word do you think has more parts when you say it? Just look. Guess first."
 
-**Your child:** Many pick sheep, because it looks about as long. Don't correct. Say both words with claps: "Sheep, one clap. Ba-na-na, three!" Then: "So long letters don't mean long sounds. Today you'll learn how to tell just by looking."
+**Your child:** Often "They're the same", because both words have six letters. Don't correct. Say both words with claps: "Splash, one clap. Ba-na-na, three!" Then: "So counting letters doesn't work. Today you'll learn what to count instead."
 
 ### Step 2. Feel: a hand under the chin (4 min)
 
@@ -116,7 +116,7 @@ Your child reads all 14 cards and counts the syllables in each. First they make 
 ## Common mistakes and fixes
 
 - **Counting every vowel letter (boat has two).** The child has learned "count the vowels" and takes it literally. Always say "vowel sounds", and have them check every count with the chin trick.
-- **Counting letters or consonants instead.** Long words look like long sounds. Color only the vowels before counting, and keep sheep and banana side by side as a reminder.
+- **Counting letters or consonants instead.** A word with lots of letters looks as if it must have lots of parts. Color only the vowels before counting, and keep splash and banana side by side as a reminder.
 - **Counting the silent e as a syllable, as in "ca-ke".** The child sees a vowel and gives it a beat. Say the word naturally, then ask, "Did the e make a sound?"
 - **Saying a long word too fast and losing a beat (banana as two).** Slow it down to slow motion and drop a button per chin drop.
 

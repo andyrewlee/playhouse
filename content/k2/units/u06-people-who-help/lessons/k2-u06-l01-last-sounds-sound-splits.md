@@ -11,7 +11,7 @@ Last unit your child slid two parts together ("/s/ ... /un/" makes sun). Today y
 
 ## Why it matters
 
-Kindergarten asks children to blend and split the first sound and the rest of a word (RF.K.2c) and to pick out the first, middle and last sounds of short words (RF.K.2d). Children hear big chunks of sound before small ones, and putting parts together comes before pulling them apart [Anthony et al. 2003], which is why Unit 5 blended and this unit splits. The last sound is harder to hear than the first, so K2 only starts it here; K3 makes it secure. Hearing the single sounds in words is one of the strongest early predictors of reading [NELP 2008; Ehri 2014].
+Kindergarten asks children to blend and split the first sound and the rest of a word (RF.K.2c) and to pick out the first, middle and last sounds of short words (RF.K.2d). Children hear big chunks of sound before small ones, and putting parts together comes before pulling them apart [Anthony et al. 2003], which is why Unit 5 blended and this unit splits. The last sound is harder to hear than the first, so Pre-K 4 only starts it here; Kindergarten makes it secure. Hearing the single sounds in words is one of the strongest early predictors of reading [NELP 2008; Ehri 2014].
 
 ## Materials
 

@@ -20,7 +20,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 3. **Missing number in addition (1.OA.D.8).** Write 8 + ? = 11. "What number makes this true?" **Answer:** 3
 4. **Add a ten first (1.OA.A.2).** "Eli finds 7 acorns, 5 pinecones and 3 leaves. How many things does Eli find in all? Which two numbers did you add first?" **Answer:** 15, 7 + 3 first
 5. **True or false (1.OA.D.7).** Write 5 + 2 = 2 + 5, then 4 + 1 = 5 + 2, then 8 = 10 - 2. "True or false?" **Answer:** true, false, true
-6. **Missing start in subtraction (1.OA.D.8).** Write 5 = ? - 3. "What number goes in the box?" **Answer:** 8
+6. **Missing start in subtraction (1.OA.D.8).** Write 5 = ? - 3. "What number goes where the ? is?" **Answer:** 8
 7. **Story with an equation (1.OA.A.2).** "6 kids play tag. 6 more kids join. Then 4 more kids join. How many kids are playing now? Write an equation with a ? for the number you don't know." **Answer:** 16, with 6 + 6 + 4 = ?
 8. **Both sides (1.OA.D.7).** Write 10 = 6 + 4 and 6 + 4 = 5 + 6. "True or false? How do you know?" **Answer:** true (10 and 10), false (10 and 11)
 9. **Two missing numbers (1.OA.D.8).** Write 6 + 6 = ? and 14 - ? = 6. "Find each missing number." **Answer:** 12, 8

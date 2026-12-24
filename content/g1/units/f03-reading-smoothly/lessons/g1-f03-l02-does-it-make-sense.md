@@ -138,7 +138,7 @@ In the app game, each sentence has one word that may not fit. Keep the sense pad
 
 **You need:** the passage Rain Day, a pencil, a sticky note
 
-You are a robot that only looks at the first letter of each word and guesses the rest. Read a paragraph of Rain Day in a robot voice, swapping three words for words with the same first letter: "Jake got a big bus. Bess got tip. They cut the box and taped up the sides." Your child follows along, finds each bug, says the right word and tells why: "Bus doesn't make sense, and it has o and x, not u and s." Your child writes the fixed words on the sticky note, then reads the paragraph the right way.
+You are a robot that only looks at the first letter of each word and guesses the rest. Read a paragraph of Rain Day in a robot voice, swapping three words for words with the same first letter: "Jake got a big bus. Bess got tip. They cut the box and taped up the socks." Your child follows along, finds each bug, says the right word and tells why: "Bus doesn't make sense, and it has o and x, not u and s." Your child writes the fixed words on the sticky note, then reads the paragraph the right way.
 
 > **Say:** "Beep. I am the guessing robot. I read: Jake got a big bus. Did I read it right? How did you know?"
 

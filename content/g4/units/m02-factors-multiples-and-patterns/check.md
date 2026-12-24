@@ -14,13 +14,13 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 ## The check
 
-1. **Every factor pair (4.OA.B.4).** "Find all the factor pairs of 24. How do you know you have them all?" **Answer:** 1 × 24, 2 × 12, 3 × 8, 4 × 6; stop after 6 because the next number to try is as big as the last partner
+1. **Every factor pair (4.OA.B.4).** "Find all the factor pairs of 42. How do you know you have them all?" **Answer:** 1 × 42, 2 × 21, 3 × 14, 6 × 7; stop after 6 because the next number to try is as big as the last partner
 2. **A pattern from a rule (4.OA.C.5).** "Use the rule start at 3, add 7. Write the first six numbers." **Answer:** 3, 10, 17, 24, 31, 38
-3. **Multiples (4.OA.B.4).** "Is 72 a multiple of 8? Is 74 a multiple of 4? Show the fact that proves each answer." **Answer:** yes, 8 × 9 = 72; no, 4 × 18 is 72 and 4 × 19 is 76
-4. **Prime or composite (4.OA.B.4).** "Is 47 prime or composite? Is 57? Prove each one." **Answer:** 47 is prime (2, 3, 5 and 7 are not factors); 57 is composite, 3 × 19
-5. **A feature the rule doesn't say (4.OA.C.5).** "Use the rule start at 2, add 5. Write six numbers. Tell me something the rule doesn't say, and why it happens." **Answer:** 2, 7, 12, 17, 22, 27; they go even, odd, even, odd because adding an odd number switches odd and even (the ones digits also go 2, 7, 2, 7)
+3. **Multiples (4.OA.B.4).** "Is 96 a multiple of 8? Is 74 a multiple of 4? Show the fact that proves each answer." **Answer:** yes, 8 × 12 = 96; no, 4 × 18 is 72 and 4 × 19 is 76
+4. **Prime or composite (4.OA.B.4).** "Is 47 prime or composite? Is 93? Prove each one." **Answer:** 47 is prime (2, 3, 5 and 7 are not factors); 93 is composite, 3 × 31
+5. **A feature the rule doesn't say (4.OA.C.5).** "Use the rule start at 4, add 9. Write six numbers. Tell me something the rule doesn't say, and why it happens." **Answer:** 4, 13, 22, 31, 40, 49; they go even, odd, even, odd because adding an odd number switches odd and even (the ones digits also go down by 1 each time, because adding 9 is adding 10 and taking away 1)
 6. **A shape pattern (4.OA.C.5).** Build toothpick triangles in a row that share sides: 3, 5 and 7 toothpicks for 1, 2 and 3 triangles. "What is the rule? How many toothpicks for 6 triangles?" **Answer:** start at 3, add 2; 13 toothpicks
-7. **Mixed: a pattern of multiples (4.OA.B.4, 4.OA.C.5).** "Use the rule start at 4, add 4. Write the first eight numbers. Are they all multiples of 4? Will 50 ever be in this pattern? Why or why not?" **Answer:** 4, 8, 12, 16, 20, 24, 28, 32; yes; no, because 50 is not a multiple of 4 (4 × 12 = 48, 4 × 13 = 52)
+7. **Mixed: a pattern of multiples (4.OA.B.4, 4.OA.C.5).** "Use the rule start at 8, add 8. Write the first eight numbers. Are they all multiples of 8? Will 90 ever be in this pattern? Why or why not?" **Answer:** 8, 16, 24, 32, 40, 48, 56, 64; yes; no, because 90 is not a multiple of 8 (8 × 11 = 88, 8 × 12 = 96)
 8. **Mixed: primes in a pattern (4.OA.B.4, 4.OA.C.5).** Write 5, 11, 17, 23, 29, 35. "The rule is start at 5, add 6. Which of these numbers are prime? What else do you notice that the rule doesn't say?" **Answer:** 5, 11, 17, 23 and 29 are prime, 35 is composite (5 × 7); all the numbers are odd, because adding an even number keeps odd numbers odd
 
 ## Record sheet
@@ -29,13 +29,13 @@ Date: ____________
 
 | Item | Standard | Answer | Got it, Almost or Not yet | Notes |
 | --- | --- | --- | --- | --- |
-| 1 | 4.OA.B.4 | 1 × 24, 2 × 12, 3 × 8, 4 × 6 | | |
+| 1 | 4.OA.B.4 | 1 × 42, 2 × 21, 3 × 14, 6 × 7 | | |
 | 2 | 4.OA.C.5 | 3, 10, 17, 24, 31, 38 | | |
-| 3 | 4.OA.B.4 | yes 8 × 9; no for 74 | | |
-| 4 | 4.OA.B.4 | 47 prime; 57 = 3 × 19 | | |
+| 3 | 4.OA.B.4 | yes 8 × 12; no for 74 | | |
+| 4 | 4.OA.B.4 | 47 prime; 93 = 3 × 31 | | |
 | 5 | 4.OA.C.5 | even, odd switching, and why | | |
 | 6 | 4.OA.C.5 | start at 3, add 2; 13 | | |
-| 7 | 4.OA.B.4, 4.OA.C.5 | multiples of 4; 50 never | | |
+| 7 | 4.OA.B.4, 4.OA.C.5 | multiples of 8; 90 never | | |
 | 8 | 4.OA.B.4, 4.OA.C.5 | 35 composite; all odd | | |
 
 **Total Got it:** ______ of 8

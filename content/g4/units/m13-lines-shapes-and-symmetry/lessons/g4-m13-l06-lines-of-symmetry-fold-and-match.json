@@ -37,8 +37,8 @@
     },
     {
       "id": "g4-m13-l06-c2",
-      "prompt": "Write the capital letters A, F, M, P and U large with a ruler. Say: 'Which letters are line-symmetric? Draw the line of symmetry on each one that is.'",
-      "lookFor": "A, M and U, each with a line straight down the middle; F and P left without a line.",
+      "prompt": "Write the capital letters D, G, R, V and W large in block letters. Say: 'Which letters are line-symmetric? Draw the line of symmetry on each one that is.'",
+      "lookFor": "V and W, each with a line straight down the middle, and D with a line straight across the middle; G and R left without a line.",
       "ifNotYet": "Trace each letter on thin paper, cut it out and fold it. Try two letters a day for a week, then ask again.",
       "standards": ["4.G.A.3"],
       "milestone": "Sorts five letters correctly and draws each line."

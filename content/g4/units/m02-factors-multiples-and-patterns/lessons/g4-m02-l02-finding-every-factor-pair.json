@@ -27,17 +27,17 @@
   "checks": [
     {
       "id": "g4-m02-l02-c1",
-      "prompt": "Say: 'Find all the factor pairs of 36. How do you know you found them all?'",
-      "lookFor": "1 × 36, 2 × 18, 3 × 12, 4 × 9, 6 × 6, found by trying 1, 2, 3 and up in order, and stopping at 6 × 6 because the factors met.",
+      "prompt": "Say: 'Find all the factor pairs of 44. How do you know you found them all?'",
+      "lookFor": "1 × 44, 2 × 22 and 4 × 11, found by trying 1, 2, 3 and up in order. 3 and 5 to 10 don't work, and your child stops there because 11 is the last partner written.",
       "ifNotYet": "Make a T-chart together with two columns. Try each number from 1 up, write the pair when it works and a cross when it doesn't. Point out where the left column catches up to the right. Do one number a day for a week (16, 20, 24, 30, 36), then ask again.",
       "standards": ["4.OA.B.4"],
       "milestone": "2 of 2 checks right on one day."
     },
     {
       "id": "g4-m02-l02-c2",
-      "prompt": "Say: 'Find all the factor pairs of 60.'",
-      "lookFor": "1 × 60, 2 × 30, 3 × 20, 4 × 15, 5 × 12, 6 × 10, with 7, 8 and 9 tried and crossed out, and a stop at 10 because 10 is the last partner written.",
-      "ifNotYet": "Work the T-chart for 60 together, saying 'Does 7 go in? 7 × 8 is 56 and 7 × 9 is 63, so no.' Practice with 40, 48 and 72 over the next week, then ask again.",
+      "prompt": "Say: 'Find all the factor pairs of 80.'",
+      "lookFor": "1 × 80, 2 × 40, 4 × 20, 5 × 16, 8 × 10, with 3, 6, 7 and 9 tried and crossed out, and a stop at 10 because 10 is the last partner written.",
+      "ifNotYet": "Work the T-chart for 80 together, saying 'Does 7 go in? 7 × 11 is 77 and 7 × 12 is 84, so no.' Practice with 40, 48 and 72 over the next week, then ask again.",
       "standards": ["4.OA.B.4"],
       "milestone": "2 of 2 checks right on one day."
     }

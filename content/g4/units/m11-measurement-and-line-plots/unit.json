@@ -12,24 +12,24 @@
   "checks": [
     {
       "id": "g4-m11-check-01",
-      "prompt": "Say: 'Make a two-column table with kilometers on the left and meters on the right, for 1 to 4 kilometers. Then tell me how many grams are in 5 kilograms.'",
-      "lookFor": "1,000 m; 2,000 m; 3,000 m; 4,000 m, with the columns labeled, and 5,000 g.",
+      "prompt": "Say: 'Make a two-column table with kilometers on the left and meters on the right, for 1 to 4 kilometers. Then tell me how many grams are in 7 kilograms.'",
+      "lookFor": "1,000 m; 2,000 m; 3,000 m; 4,000 m, with the columns labeled, and 7,000 g.",
       "ifNotYet": "Revisit g4-m11-l01. Play Table Race (in lesson 1) for a week with a different metric pair each day, then ask this item again on a new day.",
       "standards": ["4.MD.A.1"],
       "lessons": ["g4-m11-l01"]
     },
     {
       "id": "g4-m11-check-02",
-      "prompt": "Say: 'A rug is 7 feet long and 5 feet wide. What is its area? What is its perimeter? Tell me which formula you used for each.'",
-      "lookFor": "Area 35 square feet (7 × 5) and perimeter 24 feet (2 × 7 + 2 × 5), with the formula named for each.",
+      "prompt": "Say: 'A rug is 11 feet long and 4 feet wide. What is its area? What is its perimeter? Tell me which formula you used for each.'",
+      "lookFor": "Area 44 square feet (11 × 4) and perimeter 30 feet (2 × 11 + 2 × 4), with the formula named for each.",
       "ifNotYet": "Revisit g4-m11-l05. Draw one rectangle a day on grid paper for a week, coloring the inside for area and tracing the edge for perimeter, then ask again.",
       "standards": ["4.MD.A.3"],
       "lessons": ["g4-m11-l05"]
     },
     {
       "id": "g4-m11-check-03",
-      "prompt": "Say: 'A jug holds 2 liters of milk. Each glass holds 250 milliliters. How many glasses can you fill? Draw a diagram.'",
-      "lookFor": "8 glasses, because 2 L is 2,000 mL and 2,000 ÷ 250 = 8 (4 glasses for each liter), with a bar or number line.",
+      "prompt": "Say: 'A jug holds 4 liters of milk. Each glass holds 200 milliliters. How many glasses can you fill? Draw a diagram.'",
+      "lookFor": "20 glasses, because 4 L is 4,000 mL and 4,000 ÷ 200 = 20 (5 glasses for each liter), with a bar or number line.",
       "ifNotYet": "Revisit g4-m11-l03. Do Kitchen Measure Problems (in lesson 3) twice in a week, pouring real water, then ask again.",
       "standards": ["4.MD.A.2"],
       "lessons": ["g4-m11-l03"]
@@ -44,24 +44,24 @@
     },
     {
       "id": "g4-m11-check-05",
-      "prompt": "Say: 'How many minutes are in 3 hours 20 minutes? How many ounces are in 4 pounds?'",
-      "lookFor": "200 minutes (180 + 20) and 64 ounces (4 × 16).",
+      "prompt": "Say: 'How many minutes are in 2 hours 35 minutes? How many ounces are in 7 pounds?'",
+      "lookFor": "155 minutes (120 + 35) and 112 ounces (7 × 16).",
       "ifNotYet": "Revisit g4-m11-l02. Read one package weight and one real time each day for a week and convert them, then ask again.",
       "standards": ["4.MD.A.1"],
       "lessons": ["g4-m11-l02"]
     },
     {
       "id": "g4-m11-check-06",
-      "prompt": "Say: 'A game lasts 3/4 of an hour. A snack costs $1.65 and a drink costs $2.50. How many minutes is the game? How much change do you get from $5 for the snack and the drink?'",
-      "lookFor": "45 minutes (3 × 15) and $0.85 in change ($1.65 + $2.50 = $4.15, and $5.00 − $4.15 = $0.85).",
+      "prompt": "Say: 'A game lasts 1 1/4 hours. A snack costs $1.65 and a drink costs $2.50. How many minutes is the game? How much change do you get from $5 for the snack and the drink?'",
+      "lookFor": "75 minutes (60 + 15) and $0.85 in change ($1.65 + $2.50 = $4.15, and $5.00 − $4.15 = $0.85).",
       "ifNotYet": "Revisit g4-m11-l04. Play Quarter Clock Race and Corner Store (in lesson 4) over a week, then ask again.",
       "standards": ["4.MD.A.2"],
       "lessons": ["g4-m11-l04"]
     },
     {
       "id": "g4-m11-check-07",
-      "prompt": "Say: 'A rectangle has an area of 54 square centimeters and one side of 6 centimeters. How long is the other side? A different rectangle has a perimeter of 32 meters and a length of 10 meters. How wide is it?'",
-      "lookFor": "9 cm, because 6 × 9 = 54. 6 m, because half of 32 is 16 and 16 − 10 = 6.",
+      "prompt": "Say: 'A rectangle has an area of 45 square centimeters and one side of 5 centimeters. How long is the other side? A different rectangle has a perimeter of 32 meters and a length of 10 meters. How wide is it?'",
+      "lookFor": "9 cm, because 5 × 9 = 45. 6 m, because half of 32 is 16 and 16 − 10 = 6.",
       "ifNotYet": "Revisit g4-m11-l05. Play Missing Side Cards (in lesson 5) for a week, checking each side by putting it back in the formula.",
       "standards": ["4.MD.A.3"],
       "lessons": ["g4-m11-l05"]

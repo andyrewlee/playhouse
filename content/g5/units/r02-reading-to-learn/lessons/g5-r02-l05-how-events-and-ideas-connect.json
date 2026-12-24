@@ -136,7 +136,7 @@
       },
       {
         "type": "sort",
-        "say": "Which company faced each challenge?",
+        "say": "Which company does each detail tell about?",
         "bins": [{"text": "Central Pacific"}, {"text": "Union Pacific"}],
         "items": [
           {"text": "Steep, rocky mountains right away", "bin": 0},

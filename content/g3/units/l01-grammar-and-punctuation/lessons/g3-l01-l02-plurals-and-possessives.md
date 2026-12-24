@@ -51,7 +51,7 @@ About 8 minutes.
 
 ### Step 3. Act: feet, teeth and geese (4 min)
 
-**Do:** Point to one of your feet, then both. Then one tooth, then a smile full of teeth. Make one mouse with a fist and three with your fingers. Your child says each plural and writes the pairs: foot, feet; tooth, teeth; mouse, mice; child, children; woman, women. Then the ones that stay the same: sheep, deer, fish.
+**Do:** Point to one of your feet, then both. Then one tooth, then a smile full of teeth. Make one mouse with a fist and three with your fingers. Your child says each plural and writes the pairs: foot, feet; tooth, teeth; mouse, mice; child, children; woman, women; ox, oxen. Then the ones that stay the same: sheep, deer, moose, fish.
 
 **Say:** "Do these words follow any of our three rules? What happens to them instead?"
 

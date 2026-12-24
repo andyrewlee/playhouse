@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-- Do the check after the last lesson, on days when your child is rested. There are 26 items, so run it over three sittings of about 15 minutes each: items 1 to 9 on one day, items 10 to 18 on the next and items 19 to 26 on a third.
+- Do the check after the last lesson, on days when your child is rested. There are 26 items, so run it over three sittings of about 20 minutes each: items 1 to 9 on one day, items 10 to 18 on the next and items 19 to 26 on a third.
 - Call it a game, not a test: "Let's show off all the sentence tools we learned." Sit side by side.
 - You need: lined paper and a pencil, a children's dictionary, and the play The Trail Map from lesson 7.
 - Read each item in your normal voice. Items that say "Say this twice" are dictation: read the words aloud and your child writes them, with no punctuation spoken.

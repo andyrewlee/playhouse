@@ -73,7 +73,7 @@ Please give us 45 more minutes. We'll come to school ready to learn. Thank you.
 
 **Say:** "Every leg is a reason. Every block is a piece of evidence. How many blocks does each reason get?"
 
-**Your child:** Focus leg: 2 blocks (the doctors' statement and Mr. Ito's tally). Friendship leg: 1 block (Talia). Four square leg: often 2 blocks ("Jordan won three years and still has the crown"). Let it stand for now. Most children don't find a leg for "students will hate school forever" and leave that card on the table.
+**Your child:** Focus leg: 2 blocks (the doctors' statement and Mr. Ito's tally). Friendship leg: 1 block (Talia). Four square leg: often 2 blocks ("Jordan won three years and still has the crown"). Let it stand for now. If your child asks where "students will hate school forever" goes, say it has no blocks at all, so it can't hold anything up.
 
 ### Step 3. Weigh: wobble test on each leg (7 min)
 

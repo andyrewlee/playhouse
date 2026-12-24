@@ -2,7 +2,7 @@
 
 ## At a glance
 
-Your child puts letters to the sounds they have learned to hear. A toy called Sam has lost its name tag, and with only four letter tiles on the table (m, s, a, t) you build tiny real words together, at, am, sat, mat and finally Sam, then "read" each one by touching each tile and pushing the sounds together. You model everything first, so your child cannot fail. This is a first peek at reading and spelling; K3 is where it is taught.
+Your child puts letters to the sounds they have learned to hear. A toy called Sam has lost its name tag, and with only four letter tiles on the table (m, s, a, t) you build tiny real words together, at, am, sat, mat and finally Sam, then "read" each one by touching each tile and pushing the sounds together. You model everything first, so your child cannot fail. This is a first peek at reading and spelling; Kindergarten is where it is taught.
 
 ## Objective
 
@@ -11,7 +11,7 @@ Your child puts letters to the sounds they have learned to hear. A toy called Sa
 
 ## Why it matters
 
-This is where the two halves of K2 literacy meet: hearing the single sounds in a word (k2-u07-l01, k2-u08-l01) and knowing which letter makes each sound. Building words with letters is how children start to map sounds onto print, and that mapping is what later lets a word become one they read instantly [Ehri 2014]. A national practice guide recommends linking sound play to letters as soon as children know a few, because sound skills grow faster when connected to print [Foorman et al. 2016]. It builds toward hearing the sounds in three-sound words (CCSS RF.K.2d) and using letter sounds (RF.K.3a). We use m, s, a and t because they were your child's first letters, so every tile is an old friend.
+This is where the two halves of Pre-K 4 literacy meet: hearing the single sounds in a word (k2-u07-l01, k2-u08-l01) and knowing which letter makes each sound. Building words with letters is how children start to map sounds onto print, and that mapping is what later lets a word become one they read instantly [Ehri 2014]. A national practice guide recommends linking sound play to letters as soon as children know a few, because sound skills grow faster when connected to print [Foorman et al. 2016]. It builds toward hearing the sounds in three-sound words (CCSS RF.K.2d) and using letter sounds (RF.K.3a). We use m, s, a and t because they were your child's first letters, so every tile is an old friend.
 
 ## Materials
 
@@ -24,7 +24,7 @@ This is where the two halves of K2 literacy meet: hearing the single sounds in a
 
 ## Before you start (2 minutes)
 
-**Is your child ready for letter tiles?** Use the tiles only if your child knows at least 8 letter sounds (check the unit 1-7 record sheets) and can blend 2 or 3 spoken sounds into a word (k2-u07-l01). If not, play the oral blending game from k2-u07-l01 with the same words and leave tiles to K3, which teaches reading words from the start.
+**Is your child ready for letter tiles?** Use the tiles only if your child knows at least 8 letter sounds (check the unit 1-7 record sheets) and can blend 2 or 3 spoken sounds into a word (k2-u07-l01). If not, play the oral blending game from k2-u07-l01 with the same words and leave tiles to Kindergarten, which teaches reading words from the start.
 
 1. Lay out the 2-box mat with the tokens below it. Put the four tiles m, s, a, t in a row above it, spaced apart.
 2. Sit Sam the toy next to the dish towel.
@@ -126,7 +126,7 @@ Your child builds a word for Sam, such as "sat," and touch-reads it. Then you ar
 
 ## Check for understanding
 
-On Day 2 or in Week 4, ask your child to build "at" and then "sat" with the four tiles and the mat, and to touch and read each one.
+On Day 2 or in Week 32, ask your child to build "at" and then "sat" with the four tiles and the mat, and to touch and read each one.
 - **Got it:** picks the right tile for each sound (any order of tries is fine) and touches and blends each word, with no more than one hint.
 - **Almost:** builds the words with help on one or two tiles, or builds them but needs you to blend with them.
 - **Not yet:** cannot yet choose the tile for a sound. That is fine; this is a preview. Keep playing token splitting (k2-u08-l01) and letter-sound games (k2-u08-l02).

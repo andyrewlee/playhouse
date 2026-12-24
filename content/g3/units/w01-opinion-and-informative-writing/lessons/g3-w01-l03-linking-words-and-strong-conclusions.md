@@ -104,7 +104,7 @@ Your child works the printed page, writing a linking word on each blank. Read an
 1. because (or since).
 2. For example.
 3. Therefore.
-4. Since.
+4. Since (or because).
 5. For example should bring an example, but "everyone should have a dog" is a result. Use therefore, or give a real example: "For example, my dog waits by the door for me."
 6. (b). It sums up the reasons and says the opinion again.
 7. It adds a brand-new reason (cars cost more) in the conclusion. A new reason belongs in the body; the conclusion should only sum up.

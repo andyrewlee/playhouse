@@ -11,7 +11,7 @@ Your child pours out a mystery bag of cars, bears and balls, guesses which there
 
 ## Why it matters
 
-The Kindergarten standard asks children to sort objects into categories, count how many are in each, and compare the groups by count (CCSS K.MD.3). Sorting came in Unit 1 (k2-u01-l08); now your child adds the graph, a picture that keeps the counts so they can be compared at a glance. Graphing pulls together counting, "the last number tells how many" and comparing groups, which is why it sits at the end of K2. A national practice guide recommends that young children sort, compare and talk about data from their own world [Frye et al. 2013]. Starting each column from the same line is the same idea your child used to compare lengths in Unit 4 (k2-u04-l08).
+The Kindergarten standard asks children to sort objects into categories, count how many are in each, and compare the groups by count (CCSS K.MD.3). Sorting came in Unit 1 (k2-u01-l08); now your child adds the graph, a picture that keeps the counts so they can be compared at a glance. Graphing pulls together counting, "the last number tells how many" and comparing groups, which is why it sits at the end of Pre-K 4. A national practice guide recommends that young children sort, compare and talk about data from their own world [Frye et al. 2013]. Starting each column from the same line is the same idea your child used to compare lengths in Unit 4 (k2-u04-l08).
 
 ## Materials
 

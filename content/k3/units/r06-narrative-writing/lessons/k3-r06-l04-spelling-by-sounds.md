@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This lesson makes spelling-by-sounds their own tool, so they can write anything they can say. They practice the steps (say it slowly, listen, write a letter for each sound) with sound boxes, then use them to write the rest of their story. Their spellings will not look like book spellings yet, and that is expected and good.
+This lesson makes spelling by sounds your child's own tool, so they can write anything they can say. They practice the steps (say it slowly, listen, write a letter for each sound) with sound boxes, then use them to write the rest of their story. Their spellings will not look like book spellings yet, and that is expected and good.
 
 ## Why it matters
 
@@ -18,7 +18,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Stick a short grocery list on the fridge in your writing ("milk", "eggs") with a blank line under it. Set out the sound boxes mat, 4 counters, letter tiles for jam, hot and bed, and the alphabet chart. Have your child's story folder (with the First sentence they wrote in lesson 3) and a pencil. For day 2, gather 12 pennies for each player and a basket of small things with short names: a cup, a pen, a hat, a sock, a lid, a toy bus, a block. Read Nora's Note once to yourself.
+Five minutes. Stick a short grocery list on the fridge in your writing ("milk", "eggs") with a blank line under it. Set out the sound boxes mat, 4 counters, letter tiles for jam, hot and bed, and the alphabet chart. Have your child's story folder (with the First sentence they wrote in lesson 3) and a pencil. For day 2, gather 9 pennies for each player and a basket of small things with short names: a cup, a pen, a hat, a sock, a lid, a toy bus, a block. Read Nora's Note once to yourself.
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
@@ -52,7 +52,7 @@ Five minutes. Stick a short grocery list on the fridge in your writing ("milk", 
 
 ### Step 4. Write: the list, then your child's Next sentence (5 min)
 
-**Do:** Your child writes jam on the fridge list by themselves. Then, under their second sketch, they write them Next sentence, spelling new words by sounds. Sit beside them and only ask questions. Don't spell words for them.
+**Do:** Your child writes jam on the fridge list by themselves. Then, under their second sketch, they write their Next sentence, spelling new words by sounds. Sit beside them and only ask questions. Don't spell words for them.
 
 > **Say:** "Say your sentence. What's the first word? Stretch it like a snail and write a letter for each sound you hear."
 
@@ -102,7 +102,7 @@ Open day 2 with Penny Sound Shop (below). Then your child writes their Last sent
 
 **You need:** a spoon for a microphone, paper, a pencil, the sound boxes and 4 counters
 
-First your child is the machine. You say each word slowly into the spoon: stop, frog, jump, tent. They push a counter for every sound they hear, then type it on paper, one letter per counter. Then switch: you are the machine. When they say a word fast, the machine misses a sound on purpose and type "fog" for frog or "jup" for jump. They find the missing sound and say the word again slowly so the machine catches it all.
+First your child is the machine. You say each word slowly into the spoon: stop, frog, jump, tent. They push a counter for every sound they hear, then type it on paper, one letter per counter. Then switch: you are the machine. When they say a word fast, the machine misses a sound on purpose and types "fog" for frog or "jup" for jump. They find the missing sound and say the word again slowly so the machine catches it all.
 
 > **Say:** "Beep. I type what my microphone hears. I typed f-o-g. Is that frog? Which sound did I miss?"
 
@@ -114,7 +114,7 @@ First your child is the machine. You say each word slowly into the spoon: stop, 
 |---|---|
 | Writes only the first letter of each word. | A normal early stage. "You heard the /d/. Say it again slowly. What do you hear at the end?" Celebrate the second letter as much as the first. |
 | Leaves out the vowel ("ht" for hot, "bd" for bed). | Stretch only the middle sound and point to the vowels on the chart: "Which of these says /e/?" |
-| Gets upset that your child's spelling "is wrong". | Reread the "pupe" part of Nora's Note, then read your child's sentence back to them word for word to prove a reader can read it. |
+| Gets upset that their spelling "is wrong". | Reread the "pupe" part of Nora's Note, then read your child's sentence back to them word for word to prove a reader can read it. |
 | Mixes up letters with close sounds (e for short i, c and k). | Leave it in your child's story. Practice that pair separately with a picture sort (pin, pen) in their phonics lessons. |
 
 ## Check for understanding
@@ -137,15 +137,15 @@ First your child is the machine. You say each word slowly into the spoon: stop, 
 
 ### Penny Sound Shop (6 min)
 
-**You need:** 12 pennies for each player, a basket of small things with short names (cup, pen, hat, sock, lid, toy bus, block), paper and a pencil for each player
+**You need:** 9 pennies for each player, a basket of small things with short names (cup, pen, hat, sock, lid, toy bus, block), paper and a pencil for each player
 
-Two players. The basket is the shop, and every sound costs a penny. On your turn, pick a thing, say its name like a snail, and pay one penny per sound into the bank: cup costs 3, block costs 4. Write its name on your shopping list, a letter for each penny. The other player checks: if there is a letter for every sound (kup counts; the book way doesn't matter), take the thing home. If a sound is missing, the pennies stay in the bank and the thing stays in the shop. When nobody can buy any more, the most things wins. Cheap words buy more, so plan your pennies.
+Two players. The basket is the shop, and every sound costs a penny. On your turn, pick a thing, say its name like a snail, and pay one penny per sound into the bank: cup costs 3, block costs 4. Write its name on your shopping list, a letter for each penny. The other player checks: if there is a letter for every sound (kup counts; the book way doesn't matter), take the thing home. If a sound is missing, the pennies stay in the bank and the thing stays in the shop. When nobody can buy any more, the most things wins, and a tie means you both win. Cheap words buy more, so plan your pennies.
 
 ### Write a real note (7 min)
 
 **You need:** paper, an envelope, a stamp (optional)
 
-Like Nora, your child writes a short note to someone they love (a grandparent, a cousin, a friend), spelling by sounds, and draws a picture. You can add a small line underneath for the grown-up reader ("She wrote: I love you. I lost a tooth."). Mail it or hand-deliver it, and save the reply in your child's story folder.
+Like Nora, your child writes a short note to someone they love (a grandparent, a cousin, a friend), spelling by sounds, and draws a picture. You can add a small line underneath for the grown-up reader ("This says: I love you. I lost a tooth."). Mail it or hand-deliver it, and save the reply in your child's story folder.
 
 ## Read-aloud
 
@@ -163,7 +163,7 @@ Like Nora, your child writes a short note to someone they love (a grandparent, a
 >
 > "I mis you," she read. "I did it!"
 >
-> Next, she wanted to tell Grandpa about her new puppy. "Puppy," she said, like a snail. "Puh-uh-puh-ee." She wrote p-u-p-e.
+> Next, she wanted to tell Grandpa about her new puppy. "Puppy," she said, like a snail. "P-uh-p-ee." She wrote p-u-p-e.
 >
 > "Pupe," she read. She frowned. "Is that the book way?"
 >

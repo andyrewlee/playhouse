@@ -38,7 +38,7 @@ About 5 minutes.
 
 ### Step 2. Share: 1,736 with thousand disks (8 min)
 
-**Do:** Your child builds 1,736 with disks and shares it into 8 cups. 1 thousand won't share into 8, so trade it: 17 hundreds. 2 hundreds each, 1 left. Trade: 13 tens. 1 ten each, 5 left. Trade: 56 ones. 7 each, none left.
+**Do:** Your child builds 1,736 with disks and shares it into 8 cups. 1 thousand won't share into 8, so trade it: 17 hundreds. 2 hundreds each, 1 left. Trade: 13 tens. 1 ten each, 5 left. Trade: 56 ones. 7 each, none left. (If you run out of one disks, do this last place on paper: 56 ÷ 8 is 7 each.)
 
 **Say:** "Tell me each trade as you go. What's in each cup at the end?"
 

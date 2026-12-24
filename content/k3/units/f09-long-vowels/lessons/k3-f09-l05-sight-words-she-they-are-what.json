@@ -40,8 +40,8 @@
   "checks": [
     {
       "id": "k3-f09-l05-c1",
-      "prompt": "Show your child. 'Read it.'",
-      "lookFor": "your child",
+      "prompt": "Show she. 'Read it.'",
+      "lookFor": "she",
       "ifNotYet": "Keep the cards your child missed in their daily heart word pile and practice for a minute a day. They can still go on to the book; it will give them more practice with these words.",
       "standards": [
         "RF.K.3.c"
@@ -198,10 +198,10 @@
         "word": "she",
         "options": [
           {
-            "text": "she"
+            "text": "see"
           },
           {
-            "text": "see"
+            "text": "she"
           },
           {
             "text": "he"
@@ -210,7 +210,7 @@
             "text": "the"
           }
         ],
-        "answer": 0,
+        "answer": 1,
         "hints": [
           "Look at the first letter of each word. she starts with s. Which words start with s?",
           "Now check every letter, one at a time: s, h, e. Which word has all of them?"
@@ -222,7 +222,7 @@
         "word": "they",
         "options": [
           {
-            "text": "they"
+            "text": "here"
           },
           {
             "text": "the"
@@ -231,10 +231,10 @@
             "text": "to"
           },
           {
-            "text": "here"
+            "text": "they"
           }
         ],
-        "answer": 0,
+        "answer": 3,
         "hints": [
           "Look at the first letter of each word. they starts with t. Which words start with t?",
           "Now look at the last letter. they ends with y. Which word ends that way too?"
@@ -246,19 +246,19 @@
         "word": "are",
         "options": [
           {
-            "text": "are"
+            "text": "a"
           },
           {
             "text": "and"
           },
           {
-            "text": "a"
+            "text": "are"
           },
           {
             "text": "ate"
           }
         ],
-        "answer": 0,
+        "answer": 2,
         "hints": [
           "Look at the first letter of each word. are starts with a. Which words start with a?",
           "Now check every letter, one at a time: a, r, e. Which word has all of them?"
@@ -384,10 +384,10 @@
         "word": "they",
         "options": [
           {
-            "text": "they"
+            "text": "she"
           },
           {
-            "text": "she"
+            "text": "they"
           },
           {
             "text": "the"
@@ -396,7 +396,7 @@
             "text": "look"
           }
         ],
-        "answer": 0,
+        "answer": 1,
         "hints": [
           "Look at the first letter of each word. they starts with t. Which words start with t?",
           "Now look at the last letter. they ends with y. Which word ends that way too?"
@@ -408,19 +408,19 @@
         "word": "she",
         "options": [
           {
-            "text": "she"
+            "text": "see"
           },
           {
             "text": "said"
           },
           {
-            "text": "see"
+            "text": "she"
           },
           {
             "text": "is"
           }
         ],
-        "answer": 0,
+        "answer": 2,
         "hints": [
           "Look at the first letter of each word. she starts with s. Which words start with s?",
           "Now check every letter, one at a time: s, h, e. Which word has all of them?"

@@ -131,7 +131,7 @@ In the app's game (about 8 minutes), your child says "across ___, up ___" out lo
 
 **You need:** grid paper, colored pencils, a calculator
 
-A bug-sorting app has measured six bugs as points (body length in mm, wing length in mm). Beetles: (6, 3), (7, 2) and (5, 2). Moths: (4, 9), (5, 10) and (3, 8). Your child plots them in two colors. The app's rule: a new bug gets the label of the closest known bug. Your child sorts a bug at (6, 7) (closest is the moth at (4, 9), about 2.8 away) and one at (5, 5) (closest is the beetle at (6, 3), about 2.2 away). Then a dragonfly at (9, 9), a kind the app has never seen.
+A bug-sorting app has measured six bugs as points (body length, wing length), where 1 unit is 5 mm. Beetles: (6, 3), (7, 2) and (5, 2). Moths: (4, 9), (5, 10) and (3, 8). Your child plots them in two colors. The app's rule: a new bug gets the label of the closest known bug. Your child sorts a bug at (6, 7) (closest is the moth at (4, 9), about 2.8 away) and one at (5, 5) (closest is the beetle at (6, 3), about 2.2 away). Then a dragonfly at (9, 9), a kind the app has never seen.
 
 > **Say:** "What does the app call the dragonfly? Why did it get it wrong, and what would help it do better?"
 

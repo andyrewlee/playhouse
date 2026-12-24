@@ -41,7 +41,7 @@ Five minutes. Find a baseball cap and a bath towel (the cape), and write cap and
 
 ### Step 2. New today: the e wand (4 min)
 
-**Do:** Build cap with tiles. Wave the e wand and set an e tile at the end. Draw a loop in the air from the e, over the p, to the a. Read it slowly: /k/ /ā/ /p/. Stick the note on the towel and tie it on your child as a cape.
+**Do:** Build cap with tiles. Wave the e wand and set an e tile at the end. Draw a loop in the air from the e, over the p, to the a. Read it slowly: /k/ /ā/ /p/. Stick the note on the towel and tuck its top edge into the back of your child's collar as a cape. Do not tie it around their neck.
 
 > **Say:** “The e makes no sound at all. It jumps back over the p and taps the a: say your name! What does a say now? Cape!”
 
@@ -93,8 +93,8 @@ Play Cape Day (below) first. Then do sound boxes for cake and tape, the e writte
 
 **What is on the page (with answers):**
 
-1. Picture: cake, 3 sound boxes
-2. Picture: tape, 3 sound boxes
+1. Picture: cake, 3 sound boxes Answer: c, a, k in the boxes, e just outside.
+2. Picture: tape, 3 sound boxes Answer: t, a, p in the boxes, e just outside.
 3. Read the word. Draw a line to its picture. (left: cap, cape, tape; right: cape (picture), tape (picture), cap (picture))
 4. Your child reads “Jake ate a cake.” Read it. Draw it.
 5. Your child reads “Sam made a cape.” Read it. Draw it.

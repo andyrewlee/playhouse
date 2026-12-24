@@ -12,7 +12,7 @@ The standard's own example is that 3 × (18,932 + 921) is three times as large a
 
 About 5 minutes, out of your child's sight.
 
-- Four mugs your child can't see into. Count the same number of dried pasta pieces into three of them, about 15 each, and don't say how many. Leave the fourth empty.
+- Four mugs your child can't see into. Count 16 dried pasta pieces into each of three of them, and don't say how many. Leave the fourth empty.
 - A sticky note and a marker.
 - Paper and a pencil. Put the calculator away: today nobody works anything out until Step 5.
 - For the game: 16 index cards (see Hands-on activities).
@@ -65,7 +65,7 @@ About 5 minutes, out of your child's sight.
 
 ### Step 5. Prove it: check one pair the slow way (6 min)
 
-**Do:** Pour out and count the three mugs together. Then write 4 × (5 + 2) and 5 + 2, which your child compared without working out a minute ago, and now works out both: 28 and 7.
+**Do:** Pour out and count the three mugs: 16 in one, 48 in all three. Then write 4 × (5 + 2) and 5 + 2. Your child first says how they compare without working them out, and then works out both: 28 and 7.
 
 **Say:** "Your comparison said 4 times as large. Do the numbers agree? Which way was faster, the shape or the numbers?"
 

@@ -43,7 +43,7 @@ About 10 minutes.
 
 **Your child:** Walks to −5 while you walk to −2. "You're on the right now. So −2 is bigger than −5. Teddy's wrong: the order flipped!"
 
-**Do:** Go back to 2 and 5. "Now we both add −3." You walk to −1, your child to 2. Ask who is on the right. (Your child, still: no flip.) Then both start on 6 and 12 and divide by −3: you go to −2, your child to −4.
+**Do:** Go back to 2 and 5. "Now we both add −3." You walk to −1, your child to 2. Ask who is on the right. (Your child, still: no flip.) Then start again, you on 6 and your child on 9, and both divide by −3: you go to −2, your child to −3.
 
 **Your child:** "Dividing by a negative flipped us again. Adding just slid us both the same way, so we didn't swap."
 
@@ -174,4 +174,4 @@ Your child becomes the teacher. Without saying the rule first, they stand the le
 
 ## Connect to life
 
-Inequalities sit in plain sight: the oven at least 350 °F, the freezer below 0 °F, riders taller than 48 inches. Ask your child to say each as an inequality, name the edge and decide whether the edge is allowed. On a cold morning, try a flip: "It's −4 °C and yesterday was −9 °C. Which was colder, and what happens to the order if I just look at the numbers without the minus signs?"
+Inequalities sit in plain sight: the oven at least 350 °F, the freezer at 0 °F or colder, riders taller than 48 inches. Ask your child to say each as an inequality, name the edge and decide whether the edge is allowed. On a cold morning, try a flip: "It's −4 °C and yesterday was −9 °C. Which was colder, and what happens to the order if I just look at the numbers without the minus signs?"

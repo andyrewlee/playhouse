@@ -92,7 +92,7 @@ On day 2, do the four vowel moves for a minute, then play Swap the Middle. After
 1. Picture: hut, 3 sound boxes (h-u-t)
 2. Picture: cup, 3 sound boxes (c-u-p)
 3. Picture: cat, 3 sound boxes (c-a-t)
-4. Cut out the words. Read each one. Glue it under a, i, o or u. (groups: a / i / o / u; cards: fan, fin, cot, fun, rag, rug)
+4. Cut out the words. Read each one. Glue it under a, i, o or u. (groups: a / i / o / u; cards: fan, fin, cot, fun, rag, rug) Answer: a: fan, rag. i: fin. o: cot. u: fun, rug.
 5. Your child reads “The bug is on the rug.” Read it. Draw it.
 
 ## If your child needs more support

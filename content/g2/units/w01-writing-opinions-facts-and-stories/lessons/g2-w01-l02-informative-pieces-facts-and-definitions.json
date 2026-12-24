@@ -39,7 +39,7 @@
     {
       "id": "g2-w01-l02-c2",
       "prompt": "Point to the word 'hive' in the model piece. Ask: 'How does Maya help the reader know what this word means?' Then say: 'Write a definition sentence for one special word in your own piece.'",
-      "lookFor": "Your child finds the definition ('a hive is the home where...') and writes a sentence that tells what a word in their own piece means, such as 'A burrow is a hole an animal digs to live in.'",
+      "lookFor": "Your child finds the definition ('Their home is called a hive.') and writes a sentence that tells what a word in their own piece means, such as 'A burrow is a hole an animal digs to live in.'",
       "ifNotYet": "Give the frame 'A ___ is a ___ that ___.' and practice with words your child knows, such as kitchen and swing, before trying a topic word.",
       "standards": ["W.2.2"],
       "milestone": "Writes a clear definition for a key word in their own piece."
@@ -120,8 +120,8 @@
       },
       {
         "type": "sort",
-        "say": "This piece about dogs has two points: what dogs eat, and how dogs use their senses. Put each fact under its point.",
-        "bins": [{"text": "What dogs eat"}, {"text": "How dogs use their senses"}],
+        "say": "This piece about dogs has two points: what dogs eat and drink, and how dogs use their senses. Put each fact under its point.",
+        "bins": [{"text": "What dogs eat and drink"}, {"text": "How dogs use their senses"}],
         "items": [
           {"text": "Pet dogs eat dog food from a bag or a can.", "bin": 0},
           {"text": "Dogs need fresh water every day.", "bin": 0},

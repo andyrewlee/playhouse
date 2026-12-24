@@ -47,7 +47,7 @@ About 10 minutes.
 
 ### Step 3. Three ways: halve a rectangle three ways (5 min)
 
-**Do:** Your child folds 3 paper rectangles three different ways: side to side (2 tall rectangles), top to bottom (2 wide rectangles) and corner to corner (2 triangles). They cut each on the fold and check that the 2 pieces match.
+**Do:** Your child splits 3 paper rectangles three different ways: side to side (2 tall rectangles), top to bottom (2 wide rectangles) and corner to corner (2 triangles). They cut each on the fold and check that the 2 pieces match. For corner to corner, draw the line with the edge of a book and cut instead of folding: a rectangle folded that way has edges poking out, even though the 2 pieces are equal.
 
 **Say:** "All 3 rectangles are cut into 2 pieces. Are they all cut into halves? Even the triangles?"
 

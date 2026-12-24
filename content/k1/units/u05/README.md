@@ -8,7 +8,7 @@ Everything stays play-based, short and mostly errorless. Your child should succe
 
 ## How a week runs
 
-One short sitting a day, 10 to 15 minutes. The app's Today page gives you one part of a lesson from Monday to Thursday and a game to play again on Friday. Each lesson takes two days: **session A** (warm-up, hook, screen time, talk about it) and then **session B** (warm-up, play it, talk about it).
+One short sitting a day, 10 to 15 minutes. The app's Today page gives you one part of a lesson from Monday to Thursday and a game to play again on Friday. Each lesson takes two days: **session A** (warm-up, hook, screen time, a 3-minute first round of the game, talk about it) and then **session B** (warm-up, play it, talk about it).
 
 | When | What you do |
 |---|---|
@@ -106,7 +106,7 @@ Make it a little harder only after about 4 smooth games in 5: your child says th
 - Line up two objects to tell which is longer and which is shorter.
 - Point to and name happy, sad, mad and scared, and do the frog song at your child's level.
 
-If one is still "not yet" by week 20, that is fine. It stays on the review list and keeps coming back. The unit check (the unit check) is an observation log you fill in during normal play, not a test.
+If one is still "not yet" by week 20, that is fine. It stays on the review list and keeps coming back. The unit check, on the unit's page, is an observation log you fill in during normal play, not a test.
 
 ## Materials to gather for the whole unit
 

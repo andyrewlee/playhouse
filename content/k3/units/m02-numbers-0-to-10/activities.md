@@ -75,7 +75,7 @@ These are for play time, on top of the 15-minute lessons. Four of them are real 
 1. Pour a thin layer of salt into the tray and shake it flat. This is a guessing game for two.
 2. The writer secretly picks a numeral from 0 to 10 and writes it in the salt very slowly, one stroke at a time, starting at the top and pausing after each stroke.
 3. The guesser may call out a guess at any pause. A right guess after the first stroke scores 3, after the second stroke 2, once the numeral is finished 1. A wrong guess scores nothing and the writer keeps going.
-4. Shake to erase. The guesser writes the same numeral to check it, saying where your child starts, then the two of you swap jobs.
+4. Shake to erase. The guesser writes the same numeral to check it, saying where it starts, then the two of you swap jobs.
 5. First to 10 points wins. The choice for the guesser: guess early for more points, or wait and be sure. The choice for the writer: pick a numeral that starts like another one (2 and 3 do, and so do 6 and 0).
 
 **What your child learns:** They practice forming numerals 0 to 10 correctly, starting from the top, in a fun way that builds muscle memory before pencil work. (K.CC.A.3)
@@ -242,7 +242,7 @@ These are for play time, on top of the 15-minute lessons. Four of them are real 
 1. At bedtime, sit the stuffed animals in a circle on the bed.
 2. Your child puts the hat on one animal. That is where counting starts.
 3. Your child counts around the circle, touching each one, and stops when they get back to the hat.
-4. Ask: "How many friends are in our circle?" and let your child's tuck that many under the blanket, one at a time.
+4. Ask: "How many friends are in our circle?" and let your child tuck that many under the blanket, one at a time.
 5. Move the hat to a different animal and count again. Did the number change? Your child tells you why not.
 
 **What your child learns:** They count things arranged in a circle, which is tricky because there is no natural start or end, so they must remember where they began. (K.CC.B.5)

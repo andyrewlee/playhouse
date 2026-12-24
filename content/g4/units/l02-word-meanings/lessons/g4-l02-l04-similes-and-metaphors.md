@@ -6,7 +6,7 @@ Your child will explain simple similes and metaphors in the sentences where they
 
 ## Why it matters
 
-"The lake was a mirror" paints a whole picture in four words, and grade 4 stories and poems are full of comparisons like it. A child who reads them literally gets lost: why is there a zoo in the classroom? In grade 3 your child met literal and nonliteral meanings. Now they learn the names for two kinds of comparison and a reliable three-part move: find the two things, find what they share, check the sentence.
+"The lake was a mirror" paints a whole picture in five words, and grade 4 stories and poems are full of comparisons like it. A child who reads them literally gets lost: why is there a zoo in the classroom? In grade 3 your child met literal and nonliteral meanings. Now they learn the names for two kinds of comparison and a reliable three-part move: find the two things, find what they share, check the sentence.
 
 ## Prep
 

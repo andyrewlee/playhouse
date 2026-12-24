@@ -170,7 +170,7 @@ A pretend AI wrote this: "Anika practices the trumpet for three weeks. At the co
 
 > **Say:** "It sounds smooth and sure. How many mistakes can you find? Which one changes the theme?"
 
-**Look for:** Your child catches all four errors (three months, one giggle, she kept playing, the theme) and sees that the wrong ending changes the theme.
+**Look for:** Your child catches all four errors (three months, one giggle, she kept playing, the theme) and sees that the wrong ending changes the theme. The grandmother line is only half right, so give credit for fixing it too: her favorite part was what came after the crack.
 
 ## Common mistakes and fixes
 

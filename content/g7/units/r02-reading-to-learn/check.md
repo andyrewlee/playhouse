@@ -2,12 +2,13 @@
 
 ## How to run the check
 
-Do the check after lesson 8, over two sittings of about 35 minutes and a third sitting for items 21 to 24. Sit side by side and call it a reading challenge, not a test.
+Do the check after lesson 8, over four sittings. The first takes about 40 minutes, the second about an hour (stop after item 15 if you need to, and finish another day), and the last two about 40 minutes each. Sit side by side and call it a reading challenge, not a test.
 
 - **Before you start:** read the check article, the audio guide script, the two authors' passages and the letter (below) yourself, and practice reading the audio guide aloud once with its pauses. Copy the article, the two passages and the letter in large type, each on its own sheet. Keep the audio guide script for yourself; your child hears it before seeing it.
 - **Sitting 1 (items 1 to 10):** your child reads The Longitude Problem on their own first, then you read it aloud together. Perform the audio guide before item 7, read the letter together before item 6 and the two authors' passages before item 9. Your child reads alone in item 10.
 - **Sitting 2 (items 11 to 20 and the mixed items):** reread all the texts together first and perform the audio guide once more. Your child reads alone in item 20.
-- **Items 21 to 24 (after lesson 8):** these use a hard book from home your child hasn't read, the check poem, a 25-minute writing sitting and your child's quick-write notebook and biographical sketch, so give them a third sitting of their own. Have the help menu card and five coins on the table.
+- **Sitting 3 (items 21 and 22):** these use a hard book from home your child hasn't read and the check poem. Have the help menu card and five coins on the table.
+- **Sitting 4 (items 23 and 24):** a 25-minute writing sitting, then your child's quick-write notebook and biographical sketch. The sketch takes three weeks, so ask item 24 when it is finished, even if the rest of the check is long done.
 - **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
 - **Don't say "wrong".** Say "Thanks!" or "Interesting, tell me more" after each answer.
 - **Quotes must be word for word.** In items 1 and 11, a quote with a word changed counts as With help. In the other items, a close paraphrase that points to the right place is fine.

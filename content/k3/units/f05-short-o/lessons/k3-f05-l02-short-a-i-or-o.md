@@ -65,7 +65,7 @@ Five minutes. Write "a pit" on a sticky note, as if it were your shopping list, 
 
 **Your child says or does:** "Sap, sip, sop, silly! Bag, big, bog. Dig, dog."
 
-*Tip:* Bog is a real word: a soggy, muddy place. If your child calls it silly, tell them what it means; most children love it.
+*Tip:* Bog is a real word: a soggy, muddy place. If your child calls it silly, tell them what it means; most children love it. Two more to explain: sap is the sticky juice inside a tree, and lag means to fall behind.
 
 ### Step 5. Read: feed the three bowls (2 min)
 
@@ -96,7 +96,7 @@ On day 2, warm up with the body vowels, then play Roll a Vowel with the tiles. F
 1. Picture: hat, 3 sound boxes (h-a-t)
 2. Picture: hot, 3 sound boxes (h-o-t)
 3. Picture: pot, 3 sound boxes (p-o-t)
-4. Cut out the words. Read each one. Glue it under a, i or o. (groups: a / i / o; cards: pat, pit, pot, sap, sip, mop)
+4. Cut out the words. Read each one. Glue it under a, i or o. (groups: a / i / o; cards: pat, pit, pot, sap, sip, mop) Answer: a: pat, sap. i: pit, sip. o: pot, mop.
 5. Your child reads “The pot is hot.” Read it. Draw it.
 
 ## If your child needs more support
@@ -124,7 +124,7 @@ Lay the first and last tiles of a word with a gap, such as h _ t. Make a vowel m
 
 > **Say:** "I'm sending you a secret code. The tiles are the first and last letters, and my move tells you the middle. Chin! Which vowel is that? What word did I send?"
 
-**Look for:** Your child picks the vowel from the move without asking, reads the word they built, and send codes you can decode. They catch your mistake when you put in the wrong vowel.
+**Look for:** Your child picks the vowel from the move without asking, reads the word they built, and sends codes you can decode. They catch your mistake when you put in the wrong vowel.
 
 ## Common mistakes and fixes
 
@@ -163,7 +163,7 @@ Each player lays out two word frames with a gap in the middle: you get d _ g and
 
 **You need:** word cards for 3 triplets (hat, hit, hot; tap, tip, top; pat, pit, pot)
 
-Lay the 9 cards face down in three rows. On your turn, turn over two and read both aloud. If they belong to the same triplet (only the middle letter is different), keep them and say the missing third word for a bonus point. If not, turn them back over and try to remember where they are. When the cards run out, the most cards plus bonus points wins.
+Lay the 9 cards face down in three rows. On your turn, turn over two and read both aloud. If they belong to the same triplet (only the middle letter is different), keep them and say the missing third word for a bonus point. If not, turn them back over and try to remember where they are. When three cards are left and no two of them match, the game is over: the most cards plus bonus points wins.
 
 ## Connect to life
 

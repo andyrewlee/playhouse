@@ -159,7 +159,7 @@ Each player secretly draws three shapes made of 6 squares joined edge to edge: s
 
 **You need:** the flattened cereal box from Day 1, grid paper, a ruler, scissors, tape
 
-Your child plays package designer. The new box must hold at least as much as the old one but use less cardboard. They sketch nets for two or three new sizes, work out each surface area and volume, and pick a winner. Then they cut the winning net from grid paper or thin cardboard and fold it. Ask "Why don't cereal companies already use your shape?" (It might not fit on a shelf, or have room for the picture.)
+Your child plays package designer. The new box must hold at least as much as the old one but use less cardboard. They sketch nets for two or three new sizes, work out each surface area and volume, and pick a winner. Then they cut the winning net from grid paper or thin cardboard and fold it (at half size, with every edge halved, if the paper is too small). Ask "Why don't cereal companies already use your shape?" (It might not fit on a shelf, or have room for the picture.)
 
 ## Connect to life
 

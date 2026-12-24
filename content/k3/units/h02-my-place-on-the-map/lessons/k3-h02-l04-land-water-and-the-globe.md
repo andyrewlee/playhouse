@@ -120,7 +120,7 @@ Ask your child to tell you who won, land or water, and how you found out. Read "
 
 - **"There's more land, because that's where we are."** All that your child has ever stood on is land. Let the tosses do the arguing, and then turn the globe until the Pacific Ocean fills almost the whole view.
 - **"The ground really is that color."** Colors on a map look like a picture. Find two countries in different colors with a line between them. "If you stood here, would you see a line? Who drew it?"
-- **"People at the bottom fall off."** Down is the bottom of the page. Press your child's feet to the globe with a toy person: "The Earth pulls everybody toward its middle. Where's down for her? And for him, over here?"
+- **"People at the bottom fall off."** Down is the bottom of the page. Stand a toy person on the bottom of the globe: "The Earth pulls everybody toward its middle. Where's down for her? And for him, over here?"
 
 ## Quick check
 

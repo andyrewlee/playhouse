@@ -36,7 +36,7 @@ About 10 minutes.
 
 ### Step 2. Stack: line the cards up at one corner (8 min)
 
-**Do:** Stack the four cards on the table so their bottom left corners sit exactly on top of each other, largest at the bottom. Lay the spaghetti from the shared corner through the top right corner of the biggest card.
+**Do:** Turn every card so a long side runs along the bottom. Stack the four cards on the table so their bottom left corners sit exactly on top of each other, largest underneath. Lay the spaghetti from the shared corner through the top right corner of the biggest card.
 
 **Say:** "Look at the top right corner of each card. What do you notice?"
 
@@ -76,15 +76,15 @@ About 10 minutes.
 
 ### Step 5. Catch it: the missing side and the add-2 copy (8 min)
 
-**Do:** Write: "A photo is 4 in by 10 in. A scaled copy has a short side of 6 in. How long is its long side?"
+**Do:** Write: "A photo is 4 in by 8 in. A scaled copy has a short side of 6 in. How long is its long side?"
 
-**Say:** "My first thought was 12 inches, because the short side went up by 2, so the long side goes up by 2. Is that right?"
+**Say:** "My first thought was 10 inches, because the short side went up by 2, so the long side goes up by 2. Is that right?"
 
-**Your child:** "No. That's adding, like the 6 by 8 card. 6 ÷ 4 = 1.5, so the long side is 10 × 1.5 = 15 inches."
+**Your child:** "No. That's adding, like the 6 by 8 card. 6 ÷ 4 = 1.5, so the long side is 8 × 1.5 = 12 inches."
 
-**Say:** "Convince me that 6 by 12 would look wrong."
+**Say:** "Convince me that 6 by 10 would look wrong."
 
-**Your child:** "6 by 12 is twice as long as it is wide, but 4 by 10 is two and a half times as long." If they can't see it, cut a 6 by 12 card and stack it on the spaghetti line.
+**Your child:** "4 by 8 is exactly twice as long as it is wide, but 6 by 10 isn't." If they can't see it, draw both on grid paper from the same corner, 1 cm for 1 inch, and lay the spaghetti across.
 
 ## Day 2: Practice
 
@@ -152,7 +152,7 @@ Your child writes the procedure on a card: "scaledCopy(sides, factor): for each 
 
 **You need:** 12 index cards, a marker, paper and a pencil for each player
 
-Write scale factor cards: 2, 2, 2, 3, 3, 1/2, 1/2, 1/2, 1.5, 1.5, 1/3 and 4. Shuffle and deal two to each player. Everyone starts with a 2 cm by 3 cm rectangle. On your turn, draw a card, then play one of your three cards: multiply both sides of your current rectangle by it and say the new sizes out loud ("4 by 6 times 1.5 is 6 by 9"). Keep the other two cards for later. The first player to land exactly on 8 cm by 12 cm wins. If the other player catches a multiplying mistake, you go back to the rectangle you had before. The real choice is which card to save: a 1/2 looks useless until you overshoot to 16 by 24. After a win, ask "What single scale factor took you from the start to 8 by 12?" (4, however you got there.)
+Write scale factor cards: 2, 2, 2, 3, 3, 1/2, 1/2, 1/2, 1.5, 1.5, 1/3 and 4. Shuffle and deal two to each player. Everyone starts with a 2 cm by 3 cm rectangle. On your turn, draw a card, then play one of your three cards: multiply both sides of your current rectangle by it and say the new sizes out loud ("4 by 6 times 1.5 is 6 by 9"). Keep the other two cards for later, and shuffle the played cards when the deck runs out. The first player to land exactly on 8 cm by 12 cm wins. If the other player catches a multiplying mistake, you go back to the rectangle you had before. The real choice is which card to save: a 1/2 looks useless until you overshoot to 16 by 24. After a win, ask "What single scale factor took you from the start to 8 by 12?" (4, however you got there.)
 
 ### Grid Enlargement (10 min)
 

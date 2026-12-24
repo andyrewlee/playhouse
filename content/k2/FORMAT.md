@@ -250,7 +250,7 @@ Where to see them:
 
 - **Each lesson's teacher's edition** opens with "Standards this lesson works on": every code in plain words, then the New York pre-K standards it builds.
 - **The app** shows the same list on each lesson's page for you.
-- **Each activity** in a unit's the unit's Activities names its codes on a `**Standards:**` line, or takes them from the lesson on its `**Skill:**` line.
+- **Each activity** in a unit's Activities names its codes on a `**Standards:**` line, or takes them from the lesson on its `**Skill:**` line.
 - **[standards-map.md](standards-map.md)**: every Common Core Kindergarten standard, the K2 lessons that build toward it and how far K2 takes it (introduced, practiced, mastered for K2, or left for K3).
 - **[docs/prek-standards-map.md](../../docs/prek-standards-map.md)** and **[docs/coverage-matrix.md](../../docs/coverage-matrix.md)**: generated from the lessons, so they always match them.
 

@@ -101,10 +101,10 @@ Your child works the printed page. For each problem they write "one", "more than
 6. A 5 cm side with angles of 100° and 90° at its ends.
 7. Angles of 60°, 60° and 60°.
 8. Can a triangle have two right angles? Explain.
-9. A 30° angle, an 8 cm side along one ray, and a 5 cm side opposite the 30° angle. Draw every triangle that fits.
+9. A 40° angle, a 9 cm side along one ray, and a 7 cm side opposite the 40° angle. Draw every triangle that fits.
 10. Siobhan says "If I know all three angles, I know the triangle exactly." What would you tell Siobhan?
 
-**Answer key:** 1. More than one (they add to 180°; any size works). 2. None (they add to 190°). 3. 60°. 4. One; the third side is about 7.2 cm. 5. One triangle; 75°. 6. None (100 + 90 = 190, so the sides spread apart and never meet). 7. More than one (every equilateral triangle, of any size). 8. No: 90 + 90 = 180, which leaves 0° for the third angle, so the two sides never meet. 9. Two triangles: the third side (along the other ray) is about 3.9 cm in one and about 9.9 cm in the other. 10. Three angles fix the shape but not the size. Many triangles have the same three angles, and they are all scaled copies of one another.
+**Answer key:** 1. More than one (they add to 180°; any size works). 2. None (they add to 190°). 3. 60°. 4. One; the third side is about 7.2 cm. 5. One triangle; 75°. 6. None (100 + 90 = 190, so the sides spread apart and never meet). 7. More than one (every equilateral triangle, of any size). 8. No: 90 + 90 = 180, which leaves 0° for the third angle, so the two sides never meet. 9. Two triangles: the third side (along the other ray) is about 3 cm in one and about 10.8 cm in the other. 10. Three angles fix the shape but not the size. Many triangles have the same three angles, and they are all scaled copies of one another.
 
 The app game for this lesson (about 8 minutes) sorts conditions into one, many and none, just like the three columns from Step 5. Keep the protractor nearby so your child can sketch any card before sorting it.
 

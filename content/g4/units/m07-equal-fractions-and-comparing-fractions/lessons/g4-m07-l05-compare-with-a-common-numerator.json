@@ -26,9 +26,9 @@
   "checks": [
     {
       "id": "g4-m07-l05-c1",
-      "prompt": "Write 3/4 and 3/10 on paper. Say: 'Which is greater? Explain it using the size of the pieces.'",
-      "lookFor": "3/4 > 3/10. Both have 3 pieces, and a fourth is much bigger than a tenth, so 3 fourths is more.",
-      "ifNotYet": "Draw 1/4 and 1/10 on two same-length strips. 'Which piece is bigger?' Then shade 3 of each. Compare one same-numerator pair a day for a week, then ask again.",
+      "prompt": "Write 2/3 and 2/8 on paper. Say: 'Which is greater? Explain it using the size of the pieces.'",
+      "lookFor": "2/3 > 2/8. Both have 2 pieces, and a third is much bigger than an eighth, so 2 thirds is more.",
+      "ifNotYet": "Draw 1/3 and 1/8 on two same-length strips. 'Which piece is bigger?' Then shade 2 of each. Compare one same-numerator pair a day for a week, then ask again.",
       "standards": ["4.NF.A.2"],
       "milestone": "All checks right on one day, each with the reasoning said aloud."
     },

@@ -174,7 +174,7 @@ Say you are a pretend story helper that has read lots of stories but has never b
 
 ### Freeze frame (8 min)
 
-**You need:** the four feeling cards (nervous, angry, excited, embarrassed), the Face, Hands, Words and Thoughts cards, a pile of 10 pennies or buttons
+**You need:** the four feeling cards (nervous, angry, excited, embarrassed), the Face, Hands, Words and Thoughts cards, a pile of about 40 pennies, buttons or dried beans
 
 For 2 or more players. On your turn, secretly draw a feeling card and act out a quick moment, like opening a report card or getting picked last, then freeze. You choose which clue to give first: your face, your hands, one line of dialogue (never the feeling word) or a thought said out loud. The others guess after each clue. A guess after the first clue earns the guesser and the actor 3 pennies each; after two clues, 2; after three, 1. Saying the feeling word costs the actor all their pennies for that turn. Most pennies after everyone has acted twice wins.
 

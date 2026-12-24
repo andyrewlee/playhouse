@@ -136,7 +136,7 @@ You are a robot that reads long words. Your child writes the robot's steps, with
 
 **You need:** the twelve base word cards and the un- and re- cards
 
-Shuffle the base word cards into a face-down pile and put the prefix cards face up. On your turn, flip a base word and choose: play it safe and make one prefix word for 1 point, or go big and make both an un- word and a re- word for 3 points. Read your word aloud and say what it means. The other player can call "Not a word!" If they're right (like "rekind" or "unfill"), you get nothing. Some base words take both (lock, pack, tie, do, read) and some take only one (safe, kind, fill, tell, paint, play), so going big is a real gamble. The most points when the pile runs out wins.
+Shuffle the base word cards into a face-down pile and put the prefix cards face up. On your turn, flip a base word and choose: play it safe and make one prefix word for 1 point, or go big and make both an un- word and a re- word for 3 points. Read your word aloud and say what it means. The other player can call "Not a word!" If they're right (like "rekind" or "unfill"), you get nothing. Some base words take both (lock, pack, tie, zip, do, read) and some take only one (safe, kind, fill, tell, paint, play), so going big is a real gamble. The most points when the pile runs out wins.
 
 ### Prefix Spy Walk (8 min)
 

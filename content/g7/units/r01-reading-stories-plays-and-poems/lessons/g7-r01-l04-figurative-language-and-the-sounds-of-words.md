@@ -148,7 +148,7 @@ Your child reads Night Freight aloud on their own, then reads Hail with you. You
 4. AABB (cars, bars; unwind, kind).
 5. The h sound (hauls, hollow, hungry, horn, howls, hills). It sounds like a long breath, wind or a distant horn, which makes the stanza feel lonely and longing.
 6. It breaks apart and slows down: "*clack... clack... away...*" instead of the steady double beat. It shows the train fading into the distance.
-7. Resigned or lonely, still longing to leave but staying. The line "and I am here. I stay." is short, with no rhythm or rhyme pattern after the refrain, so it lands flat and still, like the quiet after the train.
+7. Resigned or lonely, still longing to leave but staying. The line "and I am here. I stay." is two short, plain sentences, each with a full stop. "Stay" rhymes with "away" but means the opposite, so the line lands flat and still, like the quiet after the train.
 8. The sky looks hurt or sick, and something bad is coming; a bruise carries the feeling of pain, which plain "gray" does not.
 9. "pinging... popping... pounding" (and "boomed" with "bounced"). The hard p sounds hit quickly, one after another, like hailstones striking, so the reader should make them fast and sharp.
 10. It shows her panic and helplessness, like a prayer repeating in her head. After the hail, the sounds slow down and soften ("one slow drop at a time," "the long, low sound of the wind"), so the silence feels "enormous."

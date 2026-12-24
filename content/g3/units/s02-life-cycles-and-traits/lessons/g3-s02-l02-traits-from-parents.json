@@ -86,10 +86,10 @@
       },
       {
         "type": "choose",
-        "say": "Of 10 chicks, 10 have yellow legs, 6 are black and 4 are white. Which trait varies?",
-        "options": [{ "text": "leg color" }, { "text": "both" }, { "text": "feather color" }],
+        "say": "Of 8 piglets, 8 have curly tails, 5 are pink and 3 are spotted. Which trait varies?",
+        "options": [{"text": "tail shape"}, {"text": "both"}, {"text": "skin color"}],
         "answer": 2,
-        "hints": ["Which trait is the same for every chick?", "To vary means to be different from one to the next. Which has two kinds?"]
+        "hints": ["Which trait is the same for every piglet?", "To vary means to be different from one to the next. Which has two kinds?"]
       },
       {
         "type": "choose",

@@ -78,7 +78,7 @@ Have your child read each sentence aloud and ask "special name or any old thing?
 
 1. Fix the capitals: we celebrate new year's day in january.
 2. Fix the capitals: dina's family drove across the mississippi river.
-3. Fix the capitals: Dad bought sparkle bright toothpaste.
+3. Fix the capitals (the toothpaste has a brand name): Dad bought sparkle bright toothpaste.
 4. Which words need capitals? We swam in the lake near lake michigan.
 5. Add the comma: Dear Uncle Tomas
 6. Add the comma: Your nephew
@@ -146,7 +146,7 @@ Each player picks two things from the pile to search. Start the timer. Find spec
 
 **You need:** 6 message cards (I need to go home early. I like your shirt. Can you help me? I lost my shoe. Thanks for the snack. Where's the bathroom?) and 6 listener cards (best friend, principal, baby cousin, librarian, grandpa, doctor)
 
-On your turn, draw one message card and two listener cards, and secretly choose one listener. Say the message the way you'd say it to that person. The other player guesses who's listening. A right guess scores you 1 point, so pick your words with care. Swap after each turn. After five turns each, the most points wins.
+On your turn, draw one message card and two listener cards, and secretly choose one listener. Say the message the way you'd say it to that person. The other player guesses who's listening. A right guess scores you 1 point, so pick your words with care. Shuffle the cards back in and swap after each turn. After five turns each, the most points wins.
 
 ## Connect to life
 

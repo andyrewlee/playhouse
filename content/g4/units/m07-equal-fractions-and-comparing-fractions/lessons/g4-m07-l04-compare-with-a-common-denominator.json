@@ -28,17 +28,17 @@
   "checks": [
     {
       "id": "g4-m07-l04-c1",
-      "prompt": "Write 5/6 and 7/12 on paper. Say: 'Give them the same denominator, then write the comparison with >, = or <.'",
-      "lookFor": "5/6 = 10/12, and 10/12 > 7/12, so 5/6 > 7/12.",
-      "ifNotYet": "Ask 'Can you turn sixths into twelfths? What do you multiply by?' Write × 2 on the top and the bottom. Do one pair a day where one denominator is a multiple of the other, then ask again.",
+      "prompt": "Write 3/4 and 11/12 on paper. Say: 'Give them the same denominator, then write the comparison with >, = or <.'",
+      "lookFor": "3/4 = 9/12, and 9/12 < 11/12, so 3/4 < 11/12.",
+      "ifNotYet": "Ask 'Can you turn fourths into twelfths? What do you multiply by?' Write × 3 on the top and the bottom. Do one pair a day where one denominator is a multiple of the other, then ask again.",
       "standards": ["4.NF.A.2"],
       "milestone": "All checks right on one day, each with the renamed fractions written."
     },
     {
       "id": "g4-m07-l04-c2",
-      "prompt": "Write 2/3 and 3/4 on paper. Say: 'Both are more than 1/2, so that trick doesn't help. Which is greater? Show me.'",
-      "lookFor": "2/3 = 8/12 and 3/4 = 9/12, so 2/3 < 3/4. Your child finds 12 as a number both 3 and 4 go into.",
-      "ifNotYet": "List counting by 3s and by 4s side by side and circle the first number in both lists. Rename each fraction to that denominator together. Ask again with 3/5 and 7/10, then 1/3 and 1/4.",
+      "prompt": "Write 2/3 and 3/5 on paper. Say: 'Both are more than 1/2, so that trick doesn't help. Which is greater? Show me.'",
+      "lookFor": "2/3 = 10/15 and 3/5 = 9/15, so 2/3 > 3/5. Your child finds 15 as a number both 3 and 5 go into.",
+      "ifNotYet": "List counting by 3s and by 5s side by side and circle the first number in both lists. Rename each fraction to that denominator together. Ask again with 3/5 and 7/10, then 1/3 and 1/4.",
       "standards": ["4.NF.A.2"],
       "milestone": "All checks right on one day, each with the renamed fractions written."
     },

@@ -15,8 +15,8 @@ The Common Core has no Kindergarten pattern standard, but noticing and extending
 
 ## Materials
 
-- `pattern-tiles`: about 8 each of red circles, blue squares and yellow triangles (or any 3 colors). Blocks, crayons, socks, spoons or cereal work too.
-- Weather pictures: draw 6 suns, 6 clouds and 4 snowflakes on small paper squares (simple drawings are fine), or use `picture-cards` sun cards plus your drawings.
+- `pattern-tiles`: 7 each of red circles, blue squares and yellow triangles (or any 3 colors). Blocks, crayons, socks, spoons or cereal work too.
+- Weather pictures: draw 8 suns, 6 clouds and 4 snowflakes on small paper squares (simple drawings are fine), or use `picture-cards` sun cards plus your drawings.
 - `shape-cards` (a hexagon, oval and rhombus) for the warm-up.
 - A long strip of paper and tape (for "pattern trains").
 - A dish towel to hide the first pattern under.

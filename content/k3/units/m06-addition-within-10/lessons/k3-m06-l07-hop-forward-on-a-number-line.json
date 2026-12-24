@@ -92,7 +92,7 @@
         "options": [7, 8, 9],
         "hints": [
           "Put your finger on 5. Don't count 5 again. Hop forward one space at a time. How many hops will you make?",
-          "Count the hops out loud as you go: one, two... Which number are you on after 3 hops?"
+          "Say each number you land on, and put up one finger for each hop. Which number are you on after 3 hops?"
         ]
       },
       {
@@ -104,7 +104,7 @@
         "options": [5, 6, 7],
         "hints": [
           "Put your finger on 2. Don't count 2 again. Hop forward one space at a time. How many hops will you make?",
-          "Count the hops out loud as you go: one, two... Which number are you on after 4 hops?"
+          "Say each number you land on, and put up one finger for each hop. Which number are you on after 4 hops?"
         ]
       },
       {
@@ -116,7 +116,7 @@
         "options": [6, 7, 8],
         "hints": [
           "Put your finger on 6. Don't count 6 again. Hop forward one space at a time. How many hops will you make?",
-          "Count the hops out loud as you go: one, two... Which number are you on after 1 hop?"
+          "Say each number you land on, and put up one finger for each hop. Which number are you on after 1 hop?"
         ]
       },
       {
@@ -128,7 +128,7 @@
         "options": [8, 9, 10],
         "hints": [
           "Put your finger on 7. Don't count 7 again. Hop forward one space at a time. How many hops will you make?",
-          "Count the hops out loud as you go: one, two... Which number are you on after 3 hops?"
+          "Say each number you land on, and put up one finger for each hop. Which number are you on after 3 hops?"
         ]
       },
       {
@@ -140,12 +140,12 @@
         "options": [5, 6, 7],
         "hints": [
           "Put your finger on 4. Don't count 4 again. Hop forward one space at a time. How many hops will you make?",
-          "Count the hops out loud as you go: one, two... Which number are you on after 2 hops?"
+          "Say each number you land on, and put up one finger for each hop. Which number are you on after 2 hops?"
         ]
       },
       {
         "type": "number-line",
-        "say": "Count on. What number comes next?",
+        "say": "Count on. Which number is missing?",
         "from": 4,
         "to": 7,
         "missing": [6],
@@ -157,7 +157,7 @@
       },
       {
         "type": "number-line",
-        "say": "Count on. What number comes next?",
+        "say": "Count on. Which number is missing?",
         "from": 6,
         "to": 9,
         "missing": [9],
@@ -169,7 +169,7 @@
       },
       {
         "type": "number-line",
-        "say": "Count on. What number comes next?",
+        "say": "Count on. Which number is missing?",
         "from": 3,
         "to": 6,
         "missing": [4],
@@ -181,7 +181,7 @@
       },
       {
         "type": "number-line",
-        "say": "Count on. What number comes next?",
+        "say": "Count on. Which number is missing?",
         "from": 7,
         "to": 10,
         "missing": [9],

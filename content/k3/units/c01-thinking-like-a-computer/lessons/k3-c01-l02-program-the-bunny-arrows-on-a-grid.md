@@ -29,7 +29,7 @@ Ten minutes, once: the grid stays down for lessons 3 and 4. Tape a 3 by 3 grid o
 
 > **Say:** "Bunny wants that carrot. Bunny hops one square at a time. How many hops will it take? Show me with your fingers."
 
-**Your child says or does:** Often 3, because they count the square the bunny is sitting on. Write them guess on the paper: "Let's find out."
+**Your child says or does:** Often 3, because they count the square the bunny is sitting on. Write their guess on the paper: "Let's find out."
 
 ### Step 2. Be the bunny: hop the grid yourself (4 min)
 
@@ -128,7 +128,7 @@ On day 2, play Tape Grid Bunny (below). Then do the worksheet. The app's grids w
 
 **You need:** the tape grid, two small toys as bunnies, 5 crackers or paper carrots, the 8 arrow cards
 
-Two players, each with a bunny on a corner square. Put 3 carrots on empty squares and keep 2 aside. Shuffle the arrow cards face down. On your turn, draw 2 cards and choose: play one, both or none, in any order, hopping your bunny one square per card and saying where it ends up ("next to the carrot", "behind your bunny"). An arrow that would hop off the grid can't be played. Land on a carrot and you keep it; the other player puts a new one on any empty square. Played cards go to the bottom of the pile. First to collect 3 carrots wins.
+Two players, each with a bunny on a corner square. Put 3 carrots on empty squares and keep 2 aside. Shuffle the arrow cards face down. On your turn, draw 2 cards and choose: play one, both or none, in any order, hopping your bunny one square per card and saying where it ends up ("next to the carrot", "behind your bunny"). An arrow that would hop off the grid can't be played. Land on a carrot and you keep it; the other player puts a new one on any empty square. Then put both cards at the bottom of the pile. First to collect 3 carrots wins.
 
 ### Program the Grown-Up (6 min)
 

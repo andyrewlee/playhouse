@@ -81,7 +81,7 @@ Your child works the printed page with the ruler and the card beside it, measuri
 9. A triangle has sides that go in three different directions. Can a triangle have parallel sides? Why or why not?
 10. Dmitri draws the side of a flowerpot: a wide top, a narrower bottom parallel to it, and two slanted sides. Draw a shape with 4 sides that has exactly one pair of parallel sides.
 
-**Answer key:** 1. Two lines the same distance apart all along. 2. Two lines meeting in a square corner, marked with a little square. 3. Parallel. 4. L or T. 5. N or Z. 6. 2. 7. 4. 8. A line through C that never meets AB, and a line through D that makes a square corner with AB. 9. No. Any two sides of a triangle meet at a corner, so they can't be parallel. 10. For example, the flowerpot shape: a long top, a shorter bottom parallel to it and two slanted sides.
+**Answer key:** 1. Two lines the same distance apart all along. 2. Two lines meeting in a square corner, marked with a little square. 3. Parallel. 4. L or T. 5. N or Z (M works too: its two tall sides). 6. 2. 7. 4. 8. A line through C that never meets AB, and a line through D that makes a square corner with AB. 9. No. Any two sides of a triangle meet at a corner, so they can't be parallel. 10. For example, the flowerpot shape: a long top, a shorter bottom parallel to it and two slanted sides.
 
 The app game asks the same two questions your child asked of the tape rails: do they meet, and if they do, is it a square corner? Let them say both questions out loud on the first few screens.
 

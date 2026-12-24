@@ -86,7 +86,7 @@
         "say": "A dictionary page has the guide words bat and beach at the top. Which word is on this page?",
         "options": [{"text": "bake"}, {"text": "bead"}, {"text": "bay"}],
         "answer": 2,
-        "hints": ["All four words start with b. Look at the second letter of each.", "Bat and bay both start with b, a. Compare the third letters, t and y. Then compare bead with beach."],
+        "hints": ["All the words start with b. Look at the second letter of each.", "Bat and bay both start with b, a. Compare the third letters, t and y. Then compare bead with beach."],
         "praise": "Yes. Bay comes after bat and before beach in ABC order."
       },
       {

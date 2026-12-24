@@ -28,17 +28,17 @@
   "checks": [
     {
       "id": "g3-m02-l03-c1",
-      "prompt": "Say: '30 kids are split into 5 equal teams. How many kids are on each team?' Then: '30 kids make teams of 5. How many teams?' Ask: 'Which division fits each? What does the answer mean in each one?'",
-      "lookFor": "Both are 30 ÷ 5 = 6. In the first, 6 is the number of kids on each team; in the second, 6 is the number of teams.",
-      "ifNotYet": "Act out both with counters, using bowls for the first and cups filled with 5 for the second. Sort two story cards a day onto the How many in each? and How many groups? sheets for a week.",
+      "prompt": "Say: '28 kids are split into 4 equal teams. How many kids are on each team?' Then: '28 kids make teams of 4. How many teams?' Ask: 'Which division fits each? What does the answer mean in each one?'",
+      "lookFor": "Both are 28 ÷ 4 = 7. In the first, 7 is the number of kids on each team; in the second, 7 is the number of teams.",
+      "ifNotYet": "Act out both with counters, using bowls for the first and cups filled with 4 for the second. Sort two story cards a day onto the two sheets from Day 1 for a week.",
       "standards": ["3.OA.A.2"],
       "milestone": "2 of 2 checks right on one day."
     },
     {
       "id": "g3-m02-l03-c2",
-      "prompt": "Write 21 ÷ 3 = 7. Say: 'Tell me a sharing story and a grouping story for this division.'",
-      "lookFor": "A sharing story (21 things shared among 3, 7 each) and a grouping story (21 things in groups of 3, making 7 groups), each with the 7 named correctly.",
-      "ifNotYet": "Give a story frame for each: '21 ___ shared by 3 ___. Each gets ___.' and '21 ___ in groups of 3. That makes ___ groups.' Fill in one pair a day for a week.",
+      "prompt": "Write 24 ÷ 3 = 8. Say: 'Tell me a sharing story and a grouping story for this division.'",
+      "lookFor": "A sharing story (24 things shared among 3, 8 each) and a grouping story (24 things in groups of 3, making 8 groups), each with the 8 named correctly.",
+      "ifNotYet": "Give a story frame for each: '24 ___ shared by 3 ___. Each gets ___.' and '24 ___ in groups of 3. That makes ___ groups.' Fill in one pair a day for a week.",
       "standards": ["3.OA.A.2"],
       "milestone": "2 of 2 checks right on one day."
     }

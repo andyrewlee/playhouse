@@ -82,15 +82,15 @@
         "items": [
           {
             "type": "free-text",
-            "text": "1. 4 fish are in a tank. 3 more fish are put in. How many fish now?   4 (+ or -) 3 = __"
+            "text": "Story 1: 4 fish are in a tank. 3 more fish are put in. How many fish now?   4 (+ or -) 3 = __"
           },
           {
             "type": "free-text",
-            "text": "2. 7 bees are on a flower. 4 fly away. How many are left?   7 (+ or -) 4 = __"
+            "text": "Story 2: 7 bees are on a flower. 4 fly away. How many are left?   7 (+ or -) 4 = __"
           },
           {
             "type": "free-text",
-            "text": "3. There are 2 cats and 6 dogs. How many pets in all?   2 (+ or -) 6 = __"
+            "text": "Story 3: There are 2 cats and 6 dogs. How many pets in all?   2 (+ or -) 6 = __"
           },
           {"type": "equation-blanks", "expression": "5 - 4 = __"},
           {"type": "equation-blanks", "expression": "3 + 1 = __"},
@@ -278,7 +278,7 @@
         "options": [4, 5, 6],
         "answer": 5,
         "hints": [
-          "Use your fingers. How many are in the first group? Hold up 1 fingers.",
+          "Use your fingers. How many are in the first group? Hold up 1 finger.",
           "Now put up 4 more and count on from 1. How many fingers are up?"
         ]
       },

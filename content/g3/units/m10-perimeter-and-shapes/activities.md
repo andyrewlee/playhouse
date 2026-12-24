@@ -10,9 +10,9 @@ These games are for any day of the unit, on top of the lessons. Pick one or two 
 
 **Standards:** 3.MD.D.8
 
-**You need:** 30 toothpicks or cotton swabs, 16 square crackers or paper tiles, scraps of paper, paper and a pencil
+**You need:** 34 toothpicks or cotton swabs, 16 square crackers or paper tiles about one toothpick long on each side, scraps of paper, paper and a pencil
 
-Fence is expensive, and every toothpick costs a coin. Write the numbers 4, 6, 8, 9, 10, 12 and 16 on scraps and turn them face down. Flip one: that's how many crackers of room the farm animal needs. Each player builds a rectangle pen that holds exactly that many crackers, using as few toothpicks of fence as they can, then counts the fence. The cheaper pen wins the round; a tie means both score. First to 4 rounds wins. The choice: a long, thin pen is easy to build, but is it cheap?
+Fence is expensive, and every toothpick costs a coin. Write the numbers 4, 6, 8, 9, 10, 12 and 16 on scraps and turn them face down. Flip one: that's how many crackers of room the farm animal needs. Each player builds a rectangle pen that holds exactly that many crackers, using as few toothpicks of fence as they can, then counts the fence. (Take turns with the same toothpicks and crackers. The first player writes the fence count down and hides it before the second one builds.) The cheaper pen wins the round; a tie means both score. First to 4 rounds wins. The choice: a long, thin pen is easy to build, but is it cheap?
 
 **Make it easier:** Use only 4, 6, 8 and 9 crackers, and let your child build with the crackers first and fence second.
 

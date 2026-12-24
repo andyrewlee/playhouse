@@ -57,7 +57,7 @@ Then do the screens together. Your child drags each picture to the red or yellow
 
 **Check it together.** **Say: Are all these red? Red, red, red... yes!** If one is in the wrong group: **Say: Hmm, this one looks yellow. Where does it belong?**
 
-**My Color Sort page.** Each picture is a thing that is usually red or yellow. Talk about each one, then your child colors the box under it red or yellow.
+**My Color Sort page.** Each picture is a thing that is usually red or yellow. Talk about each one, then your child makes a crayon mark on the red circle or the yellow circle under it.
 
 End by counting each group of real toys together: "One, two, three red toys!"
 
@@ -131,5 +131,5 @@ A skill is **secure** only when 4 of their last 5 tries were on their own, acros
 ## Everyday moments
 
 - **Laundry:** sort shirts into two colors.
-- **Snack:** sort red and green grapes into two piles before eating, then eat the green pile first.
+- **Snack:** sort red and green grapes, each cut lengthwise into quarters, into two piles. Then eat the green pile first.
 - **Tidy up:** "Red toys in the bin first, then yellow."

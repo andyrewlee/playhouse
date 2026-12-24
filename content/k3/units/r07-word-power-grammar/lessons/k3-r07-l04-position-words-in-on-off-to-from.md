@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Choose a small stuffed animal to be Button the Kitten. Before your child comes to the table, hide Button inside a shoebox with the lid on. Set a book and a pillow on the floor next to the box. Print and cut the position word cards (in, out, on, off, to, from and a few others). For the Delivery Game, fold three sheets of paper in half as letters.
+Five minutes. Choose a small stuffed animal to be Button the Kitten. Before your child comes to the table, hide Button inside a shoebox with the lid on. Set a book and a pillow on the floor next to the box. Print and cut the position word cards (in, out, on, off and a few others; to and from have no card, because you act them out). For the Delivery Game, fold three sheets of paper in half as letters.
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
@@ -37,7 +37,7 @@ Five minutes. Choose a small stuffed animal to be Button the Kitten. Before your
 
 > **Say:** "Put Button in the box. Now take Button out. Put Button on the book. Make Button jump off the book. Where is Button now?"
 
-**Your child says or does:** "Button is on the pillow!" The usual mix-up is on and off: they leave Button on the book when you say off. Hold the book up and tilt it: "Off means Button is not on it anymore. Off she comes!"
+**Your child says or does:** "Button is on the floor!" or wherever Button landed. The usual mix-up is on and off: they leave Button on the book when you say off. Hold the book up and tilt it: "Off means Button is not on it anymore. Off she comes!"
 
 *Tip:* Always ask for the whole sentence ("Button is in the box"), not just "in". The next lesson is about whole sentences.
 
@@ -100,7 +100,7 @@ On day 2, reread the story and let your child move Button as you read. Then play
 
 **You need:** Button, the shoebox, a book, the pillow, paper and a pencil
 
-You are a robot with your eyes closed, and a sheet of paper is the robot's memory. Your child puts Button somewhere and tells the robot in a whole sentence: "Button is on the book." Write it on the robot's paper. When they ask "Where is Button?", the robot answers only from its paper. They move Button and update the robot each time. Once, they move Button without telling it, and the robot answers from its old picture and get it wrong. They explain why and give the update. Finish with a question the robot has to reason out: "Is Button on the pillow?" ("No. My picture says Button is in the box.")
+You are a robot with your eyes closed, and a sheet of paper is the robot's memory. Your child puts Button somewhere and tells the robot in a whole sentence: "Button is on the book." Write it on the robot's paper. When they ask "Where is Button?", the robot answers only from its paper. They move Button and update the robot each time. Once, they move Button without telling it, and the robot answers from its old picture and gets it wrong. They explain why and give the update. Finish with a question the robot has to reason out: "Is Button on the pillow?" ("No. My picture says Button is in the box.")
 
 > **Say:** "Beep. My eyes are closed, so I can only use what's on my paper. Tell me exactly where Button went. Uh oh, my paper said Button is on the book. Why was I wrong?"
 
@@ -111,7 +111,7 @@ You are a robot with your eyes closed, and a sheet of paper is the robot's memor
 | If your child... | Try this |
 |---|---|
 | Mixes up to and from ("I got a card to Grandma" when Grandma sent it). | Act it out with a real card. Walk it from Grandma's chair to your child: "It came from Grandma. It went to you." Point back for from and forward for to. |
-| Says off when your child means out (Button is "off the box" after climbing out of it). | Use the box and the book side by side: you climb out of something you were in, and get off something you were on. Do both with Button. |
+| Says off when they mean out (Button is "off the box" after climbing out of it). | Use the box and the book side by side: you climb out of something you were in, and get off something you were on. Do both with Button. |
 | Uses "there" or points instead of saying a position word. | Close your eyes: "I can't see where you're pointing. Tell me with a word: in, on, under?" |
 
 ## Check for understanding
@@ -136,7 +136,7 @@ You are a robot with your eyes closed, and a sheet of paper is the robot's memor
 
 **You need:** Button or another small toy
 
-Take turns being the hider. The seeker covers your child's eyes while the hider puts the toy in, on, under or by something in the room. The hider gives one clue at a time, each with a position word: "It's on something soft." "It's by the window." The seeker can go look after any clue. Finding it after 1 clue scores 3 points, after 2 clues 2 points, after more clues 1 point. The find only counts if the seeker says where it was in a whole sentence: "Button was under the cushion!" The hider's choice is which clue to give first. First to 6 points wins.
+Take turns being the hider. The seeker covers their own eyes while the hider puts the toy in, on, under or by something in the room. The hider gives one clue at a time, each with a position word: "It's on something soft." "It's by the window." The seeker can go look after any clue. Finding it after 1 clue scores 3 points, after 2 clues 2 points, after more clues 1 point. The find only counts if the seeker says where it was in a whole sentence: "Button was under the cushion!" The hider's choice is which clue to give first. First to 6 points wins.
 
 ### Delivery Game (6 min)
 

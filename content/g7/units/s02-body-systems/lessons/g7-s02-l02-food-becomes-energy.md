@@ -164,7 +164,7 @@ Put the piles and drawings away. Beans and rice may stay on the table as scrap f
 ## If your child is ready for more
 
 - Test one condition. Does spit work if the starch jelly is ice cold? Does it work after the spit has been heated? **Adult only:** the heating. Predict first, and explain what this says about enzymes.
-- Use the counts to work out the share of the mass: carbon weighs 12, hydrogen 1 and oxygen 16. What percent of the total mass after the reaction is carbon dioxide?
+- Use the counts to work out the share of the mass: carbon weighs 12, hydrogen 1 and oxygen 16. What percent of the total mass after the reaction is carbon dioxide? (6 carbon dioxide weigh 264 and 6 water weigh 108, so 264 of 372, about 71%.)
 - Open question: suppose a volunteer today had a "window" like St. Martin's. Write the rules you'd insist on before a single experiment.
 
 ## Common mistakes and fixes

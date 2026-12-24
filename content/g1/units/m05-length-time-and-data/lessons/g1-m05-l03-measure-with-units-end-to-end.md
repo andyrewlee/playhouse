@@ -141,9 +141,9 @@ Roll the die and add 4: that is the target, from 5 to 10 clips. Both players get
 
 ### Paper Clip Ruler (8 min)
 
-**You need:** a strip of cardboard from a cereal box about 12 clips long, 10 same-size paper clips, a pencil
+**You need:** a strip of cardboard cut from the long side of a cereal box (about 9 clips long), 8 same-size paper clips, a pencil
 
-Your child lays 10 clips end to end along the cardboard strip, starting right at one end, and traces a line at the end of each clip. They number the spaces 1 to 10. Now it's a ruler. Measure the dinosaur with the new ruler and with real clips: same answer? Then measure three things in your child's room and write the lengths.
+Your child lays 8 clips end to end along the cardboard strip, starting right at one end, and draws a line at the end of each clip. They number the lines 1 to 8. Now it's a ruler. Measure the dinosaur with the new ruler and with real clips: same answer? Then measure three things in your child's room and write the lengths.
 
 ## Connect to life
 

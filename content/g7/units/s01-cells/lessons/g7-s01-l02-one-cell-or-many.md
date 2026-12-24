@@ -178,7 +178,7 @@ Put away the table and the reading. If your child gets stuck, let them move on a
 
 ### Hermits and Cities (15 min)
 
-**You need:** 24 coins or dry beans, a die, two players
+**You need:** about 60 coins or dry beans (24 to start, the rest for food), a die, two players
 
 One player is the Hermits: 6 separate single cells, each with 2 beans of food. The other is the City: one body of 6 joined cells that shares 12 beans. Take turns rolling for the weather. **1 or 2, hard times:** every hermit loses 1 bean; the City loses 6, spread as it likes. **3, attack:** the roller's rival picks one cell and takes all its beans. The City may pay 2 from other cells to save it. **4 or 5, food:** each living hermit gains 1; the City gains 4. **6, split:** a hermit with 2 or more beans may divide into two, sharing its beans; the City gains 1. A cell with no beans dies. After 10 rolls, count beans plus living cells. Highest total wins. Then swap sides. "When was it better to be a hermit?"
 

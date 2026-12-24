@@ -86,7 +86,7 @@ A vacuum bottle has two walls, one inside the other. Between them, most of the a
 
 ### Step 3. Match: words to table cells (10 min)
 
-**Do:** Your child reads the text aloud on their own, from the start through Inside a vacuum bottle. Then, for each number sentence in What happened, they find the table cells that prove it and circle them in matching colors.
+**Do:** Your child reads the text aloud on their own, from the start through Inside a vacuum bottle. Then, for each number sentence in What happened, they find the table cells that prove it and circle them in matching colors. Pause for a mug reading each time the timer goes off.
 
 **Say:** "The text says the open mug lost 13 degrees in the first 10 minutes. The table doesn't say 13 anywhere. So where is it?"
 
@@ -94,7 +94,7 @@ A vacuum bottle has two walls, one inside the other. Between them, most of the a
 
 ### Step 4. Trace: a finger along each line (8 min)
 
-**Do:** Take the 5- and 10-minute readings from your own mugs when the timer goes off. Then your child finds three facts on the graph: which line is which container, where the open mug cooled fastest, and how the bottle's line shows "only 3 degrees." Have them run a finger along each line.
+**Do:** Keep taking a reading from your own mugs each time the timer goes off, until you have 20 minutes of them. In between, your child finds three facts on the graph: which line is which container, where the open mug cooled fastest, and how the bottle's line shows "only 3 degrees." Have them run a finger along each line.
 
 **Say:** "The table has 21 numbers. The graph shows the same numbers as shapes. What does a steep line mean? A flat one?"
 
@@ -110,7 +110,7 @@ A vacuum bottle has two walls, one inside the other. Between them, most of the a
 
 ### Step 6. Add ours: our mugs join the text (8 min)
 
-**Do:** Take the 15- and 20-minute readings. Your child makes a small table of their own data, sketches two lines on the graph or on scrap paper, and writes two sentences describing what happened, each with a number.
+**Do:** Gather your readings. Your child makes a small table of their own data, sketches two lines on the graph or on scrap paper, and writes two sentences describing what happened, each with a number.
 
 **Say:** "Does our test match the pattern in the text? Where is it different, and why might that be?"
 
@@ -183,7 +183,7 @@ Your child copies the open mug column and makes a new column next to it: degrees
 
 1. "The text says that after an hour the open mug was only 8 degrees warmer than the kitchen. Check it with the table." **Answer:** 29°C at 60 minutes; 29 − 21 = 8. It checks.
 2. "On the graph, how can you see that the lid made a big difference?" **Answer:** The covered mug's line stays well above the open mug's line after the start; there's a big gap between them.
-3. "A camping mug has a lid and double walls but no vacuum. Using the diagram, which kinds of heat loss does it still allow, compared with a vacuum bottle?" **Answer:** Air between the walls still lets heat cross by conduction and convection; the lid still stops evaporation.
+3. "A camping mug has a lid and double walls but no vacuum. Using the diagram, which kinds of heat loss does it still allow, compared with a vacuum bottle?" **Answer:** Air between the walls still lets heat cross by conduction and convection; the lid still stops evaporation. If its walls aren't shiny, more heat leaves by radiation too.
 4. "At 20 minutes, the text sentence and the table should agree. Write one true sentence about all three containers at 20 minutes." **Answer:** For example: "At 20 minutes, the open mug was 48°C, the covered mug 55°C and the vacuum bottle 69°C."
 
 **Mastery:** 3 of 4 correct, including item 3.

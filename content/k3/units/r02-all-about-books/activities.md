@@ -44,7 +44,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 **How to play**
 
 1. While your child's out of the room, tape labels onto four books. Put most on the right part, and a few on the wrong part on purpose: a 'front cover' label on a back cover, a 'title page' label on a page of the story.
-2. Two players take turns. On your turn, pick a book, look at one label and call 'Right!' or 'Wrong!'
+2. Two players take turns. On your turn, pick a book, look at one label and call 'Right!' or 'Wrong!' (You know where the mistakes are, so get one wrong on purpose for your child to catch.)
 3. A wrong label you catch: move it to the right part and keep 1 point. If you call a right label wrong, the other player gets the point instead.
 4. Think before you call: a label on a picture page could be a sneaky title page, so check whether the title is there.
 5. When every label has been checked, the player with the most points wins. Next round, your child sets up the mistakes and you hunt.

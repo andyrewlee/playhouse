@@ -14,7 +14,7 @@ Hands-on games for the Unit 4 lessons. The kitchen is your classroom this month:
 | 16 | k1-u04-l4 Plus Signs | k1-u04-m4 Give Me 3 | 09 Plus Sign Paths | 10 Grocery Store: Give Me 3 |
 | 13 to 16 | | Number Road, once or twice a week | | 11 Number Road: Picnic Road |
 
-Lines in bold that start with Say: are things you can say out loud. Food games: check for allergies, cut round foods small, and have your child sit while they eat.
+Lines in bold that start with Say: are things you can say out loud. Food games: check for allergies, cut grapes and cherry tomatoes lengthwise into quarters, and have your child sit while they eat.
 
 ---
 
@@ -37,7 +37,7 @@ Lines in bold that start with Say: are things you can say out loud. Food games: 
 **How to play:**
 1. Fill a basket with 6 play foods. Silly Bear, you and your child sit around the blanket.
 2. Silly Bear shows how once: "Cake, snake." Say them again slowly. They sound alike at the end. Thumbs up!
-3. Take turns being the caller (you whisper your child's pairs to say). The caller says two words, and everyone else shows a thumb.
+3. Take turns being the caller (whisper a pair for your child to say). The caller says two words, and everyone else shows a thumb.
 4. Silly Bear always shows a thumb too, and sometimes the wrong one. Whoever catches Silly Bear's mistake picks the next food from the basket and sets it on the blanket.
 5. When the basket is empty, it's picnic time. Silly Bear says goodbye with a rhyme: "Bye, bye, butterfly!"
 
@@ -48,7 +48,7 @@ Lines in bold that start with Say: are things you can say out loud. Food games: 
 
 **Make it easier:** Use only clear rhymes and clear non-rhymes (cat, hat; cat, sun). Say each word twice. Show your thumb at the same time as your child's.
 
-**Make it harder:** Use pairs that start the same but don't rhyme (cat, cap) so your child listens to the end. They still only judges.
+**Make it harder:** Use pairs that start the same but don't rhyme (cat, cap) so your child listens to the end. They still only judge.
 
 **Safety:** None special.
 
@@ -208,7 +208,7 @@ Lines in bold that start with Say: are things you can say out loud. Food games: 
 - **Where:** kitchen table
 - **Manipulative:** optional: more-fewer-cards
 
-**Why:** Children first compare by looking, then by matching one to one. Matching lets your child check them guess themselves.
+**Why:** Children first compare by looking, then by matching one to one. Matching lets your child check the guess themselves.
 
 **Materials:** two bowls, a snack in pieces (cereal rings, crackers, apple chunks).
 
@@ -392,7 +392,7 @@ Lines in bold that start with Say: are things you can say out loud. Food games: 
 
 **Materials:** the number-road board and spinner. For the theme, use two play-food pieces (a toy strawberry and a toy banana) as the pieces, and put a small plate or a napkin "picnic blanket" past square 10.
 
-**Setup:** The road goes from your child left to them right, 1 to 10. "The strawberry and the banana are going to the picnic!"
+**Setup:** The road goes from your child's left to their right, 1 to 10. "The strawberry and the banana are going to the picnic!"
 
 **The Number Road rules (the same every time):**
 - The road is a straight line, 1 on the left and 10 on the right.

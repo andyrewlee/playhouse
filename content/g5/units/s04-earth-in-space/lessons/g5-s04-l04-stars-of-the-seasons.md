@@ -39,7 +39,7 @@ About 10 minutes.
 
 **Do:** If it's a clear night, go outside for this. If not, show the drawing of Orion.
 
-**Say:** "Every winter, a giant hunter stands in our evening sky. In July you could look all night long and you wouldn't find him. Where does he go?"
+**Say:** "Every winter, a giant hunter stands in our evening sky. In June you could look all night long and you wouldn't find him. Where does he go?"
 
 **Your child:** "The stars move." "They burn out." Collect the ideas and don't judge them.
 

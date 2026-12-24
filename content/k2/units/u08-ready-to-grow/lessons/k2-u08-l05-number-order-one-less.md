@@ -2,7 +2,7 @@
 
 ## At a glance
 
-A toy frog wants to climb a block staircase, but the steps are jumbled and one is missing. Your child fixes the stairs so each step is one more, then walks the frog back down to discover that each step down is one less. On the number path the frog starts on any number and counts on from there ("4... 5, 6, 7") instead of always starting at 1. These two ideas make counting a real tool for adding and taking away in K3.
+A toy frog wants to climb a block staircase, but the steps are jumbled and one is missing. Your child fixes the stairs so each step is one more, then walks the frog back down to discover that each step down is one less. On the number path the frog starts on any number and counts on from there ("4... 5, 6, 7") instead of always starting at 1. These two ideas make counting a real tool for adding and taking away in Kindergarten.
 
 ## Objective
 

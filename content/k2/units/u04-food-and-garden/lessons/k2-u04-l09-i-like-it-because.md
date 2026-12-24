@@ -15,7 +15,7 @@ Kindergarten writers use "a combination of drawing, dictating, and writing" to n
 
 ## Materials
 
-- 3 small snacks your child is allowed to eat, on a plate (a carrot stick, an apple slice and a few peas, or any 3 foods). Check for allergies first.
+- 3 small snacks your child is allowed to eat, on a plate (a thin carrot stick, a thin apple slice and a few peas, or any 3 foods). Check for allergies first, cut hard foods thin, and have your child sit down to taste.
 - Paper and crayons, or the draw-and-write page from `handwriting-paper`.
 - A pencil for you.
 - The book of the week, for Day 2.
@@ -23,7 +23,7 @@ Kindergarten writers use "a combination of drawing, dictating, and writing" to n
 
 ## Before you start (2 minutes)
 
-1. Put the 3 snacks on a plate, and keep one extra piece of one of them hidden in your hand for the mystery taste.
+1. Put the 3 snacks on a plate, and keep one small, extra piece of one of them hidden in your hand for the mystery taste.
 2. On the paper, write lightly at the bottom: **I like ________ because ________.** Leave room for the drawing above.
 3. Think of your own favorite snack and a real reason, to model first.
 

@@ -18,7 +18,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Put 4 spoons in your lap where your child can't see them. Find a small box and a sock. Cut out the picture cards listed (cat, dog, cup, hat, box, fox, bus, dish, watch, brush). On the sorting mat, draw one snake on one side (a little hiss, -s) and two snakes on the other (an extra beat, -es). Have paper and a crayon ready for the made-up creatures, and a die and 12 small snack pieces for the game.
+Five minutes. Put 4 spoons in your lap where your child can't see them. Find a small box and a sock. Cut out the picture cards listed (cat, dog, cup, hat, box, fox, bus, dish and brush, plus a watch from the word meaning cards). On the sorting mat, draw one snake on one side (a little hiss, -s) and two snakes on the other (an extra beat, -es). Have paper and a crayon ready for the made-up creatures, and a die and 12 small snack pieces for the game.
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
@@ -30,7 +30,7 @@ Five minutes. Put 4 spoons in your lap where your child can't see them. Find a s
 
 > **Say:** "Listen hard. I'm holding... spoons. Is that one spoon or more than one? Which hand?" Then: "Now I'm holding a... spoon."
 
-**Your child says or does:** They guess and you show them. The first guess is often luck. Say "Listen to the end: spoon, spoon-ssss. Which one hissed?" Play two more rounds until they use the ending.
+**Your child says or does:** They guess and you show them. The first guess is often luck. Say "Listen to the end: spoon, spoon-zzz. Which one has a little buzz on the end?" Play two more rounds until they use the ending.
 
 ### Step 2. Tap: one beat or two (3 min)
 
@@ -44,7 +44,7 @@ Five minutes. Put 4 spoons in your lap where your child can't see them. Find a s
 
 ### Step 3. Read: shout the more-than-one word (3 min)
 
-**Do:** Read 'One and More' aloud. Slow down before the word for more than one at the end of each pair of lines and let your child shout it.
+**Do:** Read 'One and More' aloud. Slow down before each word for more than one (it comes near the start of the second line) and let your child shout it.
 
 > **Say:** "One cat sat upon a mat. Two... (cats!) sat and had a chat. One fox ran across the hill. Five...?"
 
@@ -79,7 +79,7 @@ On day 2, reread the poem and let your child tap the beats on every more-than-on
 1. Count the 3 cats and circle 3 (choices 2, 3, 4)
 2. Count the 4 foxes and circle 4 (choices 3, 4, 5)
 3. Count the 2 dishes and write 2
-4. Cut and glue: little hiss (-s) or extra beat (-es)? (groups: -s like cats / -es like boxes; cards: dog, brush, hat, dress)
+4. Cut and glue: little hiss (-s) or extra beat (-es)? (groups: -s like cats / -es like boxes; cards: dog, brush, hat, dress) Answer: -s: dog, hat. -es: brush, dress.
 5. Draw one bus. Then draw two buses.
 
 ## If your child needs more support
@@ -138,9 +138,9 @@ You are a robot with one rule: "For more than one, add a little /s/." Test it to
 
 ### More Please (6 min)
 
-**You need:** a bowl of 12 small snack pieces (crackers, grapes, cereal), the picture cards, a die
+**You need:** a bowl of 12 small snack pieces (crackers, cereal, small cubes of cheese), the picture cards, a die
 
-Two players take turns being the shopper. Lay three picture cards face up. The shopper rolls the die (roll again on 4, 5 or 6), picks one of the three cards and asks for that many: "May I have three boxes, please?" or, for a 1, "May I have one box, please?" Said right, with the right ending, your child takes a snack piece. Here's the choice: a card with an extra beat (box, dish, bus) earns 2 pieces, a plain -s card earns 1. A shopkeeper may say a word wrong on purpose ("two dishs"); catching it earns a bonus piece. When the bowl is empty, the one with more pieces wins.
+Two players take turns being the shopper. Lay three picture cards face up. The shopper rolls the die (roll again on 4, 5 or 6), picks one of the three cards and asks for that many: "May I have three boxes, please?" or, for a 1, "May I have one box, please?" Said right, with the right ending, the shopper takes snack pieces. Here's the choice: a card with an extra beat (box, dish, bus) earns 2 pieces, a plain -s card earns 1. A shopkeeper may say a word wrong on purpose ("two dishs"); catching it earns a bonus piece. When the bowl is empty, the one with more pieces wins.
 
 ### Box and Brush Hunt (5 min)
 

@@ -135,7 +135,7 @@ You play a robot that can say only one sound per slip. Your child picks a word, 
 
 **You need:** a sound-box sheet for each player, the short bowl and the long bowl of word slips, a bowl of buttons
 
-Each player has their own sound boxes. On your turn, choose a bowl and have the other player pull a slip and say the word (don't peek). Push one button into a box for each sound, saying each sound as you push, then slide your finger under the boxes and say the whole word. The other player checks. If every sound is right, you score one point for each button you pushed, so long-bowl words score more. If you miss a sound, you score nothing. The first player to 20 points wins. Deciding when to risk the long bowl is the fun part.
+Each player has their own sound boxes. On your turn, choose a bowl and have the other player pull a slip and say the word (don't peek). Push one button into a box for each sound, saying each sound as you push, then slide your finger under the boxes and say the whole word. The other player checks. If every sound is right, you score one point for each button you pushed, so long-bowl words score more. If you miss a sound, you score nothing. The first player to 15 points wins, or whoever has more when the slips run out. Deciding when to risk the long bowl is the fun part.
 
 ### Jump the sounds (5 min)
 

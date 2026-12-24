@@ -69,7 +69,7 @@ But the railroad did not bring good news for everyone. The tracks crossed land w
 
 **Say:** "In history, those little words are where the connections hide."
 
-**Your child:** Usually ends with 6 to 10 tallies. If they tally every and, ask "Does and show a cause?"
+**Your child:** Usually ends with about 5 tallies. If they tally every and, ask "Does and show a cause?"
 
 ### Step 3. Floor race: two companies, one track (7 min)
 

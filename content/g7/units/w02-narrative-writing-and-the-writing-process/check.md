@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, over five or six short sittings of about 30 to 45 minutes each. Writing, revising and publishing a whole story is tiring, so spread it out: for example, items 1 to 4 on one day, items 5, 7 and 8 on the next, item 9 on a third, items 10 and 11 on a fourth, items 12 to 15 on a fifth, and items 6 and 16, M1 and M2 over the last days. Item 16 runs over two or three days by design.
+Do the check after lesson 6, over about ten sittings of 30 to 45 minutes each. Writing, revising and publishing a whole story is tiring, so spread it out: for example, items 1 and 2 on one day, items 3 and 4 on the next, then items 5 and 8, items 7 and 15, item 9, items 10 and 11, item 12, items 13 and 14, and items 6 and 16, M1 and M2 over the last days. Item 16 runs over two or three days by design.
 
 - **Before you start:** have lined paper, a pencil, two colored pencils, the transition cards, the TAP card, the editing checklist, the Praise, Question and Polish sticky notes, the writing job jar and the subject quick write jar, a timer, a copy of Dead Air from lesson 2, and the computer or tablet with a simple writing program. Read the items below yourself.
 - **Your child writes on their own.** Spelling the best they can is fine on items 1 to 5, 7 to 11, 14 and M1; you are checking the parts of each story and how they fit together. Capitals, usage, sentences, punctuation and spelling count on items 12 and 13, which include editing. If you can't read a word, ask your child to read it to you.

@@ -18,7 +18,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Put one snack in a lunch bag or a lidded box where your child can't see it; the lesson uses a crunchy apple. Write four paper strips: "I", "ate", "a crunchy apple", "at snack time". Find a stretchy hair tie. Fold two sheets of paper into three boxes each (or print two narrative frames), one for you and one for them. Take their traced story hand out of their folder. Read My Wiggly Tooth once to yourself.
+Five minutes. Put one snack in a lunch bag or a lidded box where your child can't see it; the lesson uses a crunchy apple. Write four paper strips: "I", "ate", "a crunchy apple", "at snack time". Find a stretchy hair tie. Fold two sheets of paper into three boxes each (or print two narrative frames, which already have the words First, Next and Last on them), one for you and one for them. Take their traced story hand out of their folder. Read My Wiggly Tooth once to yourself.
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
@@ -66,7 +66,7 @@ Five minutes. Put one snack in a lunch bag or a lidded box where your child can'
 
 **Your child says or does:** "First I got in the bath," then "First I got in the bath after dinner."
 
-*Tip:* Write your child's exact words, even if you'd say it differently. They copy them themselves next lesson.
+*Tip:* Write your child's exact words, even if you'd say it differently. Next lesson your child starts writing them.
 
 ## Day 2: Practice
 
@@ -81,8 +81,8 @@ Start day 2 with Don't Drop the Sentence (below). Then your child "reads" their 
 1. First, ...
 2. Next, ...
 3. Last, ... (How did you feel?)
-4. In My Wiggly Tooth, what made the tooth come out? (pictures: apple, cake, carrot)
-5. Stretch it! 'The dog ran.' Where did the dog run? Draw it and tell the longer sentence.
+4. In My Wiggly Tooth, what made the tooth come out? (pictures: apple, cake, carrot) Answer: apple.
+5. Stretch it! 'The dog ran.' Where did the dog run? Draw it and tell the longer sentence. Answer: any place, in a whole sentence, like: The dog ran to the park.
 
 ## If your child needs more support
 

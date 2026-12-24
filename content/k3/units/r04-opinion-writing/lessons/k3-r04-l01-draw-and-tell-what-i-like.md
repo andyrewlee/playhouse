@@ -6,7 +6,7 @@ This lesson opens the opinion writing unit. Your child learns that an opinion is
 
 ## Why it matters
 
-Kindergarten writers compose with drawing, telling and writing together. Saying your child's opinion first, then drawing it with details, gives them something to write about. By the end of the unit they will write 'I like \_\_\_ because \_\_\_' on their own; in 1st grade they will write an opinion with a reason and an ending. Feeling like a writer before spelling is easy keeps them eager.
+Kindergarten writers compose with drawing, telling and writing together. Saying their opinion first, then drawing it with details, gives them something to write about. By the end of the unit they will write 'I like \_\_\_ because \_\_\_' on their own; in 1st grade they will write an opinion with a reason and an ending. Feeling like a writer before spelling is easy keeps them eager.
 
 ## The evidence
 
@@ -61,7 +61,7 @@ Five minutes. Read 'The Best Place in the World' once. Put out the opinion writi
 
 ### Step 5. Write: the word I (2 min)
 
-**Do:** Your child tells you their sentence. Write it under the picture, leaving a space at the start for them to write the capital I.
+**Do:** Your child tells you their sentence. The frame has a gray I like to write over. They write the capital I over the gray one, and you write the rest.
 
 > **Say:** “You say it, I'll write it. But the first word is yours. I is a tall line with a hat and shoes.”
 
@@ -69,7 +69,7 @@ Five minutes. Read 'The Best Place in the World' once. Put out the opinion writi
 
 ## Day 2: Practice
 
-On day 2, play Roll a Detail (below). Then your child makes a second opinion page about a new kind of topic (a food if day 1 was a place), and this time they add two details before you ask. The app's draw screens ask the same: draw, add details, say it. Finish with the printable page.
+On day 2, play Roll a Detail (below). Then your child makes a second opinion page about a new kind of topic (a food if day 1 was a place), and this time they add two details before you ask. Use plain writing paper with a picture box, so there is no gray I to write over: they write the I on their own. The app's draw screens ask the same: draw, add details, say it. Finish with the printable page.
 
 ### Worksheet: I Like...
 

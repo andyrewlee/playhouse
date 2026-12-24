@@ -83,7 +83,7 @@ Now you know a lot about apples. Next time you take a crunchy bite, think about 
 
 **Your child:** Often starts "It has brown spots." Ask "Who is it? Your reader just walked in." Your child adds "This is all about our dog, Biscuit."
 
-**Tip:** Sound spelling is fine. Point to the next finger when your child loses the thread.
+**Tip:** Sound spelling is fine. Point to the next finger when your child loses the thread. If your child writes slowly, stop after two facts and add the third before Day 2.
 
 ### Step 6. Post: tape it up and test it (2 min)
 

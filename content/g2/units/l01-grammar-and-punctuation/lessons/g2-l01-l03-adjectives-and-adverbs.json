@@ -79,14 +79,14 @@
         "say": "Which word fits? Mia carries the eggs ___.",
         "options": [{"text": "careful"}, {"text": "carefully"}],
         "answer": 1,
-        "hints": ["Is the word telling about Mia, or about how she carries?", "Carries is a verb. Words that tell how often end in -ly. Which one?"]
+        "hints": ["Is the word telling about Mia, or about how she carries?", "Carries is a verb. A word that tells how usually ends in -ly. Which one?"]
       },
       {
         "type": "choose",
         "say": "Which word fits? Sam sang the song ___.",
         "options": [{"text": "beautiful"}, {"text": "beautifully"}],
         "answer": 1,
-        "hints": ["Does the word tell about the song, or how Sam sang?", "It comes right after the action and tells how. Which word has the -ly ending?"]
+        "hints": ["Does the word tell about the song, or how Sam sang?", "The word tells how Sam sang. Which word has the -ly ending?"]
       },
       {
         "type": "sort",

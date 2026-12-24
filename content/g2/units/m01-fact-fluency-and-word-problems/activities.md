@@ -12,7 +12,7 @@ These games work on any day of the unit, on top of the lessons. The first two ke
 
 **You need:** three dice, paper, a pencil for each player
 
-Each player starts at 0, and the first to reach 100 exactly wins. On your turn, roll all three dice and choose two of them to add. Say your trick out loud ("6 + 5, that's 5 + 5 and 1 more, 11"), add the sum to your score and write the new total. Near the end the choice matters: at 93 you need a 7, so look for two dice that make exactly 7. If no pair lands you on 100 or under, you skip your turn. For a take-away round, both start at 50, subtract the pair you choose, and race to land exactly on 0, saying the adding fact that checks each step.
+Each player starts at 0, and the first to reach 100 exactly wins. On your turn, roll all three dice and choose two of them to add. Say your trick out loud ("6 + 5, that's 5 + 5 and 1 more, 11"), add the sum to your score and write the new total. Near the end the choice matters: at 93 you need a 7, so look for two dice that make exactly 7. If no pair lands you on 100 or under, you skip your turn. If you get so close that no roll can finish (from 99 you need a 1, and two dice can't make 1), go back 10. For a take-away round, both start at 50, subtract the pair you choose, and race to land exactly on 0, saying the adding fact that checks each step.
 
 **Make it easier:** Roll two dice and always add both, so there is no choice to make, only the fact.
 

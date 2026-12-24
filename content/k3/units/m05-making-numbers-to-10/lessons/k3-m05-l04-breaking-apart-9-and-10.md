@@ -6,7 +6,7 @@ This lesson finishes the breaking-apart work with 9 and 10. Homemade bowling spl
 
 ## Why it matters
 
-Knowing the pairs that make 10 is the key to adding with bigger numbers in 1st grade (8 + 5 is 8 + 2 + 3) and to seeing teen numbers as 10 and some more. Nine is one less than 10, and noticing that helps your child's reason.
+Knowing the pairs that make 10 is the key to adding with bigger numbers in 1st grade (8 + 5 is 8 + 2 + 3) and to seeing teen numbers as 10 and some more. Nine is one less than 10, and noticing that helps your child reason.
 
 ## The evidence
 
@@ -122,7 +122,7 @@ You are a robot with a secret rule: the number that fell is the same as the numb
 |---|---|
 | Counts all 10 pins again after every roll instead of trusting the whole. | Before each roll your child says "10 pins" out loud, and you ask "Did any pins leave the hallway?" Then they count only the standing ones. |
 | Guesses the missing part without checking, like '10 is 7 and 4'. | Put 7 red and 4 yellow on the ten frame: "We ran out of boxes! Take one off. What's the other part now?" |
-| Thinks 10 = 6 + 4 is 'backwards' and wrong. | Put 10 counters on one plate and 6 and 4 on another. "Equals means both sides are the same amount. 10 is the same as 6 and 4." |
+| Thinks 10 = 6 + 4 is 'backwards' and wrong. | Put 10 counters on one plate, and 6 bricks and 4 bricks on another. "Equals means both sides are the same amount. 10 is the same as 6 and 4." |
 
 ## Check for understanding
 

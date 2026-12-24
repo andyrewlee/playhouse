@@ -116,7 +116,7 @@ These two games put two skills from this unit into one task. Play them last, wit
 
 ### k2-u01-m1: Names letters, then counts one kind and says how many
 **Lessons:** k2-u01-l02, k2-u01-l03, k2-u01-l05, k2-u01-l07 **Builds toward:** RF.K.1d, K.CC.4a, K.CC.4b
-**Game:** "Letter Count." Lay out 7 letter cards in a row: m, s, m, a, m, t, s.
+**Game:** "Letter Count." Write the letters m, s, m, a, m, t, s on 7 slips of paper (the card set has only one little m) and lay them in a row.
 **Say:** "Tell me the name of each letter. Now count just the m's. Touch each one. So how many m's?"
 - **Got it:** Names the letters, touches each m once, and says "three" without counting again.
 - **Almost:** Names most letters, or counts after you slow their hand, or recounts to answer "how many".
@@ -125,9 +125,9 @@ These two games put two skills from this unit into one task. Play them last, wit
 
 ### k2-u01-m2: Sorts picture cards into rhyme families and counts each family
 **Lessons:** k2-u01-l01, k2-u01-l08 **Builds toward:** RF.K.2a, K.MD.3
-**Game:** "Rhyme Families." Mix 5 picture cards: cat, hat, mat, bee, tree.
+**Game:** "Rhyme Families." Mix 5 rhyme cards: cat, hat, bat, bee, tree.
 **Say:** "These pictures belong to two rhyme families. Put the ones that rhyme together. How many are in each family?"
-- **Got it:** Makes the cat-hat-mat family and the bee-tree family, and counts 3 and 2.
+- **Got it:** Makes the cat-hat-bat family and the bee-tree family, and counts 3 and 2.
 - **Almost:** Sorts after you say two names together ("cat, hat"), or counts with one slip they fix.
 - **Not yet:** Sorts by something else (color, size), even after you say the names.
 - **Next step:** Play Rhyme Basket with 2 choices, then sort-and-count with toys. Try the families again next week.

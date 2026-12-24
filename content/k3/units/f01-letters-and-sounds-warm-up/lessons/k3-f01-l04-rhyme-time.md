@@ -85,14 +85,14 @@ Play Rhyme Memory (below) with the 5 pairs, then do the worksheet. In the app, a
 
 ### Worksheet: Rhyme Time
 
-**How to run it:** Read each direction aloud and name every picture with your child's first. Say the words slowly and stress the endings. They draw lines between pictures that rhyme and circle the pictures that rhyme with the word you say.
+**How to run it:** Read each direction aloud and name every picture with your child first. Say the words slowly and stress the endings. They draw lines between pictures that rhyme and circle the pictures that rhyme with the word you say.
 
 **What is on the page (with answers):**
 
-1. Draw a line between pictures that rhyme. (left: cat (picture), bee (picture), goat (picture), cake (picture); right: snake (picture), hat (picture), boat (picture), tree (picture))
-2. Circle the pictures that rhyme with dog. (pictures: frog, sun, log, fish)
-3. Circle the pictures that rhyme with sock. (pictures: clock, rock, bus, lock, egg)
-4. Draw a line between pictures that rhyme. (left: fox (picture), hen (picture), bell (picture), bug (picture); right: mug (picture), shell (picture), box (picture), pen (picture))
+1. Draw a line between pictures that rhyme. (left: cat (picture), bee (picture), goat (picture), cake (picture); right: snake (picture), hat (picture), boat (picture), tree (picture)) Answer: cat and hat, bee and tree, goat and boat, cake and snake.
+2. Circle the pictures that rhyme with dog. (pictures: frog, sun, log, fish) Answer: frog, log.
+3. Circle the pictures that rhyme with sock. (pictures: clock, rock, bus, lock, egg) Answer: clock, rock, lock.
+4. Draw a line between pictures that rhyme. (left: fox (picture), hen (picture), bell (picture), bug (picture); right: mug (picture), shell (picture), box (picture), pen (picture)) Answer: fox and box, hen and pen, bell and shell, bug and mug.
 5. Draw two things that rhyme. Tell a grown-up the two rhyming words.
 
 ## If your child needs more support

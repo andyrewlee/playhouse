@@ -21,7 +21,7 @@ About 5 minutes.
 ## Questions to ask
 
 - **Warm-up:** Write duck big and ask, "It has 4 letters. How many sounds do you think it has?"
-- **Ask, don't tell:** "How can 4 letters make only 3 sounds?" "Which box of said follows the rules, and which box plays a trick?" "Why do you think duck ends in ck but book ends in just k?"
+- **Ask, don't tell:** "How can 4 letters make only 3 sounds?" "Which box of said follows the rules, and which box plays a trick?" "Why do you think duck ends in ck but book ends in just k?" (Ck comes right after one short vowel letter, like the u in duck. Book has two vowel letters, so it ends in just k.)
 - **If your child is stuck:** For a pattern word, ask, "Say it slowly. What sound is at the end? What letters can make that sound?" For a tricky word, ask, "Is this one we sound out, or one we know by heart?" For a new word, push a button for each sound together and ask, "What letter could stand for this sound?"
 - **When they get it right:** Ask, "Show me the tricky part of they." Then try a new word with the same pattern: "Can you spell black? What about sheep?"
 - **Come back to it:** In two days, hide two tricky word cards under your child's plate to read and spell. Next week, when your child writes a card or a list, praise every new word they sound out by themselves.

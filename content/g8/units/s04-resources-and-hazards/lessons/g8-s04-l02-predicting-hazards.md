@@ -185,9 +185,9 @@ Leave the machine in its box unless somebody wants to check an answer. A calcula
 
 ### Hold or Run (12 min)
 
-**You need:** the earthquake machine, 20 coins each
+**You need:** the earthquake machine, a pile of 40 coins, paper for the score
 
-One player pulls the string a centimeter at a time. Before each pull, the other decides: hold, or run. Every centimeter that you hold earns 1 coin. If the box slips while you're holding, you lose all the coins from this round. If you run, you keep them, and the round ends. Use the data from Day 1 to decide how long to stay. Play four rounds each, and most coins wins. Afterward, talk about it: when is it worth leaving, if leaving costs you something?
+One player pulls the string a centimeter at a time. Before each pull, the other decides: hold, or run. Every centimeter that you hold earns 1 coin. If the box slips while you're holding, you lose all the coins from this round. If you run, write them down as your score, put the coins back in the pile, and the round ends. Use the data from Day 1 to decide how long to stay. Play four rounds each, and the highest score wins. Afterward, talk about it: when is it worth leaving, if leaving costs you something?
 
 ### Our own hazard report (15 min)
 

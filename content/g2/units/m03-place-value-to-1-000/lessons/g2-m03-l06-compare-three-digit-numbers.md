@@ -16,7 +16,7 @@ About 10 minutes, once.
 - Make three sign cards: >, = and <. Write the words under each: "is greater than", "is equal to", "is less than".
 - Write these pairs on index cards, one number per card: 836 and 863, 482 and 489, 709 and 690, 530 and 530.
 - Make digit cards 0 to 9 on index cards for the game.
-- Set out the paper place-value pieces, paper and a pencil.
+- Set out the paper place-value pieces, paper and a pencil. Building 836 and 863 together takes 16 hundred squares, so cut 6 more, or write 100 on six scraps.
 
 ## Questions to ask
 

@@ -147,4 +147,4 @@ Your child picks two things under 100 dollars they'd like and writes the whole-d
 
 ## Connect to life
 
-Estimating is how grown-ups check money and time all day: two things at 28 and 19 dollars is about 50, so a bill for 74 is wrong; a 98-minute movie that starts at 3 ends around 5. At the store or when planning a trip, ask your child "About how much?" before anyone works it out exactly.
+Estimating is how grown-ups check money and time all day: two things at 28 and 19 dollars is about 50, so a bill for 74 is wrong; a 58-minute show that starts at 3 ends around 4. At the store or when planning a trip, ask your child "About how much?" before anyone works it out exactly.

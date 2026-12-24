@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 8, over two sittings of about 25 minutes and a third sitting for items 21 to 24. Sit side by side and call it a reading game, not a test.
+Do the check after lesson 8, over two sittings of about 25 minutes and a third sitting for items 21 to 24. Item 24 asks about the two-week piece from lesson 8, so save it until that piece is finished. Sit side by side and call it a reading game, not a test.
 
 - **Before you start:** read Beavers: Builders of the Wetland, the two accounts and the three sources (below) yourself. Copy them in large type, with the sources on their own sheet.
 - **Sitting 1 (items 1 to 10):** read Beavers: Builders of the Wetland aloud together, taking turns by part. Read the two accounts together before item 6, and look at the sources before item 7. Your child reads alone in item 10.

@@ -74,7 +74,7 @@
           {
             "type": "circle-picture",
             "prompt": "Circle the things that are colorful.",
-            "pictures": ["rainbow", "crayon", "rock", "balloon", "milk"]
+            "pictures": ["rainbow", "paint", "rock", "kite", "milk"]
           },
           {
             "type": "circle-picture",
@@ -100,7 +100,7 @@
     "screens": [
       {
         "type": "sort",
-        "say": "Noisy or quiet? Soft or hard? Sort each picture.",
+        "say": "Noisy or quiet? Sort each picture.",
         "bins": [{"text": "noisy"}, {"text": "quiet"}],
         "items": [
           {"picture": "drum", "text": "drum", "bin": 0},
@@ -115,7 +115,7 @@
       },
       {
         "type": "sort",
-        "say": "Noisy or quiet? Soft or hard? Sort each picture.",
+        "say": "Noisy or quiet? Sort each picture.",
         "bins": [{"text": "noisy"}, {"text": "quiet"}],
         "items": [
           {"picture": "bell-ring", "text": "bell", "bin": 0},
@@ -130,7 +130,7 @@
       },
       {
         "type": "sort",
-        "say": "Noisy or quiet? Soft or hard? Sort each picture.",
+        "say": "Soft or hard? Sort each picture.",
         "bins": [{"text": "soft"}, {"text": "hard"}],
         "items": [
           {"picture": "teddy", "text": "teddy bear", "bin": 0},
@@ -141,8 +141,8 @@
           {"picture": "key", "text": "key", "bin": 1}
         ],
         "hints": [
-          "Close your eyes. Would it make a lot of sound or a little?",
-          "Is it loud like a drum, or quiet like a book?"
+          "Think of squeezing it. Does it squish?",
+          "Is it soft like a pillow, or hard like a table?"
         ]
       },
       {

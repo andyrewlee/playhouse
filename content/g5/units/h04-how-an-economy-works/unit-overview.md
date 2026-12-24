@@ -22,7 +22,7 @@ It takes about four weeks, with one lesson a week in three days of about 35 minu
 ## Materials for the unit
 
 - Scrap paper (at least 60 quarter sheets), slips, sticky notes, pencils and colored pencils
-- About 100 dry beans and 40 coins or buttons
+- About 110 dry beans and 30 coins or buttons
 - Two pairs of scissors, two rulers, a die, a timer and a calculator
 - Three cups and five small treats or favors to bid for
 - A world map or globe

@@ -153,7 +153,7 @@ One player is the customer and one is the shopkeeper. The customer holds out two
 
 **You need:** number cards 1 to 10, room to jump
 
-Flip a card and everyone reads it. All players jump that many times together, counting aloud, and freeze on the last number. Anyone who does an extra jump, or stops early, sits out the next card. The last player still jumping after five cards wins. Let your child be the card flipper too.
+Flip a card and everyone reads it. All players jump that many times together, counting aloud, and freeze on the last number. Everyone who freezes on the number scores a point; an extra jump, or stopping early, scores nothing. After five cards, most points wins. Let your child be the card flipper too.
 
 ## Connect to life
 

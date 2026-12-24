@@ -40,7 +40,7 @@ Draw a tic-tac-toe board and write a product in each square: 12, 18, 20, 24, 30,
 
 **You need:** paper, a pencil, index cards, beans or coins to mark squares
 
-Each player draws a 3 by 3 board and chooses 9 products from this list to fill it: 18, 21, 24, 28, 32, 35, 36, 42, 48, 54, 56, 63. Choosing is the strategy: some products show up more than others. Write these hard facts on index cards: 3 × 6, 3 × 7, 4 × 6, 4 × 7, 4 × 8, 5 × 7, 4 × 9, 6 × 7, 6 × 8, 6 × 9, 7 × 8, 7 × 9. Take turns drawing a card. The player who draws it breaks it apart out loud ("6 × 8 is 6 × 5 plus 6 × 3, 30 plus 18, 48"), and then every player with that product marks it. If the caller's split is wrong, the other player can fix it and gets a free mark anywhere on their board. Three in a row wins.
+Each player draws a 3 by 3 board and chooses 9 products from this list to fill it: 18, 21, 24, 28, 32, 35, 36, 42, 48, 54, 56, 63. Choosing is the strategy: 18, 24 and 36 each have two cards, and the rest have one. Write these hard facts on index cards: 2 × 9, 3 × 6, 3 × 7, 3 × 8, 6 × 6, 4 × 6, 4 × 7, 4 × 8, 5 × 7, 4 × 9, 6 × 7, 6 × 8, 6 × 9, 7 × 8, 7 × 9. Take turns drawing a card. The player who draws it breaks it apart out loud ("6 × 8 is 6 × 5 plus 6 × 3, 30 plus 18, 48"), and then every player with that product marks it. If the caller's split is wrong, the other player can fix it and gets a free mark anywhere on their board. Three in a row wins.
 
 **Make it easier:** Write the split on each card (6 × 8 = 6 × 5 + 6 × 3), so your child only adds the two products.
 

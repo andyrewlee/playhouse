@@ -109,7 +109,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 **Make it easier:** Use 5 animals and lay out the first split for your child to copy.
 
-**Make it harder:** Use 8 to 10 animals and ask your child to find a split where both beds have the same number.
+**Make it harder:** Use 8 or 10 animals and ask your child to find a split where both beds have the same number.
 
 ## Two Basket Toss
 

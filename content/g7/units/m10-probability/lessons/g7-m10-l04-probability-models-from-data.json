@@ -33,8 +33,8 @@
   "checks": [
     {
       "id": "g7-m10-l04-c1",
-      "prompt": "Say: 'A paper cup was tossed 50 times. It landed on its side 31 times, open end up 7 times and open end down 12 times. Make a probability model from the data. Do the three outcomes seem equally likely?'",
-      "lookFor": "Side 31/50 = 0.62, up 7/50 = 0.14, down 12/50 = 0.24, which add to 1. They don't seem equally likely: each would be about 1/3 if they were, and side is far more common.",
+      "prompt": "Say: 'A small tissue box was tossed 50 times. It landed flat 33 times, on a long side 12 times and on an end 5 times. Make a probability model from the data. Do the three outcomes seem equally likely?'",
+      "lookFor": "Flat 33/50 = 0.66, long side 12/50 = 0.24, end 5/50 = 0.1, which add to 1. They don't seem equally likely: each would be about 1/3 if they were, and flat is far more common.",
       "ifNotYet": "Write each count over 50 before turning it into a decimal, and add the three decimals to check for 1. Ask 'If the three were equally likely, about how many of the 50 tosses would each get?' Build one model from data a day for a week.",
       "standards": ["7.SP.C.7.b"],
       "milestone": "All checks right on one day, with each judgment backed by the data."
@@ -49,9 +49,9 @@
     },
     {
       "id": "g7-m10-l04-c3",
-      "prompt": "Say: 'Someone made a probability model for a spinner: A is 0.5, B is 0.3 and C is 0.3. What's wrong with it? Eli spun a different spinner 12 times and got red 7 times and blue 5 times, and says red is more likely. What do you think?'",
-      "lookFor": "The first model's probabilities add to 1.1, more than 1, so it can't be right. For Eli: 12 spins is too few to tell; 7 and 5 are close, and a fair spinner often gives counts like that. Eli should spin many more times.",
-      "ifNotYet": "Always add the probabilities of a model and ask 'Is it exactly 1?' For small experiments, flip a coin 12 times a few times over and look at how uneven the counts can be. Ask again in a few days.",
+      "prompt": "Say: 'Someone made a probability model for a spinner: A is 0.5, B is 0.2 and C is 0.2. What's wrong with it? Eli spun a different spinner 10 times and got red 6 times and blue 4 times, and says red is more likely. What do you think?'",
+      "lookFor": "The first model's probabilities add to 0.9, less than 1, so some of the chance is missing. For Eli: 10 spins is too few to tell; 6 and 4 are close, and a fair spinner often gives counts like that. Eli should spin many more times.",
+      "ifNotYet": "Always add the probabilities of a model and ask 'Is it exactly 1?' For small experiments, flip a coin 10 times a few times over and look at how uneven the counts can be. Ask again in a few days.",
       "standards": ["7.SP.C.7.b", "MP3"],
       "milestone": "All checks right on one day, with each judgment backed by the data."
     }

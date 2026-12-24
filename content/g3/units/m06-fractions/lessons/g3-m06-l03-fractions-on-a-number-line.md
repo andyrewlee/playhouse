@@ -140,9 +140,9 @@ Tape a line 2 meters long on the floor, or chalk it outside. Split it into 8 equ
 
 ### Fraction Clothesline (6 min)
 
-**You need:** a string, clothespins or paper clips, index cards, the fraction strips
+**You need:** a string, clothespins or paper clips, small cards or sticky notes, a second piece of string
 
-Tie a string between two chairs and clip a 0 card at one end and a 1 card at the other. Your child hangs cards for 1/2, 1/4, 3/4, 1/3, 2/3, 1/8 and 7/8 by eye, then checks each with the matching strip held against the string from 0. While they look away, move one card to a wrong spot; they find it and explain. Then switch: your child hides a mistake for you.
+Tie a string between two chairs and clip a 0 card near one end and a 1 card near the other. Cut the second string exactly as long as the space from 0 to 1. Your child hangs cards for 1/2, 1/4, 3/4, 1/3, 2/3, 1/8 and 7/8 by eye, then checks each one by folding the second string into halves, fourths, eighths or thirds and holding it against the line from 0. While they look away, move one card to a wrong spot; they find it and explain. Then switch: your child hides a mistake for you.
 
 ## Connect to life
 

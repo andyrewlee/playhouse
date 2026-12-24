@@ -76,7 +76,7 @@ Now, whenever there's a storm, Rosa brings me the flashlight before the lights e
 
 ### Step 3. Swap: tell it from outside (5 min)
 
-**Do:** Reread the first two sentences aloud, changing I and my to Kai and Kai's.
+**Do:** Reread the first paragraph aloud, changing our to the family's, my to Kai's and I to Kai.
 
 **Say:** "Who tells the real story? How do you know? Now you heard it from outside. What did we lose?"
 

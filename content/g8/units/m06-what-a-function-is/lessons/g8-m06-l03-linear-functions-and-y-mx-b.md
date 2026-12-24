@@ -13,7 +13,7 @@ Earlier this year your child wrote equations like y = mx + b for lines. This les
 About 10 minutes.
 
 - Six identical plastic or paper cups that nest (party cups work well) and a ruler or tape measure in centimeters.
-- Grid paper with both axes numbered from −8 to 12, and colored pencils in three colors.
+- Two grids on grid paper: one for the cups, with cups across (0 to 6) and centimeters up (0 to 20), and one with both axes numbered from −8 to 12. Colored pencils in three colors.
 - Write three equations on index cards: y = 3x + 1, y = 3x − 4 and y = −x + 6.
 - Write two tables on paper. Table A: x 0, 2, 4, 6 and y 3, 8, 13, 18. Table B: x 1, 2, 3, 4 and y 2, 5, 10, 17.
 - Write three equations to rewrite: 2x + y = 7, y − 4 = 3x and y = 6.
@@ -50,7 +50,7 @@ About 10 minutes.
 
 **Say:** "Equal steps up for equal steps across. What shape do you get? Where does the line cross the y-axis?"
 
-**Your child:** "A straight line. It crosses at 11." Many say 12, reading the first row. Ask "12 is how tall at how many cups?" (1.) "The y-axis is 0 cups. Take one lip off: 11." Then: "So the height is h = 1n + 11. For 50 cups, 50 + 11 = 61 cm." Compare with the guess from Step 1. "That's about up to your waist."
+**Your child:** "A straight line. It crosses at 11." Many say 12, reading the first row. Ask "12 is how tall at how many cups?" (1.) "The y-axis is 0 cups. Take one lip off: 11." Then: "So the height is h = 1n + 11. For 50 cups, 50 + 11 = 61 cm." Compare with the guess from Step 1. "On the floor, that's only a little above your knee."
 
 ### Step 4. Explain: why the step never changes (6 min)
 

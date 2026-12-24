@@ -25,7 +25,7 @@ About 5 minutes.
 - **Ask, don't tell:** "Teddy slept from 2:45 to 3:20. Was that more or less than an hour? How do you know before you count?" "Where is a good place to stop on the way from 2:45 to 3:20? Why there?"
 - **If your child is stuck:** Shrink it to one hop: "Turn the long hand from 2:45 to 3:00. How many minutes did it move?" Write that number on the strip, then ask about 3:00 to 3:20. If it still slips, turn the hand together while you both count by 5s.
 - **When they get it right:** "Could you hop a different way, like 2:45 to 2:50 first, and get the same answer? Show me." Then: "Is Teddy right that 320 take away 245 tells us the minutes?"
-- **Come back to it:** In two days, ask how long a show or a car trip took, from the real start and end times. Next week, give 9:48 to 10:15 with no clock on the table.
+- **Come back to it:** In two days, ask how long a show or a car trip took, from the real start and end times. Next week, give 8:47 to 9:16 with no clock on the table. (29 minutes.)
 
 ## Day 1: Teach
 

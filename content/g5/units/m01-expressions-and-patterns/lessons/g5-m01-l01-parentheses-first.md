@@ -120,7 +120,7 @@ You are the cheap calculator. Your child types 3 × 5 + 2 and you say "15, plus 
 - **Ignoring the parentheses and working left to right, so 3 × (5 + 2) becomes 15 + 2.** Draw the cup around 5 + 2 and have your child write its value inside before touching anything else.
 - **Adding first because "plus" comes first in the story, so 3 × 5 + 2 becomes 3 × 7.** Build it with cups: 3 cups of 5 and 2 loose pennies. The loose pennies are not in any cup, so they wait.
 - **Doing every times before any divide, so 36 ÷ 2 × 3 becomes 36 ÷ 6.** Put a finger at the left end and slide right. Do whichever of × or ÷ the finger reaches first.
-- **Putting parentheses where they change nothing, like 6 + (4 × 2), and expecting a new value.** Evaluate it with and without the parentheses side by side. Same value: the cup only matters when it makes a + or - happen before a × or ÷.
+- **Putting parentheses where they change nothing, like 6 + (4 × 2), and expecting a new value.** Evaluate it with and without the parentheses side by side. Same value: the cup can only change the answer when it changes which step you do first.
 
 ## Quick check
 

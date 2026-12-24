@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Ten minutes, the night before. Cut the letter cards and shuffle them into an uppercase pile and a lowercase pile. Put the cards for your child's first name (first letter big, the rest small) in an envelope with their name written big on the front. Pick 6 lowercase cards they surely know and 2 you're unsure of. Keep the alphabet chart and a pencil by your chair.
+Ten minutes, the night before. Cut the letter cards and shuffle them into an uppercase pile and a lowercase pile. Put the cards for your child's first name (first letter big, the rest small) in an envelope with their name written big on the front. If a letter comes twice, as in Anna, write the extra one on a scrap of paper. Pick 6 lowercase cards they surely know and 2 you're unsure of. Keep the alphabet chart and a pencil by your chair.
 
 ## Questions to ask
 
@@ -81,7 +81,7 @@ Ten minutes, the night before. Cut the letter cards and shuffle them into an upp
 
 ## Day 2: Practice
 
-Start with Partner Memory (below), with 2 or 3 of your child "not yet" letters in the pairs. Then the worksheet. The app's matching screens are the same job as the cards, so do them right after Memory, while the shapes are fresh.
+Start with Partner Memory (below), with 2 or 3 of your child's "not yet" letters in the pairs. Then the worksheet. The app's matching screens are the same job as the cards, so do them right after Memory, while the shapes are fresh.
 
 ### Worksheet: Letter Partners
 
@@ -92,7 +92,7 @@ Start with Partner Memory (below), with 2 or 3 of your child "not yet" letters i
 1. Draw a line from each big letter to its small partner. (left: A, B, D, G, R; right: d, r, a, g, b)
 2. Draw a line from each big letter to its small partner. (left: E, H, N, Q, T; right: n, t, q, e, h)
 3. Trace each letter and say its name. b d p q
-4. Cut out the letters. Glue big letters on one side and small letters on the other. (groups: Big (uppercase) / Small (lowercase); cards: M, m, S, f, K, y)
+4. Cut out the letters. Glue big letters on one side and small letters on the other. (groups: Big (uppercase) / Small (lowercase); cards: M, m, S, f, K, y) Answer: Big: M, S, K. Small: m, f, y.
 
 ## If your child needs more support
 

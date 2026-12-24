@@ -241,7 +241,7 @@
       {
         "type": "choose",
         "say": "What did Dot hop on?",
-        "options": [{"text": "a log"}, {"text": "a pig"}, {"text": "a hat"}],
+        "options": [{"text": "a log"}, {"text": "a mop"}, {"text": "a hat"}],
         "answer": 0,
         "hints": [
           "Think back to the book. What happened in that part?",

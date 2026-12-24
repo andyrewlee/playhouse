@@ -153,7 +153,7 @@ Take turns. The lock maker secretly multiplies two primes and shows only the pro
 
 **You need:** the prime pool of paper squares in the middle of the table, the target cards, paper and a pencil
 
-Shuffle the target cards and lay four face up: this is the shop. On your turn, buy one target by taking its exact prime factorization from the pool and saying it aloud ("84 is 2, 2, 3 and 7"). Keep the primes with the card you bought and flip a new card into the shop. If you take the wrong primes, the other player can call "refund" and take the card. The pool runs out, so choices matter: grab 72 early and you use five primes, two of them scarce 3s, and your opponent may be stuck. When nobody can buy anything, add up the numbers on your cards. The bigger total wins.
+Shuffle the target cards and lay four face up: this is the shop. On your turn, buy one target by taking its exact prime factorization from the pool and saying it aloud ("84 is 2, 2, 3 and 7"). Keep the primes with the card you bought and flip a new card into the shop. If you take the wrong primes, the other player can call "refund" and take the card. The pool runs out, so choices matter: grab 72 early and you use five primes, three of them the 2s that almost every card needs, and your opponent may be stuck. When nobody can buy anything, add up the numbers on your cards. The bigger total wins.
 
 ### Prime Hunt (10 min)
 

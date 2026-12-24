@@ -94,7 +94,7 @@ Your child writes on the printed page; the four transition piles may stay on the
 2. Kofi writes to the parks department: "Our pool closes at 6 p.m. ___, families who work until 5:30 can barely swim at all." Fill the blank. (Choose: For instance, Consequently, Admittedly.)
 3. Fill the blank: "___ a later closing time would cost more for lifeguards, the pool could charge a small evening fee." (Choose: Although, Because, For example.)
 4. Combine these two sentences with a clause that starts with which: "The town spends $2,000 a year on new soccer nets. This is more than the cost of storing the old ones properly."
-5. Which sentence uses the right link? (a) "Students lose focus after lunch. For instance, a short walk could help them refocus." (b) "Students lose focus after lunch. Consequently, a short walk outside could help them refocus." (c) "Students often lose focus after lunch. In one study at our school, for instance, quiz scores dropped in the period after lunch."
+5. Which sentence uses the right link? (a) "Students lose focus after lunch. For instance, a short walk could help them refocus." (b) "Students lose focus after lunch. Consequently, lunch starts at 11:45." (c) "Students often lose focus after lunch. In one study at our school, for instance, quiz scores dropped in the period after lunch."
 6. Lucía wrote this for the town newsletter. Rewrite it with at least three links: "Our town should build a covered bus stop on Birch Avenue. Riders wait in the rain. The bus is often late. Some people say a shelter costs too much. A simple shelter costs less than a single streetlight."
 7. List four things a strong argument conclusion can do.
 8. Tunde's conclusion has two problems. Find and fix them: "So that's why we should have a bike lane on River Road. Also, bike lanes help the environment by cutting pollution."
@@ -106,7 +106,7 @@ Your child writes on the printed page; the four transition piles may stay on the
 2. Consequently.
 3. Although.
 4. Answers vary, such as "The town spends $2,000 a year on new soccer nets, which is more than the cost of storing the old ones properly."
-5. (c). In (a), the walk is not an example of losing focus. In (b), a walk is a solution, not a result.
+5. (c). In (a), the walk is not an example of losing focus. In (b), the time lunch starts is not a result of losing focus.
 6. Answers vary, such as "Our town should build a covered bus stop on Birch Avenue because riders wait in the rain, and the bus is often late. Admittedly, some people say a shelter costs too much. However, a simple shelter costs less than a single streetlight."
 7. Restate the claim in new words, wrap up the reasons, briefly recall the answer to the other side, and end with a call to action or final thought. (Echoing the hook is a bonus.)
 8. It doesn't wrap up the reasons ("that's why" points back without saying them), and it adds a reason (the environment) the argument never proved. A fix names the body's reasons and ends with a call to action.

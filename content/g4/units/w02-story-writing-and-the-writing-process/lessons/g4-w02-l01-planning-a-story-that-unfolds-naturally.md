@@ -182,7 +182,7 @@ Hand over this broken plan: "Card 1: Mrs. Ortiz gives Maya the key. Card 2: Maya
 
 **You need:** the SO and BUT cards, the beans
 
-For 2 to 4 players. Deal two cards to each player. Someone starts with a want: "Kofi wanted to surprise his dad with breakfast." On your turn, choose one of your cards, add a sentence that starts with that word ("But the eggs were all gone.") and draw a new card. A sentence that follows earns a bean. If another player says "Does that unfold?" and the table agrees it came from nowhere, the challenger takes the bean. Instead of a card, you may call "Ending!": an ending that ties back to the want earns 3 beans, a weak one earns nothing and play goes on. Most beans when the story ends wins. The real choice: the easy SO, or the BUT that makes the story harder and better?
+For 2 to 4 players. Deal two cards to each player. Someone starts with a want: "Kofi wanted to surprise his dad with breakfast." On your turn, choose one of your cards, add a sentence that starts with that word ("But the eggs were all gone.") slide the card under the pile and draw a new one. A sentence that follows earns a bean. If another player says "Does that unfold?" and the table agrees it came from nowhere, the challenger takes the bean. Instead of a card, you may call "Ending!": an ending that ties back to the want earns 3 beans, a weak one earns nothing and play goes on. Most beans when the story ends wins. The real choice: the easy SO, or the BUT that makes the story harder and better?
 
 ### Narrator switch (6 min)
 

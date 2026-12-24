@@ -17,7 +17,7 @@ About 10 minutes.
 - Draw a big funnel on paper with three slots, top to bottom: General observation, Moving in, Focus. Write the three camel sentences from Step 1 on three cards.
 - Three envelopes, and nine paper slips with the octopus facts from Step 3.
 - A nonfiction book or magazine with pictures.
-- Six cards with the sea turtle facts for Day 2, sticky notes, colored pencils, lined paper and a pencil.
+- Six cards with the sea turtle facts for Day 2 (they are printed on the Day 2 page), sticky notes, colored pencils, lined paper and a pencil.
 
 ## Questions to ask
 
@@ -33,7 +33,7 @@ About 10 minutes.
 
 by Sam
 
-Most sea animals that get hunted have some kind of armor. Crabs have hard shells, sea turtles have tough shells, and many small fish swim in huge groups called schools so that a hunter can't pick out just one. The octopus has no shell, no bones and no school to hide in. Its body is soft enough for a shark or an eel to swallow. Even so, the octopus is very good at staying alive. In this piece, you'll learn the three main tricks an octopus uses to escape: squeezing, hiding and squirting ink.
+Most sea animals that get hunted have some way to protect themselves. Crabs have hard shells, sea turtles have tough shells, and many small fish swim in huge groups called schools so that a hunter can't pick out just one. The octopus has no shell, no bones and no school to hide in. Its body is soft enough for a shark or an eel to swallow. Even so, the octopus is very good at staying alive. In this piece, you'll learn the three main tricks an octopus uses to escape: squeezing, hiding and squirting ink.
 
 **A Body That Squeezes**
 
@@ -69,7 +69,7 @@ Squeezing into small spaces, changing color and disappearing behind ink all help
 
 **Say:** "Does the focus sentence match the headings? Count the tricks."
 
-**Your child:** Often underlines "The octopus has no shell" as the observation. Ask "Is that about many animals, or one?" The observation is "Most sea animals that get hunted have some kind of armor." The focus names three tricks in the same order as the headings.
+**Your child:** Often underlines "The octopus has no shell" as the observation. Ask "Is that about many animals, or one?" The observation is "Most sea animals that get hunted have some way to protect themselves." The focus names three tricks in the same order as the headings.
 
 ### Step 3. File: octopus facts into envelopes (7 min)
 

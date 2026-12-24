@@ -212,7 +212,7 @@
       {
         "type": "choose",
         "say": "Listen and choose flat or solid. A ball. Is it flat or solid?",
-        "options": [{"text": "flat"}, {"picture": "ball", "text": "solid"}],
+        "options": [{"text": "flat"}, {"text": "solid"}],
         "answer": 1,
         "hints": [
           "Picture holding the real thing. Can you hold it all the way around?",
@@ -232,7 +232,7 @@
       {
         "type": "choose",
         "say": "A box of crayons. Is it flat or solid?",
-        "options": [{"text": "flat"}, {"picture": "box", "text": "solid"}],
+        "options": [{"text": "flat"}, {"text": "solid"}],
         "answer": 1,
         "hints": [
           "Picture holding the real thing. Can you hold it all the way around?",

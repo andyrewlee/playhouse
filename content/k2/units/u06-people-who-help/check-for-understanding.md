@@ -29,7 +29,7 @@ This is not a test. It is a few short games in week 24 (and moments you notice d
 **Say:** "Say it slowly, all the way to the end. What's the very last sound in moon?" Then: bus, house, cat, van.
 - **Got it:** gives the last sound for 4 of 5 (moon /n/, bus /s/, house /s/, cat /t/, van /n/). **Next:** play "same ending?" in the car: "Do bus and house end the same?"
 - **Almost:** gets stretchy endings (moon, bus) but not the quick /t/ in cat, or needs a choice of two. **Next:** practice stop endings by saying the word, then just the end: "cat ... /t/." Play "Mail a Last Sound" with /t/ and /n/ only.
-- **Not yet:** gives the first sound or the whole word. **Next:** this is common at 4 to 5. Keep to stretchy endings only, with the hand-slide down the arm, a few times a week. K3 makes it secure.
+- **Not yet:** gives the first sound or the whole word. **Next:** this is common at 4 to 5. Keep to stretchy endings only, with the hand-slide down the arm, a few times a week. Kindergarten makes it secure.
 
 ### c03. Names and sounds of W and V
 **Lessons:** k2-u06-l02 · **CCSS:** RF.K.1d, RF.K.3a
@@ -65,7 +65,7 @@ This is not a test. It is a few short games in week 24 (and moments you notice d
 **Say:** "Who made this book? Who wrote the words? Who drew the pictures? Where is the author's name?"
 - **Got it:** says (or shows with gestures) that the author writes the words and the illustrator draws the pictures, and points to the author's name on the cover with a little help. **Next:** at every read-aloud, let your child find and "read" the author's name first.
 - **Almost:** knows one of the two jobs, or needs you to start the sentence ("The illustrator ___"). **Next:** use the hand signs: writing hand for author, drawing circles for illustrator, at every book this week.
-- **Not yet:** mixes up the two words. **Next:** keep saying both at every book. Kindergarten asks for this "with prompting and support," so K3 keeps working on it.
+- **Not yet:** mixes up the two words. **Next:** keep saying both at every book. Kindergarten asks for this "with prompting and support," so Kindergarten keeps working on it.
 
 ### c13. Ask for help, ask to find out, tell who is talking
 **Lessons:** k2-u06-l09 · **CCSS:** SL.K.3, L.K.1d
@@ -126,7 +126,7 @@ This is not a test. It is a few short games in week 24 (and moments you notice d
 ### c11. Heavier and lighter
 **Lessons:** k2-u06-l08 · **CCSS:** K.MD.1, K.MD.2
 **Play:** Mail Carrier Package Sort.
-**You need:** the hanger balance; 3 pairs: a can and a sponge, a shoe and a sock, a big balloon (or pillow) and a potato
+**You need:** the hanger balance; 3 pairs: a can and a sponge, a shoe and a sock, a big balloon (or an empty cereal box) and a potato
 **Say:** "Which package is heavier? Which is lighter? How can you check?"
 - **Got it:** compares all 3 pairs by hefting or with the balance, including the big-but-light balloon, and says "heavier" and "lighter." **Next:** order 3 things from lightest to heaviest.
 - **Almost:** compares correctly but says "bigger" for heavier, or gets the balloon wrong until testing. **Next:** echo the exact word ("Yes, and it's heavier") and play the package sort again with a surprise package.
@@ -161,7 +161,7 @@ These two games put two skills from this unit into one task. Play them last, wit
 - **Got it:** Says the book is heavier and says /k/ for book.
 - **Almost:** Says heavier after holding them again, or the last sound after you stretch the word ("boo...k").
 - **Not yet:** Picks at random, or says the first sound or the whole word.
-- **Next step:** Compare weights at the grocery store and play Last Sound I Spy in the car.
+- **Next step:** Compare weights at the grocery store. In the car, name things you see and ask for the last sound of each.
 
 ## Record table (for you; your child does not see it)
 

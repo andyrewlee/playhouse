@@ -42,7 +42,7 @@ Which one doesn't belong? Show your child the row. **Say: Three of these are fri
 
 Show once with a square card, running your finger along each side. **Say: Straight, corner. Straight, corner. Pointy corners!** Tip it onto a corner. **Say: Is it still a square? Let's check. Yes!** Hold up the rectangle. **Say: Is this one a square too? Why not?** Wait for any idea. **Say: Corners, but long. Not a square.**
 
-Open the app beside your child. A square turns, then they tap the square or the circle and drag a square home. **Say: You found the pointy corners!** No screen? Hold up pairs of cards.
+Open the app beside your child. They see a square and a tipped square, then tap the square or the circle and drag a square home. **Say: You found the pointy corners!** No screen? Hold up pairs of cards.
 
 ### 4. Play it (5-8 min, off screen, session B)
 
@@ -54,7 +54,7 @@ On your turn, now and then deliver a circle to the square house. **Say: Knock kn
 
 *The tipped square often goes to "nobody's house."* **Say: Let's turn it back. Straight sides, pointy corners. Which house now?** If the rectangle comes up, it goes to a "lost mail" spot: corners, but too long.
 
-The game ends when the pile is empty. Your child counts the mail in each house with you, and each house "turns on its light" (they color one window on the mat).
+The game ends when the pile is empty. Your child counts the mail in each house with you, and each house "turns on its light" (they scribble a yellow light in it).
 
 **Square Hunt.** Then take turns finding one square in the room: a sticky note, a floor tile, a napkin. The finder traces it and says "square!" After two finds each, the hunt is done. The color page is there if your child wants it. Past 10 minutes? Take a 1-minute freeze dance break.
 

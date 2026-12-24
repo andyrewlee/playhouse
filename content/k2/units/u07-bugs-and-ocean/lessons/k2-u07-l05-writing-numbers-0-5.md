@@ -11,14 +11,14 @@ Three upside-down cups each hide some toy bugs, and nobody can tell how many wit
 
 ## Why it matters
 
-The Kindergarten standard asks children to write numbers and to show a count with a written numeral, with 0 for a count of nothing (CCSS K.CC.3). K2 starts with 0 to 5; Kindergarten goes to 20. By age 5 many children recognize numerals and, with support, write some [ELOF 2015]. Freehand writing is worth more than tracing: in five-year-olds, printing freehand (not tracing or typing) switched on the brain's reading networks [James & Engelhardt 2012]. Reversals are common; model the correct form without drilling. Linking each numeral to a real count is what makes the symbol mean something [Frye et al. 2013].
+The Kindergarten standard asks children to write numbers and to show a count with a written numeral, with 0 for a count of nothing (CCSS K.CC.3). Pre-K 4 starts with 0 to 5; Kindergarten goes to 20. By age 5 many children recognize numerals and, with support, write some [ELOF 2015]. Freehand writing is worth more than tracing: in five-year-olds, printing freehand (not tracing or typing) switched on the brain's reading networks [James & Engelhardt 2012]. Reversals are common; model the correct form without drilling. Linking each numeral to a real count is what makes the symbol mean something [Frye et al. 2013].
 
 ## Materials
 
 - **numeral-cards** 0 to 5, and **dot-cards** 0 to 5 (dice layout)
 - A baking tray or plate with a thin layer of salt, flour or sugar (a "sand tray")
 - **handwriting-paper** (the 3-row page) and crayons
-- 5 small toy bugs or fish, or **counters**, or cereal pieces
+- 6 small toy bugs or fish, or **counters**, or cereal pieces (10 for the computer science twist)
 - 3 small cups that you can't see through
 - Sticky notes
 - Day 2: a cup of water and a paintbrush, for writing on a sidewalk, fence or chalkboard
@@ -75,7 +75,7 @@ The Kindergarten standard asks children to write numbers and to show a count wit
 - **Ask, don't tell:** "Where do you think every number starts?" and "How do you know your 5 is the right way round?" Then write a backwards 3 yourself and say proudly, "Done! Is my three right? How can you check with the card?"
 - **If your child is stuck:** "Put your finger on the top dot. Say the chant with me." Trace the numeral card together with one finger, then let your child write that numeral alone in the salt.
 - **When they get it right:** "Why did we write a zero on the empty cup instead of leaving it blank?" Then label real things: the number of plates on the table, or the bath toys in the tub.
-- **Come back to it:** In a day or two, ask your child to write the number of grapes on their plate with no warm-up. Later in the week, paint numerals with water on the sidewalk and watch where each one starts.
+- **Come back to it:** In a day or two, ask your child to write the number of crackers on their plate with no warm-up. Later in the week, paint numerals with water on the sidewalk and watch where each one starts.
 
 ## Day 2: practice in a new format
 
@@ -97,7 +97,7 @@ Indoors: chalk on a chalkboard, or a finger on a steamy bathroom mirror.
 ## If it's easy (extend)
 
 1. **Write from hearing only:** you say "four", your child writes it with no card in sight.
-2. **Up to 10:** introduce 6 ("curve down like a slide, roll into a ball") and 7 ("across the sky, down the slide"). Writing 6 to 10 is a K3 goal, so this is a bonus only.
+2. **Up to 10:** introduce 6 ("curve down like a slide, roll into a ball") and 7 ("across the sky, down the slide"). Writing 6 to 10 is a Kindergarten goal, so this is a bonus only.
 3. **A counting book:** one page each for 0 to 5. Your child draws that many bugs and writes the numeral.
 
 ## Computer science twist
@@ -106,7 +106,7 @@ Indoors: chalk on a chalkboard, or a finger on a steamy bathroom mirror.
 
 ### Bug data under the cups (6 min)
 
-**You need:** 4 paper or plastic cups, 5 toy bugs (or counters), sticky notes, a crayon
+**You need:** 4 paper or plastic cups, 10 toy bugs (or counters), sticky notes, a crayon
 
 Put bugs under 4 cups while your child watches: 3, 1, 5 and 0. **Store:** your child counts each group, writes the numeral on a sticky note, sticks it on the cup and covers the bugs. **Find:** you play a robot that can't lift cups and can only read labels: "Which cup has 5 bugs? Which has none?" Your child answers from the labels, then lifts to check. **Change:** add 1 bug to the cup labeled 3; your child crosses out 3 and writes 4. **Delete:** empty the cup labeled 1; what should it say now? (0.) Finish with one label written wrong on purpose (2 on the cup with 5) for your child to find.
 

@@ -32,8 +32,8 @@
     {
       "id": "g3-r02-l04-c1",
       "prompt": "Point to the paragraph about skin. Ask: 'How are the sentences in this paragraph connected? Which words show you?'",
-      "lookFor": "Contrast and cause and effect: frogs have smooth, moist skin but toads have dry, bumpy skin (contrast); a frog's skin dries out quickly, so frogs stay near water; a toad's skin holds water better, and as a result toads live farther from ponds (cause and effect). Your child names the signal words.",
-      "ifNotYet": "Highlight so and as a result in one color and but in another. Ask 'What does so tell us? What does but tell us?' Then try again.",
+      "lookFor": "Contrast and cause and effect: frogs have smooth, moist skin and toads have dry, bumpy skin (contrast); a frog's skin dries out quickly, so frogs stay near water; a toad's skin holds water better, and as a result toads live farther from ponds (cause and effect). Your child names the signal words.",
+      "ifNotYet": "Highlight so and as a result in one color. Then point to 'Toads have dry, bumpy skin' and ask 'Did frog skin make this happen, or is it just different?' Then try again.",
       "standards": ["RI.3.8"],
       "milestone": "Names two kinds of connection in one paragraph and the signal words that show them."
     },

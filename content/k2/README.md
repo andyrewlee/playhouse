@@ -1,4 +1,4 @@
-# K2: ages 4 to 5
+# Pre-K 4: ages 4 to 5
 
 This is the year before Kindergarten. Your child learns most of the letters and many of their sounds, plays with rhymes and the sounds inside words, counts to 20 and past it, counts out exactly 7 things, writes their name, and tells a story back in order. It is all done as games, with things you have at home. You don't need any teaching background: every lesson gives you the words to say.
 
@@ -28,7 +28,7 @@ Coming back after a day or two is what makes it stick, so don't do all three at 
 
 1. Read the first lesson once. It takes about 5 minutes.
 2. Print the cards the unit page lists and cut them out. **No printer?** Each lesson can be done with real things: a toy cat and a hat work as well as two pictures.
-3. Put these in a box: crayons, paper, tape, a stuffed animal, about 20 small things to count (buttons, dried beans, blocks), two bowls, and playdough or a tray with a little salt. Keep small things away from children under 3.
+3. Put these in a box: crayons, paper, tape, a stuffed animal, about 20 small things to count (buttons, dried beans, blocks), two bowls, and playdough or a tray with a little salt. Keep small things away from children under 3. For snacks, cut grapes the long way into quarters, and leave out whole nuts and popcorn until age 5, because they can choke a young child.
 4. Borrow one or two of the unit's books from the library. Any book on the same topic will do.
 
 ## The year
@@ -51,7 +51,7 @@ The weeks are a guide. Sick weeks, holidays and slow weeks are expected, and the
 
 Each unit ends with a few games that show you what stuck. They are never a test, and your child shouldn't know they are being checked. Mark each one **got it**, **almost** or **not yet**. Each game tells you what to do about a "not yet", and most of the time that is: play it again for a week, and go on.
 
-At the end of the year, the readiness check in Unit 8 helps you decide whether to start K3.
+At the end of the year, the readiness check in Unit 8 helps you decide whether to start Kindergarten.
 
 ## If something worries you
 

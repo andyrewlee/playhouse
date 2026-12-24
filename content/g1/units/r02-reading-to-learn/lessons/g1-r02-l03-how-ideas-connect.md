@@ -104,7 +104,7 @@ Reread the text together, taking turns by paragraph or by sentence. Then read ea
 3. A long vine with big green leaves.
 4. They soak up sunlight, which helps the plant make its food.
 5. To drink nectar, a sweet juice.
-6. ...the bees carry pollen from one flower to another, and that is what lets a tiny pumpkin start to grow.
+6. ...almost no bees came to carry pollen from flower to flower. A tiny pumpkin can't start to grow without it.
 7. No. Pumpkins grow green all summer, and in the fall they turn orange, so then they are ready to pick.
 8. ...it is ready to pick.
 9. The pumpkin has seeds inside, and if one is planted, a new pumpkin plant can grow. It starts again.

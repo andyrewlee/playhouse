@@ -10,7 +10,7 @@
   "durationMin": 30,
   "sessions": 2,
   "materials": [
-    "Two hundred charts drawn on paper",
+    "Three copies of a hundred chart, drawn on paper",
     "Colored pencils or crayons in 3 colors",
     "60 counters, such as buttons or dried beans",
     "10 small cups or bowls",
@@ -29,9 +29,9 @@
   "checks": [
     {
       "id": "g4-m02-l03-c1",
-      "prompt": "Say: 'Is 54 a multiple of 6? Is 54 a multiple of 8? How do you know each time?'",
-      "lookFor": "Yes, because 6 × 9 = 54. No, because 8 × 6 is 48 and 8 × 7 is 56, so counting by 8s skips over 54.",
-      "ifNotYet": "Count by 6s together on the hundred chart, coloring each one, and see that 54 gets colored. Then count by 8s in another color and see that 54 does not. Do one number and two divisors a day for a week, then ask again.",
+      "prompt": "Say: 'Is 64 a multiple of 8? Is 64 a multiple of 6? How do you know each time?'",
+      "lookFor": "Yes, because 8 × 8 = 64. No, because 6 × 10 is 60 and 6 × 11 is 66, so counting by 6s skips over 64.",
+      "ifNotYet": "Count by 8s together on the hundred chart, coloring each one, and see that 64 gets colored. Then count by 6s in another color and see that 64 does not. Do one number and two divisors a day for a week, then ask again.",
       "standards": ["4.OA.B.4"],
       "milestone": "2 of 2 checks right on one day."
     },

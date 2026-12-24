@@ -44,7 +44,7 @@ Each player secretly puts 1 to 10 counters in their box. Then each writes a true
 
 **Make it easier:** Use totals of 10 or less, and let players act the equation out with counters before answering.
 
-**Make it harder:** Write the total first and the box at the start: 12 = [ ] + 5, 3 = [ ] - 8.
+**Make it harder:** Write the total first and the box at the start: 12 = [ ] + 5, 3 = [ ] - 6.
 
 ## Make It True
 

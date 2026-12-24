@@ -6,7 +6,7 @@ Animals are the friends that carry every lesson this month. Your child claps the
 
 ## How a week runs
 
-One short sitting a day, 10 to 15 minutes. The app's Today page gives you one part of a lesson from Monday to Thursday and a game to play again on Friday. Each lesson takes two days: **session A** (warm-up, hook, screen time, talk about it) and then **session B** (warm-up, play it, talk about it).
+One short sitting a day, 10 to 15 minutes. The app's Today page gives you one part of a lesson from Monday to Thursday and a game to play again on Friday. Each lesson takes two days: **session A** (warm-up, hook, screen time, a 3-minute first round of the game, talk about it) and then **session B** (warm-up, play it, talk about it).
 
 | When | What you do |
 |---|---|
@@ -34,7 +34,7 @@ About three-quarters of every session is review. Week 11 has a second math lesso
 | 12 | 1 to 2 | `k1-u03-l4` Round and Round | Big arm circles, then sand, playdough and crayon: draws a closed circle after watching you. |
 | 12 | 1 to 2 | `k1-u03-m4` Count the Animals | Counts a line of up to 5 animals, touching each one once. |
 
-The unit check, played as games during normal play, is in the unit check.
+The unit check, played as games during normal play, is on the unit's page.
 
 ## Movement game: Red Light, Green Light
 

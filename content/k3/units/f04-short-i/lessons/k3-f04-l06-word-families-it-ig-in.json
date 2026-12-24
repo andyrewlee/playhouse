@@ -231,7 +231,7 @@
         "type": "next-word",
         "say": "Read the words. A talking computer guesses the next word from words it has heard. Let's guess too, then check. Read it: A big pig in a... What comes next?",
         "words": "A big pig in a",
-        "options": [{"text": "web"}, {"text": "wag"}, {"text": "wig"}],
+        "options": [{"text": "win"}, {"text": "wag"}, {"text": "wig"}],
         "answer": 2,
         "hints": [
           "Which word rhymes with big and pig?",
@@ -242,7 +242,7 @@
         "type": "next-word",
         "say": "Read it: A big pig in a wig did a... What comes next?",
         "words": "A big pig in a wig did a",
-        "options": [{"text": "jig"}, {"text": "jog"}, {"text": "jam"}],
+        "options": [{"text": "jig"}, {"text": "Jim"}, {"text": "jam"}],
         "answer": 0,
         "hints": [
           "Read each word. Which one rhymes with pig and wig?",

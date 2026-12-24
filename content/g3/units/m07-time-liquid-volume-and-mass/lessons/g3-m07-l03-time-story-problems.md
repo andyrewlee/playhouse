@@ -99,7 +99,7 @@ Your child works the printed page. For each story they first write what it asks 
 
 **Answer key:** 1. End time: 3:05. 2. End time: 6:15. 3. Start time: 10:25. 4. Start time: 3:40. 5. Minutes: 44 minutes. 6. Minutes: 15 minutes. 7. Start time: 8:08. 8. End time: 12:24 p.m. 9. Minutes: Hana's was 35 minutes, so Rafi's was longer by 5 minutes. 10. There is no 6:75. 20 minutes gets to 7:00 and 15 more is 7:15.
 
-The app game uses the same six stories as the cards. Before each answer, ask "Is it asking for a time or for minutes?", the same question as the sorting plates.
+The app game tells new stories of the same three kinds as the cards. Before each answer, ask "Is it asking for a time or for minutes?", the same question as the sorting plates.
 
 ## If your child needs more support
 

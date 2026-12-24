@@ -94,7 +94,7 @@ On day 2, play the 1 to 10 race from Day 1 twice, then try the 1 to 20 path if i
 
 - Use only the 1 and 2 parts of the spinner (or a coin: heads 1, tails 2) at first.
 - Rest your child's finger on top of yours and move the pawn together, saying the numbers.
-- Go back to the stairs: climbing with your child's whole body makes counting on easier to feel.
+- Go back to the stairs: climbing with their whole body makes counting on easier to feel.
 - If counting on is hard, let your child count from 1 to reach their square, then move from there.
 
 ## If your child is ready for more

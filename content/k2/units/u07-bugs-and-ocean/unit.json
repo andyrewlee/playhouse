@@ -143,7 +143,7 @@
     },
     {
       "id": "k2-u07-m2",
-      "prompt": "7 lowercase cards, mixed: b, d, b, b, d, b, d. Say: Sort the twins: b here, d there. Which pile has more? How do you know?\n\nYou need: lowercase letter cards b (4) and d (3)",
+      "prompt": "Write b on 4 slips of paper and d on 3, then mix them: b, d, b, b, d, b, d. Say: Sort the twins: b here, d there. Which pile has more? How do you know?\n\nYou need: 7 slips of paper: b on 4 of them, d on 3",
       "lookFor": "Sorts all 7, names b and d, and says the b pile has more because 4 is more than 3 (or by matching).",
       "ifNotYet": "Play Tricky Twins with the hand trick, and compare snack piles by lining them up.",
       "standards": ["RF.K.1.d", "K.CC.C.6"],
@@ -168,6 +168,7 @@
     "manipulatives/solid-shape-nets.pdf",
     "manipulatives/shape-cards.pdf",
     "manipulatives/sort-mats.pdf",
-    "manipulatives/pattern-tiles.pdf"
+    "manipulatives/pattern-tiles.pdf",
+    "manipulatives/race-board.pdf"
   ]
 }

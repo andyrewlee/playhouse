@@ -28,7 +28,8 @@ Everything is household or paper. Gather these once and keep them in a folder or
 - A number line from 0 to 2 on a long strip of paper, and three sticky notes labeled 0, 1/2 and 1
 - Grid paper, colored pencils and a ruler marked in eighths of an inch
 - Measuring cups for 1 cup, 1/2 cup, 1/3 cup and 1/4 cup, and some dry rice or water
-- Index cards, a die, paper and a pencil
+- A tape measure, a ball of string or yarn, scissors, and painter's or masking tape
+- Index cards, 2 dice, paper and a pencil
 
 ## How you'll know it's working
 

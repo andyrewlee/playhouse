@@ -32,6 +32,7 @@ You probably have nearly all of this. The scale matters most, and the plain stee
 - A magnifying glass, or a phone camera
 - Dried pasta or beans, coins, a die, a straw and tape
 - Graph paper, a ruler and pencils
+- From around the house: a short clear glass and a tissue, a deep bowl, a light ball and some marbles (or foil balls), and a slice of bread and a toaster
 
 Nobody tastes anything during an investigation, even food. Keep vinegar away from bleach and every other cleaner.
 

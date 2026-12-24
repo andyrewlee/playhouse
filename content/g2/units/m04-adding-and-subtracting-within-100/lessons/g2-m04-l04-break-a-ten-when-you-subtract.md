@@ -149,7 +149,7 @@ Lay all 12 cards face up. On your turn, pick any card, call "snip" or "skip," an
 
 **You need:** a calendar, a pencil, paper
 
-Your child hunts the calendar for days that matter this month or next: a birthday, a holiday, a visit, the last day of a sports season. For each one, they write a subtraction for how many days away it is, using day numbers in the same month (31 - 14 for the 31st when today is the 14th), and say "snip" or "skip" before solving. Pin the list somewhere and cross off a day each morning.
+Your child hunts the calendar for days that matter later this month: a birthday, a holiday, a visit, the last day of a sports season. For each one, they write a subtraction for how many days away it is, using day numbers in the same month (31 - 14 for the 31st when today is the 14th), and say "snip" or "skip" before solving. Pin the list somewhere and cross off a day each morning.
 
 ## Connect to life
 

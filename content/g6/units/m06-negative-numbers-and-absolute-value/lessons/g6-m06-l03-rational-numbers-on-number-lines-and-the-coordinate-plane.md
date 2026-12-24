@@ -14,7 +14,7 @@ About 10 minutes.
 
 - On a long strip of paper, draw a number line from −3 to 3 with the integers marked 10 cm apart. Leave the spaces between them blank.
 - Write four sticky notes for the hook: −2.5, −3/4, 1 1/4, −2.
-- Fill a tall clear glass or a pitcher with water. Stick a strip of masking tape straight up its side, mark the water line 0, and mark every centimeter from 5 above it to 10 below it. Tie a paper clip to a piece of thread: that's the diver.
+- Fill a tall clear glass or a pitcher with water at least 10 cm deep, leaving about 5 cm empty at the top. Stick a strip of masking tape straight up its side, mark the water line 0, and mark every centimeter from 5 above it to 10 below it. Tie a paper clip to a piece of thread: that's the diver.
 - On grid paper, draw a coordinate plane with both axes from −5 to 5. Label the x-axis, the y-axis and the origin.
 - Have a ruler, a pencil and colored pencils.
 

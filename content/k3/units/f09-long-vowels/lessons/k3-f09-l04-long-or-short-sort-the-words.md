@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Label two bowls: "short" with a drawn fist and "long" with a stick figure, arms wide. Set Teddy (or any stuffed animal) beside them with these cards already "sorted" into the wrong bowls: cap and hen in long, go in short, and cape in long. Shuffle the rest of the word cards. Lay out letter tiles k, i, t, e, b, u, c, h, o, p, r, d. Find two shoeboxes and some beans or buttons for Day 2. Print the practice page.
+Five minutes. Label two bowls: "short" with a drawn fist and "long" with a stick figure, arms wide. Set Teddy (or any stuffed animal) beside them with four cards already "sorted" for your child to check: cap, hen and cape in long, and go in short. (Only cape is right.) Shuffle the rest of the word cards. Lay out letter tiles k, i, t, e, b, u, c, h, o, p, r, d. Find two shoeboxes and some beans or buttons for Day 2. Print the practice page.
 
 ## Questions to ask
 
@@ -49,7 +49,7 @@ Five minutes. Label two bowls: "short" with a drawn fist and "long" with a stick
 
 ### Step 3. Blend: stretch it, then snap it (1 min)
 
-**Do:** Show cape, kite, hope and cube. Your child stretches their arms wide as they say each sound slowly, then clap once and say the word fast.
+**Do:** Show cape, kite, hope and cube. Your child stretches their arms wide as they say each sound slowly, then claps once and says the word fast.
 
 > **Say:** “Peek for the e. Stretch the sounds. Clap, and say it fast!”
 
@@ -69,7 +69,7 @@ Five minutes. Label two bowls: "short" with a drawn fist and "long" with a stick
 
 > **Say:** “Read it. Which finger? Which bowl?”
 
-**Your child says or does:** "Hope. Finger three, long." "Hen. Finger one, short." If they read a word wrong but sorts it right, have them reread it: "Does that match the bowl you put it in?"
+**Your child says or does:** "Hope. Finger three, long." "Hen. Finger one, short." If they read a word wrong but sort it right, have them reread it: "Does that match the bowl you put it in?"
 
 ### Step 6. Quick check: read a sentence (1 min)
 
@@ -89,7 +89,7 @@ On day 2, play Long and Short Mail (below). Then build a second word train: hop,
 
 **What is on the page (with answers):**
 
-1. Read each word. Glue it under short or long. (groups: short / long; cards: cap, cape, kit, kite, hop, hope, tub, tube)
+1. Read each word. Glue it under short or long. (groups: short / long; cards: cap, cape, kit, kite, hop, hope, tub, tube) Answer: Short: cap, kit, hop, tub. Long: cape, kite, hope, tube.
 2. Read the word. Draw a line to its picture. (left: cub, cube, pin, pine; right: pine (picture), cube (picture), pin (picture), cub (picture))
 3. Your child reads “Jake rode a bike.” Read it. Draw it.
 4. Your child reads “The cub is cute.” Read it. Draw it.
@@ -108,7 +108,7 @@ On day 2, play Long and Short Mail (below). Then build a second word train: hop,
 
 ## Computer science twist
 
-*An optional harder version for a day your child sorts long and short words with ease. No screen needed. Some computers reason with if-then rules: if this is true, then do that. Here they write the three vowel clues as if-then rules for a sorting machine and tests them on words the machine has never seen, including made-up ones. It builds toward the AI4K12 big idea "computers keep a picture of the world and use it to reason."*
+*An optional harder version for a day your child sorts long and short words with ease. No screen needed. Some computers reason with if-then rules: if this is true, then do that. Here they write the three vowel clues as if-then rules for a sorting machine and test them on words the machine has never seen, including made-up ones. It builds toward the AI4K12 big idea "computers keep a picture of the world and use it to reason."*
 
 ### The rule machine (6 min)
 

@@ -62,6 +62,8 @@ About 10 minutes.
 
 ### Step 4. Pull: the cousin who emptied the bowl (8 min)
 
+**Do:** Swap the 11 candies on the sixth plate for a sticky note that says 35.
+
 **Say:** "What if the sixth cousin had grabbed 35 candies instead of 11? Find the new median and the new mean. Use the calculator if you like."
 
 **Your child:** "The middle is still 5 and 6, so the median is still 5.5. The total is 60, and 60 ÷ 6 = 10, so the mean is 10."
@@ -107,7 +109,7 @@ The app game (about 9 minutes) has stacks to level and lists to put in order, li
 
 - Ask "Make five piles with a mean of 10 and a median of 8." (For example, 6, 7, 8, 14, 15: the total is 50 and the middle is 8.)
 - Ask "Five cousins have a mean of 12 candies. A sixth cousin arrives with 18. What is the new mean?" (The total goes from 60 to 78, and 78 ÷ 6 = 13.)
-- Ask "Why is the mean called a balance point?" Tape coins to a ruler at 3, 4, 5, 6 and 7 and balance it on a pencil: it balances at 5. Move the coin at 7 to 12 and find the new balance point, 6. (The total is now 30, and 30 ÷ 5 = 6.)
+- Ask "Why is the mean called a balance point?" Draw dots at 3, 4, 5, 6 and 7 on a number line and add up how far the dots on each side are from the mean, 5: 2 + 1 on the left and 1 + 2 on the right, so they balance. Then move the dot at 7 to 12 and find the new balance point. (It is 6: the total is now 30, and 30 ÷ 5 = 6. The distances are 3 + 2 + 1 on the left and 6 on the right.)
 
 ## Computer science twist
 
@@ -129,7 +131,7 @@ Your child draws boxes and arrows: "Start", "Sort the list from least to greates
 - **Dividing by the wrong number.** Set out one plate per value: "How many plates are we sharing among?" Divide by the number of values, not by the biggest value or by 2.
 - **With two middle values, picking one of them.** Put the two middle sticky notes side by side on a number line and find the point exactly between them.
 - **Thinking the mean has to be one of the values, or a whole number.** Share 7 crackers among 3 plates: 2 each and 1 cracker cut in thirds, so 2 1/3 each, a value no plate started with.
-- **Thinking the mean is always the better "typical".** Rebuild the 35-candy plate and count how many cousins are anywhere near 10.
+- **Thinking the mean is always the better "typical".** Set the plates up again with the 35 sticky note and count how many cousins are anywhere near 10.
 
 ## Quick check
 

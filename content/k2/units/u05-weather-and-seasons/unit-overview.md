@@ -113,7 +113,7 @@ CROWD prompts for "Weather Bear's Year":
 
 ## Materials for the whole unit
 
-**Printables from `k2/manipulatives/`:** letter-cards (B b U u K k J j C c and the letters in your child's name), picture-cards (b, u, k, j sets plus sun, cat, hat, map, fish, hen, bug, dog), rhyme-cards, name-card, handwriting-paper, numeral-cards (0-10), counters (two-color: glue the red and yellow pages back to back), five-frame, ten-frame, number-path (1-20), dot-cards, part-whole-mat, shape-cards (hexagon, oval, rhombus and the "not" cards), position-cards, pattern-tiles, race-board (1-20 board and spinner).
+**Cards to print (they are on this unit's page):** letter-cards (B b U u K k J j C c and the letters in your child's name), picture-cards (b, u, k, j sets plus sun, cat, hat, map, fish, hen, bug, dog), rhyme-cards, name-card, handwriting-paper, numeral-cards (0-10), counters (two-color: glue the red and yellow pages back to back), five-frame, ten-frame, number-path (1-20), dot-cards, part-whole-mat, shape-cards (hexagon, oval, rhombus and the "not" cards), position-cards, pattern-tiles, race-board (1-20 board and spinner).
 
 **Household items:** a cup or small bucket, about 10 dried beans or buttons ("raindrops"), 5 cotton balls ("snowballs"), 2 small bowls or hats, a paper bag, an umbrella, a ball, a key, a jar, a six-sided pencil, an egg, a small mirror, string and clothespins, paper mittens (trace a hand and cut out), a tray of salt or shaving cream, painter's tape or chalk, a cardboard tube, crayons (including red and yellow), tape, stickers or small paper squares.
 

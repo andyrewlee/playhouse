@@ -186,7 +186,7 @@ Put the graphs away. Multiplying on scrap paper is welcome.
 
 **You need:** the ramp, cup and balls, tape, two dice
 
-Tape a line across the floor for a target. Roll one die and multiply by 10: that's the target distance in centimeters. Take turns. Choose a ball *and* a starting height, say why, and let go. You score 5 points if the cup stops within 5 centimeters of the target, and 2 points if it's within 15. You may not use the same ball twice in a row, so you'll have to work the height out again each time. The first to 20 wins.
+Tape a line across the floor for a target. Roll one die and multiply by 10: that's the target distance in centimeters. Take turns. Choose a ball *and* a starting height, say why, and let go. You score 5 points if the cup stops within 5 centimeters of the target, and 2 points if it's within 15. Roll for a new target on every turn, so you have to work the height out again each time. The first to 20 wins.
 
 ### Clay Court (10 min)
 

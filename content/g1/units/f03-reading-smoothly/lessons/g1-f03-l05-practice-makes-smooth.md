@@ -14,7 +14,7 @@ About 5 minutes.
 
 - Copy The Snail and the Bee (below) in big print.
 - Three paper cups labeled Read 1, Read 2 and Read 3, and about 20 pennies or buttons.
-- A bump chart on paper: three columns headed Read 1, Read 2 and Read 3, each with 10 empty boxes stacked up like a tower.
+- A bump chart on paper: three columns headed Read 1, Read 2 and Read 3, each with 10 empty boxes stacked up like a tower. (Add boxes later if you need them.)
 - A crayon and a pencil.
 - For the game: a sheet of paper, a die, and two small tokens (a bean for the snail, a button for the bee).
 

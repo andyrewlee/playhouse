@@ -8,7 +8,7 @@ Some numbers can be built from smaller ones in many ways. 12 crackers make a 1 b
 
 A **multiple** goes the other way. Count by 6s: 6, 12, 18, 24. Those are multiples of 6. If crackers come in packs of 6, the factor is the pack size, and the multiples are the totals you can buy. Here's a sentence that keeps them straight: *6 is a factor of 24, and 24 is a multiple of 6.*
 
-To find every factor pair, be orderly. Try 1, then 2, then 3, and so on. For 24 you get 1 × 24, 2 × 12, 3 × 8 and 4 × 6. Then 5 doesn't work, and the next try is 6, which is already on the list. Stop. From here on, the pairs would only repeat, turned around.
+To find every factor pair, be orderly. Try 1, then 2, then 3, and so on. For 24 you get 1 × 24, 2 × 12, 3 × 8 and 4 × 6. Then 5 doesn't work, and the next try is 6, which is already on the list. Stop. From here on, the pairs would only repeat, turned around. (For a number up to 100 you never need to try past 10, even if the last partner is still far away.)
 
 A number like 13, with exactly one factor pair, is **prime**. A number with more than one pair, like 12, is **composite**. And 1 is neither: a prime needs two different factors, and 1 has just itself.
 

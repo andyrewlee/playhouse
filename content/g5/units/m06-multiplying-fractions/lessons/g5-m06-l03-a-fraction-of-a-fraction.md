@@ -37,7 +37,7 @@ About 5 minutes.
 
 ### Step 2. Fold: half of a half (5 min)
 
-**Do:** Your child folds a fresh sheet in half the long way and shades one half yellow. Then they fold it in half the other way and shade half of the yellow part blue.
+**Do:** Your child folds a fresh sheet in half the long way and shades one half yellow. Then they fold it in half the other way and shade the top half blue, all the way across the sheet.
 
 **Say:** "How many equal pieces is the sheet now? How many are green, colored twice? So what is 1/2 of 1/2?"
 

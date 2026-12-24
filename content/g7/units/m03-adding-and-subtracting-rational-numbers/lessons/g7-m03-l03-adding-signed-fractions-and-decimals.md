@@ -44,7 +44,7 @@ About 15 minutes.
 
 **Your child:** "On −1/4. −3/4 + 1/2 = −1/4." If they write +1/4, ask "Is the water above the 0 line or below it?"
 
-**Do:** Refill to 0. Now your child predicts and then does −1/2 + (−3/4): scoop out 2, then 3 more.
+**Do:** Refill to 0. Now your child predicts and then does −1/2 + (−3/4): scoop out 2, then 3 more. (When the water gets too low to scoop, pour it from the cup into the scoop instead.)
 
 **Say:** "Both moves go the same way. Where will it stop?"
 

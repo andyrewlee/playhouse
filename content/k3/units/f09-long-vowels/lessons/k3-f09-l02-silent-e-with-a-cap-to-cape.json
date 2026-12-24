@@ -128,9 +128,9 @@
       },
       {
         "type": "choose",
-        "say": "can... cake Which one has a long a?",
-        "options": [{"picture": "can"}, {"picture": "cake"}],
-        "answer": 1,
+        "say": "cake... can Which one has a long a?",
+        "options": [{"picture": "cake"}, {"picture": "can"}],
+        "answer": 0,
         "hints": [
           "In which word does the vowel say its name?",
           "Look for a silent e at the end. Which word has one?"
@@ -148,9 +148,9 @@
       },
       {
         "type": "choose",
-        "say": "hat... gate Which one has a long a?",
-        "options": [{"picture": "hat"}, {"picture": "gate"}],
-        "answer": 1,
+        "say": "gate... hat Which one has a long a?",
+        "options": [{"picture": "gate"}, {"picture": "hat"}],
+        "answer": 0,
         "hints": [
           "In which word does the vowel say its name?",
           "Look for a silent e at the end. Which word has one?"
@@ -254,7 +254,7 @@
       {
         "type": "done",
         "say": "You did it! Now let's play away from the screen.",
-        "offscreen": "Cape Day: Tie on a towel cape. Spread the word cards on the floor. Your child reads a card; if it has silent e and a long a, they fly around the room like a superhero before reading the next one. If it is short a, they do a quick squat. Swap: you wear the cape and they check you."
+        "offscreen": "Cape Day: Tuck a towel into the back of your child's collar as a cape. Do not tie it. Spread the word cards on the floor. Your child reads a card; if it has silent e and a long a, they fly around the room like a superhero before reading the next one. If it is short a, they do a quick squat. Swap: you wear the cape and they check you."
       }
     ]
   }

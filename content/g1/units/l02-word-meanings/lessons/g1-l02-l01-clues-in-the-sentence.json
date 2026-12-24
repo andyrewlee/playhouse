@@ -31,16 +31,16 @@
   "checks": [
     {
       "id": "g1-l02-l01-c1",
-      "prompt": "Say: 'It was chilly outside, so I put on my hat and gloves. What does chilly mean? Which words helped you know?'",
-      "lookFor": "Cold, and your child points to a clue such as hat and gloves.",
+      "prompt": "Say: 'The soup was scalding, so I blew on it for a long time before I took a sip. What does scalding mean? Which words helped you know?'",
+      "lookFor": "Very, very hot, and your child points to a clue such as blew on it.",
       "ifNotYet": "Play Word detective at story time for a few days: stop at one new word, read the whole sentence again, and ask, 'What else does the sentence tell us?'",
       "standards": ["L.1.4.a"],
       "milestone": "Secure: the right meaning and a clue from the sentence, with no hint."
     },
     {
       "id": "g1-l02-l01-c2",
-      "prompt": "Say: 'We were all ears when Grandpa told the story. What does all ears mean?'",
-      "lookFor": "Listening closely. Your child knows we did not really grow more ears.",
+      "prompt": "Say: 'The puzzle was a piece of cake. I finished it in one minute. What does a piece of cake mean?'",
+      "lookFor": "Very easy. Your child knows there was no real cake.",
       "ifNotYet": "Say one phrase a day in a sentence with a strong clue (all ears, give me a hand, in a jam) and ask what it really means.",
       "standards": ["L.1.4.a"],
       "milestone": "Secure: explains the phrase from the clue in the sentence."

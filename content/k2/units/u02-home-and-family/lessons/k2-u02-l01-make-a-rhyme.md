@@ -97,7 +97,7 @@ Day 3: use "Rhyme Bag Grab" from the unit's Activities.
 ## If it's easy (extend)
 
 1. **Rhyme chains.** "How many rhymes for pig?" (big, dig, wig, fig, zig). Take turns until someone is stuck, then the stuck person picks the next word.
-2. **Family-name rhymes.** "Mom, bomb. Dad, sad." Use the names in your house. Names make it funny, and funny keeps them going.
+2. **Family-name rhymes.** "Mom, Tom. Dad, sad." Use the names in your house. Names make it funny, and funny keeps them going.
 3. **Finish my line.** "Jack and Jill went up the..." and stop. Ask "How did you know it was hill?" (Hill rhymes with Jill, and they've heard it before.) Talking computers guess the next word the same way, from words they have seen before, and they can be wrong, so we always check (PK.CS).
 
 ## Computer science twist

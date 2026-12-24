@@ -57,7 +57,7 @@ Use this in week 28 (and any time before, as you notice things). It is **not a t
 ## c06. Writes numerals 0 to 5 and labels a count (k2-u07-l05, K.CC.3)
 **Play:** Water Writing and Bug Labels.
 **Say:** "Write how many bugs are in this jar" for jars with 0, 2, 3, 4 and 5 bugs. Then "Write a 1."
-- **Got it:** writes 5 or 6 of 6 recognizably (reversals are fine), matching each count, mostly starting at the top. **Next:** write counts on grocery lists and labels in everyday life; K3 continues to 20.
+- **Got it:** writes 5 or 6 of 6 recognizably (reversals are fine), matching each count, mostly starting at the top. **Next:** write counts on grocery lists and labels in everyday life; Kindergarten continues to 20.
 - **Almost:** writes them after looking at a numeral card, or writes 3 to 4 recognizably. **Next:** 2 minutes of sand-tray or water writing a few times a week, with the chants.
 - **Not yet:** cannot yet form most numerals. **Next:** go back to big movements (sky writing, sand tray), and let your child choose the numeral card to label a count instead of writing it.
 
@@ -106,7 +106,7 @@ These two games put two skills from this unit into one task. Play them last, wit
 
 ### k2-u07-m2: Sorts b and d cards and tells which pile has more
 **Lessons:** k2-u07-l03, k2-u07-l06 **Builds toward:** RF.K.1d, K.CC.6
-**Game:** "Tricky Twins Count." 7 lowercase cards, mixed: b, d, b, b, d, b, d.
+**Game:** "Tricky Twins Count." Write b on 4 slips of paper and d on 3, then mix them: b, d, b, b, d, b, d.
 **Say:** "Sort the twins: b here, d there. Which pile has more? How do you know?"
 - **Got it:** Sorts all 7, names b and d, and says the b pile has more because 4 is more than 3 (or by matching).
 - **Almost:** Sorts after you show the bat-and-ball hand trick, or compares after you line the piles up.

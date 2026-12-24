@@ -1,6 +1,6 @@
-# K2 manipulatives (printable PDFs)
+# Pre-K 4 manipulatives (printable PDFs)
 
-Every manipulative id a K2 lesson may list under `manipulatives:` is here as a print-ready PDF, `<id>.pdf`, on US Letter paper (8.5 x 11 in). Cut on the light gray dashed lines. On the solid-shape nets, fold on the blue dotted lines. Each page has a footer with the id, the page number and "K2".
+Every manipulative id a Pre-K 4 lesson may list under `manipulatives:` is here as a print-ready PDF, `<id>.pdf`, on US Letter paper (8.5 x 11 in). Cut on the light gray dashed lines. On the solid-shape nets, fold on the blue dotted lines. Each page has a footer with the id, the page number and "Pre-K 4".
 
 To rebuild every PDF (for example after changing a picture or a word list):
 

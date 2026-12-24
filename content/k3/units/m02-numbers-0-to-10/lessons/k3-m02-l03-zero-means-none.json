@@ -111,8 +111,8 @@
         "answer": 0,
         "arrangement": "scatter",
         "hints": [
-          "Touch each one once. Count the ones on this side first. How many so far?",
-          "Now count the rest, one touch for each. What number did you say on the last one?"
+          "Look in the basket. Is there even one?",
+          "When there are none at all, what number do we say?"
         ]
       },
       {
@@ -137,8 +137,8 @@
         "answer": 0,
         "arrangement": "line",
         "hints": [
-          "Start at the first one on the left. Touch each one once as you count. Did you skip any?",
-          "Count again slowly and stop on the last one. What number did you say on the last one?"
+          "Look in the basket. Is there even one fish?",
+          "When there are none at all, what number do we say?"
         ]
       },
       {
@@ -180,7 +180,7 @@
       },
       {
         "type": "number-line",
-        "say": "Count down for the rocket! Which number is missing?",
+        "say": "Now count up. Which number is missing?",
         "from": 0,
         "to": 3,
         "missing": [2],
@@ -192,7 +192,7 @@
       },
       {
         "type": "number-line",
-        "say": "Count down for the rocket! Which number is missing?",
+        "say": "Count up. Which number is missing at the start?",
         "from": 0,
         "to": 3,
         "missing": [0],

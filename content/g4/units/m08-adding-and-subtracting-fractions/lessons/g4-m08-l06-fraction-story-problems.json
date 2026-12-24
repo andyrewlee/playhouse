@@ -48,8 +48,8 @@
     },
     {
       "id": "g4-m08-l06-c3",
-      "prompt": "Say: 'Leo's plant is 3 1/4 inches tall. Ava's plant is 5 inches tall. How much taller is Ava's plant?'",
-      "lookFor": "5 - 3 1/4 = 1 3/4, or 3 1/4 + ? = 5, so Ava's plant is 1 3/4 inches taller. Your child sees that a comparing story subtracts.",
+      "prompt": "Say: 'Leo's plant is 2 3/4 inches tall. Ava's plant is 6 inches tall. How much taller is Ava's plant?'",
+      "lookFor": "6 - 2 3/4 = 3 1/4, or 2 3/4 + ? = 6, so Ava's plant is 3 1/4 inches taller. Your child sees that a comparing story subtracts.",
       "ifNotYet": "Draw two bars, one for each plant, lined up on the left. Ask 'Which part of Ava's bar sticks out past Leo's?' Ask again on a new day.",
       "standards": ["4.NF.B.3.d"],
       "milestone": "All checks right on one day, each with a drawing, an equation and a sentence."
@@ -102,7 +102,7 @@
       },
       {
         "type": "choose",
-        "say": "Ben's bucket holds 2 1/4 gallons of water. He adds 1 3/4 gallons. How much water is in the bucket now?",
+        "say": "Ben's bucket has 2 1/4 gallons of water in it. He adds 1 3/4 gallons. How much water is in the bucket now?",
         "options": [{"text": "3 4/8 gallons"}, {"text": "3 gallons"}, {"text": "4 gallons"}],
         "answer": 2,
         "hints": [

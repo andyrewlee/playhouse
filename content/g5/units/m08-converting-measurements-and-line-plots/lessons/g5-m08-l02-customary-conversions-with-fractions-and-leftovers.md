@@ -74,7 +74,7 @@ About 10 minutes.
 
 ## Day 2: Practice
 
-Copy these onto paper. For problems 5 and 6, your child writes the answer both ways.
+Your child works the printed page. For problems 5 and 6, they write the answer both ways.
 
 1. Yusuf's skateboard ramp is 5 ft long. 5 ft = ___ in
 2. 3 lb = ___ oz

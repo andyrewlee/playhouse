@@ -28,6 +28,7 @@ This check covers: **K.G.A.1** (Describe objects in the environment using names 
 - ☐ 2D shape cards (triangle, square, rectangle, hexagon, circle in different sizes and turns) (printable `k3-pr-shape-cards`)
 - ☐ Solid shapes: a ball, a can, a box or block cube, an ice cream cone or party hat (or the folded nets) (printable `k3-pr-shape-nets`)
 - ☐ Paper pattern blocks and a hexagon outline puzzle (printable `k3-pr-pattern-blocks`)
+- ☐ A paper square cut from corner to corner into 2 triangles, and a paper circle
 - ☐ Straws or craft sticks and playdough
 - ☐ A teddy bear, a cup, a box and a spoon
 - ☐ Paper and crayons
@@ -76,7 +77,6 @@ Tick the score as you go.
 - *You need:* skinny upside-down triangle card
 - *Your child:* Names a triangle in an unusual turn and shape.
 - *Answer:* Triangle.
-- *App option:* a `tap-shape` activity ('Tap the triangle.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **1**: Says triangle (maybe 'it has 3 sides').
   - ☐ **0**: Not yet, or only with your help.
@@ -122,7 +122,6 @@ Tick the score as you go.
 - *You need:* ball, box, square card, triangle card
 - *Your child:* Sorts 2D and 3D shapes.
 - *Answer:* Flat: square card, triangle card. Solid: ball, box.
-- *App option:* a `sort` activity ('Put the flat shapes on one side and the solid shapes on the other.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: All 4 sorted correctly.
   - ☐ **1**: 3 of 4.
@@ -173,7 +172,7 @@ Tick the score as you go.
 ### Part 6: K.G.B.6
 *Compose simple shapes to form larger shapes.*
 
-**14.** Give your child 2 paper triangles (the right-angle kind from the pattern blocks page, or cut a paper square on the diagonal). 'Can you put these together to make a square?'
+**14.** Give your child 2 paper triangles (cut a paper square from corner to corner; two pattern block triangles won't make a square). 'Can you put these together to make a square?'
 - *You need:* 2 matching triangles
 - *Your child:* Composes two shapes into a bigger one.
 - *Answer:* The two triangles make a square.
@@ -265,7 +264,7 @@ Tick the score as you go.
 - Is it or isn't it? Mix in the non-example cards and ask 'Is this a triangle? Why or why not?'
 - Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.
 
-**K.G.A.3** (Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%).)
+**K.G.A.3** (Secure (mastered): all 3 points.)
 - Revisit: k3-m04-l04
 - Flat or solid sort: real objects (ball, can, box) vs paper shapes; 'Can you hold it all the way around?'
 - App: sort activities with flat and solid shapes.

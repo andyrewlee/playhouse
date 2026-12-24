@@ -26,11 +26,11 @@ Five minutes. Read 'Busy Honeybees' to yourself once. Put a jar or squeeze bottl
 
 ### Step 1. Wonder: the honey jar (3 min)
 
-**Do:** Put the honey jar in front of your child. Let them tip it, watch it ooze, and taste a drop on a spoon if you like. Ask what they notice, then what they wonder. Write up to three wonders on sticky notes, in their words.
+**Do:** Put the honey jar in front of your child. Let them tip it, watch it ooze, and taste a drop on a spoon if you like. (Never give honey to a baby under 1.) Ask what they notice, then what they wonder. Write up to three wonders on sticky notes, in their words.
 
 > **Say:** "What do you notice about this? What do you wonder about it? I'll write your wonders down so we don't forget."
 
-**Your child says or does:** "It's sticky. It's gold." Wonders like "How do bees make it?" or "Where do bees live?" If they only notices, start one for them: "I wonder where honey comes from..." and let them finish.
+**Your child says or does:** "It's sticky. It's gold." Wonders like "How do bees make it?" or "Where do bees live?" If they only notice, start one for them: "I wonder where honey comes from..." and let them finish.
 
 ### Step 2. Listen: hunt for the first answer (3 min)
 
@@ -76,10 +76,10 @@ On day 2, play Fill the Honeycomb (below). Then reread 'Busy Honeybees' or a rea
 
 **What is on the page (with answers):**
 
-1. Where do honeybees live? Circle it. (pictures: hive, house, nest)
-2. What do bees visit to find nectar? Circle it. (pictures: cookie, flower, fish)
-3. Bees carry pollen. That helps flowers make fruit. Circle a fruit. (pictures: apple, rock, shoe)
-4. Draw a honeycomb room. Count its sides. How many?
+1. Where do honeybees live? Circle it. (pictures: hive, house, nest) Answer: hive.
+2. What do bees visit to find nectar? Circle it. (pictures: cookie, flower, fish) Answer: flower.
+3. Bees carry pollen. That helps flowers make fruit. Circle a fruit. (pictures: apple, rock, shoe) Answer: apple.
+4. Draw a honeycomb room. Count its sides. How many? Answer: 6 sides.
 5. Draw a worker bee doing one job. Tell me about it and I will write your words.
 
 ## If your child needs more support

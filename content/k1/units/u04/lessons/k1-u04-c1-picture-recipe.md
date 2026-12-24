@@ -18,7 +18,7 @@ It also builds on First, Next, Last from this unit: putting events in order is t
 - Sandwich sequence cards (to print; the making-a-sandwich set). Or draw 3 quick pictures: bread, spread, eat.
 - A slice of bread or a cracker, a spread your child can eat, a plate. Check for allergies.
 - One clean sock, for the silly step.
-- Picture Recipe page (to print), crayons.
+- Picture Recipe page (to print), scissors for you.
 
 ## Before you start
 
@@ -61,7 +61,7 @@ Then do the screens together. Your child taps the first step, puts the steps in 
 
 **Silly step.** Lay the cards in order again, then sneak the sock in for the middle card while your child covers their eyes. **Say: Beep! First bread. Next... sock on the bread? Is that right?** *No! Silly!* **Say: Which step is silly? What should go there?** Your child puts the jam card back. Then they hide the sock for you to find.
 
-**Picture Recipe page.** Your child colors the steps, and you write 1, 2, 3 under them as they tell you the order.
+**Picture Recipe page.** Cut out the 3 boxes and leave the numbers off. Your child mixes them up, puts them in order, and tells you first, next and last.
 
 End by naming a real recipe at home: **Say: What are the steps to get your shoes on? First... next... last?**
 

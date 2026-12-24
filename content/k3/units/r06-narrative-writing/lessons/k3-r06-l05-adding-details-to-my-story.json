@@ -40,7 +40,7 @@
       "id": "k3-r06-l05-c1",
       "prompt": "Ask a new question about your child's story: 'What did you hear?' or 'Who was with you?'",
       "lookFor": "Your child answers with a fitting detail.",
-      "ifNotYet": "Practice the question game orally with books and with everyday stories ('Tell me about recess') for a week, then try adding one detail to a picture. Revising returns throughout 1st grade; one good experience now is the goal.",
+      "ifNotYet": "Practice the question game orally with books and with everyday stories ('Tell me about the park') for a week, then try adding one detail to a picture. Revising returns throughout 1st grade; one good experience now is the goal.",
       "standards": ["W.K.5", "W.K.3", "SL.K.3"],
       "milestone": "3 of 4 correct, including adding one detail themselves."
     },
@@ -48,7 +48,7 @@
       "id": "k3-r06-l05-c2",
       "prompt": "'Can you add that to your story?'",
       "lookFor": "Your child adds it with a caret, a sticky strip or a drawing, in a sensible place.",
-      "ifNotYet": "Practice the question game orally with books and with everyday stories ('Tell me about recess') for a week, then try adding one detail to a picture. Revising returns throughout 1st grade; one good experience now is the goal.",
+      "ifNotYet": "Practice the question game orally with books and with everyday stories ('Tell me about the park') for a week, then try adding one detail to a picture. Revising returns throughout 1st grade; one good experience now is the goal.",
       "standards": ["W.K.5", "W.K.3", "SL.K.3"],
       "milestone": "3 of 4 correct, including adding one detail themselves."
     },
@@ -56,7 +56,7 @@
       "id": "k3-r06-l05-c3",
       "prompt": "Tell your child: 'I went to the park. I played. I came home.' Say: 'Ask me a question about my story.'",
       "lookFor": "A real question, such as 'What did you play?'",
-      "ifNotYet": "Practice the question game orally with books and with everyday stories ('Tell me about recess') for a week, then try adding one detail to a picture. Revising returns throughout 1st grade; one good experience now is the goal.",
+      "ifNotYet": "Practice the question game orally with books and with everyday stories ('Tell me about the park') for a week, then try adding one detail to a picture. Revising returns throughout 1st grade; one good experience now is the goal.",
       "standards": ["W.K.5", "W.K.3", "SL.K.3"],
       "milestone": "3 of 4 correct, including adding one detail themselves."
     },
@@ -64,7 +64,7 @@
       "id": "k3-r06-l05-c4",
       "prompt": "'Show me where your story tells how you felt.'",
       "lookFor": "Points to a feeling sentence or picture at the end.",
-      "ifNotYet": "Practice the question game orally with books and with everyday stories ('Tell me about recess') for a week, then try adding one detail to a picture. Revising returns throughout 1st grade; one good experience now is the goal.",
+      "ifNotYet": "Practice the question game orally with books and with everyday stories ('Tell me about the park') for a week, then try adding one detail to a picture. Revising returns throughout 1st grade; one good experience now is the goal.",
       "standards": ["W.K.5", "W.K.3", "SL.K.3"],
       "milestone": "3 of 4 correct, including adding one detail themselves."
     }
@@ -148,7 +148,7 @@
       },
       {
         "type": "choose",
-        "say": "When did Ben go outside? After the rain stopped. What had just stopped?",
+        "say": "Ben went outside when something had just stopped. What had just stopped?",
         "options": [{"picture": "rain"}, {"picture": "sun"}, {"picture": "snowflake"}],
         "answer": 0,
         "hints": [

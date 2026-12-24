@@ -30,9 +30,9 @@
   "checks": [
     {
       "id": "g3-m02-l04-c1",
-      "prompt": "Write 32 ÷ 8 = ?. Say: 'Write a multiplication with a missing number that asks the same question. Then solve both.'",
-      "lookFor": "8 × ? = 32 (or ? × 8 = 32), with 4 as the missing factor and 32 ÷ 8 = 4.",
-      "ifNotYet": "Build 32 counters in 8 rows and ask 'How many in each row?' Then point: '8 rows times how many in each row makes 32?' Do one pair a day for a week, writing the division and the multiplication under the array.",
+      "prompt": "Write 36 ÷ 9 = ?. Say: 'Write a multiplication with a missing number that asks the same question. Then solve both.'",
+      "lookFor": "9 × ? = 36 (or ? × 9 = 36), with 4 as the missing factor and 36 ÷ 9 = 4.",
+      "ifNotYet": "Build 36 counters in 9 rows and ask 'How many in each row?' Then point: '9 rows times how many in each row makes 36?' Do one pair a day for a week, writing the division and the multiplication under the array.",
       "standards": ["3.OA.B.6"],
       "milestone": "2 of 2 checks right on one day."
     },

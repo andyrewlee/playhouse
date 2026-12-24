@@ -35,6 +35,10 @@ Everything is household or paper. Keep these in a box for the unit:
 - Colored pencils, scissors and a pencil
 - Shape cards your child draws and cuts out in lesson 5 (square, long rectangle, rhombus, slanted parallelogram, trapezoid, a four-sided shape with no parallel sides) and triangle cards in lesson 6
 - A large sheet of paper for the shape family tree
+- An egg carton, two dice, a coin, a piece of string and a stuffed animal
+- 8 matching cups that nest inside each other, for the graph in lesson 4
+- A pack of index cards, for point cards, family cards and place cards
+- Around the house for lesson 5: a hardcover book, an envelope, a playing card and a square cracker or coaster
 - For the optional Growing Graph activity: a dried bean and a cup of soil or a damp paper towel
 
 ## How you'll know it's working

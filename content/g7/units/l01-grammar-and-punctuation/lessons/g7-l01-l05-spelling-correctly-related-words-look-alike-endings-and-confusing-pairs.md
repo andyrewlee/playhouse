@@ -59,7 +59,7 @@ About 10 minutes.
 
 **Say:** "Listen to the c or g right before the ending. Soft, like s or j? Or hard, like k or the g in go? What do you notice about which ending follows?"
 
-**Your child:** "Magnificent, innocent, intelligent: soft, and they're -ent. Significant, elegant, vacant: hard, and they're -ant." If they say "elegant has a soft g," say it together slowly: el-uh-GANT. The g is hard. For -cede: "There's one -sede and three -ceed, so I just memorize four." Now pull out the hook paper. Can they explain magnificent and exceed?
+**Your child:** "Magnificent, innocent, intelligent: soft, and they're -ent. Significant, elegant, vacant: hard, and they're -ant." If they say "elegant has a soft g," say it together slowly: EL-uh-gant. The g is hard. For -cede: "There's one -sede and three -ceed, so I just memorize four." Now pull out the hook paper. Can they explain magnificent and exceed?
 
 ### Step 5. Invent: a trick for your worst pair (8 min)
 
@@ -96,7 +96,7 @@ The app game for this lesson (about 9 minutes) mixes all three strategies: befor
 
 ## If your child is ready for more
 
-- Explore stress and doubling from grade 6: occur becomes occurred and occurrence, and refer becomes referred, but reference has one r. Your child explains why (in reference, the stress moves to the first syllable).
+- Explore stress and doubling from grade 6: occur becomes occurred and occurrence, and refer becomes referred, but reference doesn't double the r. Your child explains why (in reference, the stress moves to the first syllable).
 - Build a family tree for a root such as spect (spectator, inspect, respect, spectacle) or graph (autograph, paragraph, photography), and use it to spell a new word from the same root.
 - Find five -able or -ible words in a newspaper and test the whole-word rule on each. Start an exceptions list.
 

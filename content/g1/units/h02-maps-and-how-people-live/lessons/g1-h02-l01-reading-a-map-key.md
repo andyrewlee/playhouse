@@ -165,9 +165,9 @@ Put all the maps away. For 5 to 7, read this aloud first and let your child sket
 
 ### Trap Island (12 min)
 
-**You need:** 2 sheets of paper, a pencil each, a book to stand between you
+**You need:** 2 sheets of paper, 2 slips for the keys, a pencil each, a book to stand between you
 
-Each player secretly draws an island on a grid of 5 rows and 5 columns, with rows 1 to 5 and columns A to E. In five boxes, draw your own symbols: 2 treasures, 2 traps and 1 spring. Write your key on the back, and don't show it. Now swap islands, but keep the keys. On your turn, choose one symbol on the other player's island. You can *dig* there, or you can *ask* for one clue about it ("Is it a trap?"). They must tell the truth from the key. A treasure is 3 points, the spring is 1, and a trap takes away 2. Asking uses up your turn. After six turns each, the most points wins. When is it worth asking?
+Each player secretly draws an island on a grid of 5 rows and 5 columns, with rows 1 to 5 and columns A to E. In five boxes, draw your own symbols: 2 treasures, 2 traps and 1 spring. Write your key on a separate slip, and don't show it. Now swap islands, but keep the keys. On your turn, choose one symbol on the other player's island. You can *dig* there, or you can *ask* for one clue about it ("Is it a trap?"). They must tell the truth from the key. A treasure is 3 points, the spring is 1, and a trap takes away 2. Asking uses up your turn. After six turns each, the most points wins. When is it worth asking?
 
 ### Key Detectives (8 min)
 

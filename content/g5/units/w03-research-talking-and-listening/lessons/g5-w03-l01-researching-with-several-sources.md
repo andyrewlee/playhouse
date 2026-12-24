@@ -89,7 +89,7 @@ Rosa wears a veil over her face when she opens a hive. She uses a smoker, a can 
 
 **Say:** "Bee Basics gives two numbers, 10,000 to 15,000 and about 60,000. Is one of them wrong? What if both are true at different times? Whose guess was closer?"
 
-**Your child:** Often says "One is a mistake." Point to "late winter" and "midsummer": "Could a hive grow?" Then they decide whose guess wins. Check-marked facts, like the stored honey in both IH and TB, are the surest.
+**Your child:** Often says "One is a mistake." Point to "late winter" and "midsummer": "Could a hive grow?" Then they decide whose guess wins. Check-marked facts, like the stored honey in both BB and TB, are the surest.
 
 ## Day 2: Practice
 

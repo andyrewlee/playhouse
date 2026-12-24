@@ -12,7 +12,7 @@ Your child will learn that the distance between two rational numbers on the numb
 
 About 10 minutes.
 
-- Lay a tape measure or yardstick flat on the floor or a table. Put a sticky note marked 0 at the 20-inch mark. Add notes marked −10, −5, 5 and 10 at the 10, 15, 25 and 30 inch marks. Now every inch is one step on a number line: the 17-inch mark is −3 and the 26-inch mark is 6.
+- Lay a tape measure or yardstick marked in inches flat on the floor or a table. Put a sticky note marked 0 at the 20-inch mark. Add notes marked −10, −5, 5 and 10 at the 10, 15, 25 and 30 inch marks. Now every inch is one step on a number line: the 17-inch mark is −3 and the 26-inch mark is 6.
 - 2 coins.
 - Write these pairs on index cards, one pair per card: −3 and 5; −9 and −2; 6 and −6; −2.5 and 3.5; −4 and 7; −10 and −4.
 - Write two fact cards: "Spearfish, South Dakota, January 22, 1943: −4 °F at 7:30 a.m., 45 °F at 7:32 a.m." and "Badwater Basin, California: −282 feet. Top of Mount Whitney, California: 14,505 feet."

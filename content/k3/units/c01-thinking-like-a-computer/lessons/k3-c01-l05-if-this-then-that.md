@@ -139,4 +139,4 @@ Two players: the Machine and the Detective. The Machine picks a secret if-then r
 
 ## Connect to life
 
-If-then rules are all over the house: if the oven is hot, then we use mitts; if the light is green, then we cross. The store's sliding door, the porch light that comes on at dusk and the fridge light all follow if-then rules. Point one out each time you pass it.
+If-then rules are all over the house: if the oven is hot, then we use mitts; if the walk sign is on and we've looked both ways, then we cross. The store's sliding door, the porch light that comes on at dusk and the fridge light all follow if-then rules. Point one out each time you pass it.

@@ -122,7 +122,7 @@ Reread the piece, with your child reading it all aloud on their own. Then answer
 5. Teen bodies are built to sleep later; students are not getting the sleep they need; later start times work where they have been tried.
 6. During puberty the brain releases melatonin later at night, so many 12- and 13-year-olds cannot fall asleep before about 11.
 7. 7 hours and 15 minutes. That is less than the 9 to 12 hours the academy reports for children ages 6 to 12, by at least 1 hour and 45 minutes.
-8. Any two: "A later start would make every student happier, healthier and more successful" (no evidence, and "every" is too big to prove); "Everyone knows that early mornings are the main reason teenagers are grumpy" (popular belief, not evidence); "no one can learn while feeling like a zombie" (exaggeration); "our teams will adjust just fine" (no reason given).
+8. Any two: "A later start would make every student happier, healthier and more successful" (no evidence, and "every" is too big to prove); "Everyone knows that early mornings are the main reason teenagers are grumpy" (popular belief, not evidence); "Tired kids are miserable kids" (no proof given, even if it sounds true); "no one can learn while feeling like a zombie" (exaggeration); "our teams will adjust just fine" (no reason given).
 9. Buses (other districts changed the order of their bus routes) and parents (the library could open at 7:30) are supported with reasons; sports is not.
 10. Answers vary. For example: most convincing is the Seattle study, because researchers measured the change in sleep and grades; least is the claim about every student being happier, or the doctor's own office, because it is one person's experience. The California law shows support for the idea but not results.
 

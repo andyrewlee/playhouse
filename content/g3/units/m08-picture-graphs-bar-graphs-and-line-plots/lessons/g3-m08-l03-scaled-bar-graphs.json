@@ -30,15 +30,15 @@
   "checks": [
     {
       "id": "g3-m08-l03-c1",
-      "prompt": "Draw a bar graph whose scale counts by 2 from 0 to 16. Draw a bar for Cats ending halfway between 8 and 10, and a bar for Dogs ending on 14. Say: 'How many cats? How many dogs? How do you know?'",
-      "lookFor": "9 cats, because the bar stops halfway between 8 and 10, and 14 dogs. Your child reads the scale, not the number of grid squares.",
+      "prompt": "Draw a bar graph whose scale counts by 2 from 0 to 16. Draw a bar for Bikes ending halfway between 10 and 12, and a bar for Scooters ending on 6. Say: 'How many bikes? How many scooters? How do you know?'",
+      "lookFor": "11 bikes, because the bar stops halfway between 10 and 12, and 6 scooters. Your child reads the scale, not the number of grid squares.",
       "ifNotYet": "Write the in-between numbers (1, 3, 5...) in pencil next to the scale, then read the bars again. Read one new bar graph a day this way for a week, then erase the helpers and ask again.",
       "standards": ["3.MD.B.3"],
       "milestone": "Both checks right on one day, with equal steps on the scale."
     },
     {
       "id": "g3-m08-l03-c2",
-      "prompt": "Give your child this table: Monday 20, Tuesday 35, Wednesday 15, Thursday 40 minutes of reading. Say: 'Draw a bar graph with a scale that counts by 5s or 10s. Give it a title and labels.'",
+      "prompt": "Give your child this table: Monday 30, Tuesday 15, Wednesday 45, Thursday 20 minutes of soccer practice. Say: 'Draw a bar graph with a scale that counts by 5s or 10s. Give it a title and labels.'",
       "lookFor": "A title, four labels, a scale with equal steps starting at 0, and bars that stop at the right heights (with a scale of 10, Tuesday and Wednesday stop halfway between lines).",
       "ifNotYet": "Write the scale first and check that every step is the same. Then draw one bar at a time, putting a finger on the scale number before drawing. Draw one small graph a day for a week.",
       "standards": ["3.MD.B.3"],

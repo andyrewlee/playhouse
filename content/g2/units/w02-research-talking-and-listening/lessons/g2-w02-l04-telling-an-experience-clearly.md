@@ -33,7 +33,7 @@ Apples. We went. There was a goat and um my cousin has a red bike, it is really 
 
 ### Our Trip to the Apple Orchard (Recount 2)
 
-Last Saturday, my family drove to Hill Farm, an apple orchard outside of town. At the gate, a farmer gave us a big wooden basket.
+Last Saturday, my family drove to Hill Farm, an apple orchard outside of town. At the gate, a farmer gave us a big wooden basket and a cloth bag each.
 
 First, we walked between long rows of trees. The branches were so full of red apples that they bent down low. Next, we started picking. Dad lifted me up to the high branches, and I twisted off the shiniest apples I could find. Soon my bag got so heavy that it pulled on my arm.
 

@@ -27,25 +27,25 @@
   "checks": [
     {
       "id": "g4-m10-l04-c1",
-      "prompt": "Draw a line about 20 cm long and label the ends 0 and 1. Say: 'Mark the tenths. Then put a dot at 0.6 and another at 0.25.'",
-      "lookFor": "10 equal intervals, 0.6 at the sixth tick mark, and 0.25 halfway between 0.2 and 0.3.",
-      "ifNotYet": "Use a ruler and make a tick every 2 cm, counting 0.1, 0.2, 0.3 aloud. For 0.25, ask 'Which two tenths is it between?' Mark two decimals a day for a week, then ask again.",
+      "prompt": "Draw a line about 20 cm long and label the ends 0 and 1. Say: 'Mark the tenths. Then put a dot at 0.4 and another at 0.75.'",
+      "lookFor": "10 equal intervals, 0.4 at the fourth tick mark, and 0.75 halfway between 0.7 and 0.8.",
+      "ifNotYet": "Use a ruler and make a tick every 2 cm, counting 0.1, 0.2, 0.3 aloud. For 0.75, ask 'Which two tenths is it between?' Mark two decimals a day for a week, then ask again.",
       "standards": ["4.NF.C.6"],
       "milestone": "All checks right on one day, with equal intervals and a reason for each point."
     },
     {
       "id": "g4-m10-l04-c2",
-      "prompt": "Draw a line, label the ends 0.4 and 0.5, and split it into 10 equal parts. Say: 'Where is 0.47? What is the decimal at the third tick mark after 0.4?'",
-      "lookFor": "0.47 at the seventh tick mark after 0.4, and 0.43 at the third, because each small jump is one hundredth.",
-      "ifNotYet": "Rename the ends as 40 hundredths and 50 hundredths, and count the ticks in hundredths: 41, 42, 43. Practice one zoomed line a day for a week, then ask again.",
+      "prompt": "Draw a line, label the ends 0.7 and 0.8, and split it into 10 equal parts. Say: 'Where is 0.76? What is the decimal at the third tick mark after 0.7?'",
+      "lookFor": "0.76 at the sixth tick mark after 0.7, and 0.73 at the third, because each small jump is one hundredth.",
+      "ifNotYet": "Rename the ends as 70 hundredths and 80 hundredths, and count the ticks in hundredths: 71, 72, 73. Practice one zoomed line a day for a week, then ask again.",
       "standards": ["4.NF.C.6"],
       "milestone": "All checks right on one day, with equal intervals and a reason for each point."
     },
     {
       "id": "g4-m10-l04-c3",
-      "prompt": "Lay a meter stick on the floor. Say: 'Point to 0.8 meter. Now point to 0.08 meter. Why are they so far apart?'",
-      "lookFor": "80 cm and 8 cm, because 0.8 is 8 tenths (80 hundredths) and 0.08 is 8 hundredths.",
-      "ifNotYet": "Write each decimal as a fraction of a meter first (80/100 and 8/100) and count the centimeters. Ask again on a new day with 0.3 and 0.03.",
+      "prompt": "Lay a meter stick on the floor. Say: 'Point to 0.6 meter. Now point to 0.06 meter. Why are they so far apart?'",
+      "lookFor": "60 cm and 6 cm, because 0.6 is 6 tenths (60 hundredths) and 0.06 is 6 hundredths.",
+      "ifNotYet": "Write each decimal as a fraction of a meter first (60/100 and 6/100) and count the centimeters. Ask again on a new day with 0.3 and 0.03.",
       "standards": ["4.NF.C.6"],
       "milestone": "All checks right on one day, with equal intervals and a reason for each point."
     }

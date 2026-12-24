@@ -1,6 +1,6 @@
-# K2 scope and sequence (ages 4 to 5)
+# Pre-K 4 scope and sequence (ages 4 to 5)
 
-K2 is the middle year of the program: K1 (ages 3-4) → **K2 (ages 4-5)** → K3 (ages 5-6, ends at Common Core Kindergarten). K2 builds the preschool foundations that the Kindergarten standards assume a child walks in with, and starts a few Kindergarten skills early in playful form.
+Pre-K 4 is the middle year of the program: Pre-K 3 (ages 3-4) → **Pre-K 4 (ages 4-5)** → Kindergarten (ages 5-6, ends at Common Core Kindergarten). Pre-K 4 builds the preschool foundations that the Kindergarten standards assume a child walks in with, and starts a few Kindergarten skills early in playful form.
 
 ## How the year runs
 
@@ -10,19 +10,19 @@ K2 is the middle year of the program: K1 (ages 3-4) → **K2 (ages 4-5)** → K3
 - **Week 4 of each unit**: 2 review/play days + 2 check days (the unit check, done as games, never as a test).
 - **Every warm-up revisits earlier skills** (listed in each lesson's `review:` field), with gaps that grow: yesterday, a few days ago, last week, last unit.
 - Literacy lessons are `l01-l04` in each unit; math lessons are `l05-l08`; `l09` (and `l10` in unit 6) adds writing, speaking or math.
-- **Unit 9, Thinking Like a Computer, is an optional extension** of 6 lessons (steps, debugging, loops, teaching a robot with examples, the guessing computer, if-then rules), for weeks 33-34 or spread through the year. About one lesson in six in units 1 to 8 also has a small computing extra in "If it's easy" and one app screen. All of it is tagged `PK.CS` (CSTA K-2 and AI4K12 ideas).
+- **Unit 9, Thinking Like a Computer, is an optional extension** of 6 lessons (steps, debugging, loops, teaching a robot with examples, the guessing computer, if-then rules), for weeks 33-34 or spread through the year. Every lesson in units 1 to 8 also has an optional "Computer science twist", and some have a computing screen in the app. All of it is tagged `PK.CS` (CSTA K-2 and AI4K12 ideas).
 
-## Where K2 starts and ends
+## Where Pre-K 4 starts and ends
 
-**Starts with (the end of K1):** about 6 to 10 uppercase letter names (name letters plus M S A T P I; sounds only as playful exposure); says yes/no to rhymes and fills in a rhyme; claps syllables in their name and 2-syllable words; retells 1-2 events or acts a story out; pre-writing lines | — O (cross just tried) and their own marks for their name; rote counts to 10; touch-counts and says how many to 5; gives 3 (4 emerging); sees 1-3 instantly (4 emerging); knows numerals 1-5 by sight (no writing); says "more" for clearly different groups; one more/one less with sets to 3; names circle, square, triangle in the usual turn and knows the word rectangle; copies, extends, fixes and makes AB patterns; compares length, size and weight directly; uses in/on/under/next to/behind/in front of; plays a 1-10 number path game; knows happy, sad, mad, scared. K2 Unit 1 starts from here: its warm-ups review these, and its lessons stretch counting to 20 and 1:1 to 10 gradually.
+**Starts with (the end of Pre-K 3):** about 6 to 10 uppercase letter names (name letters plus M S A T P I; sounds only as playful exposure); says yes/no to rhymes and fills in a rhyme; claps syllables in their name and 2-syllable words; retells 1-2 events or acts a story out; pre-writing lines | — O (cross just tried) and their own marks for their name; rote counts to 10; touch-counts and says how many to 5; gives 3 (4 emerging); sees 1-3 instantly (4 emerging); knows numerals 1-5 by sight (no writing); says "more" for clearly different groups; one more/one less with sets to 3; names circle, square, triangle in the usual turn and knows the word rectangle; copies, extends, fixes and makes AB patterns; compares length, size and weight directly; uses in/on/under/next to/behind/in front of; plays a 1-10 number path game; knows happy, sad, mad, scared. Pre-K 4 Unit 1 starts from here: its warm-ups review these, and its lessons stretch counting to 20 and 1:1 to 10 gradually.
 
-**Ends with (handoff to K3).** Children vary a lot at this age, so the end of K2 has two lists. K3 starts by reviewing letters and counting, so a child with everything in the first list is on track.
+**Ends with (handoff to Kindergarten).** Children vary a lot at this age, so the end of Pre-K 4 has two lists. Kindergarten starts by reviewing letters and counting, so a child with everything in the first list is on track.
 
-*Secure by the end of K2 (checked in the end-of-K2 readiness check):* names 18 or more uppercase and 15 or more lowercase letters in random order; gives the sound for 10 to 15 letters; makes a rhyme for a word; says the first sound of a spoken word; blends onset and rime (/c/ + /at/); blends 2 to 3 spoken sounds into a word with picture choices; retells 2 to 3 events in order; writes their first name correctly or nearly; writes a first-sound letter (K for kite); copies a cross and a square; counts aloud to 20; counts 10 objects in a row and 10 scattered and says how many; counts out 7 from a pile; sees 1 to 5 instantly; compares groups to 6 by counting, even when the smaller group has bigger items; reads numerals 0 to 10; acts out add-to and take-from stories within 5 with objects; names triangles and other flat shapes in any turn; extends AB and ABB patterns; compares length by lining up ends.
+*Secure by the end of Pre-K 4 (checked in the end-of-Pre-K 4 readiness check):* names 18 or more uppercase and 15 or more lowercase letters in random order; gives the sound for 10 to 15 letters; makes a rhyme for a word; says the first sound of a spoken word; blends onset and rime (/c/ + /at/); blends 2 to 3 spoken sounds into a word with picture choices; retells 2 to 3 events in order; writes their first name correctly or nearly; writes a first-sound letter (K for kite); copies a cross and a square; counts aloud to 20; counts 10 objects in a row and 10 scattered and says how many; counts out 7 from a pile; sees 1 to 5 instantly; compares groups to 6 by counting, even when the smaller group has bigger items; reads numerals 0 to 10; acts out add-to and take-from stories within 5 with objects; names triangles and other flat shapes in any turn; extends AB and ABB patterns; compares length by lining up ends.
 
-*Met in K2, not yet expected to be secure (K3 secures):* all 26 letters and every letter sound, short vowels, splitting words into 3 sounds, building CVC words with letter tiles, counting to 30 and beyond (K2 lessons stretch to 50), writing numerals 0 to 5, partners of 5, ABC patterns, solid shapes.
+*Met in Pre-K 4, not yet expected to be secure (Kindergarten secures):* all 26 letters and every letter sound, short vowels, splitting words into 3 sounds, building CVC words with letter tiles, counting to 30 and beyond (Pre-K 4 lessons stretch to 50), writing numerals 0 to 5, partners of 5, ABC patterns, solid shapes.
 
-**K3 takes over:** counting to 100 by 1s and 10s, writing 0-20, teen numbers as ten and some ones, adding and subtracting within 10, fluency within 5, partners of 10, reading and spelling printed CVC words, high-frequency words, writing sentences, digraphs.
+**Kindergarten takes over:** counting to 100 by 1s and 10s, writing 0-20, teen numbers as ten and some ones, adding and subtracting within 10, fluency within 5, partners of 10, reading and spelling printed CVC words, high-frequency words, writing sentences, digraphs.
 
 ## Letter order
 
@@ -123,7 +123,7 @@ Larger units to smaller ones, the order children develop in [Anthony et al. 2003
 | **Unit 8: Ready to Grow** | | | |
 | k2-u08-l01 | Split 3 Sounds: Tap It Out | literacy / phonological-awareness | RF.K.2d |
 | k2-u08-l02 | All the Letters: Alphabet Review | literacy / letters-sounds | RF.K.1d, RF.K.3a, RF.K.3b |
-| k2-u08-l03 | Build a Word: am, at, sat | literacy / letters-sounds | RF.K.2d, RF.K.3a (foundation for RF.K.3, K3), L.K.2d, L.K.1a |
+| k2-u08-l03 | Build a Word: am, at, sat | literacy / letters-sounds | RF.K.2d, RF.K.3a (foundation for RF.K.3, Kindergarten), L.K.2d, L.K.1a |
 | k2-u08-l04 | Make My Own Book | literacy / writing | W.K.3, W.K.2, RF.K.1a, L.K.2c, L.K.1a |
 | k2-u08-l05 | Number Order and One Less | math / counting-cardinality | K.CC.2, K.CC.4c, K.CC.3 |
 | k2-u08-l06 | Story Problems Within 5 | math / operations | K.OA.1, K.OA.2 |
@@ -142,6 +142,6 @@ Larger units to smaller ones, the order children develop in [Anthony et al. 2003
 
 - **Shared reading, about 15 minutes a day.** Read the unit's book 3 times in one week rather than 3 different books (the same book repeated is how new words stick). At least 3 times a week, read it dialogically: pause and use the prompts in the unit guide (complete the sentence, recall, open-ended, who/what/where, and connect it to your child's life), then expand on what your child says.
 - **Talk time.** A "tell me about your day" chat with lots of back-and-forth turns.
-- **Draw and write, 5 to 10 minutes, 4 to 5 days a week.** One pre-writing shape, big first (in the air, in sand, with chalk), then with a crayon, then their name. Shapes by unit: units 1-2 review vertical line, horizontal line, circle and cross; units 3-4 square; unit 5 diagonal lines; unit 6 X; unit 7 triangle (just trying); unit 8 all of them in a drawing game. K2 does not use letter-tracing worksheets: letters are made in playdough, sand, with a finger or big chalk, and the only letters written on paper lines are the letters of their name.
+- **Draw and write, 5 to 10 minutes, 4 to 5 days a week.** One pre-writing shape, big first (in the air, in sand, with chalk), then with a crayon, then their name. Shapes by unit: units 1-2 review vertical line, horizontal line, circle and cross; units 3-4 square; unit 5 diagonal lines; unit 6 X; unit 7 triangle (just trying); unit 8 all of them in a drawing game. Pre-K 4 does not use letter-tracing worksheets: letters are made in playdough, sand, with a finger or big chalk, and the only letters written on paper lines are the letters of their name.
 - **Calendar count** on a number path (K.CC.1, K.CC.2), **letter of the day** (point to a letter at home, say its name and sound), a **song** (alphabet song while pointing at the letters, or a counting song) and a **quick look** at 1-2 dot cards.
 - Families who want more can use the "Off-screen and everyday" section at the end of each lesson.

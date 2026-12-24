@@ -1,6 +1,6 @@
-# K3 printables
+# Kindergarten printables
 
-Print-ready manipulatives for K3 (Common Core Kindergarten). Every file is US Letter.
+Print-ready manipulatives for Kindergarten. Every file is US Letter.
 Print at **100% / Actual size** (not "fit to page") so pieces such as pattern blocks, teen
 cards and number lines line up. "Cardstock" means heavier paper (65 to 110 lb) makes the pieces
 last; plain paper works too. Dashed lines with a scissors mark are cut lines.
@@ -44,7 +44,7 @@ with green start dots (solid dot = first stroke, green ring = next stroke) and o
 | `pdf/k3-pr-sound-boxes.pdf` | **Sound boxes (Elkonin boxes)**. Two-, three- and four-box mats with a picture square, for counters or tiles. | 3 | Yes | Cardstock (or slip into a sleeve). No cutting. Put a picture card in the picture square, say the word slowly, and push one counter into a box for each sound, left to right. |
 | `pdf/k3-pr-picture-cards.pdf` | **Picture cards for sounds and rhymes**. Picture cards from the shared picture list, grouped by vowel and rhyme family. | 12 | Yes | Cardstock. Cut on the dashed lines. Pages are grouped by vowel sound, then by rhyming family (the first card in each rhyme row is the family card). Store each group in its own envelope. |
 | `pdf/k3-pr-word-cards.pdf` | **Word cards (CVC, word families, long vowels, digraphs)**. Word cards grouped by unit for reading, sorting and matching to pictures. | 18 | Yes | Cardstock. Cut on the dashed lines. Each page is one phonics unit (the unit is printed in the corner of every card); add a unit's cards to their reading pile only after that unit is taught. |
-| `pdf/k3-pr-sight-word-cards.pdf` | **Sight word cards**. All 34 K3 high-frequency words, plus a sight word bingo board. | 5 | Yes | Cardstock. Cut the word cards on the dashed lines (the unit when each word is taught is in the corner). Pages 4 and 5 are two different bingo boards; no cutting. Use the word cards as calling cards and beans as markers. |
+| `pdf/k3-pr-sight-word-cards.pdf` | **Sight word cards**. All 34 Kindergarten high-frequency words, plus a sight word bingo board. | 5 | Yes | Cardstock. Cut the word cards on the dashed lines (the unit when each word is taught is in the corner). Pages 4 and 5 are two different bingo boards; no cutting. Use the word cards as calling cards and beans as markers. |
 | `pdf/k3-pr-syllable-rhyme-cards.pdf` | **Syllable and rhyme cards**. Pictures of 1-, 2-, 3- and 4-syllable words and rhyming pairs. | 2 | Yes | Cardstock. Cut on the dashed lines. Page 1: clap-count cards (the top row are sorting headers). Page 2: rhyming pairs to play match or memory. |
 | `pdf/k3-pr-handwriting.pdf` | **Letter handwriting practice**. Trace-and-write pages for every upper and lowercase letter with start dots and arrows. | 27 | No | No cutting. Print one letter page at a time as it is taught (pages 2 to 27 are A to Z), or slip a page into a plastic sleeve and trace with a dry-erase marker to reuse it. |
 | `pdf/k3-pr-writing-paper.pdf` | **Primary writing paper**. Picture box on top, dotted midline lines below; plus lines-only paper. | 3 | No | No cutting. Print as many copies as you need; page 1 has a picture box, pages 2 and 3 are lines only (page 3 has extra-large lines for early writers). |

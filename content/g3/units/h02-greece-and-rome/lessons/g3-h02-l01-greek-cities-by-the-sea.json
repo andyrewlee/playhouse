@@ -38,8 +38,8 @@
     },
     {
       "id": "g3-h02-l01-c2",
-      "prompt": "Write on slips: Olympic Games 776 BCE; Athens lets citizens rule 508 BCE; Monte Albán begun in Mexico about 500 BCE; Greek trading ship sinks about 300 BCE. Say: 'Put these in order. Which two were happening at nearly the same time?'",
-      "lookFor": "Orders them from 776 down to 300, and picks Athens and Monte Albán. Says that BCE years count down.",
+      "prompt": "Write on slips: Greeks begin the city of Marseille about 600 BCE; Confucius is born in China about 551 BCE; Cyrus starts the Persian Empire about 550 BCE; work starts on the Parthenon in Athens 447 BCE. Mix them up. Say: 'Put these in order. Which two were happening at nearly the same time?'",
+      "lookFor": "Orders them from 600 down to 447, and picks Confucius in China and the Persian Empire. Says that BCE years count down.",
       "ifNotYet": "Play a countdown with the timeline marks, then place two cards a day, always asking 'What else was going on then?'",
       "standards": ["D2.His.1.3-5"],
       "milestone": "Puts events in order on a timeline and compares things that happened at the same time."

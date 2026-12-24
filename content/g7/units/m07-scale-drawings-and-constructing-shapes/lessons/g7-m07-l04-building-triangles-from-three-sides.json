@@ -53,9 +53,9 @@
     },
     {
       "id": "g7-m07-l04-c3",
-      "prompt": "Say: 'Two sides of a triangle are 7 cm and 3 cm. What lengths could the third side be? What is the shortest it could be, and the longest?'",
-      "lookFor": "Any length more than 4 cm and less than 10 cm. Shorter than 4 (7 − 3), the 3 cm and the third side can't reach across 7 cm. Longer than 10 (7 + 3), the 7 cm and 3 cm sides can't reach across it.",
-      "ifNotYet": "Lay a 7 cm straw down and swing a 3 cm straw from one end to show the closest and farthest the free ends can be. Find the range for one pair of sides a day for a week, then ask again.",
+      "prompt": "Say: 'Two sides of a triangle are 11 cm and 6 cm. What lengths could the third side be? What is the shortest it could be, and the longest?'",
+      "lookFor": "Any length more than 5 cm and less than 17 cm. At 5 (11 − 6) or less, the 6 cm side and the third side can't reach across 11 cm. At 17 (11 + 6) or more, the 11 cm and 6 cm sides can't reach across it.",
+      "ifNotYet": "Lay an 11 cm straw down and swing a 6 cm straw from one end to show the closest and farthest the free ends can be. Find the range for one pair of sides a day for a week, then ask again.",
       "standards": ["7.G.A.2"],
       "milestone": "All checks right on one day, with the triangle drawn accurately and the rule explained."
     }

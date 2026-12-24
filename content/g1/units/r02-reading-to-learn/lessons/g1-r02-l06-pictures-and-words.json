@@ -55,7 +55,7 @@
         "instructions_parent": "Reread the text with the four pictures you drew. Then read each item aloud. For 1 to 6, your child circles Pictures or Words, whichever told them. For 7 to 9, they answer out loud using both, pointing to each picture.",
         "items": [
           {"type": "passage", "part": "From Caterpillar to Butterfly"},
-          {"type": "choice", "text": "Ravi says the egg is smaller than a pea. Did he learn that from the pictures or the words?", "choices": ["Pictures", "Words"]},
+          {"type": "choice", "text": "Ravi says the egg is a pale color. Did he learn that from the pictures or the words?", "choices": ["Pictures", "Words"]},
           {"type": "choice", "text": "A caterpillar hatches a few days after the egg is laid.", "choices": ["Pictures", "Words"]},
           {"type": "choice", "text": "Kalani draws the caterpillar with yellow, black and white stripes. Did Kalani learn those colors from the pictures or the words?", "choices": ["Pictures", "Words"]},
           {"type": "choice", "text": "The caterpillar sheds its skin several times.", "choices": ["Pictures", "Words"]},

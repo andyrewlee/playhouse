@@ -33,7 +33,7 @@ Five minutes. Write like, is, to and and on index cards in big letters, with roo
 
 ### Step 1. Review sounds: guess how many times "the" is on a page (3 min)
 
-**Do:** Flash I, a, the and see. Then open the picture book to a busy page. Your child guesses how many times the word the is on it, and you write them guess down. They slide their finger along each line and tap every the while you make a tally.
+**Do:** Flash I, a, the and see. Then open the picture book to a busy page. Your child guesses how many times the word the is on it, and you write their guess down. They slide their finger along each line and tap every the while you make a tally.
 
 > **Say:** “How many times do you think the hides on this page? Guess first. ... Now find them all.”
 

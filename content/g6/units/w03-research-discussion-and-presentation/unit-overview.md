@@ -36,6 +36,8 @@ Keep a research folder for the question log, source chart, notes, source list, s
 - A short news video, a news article with a chart or map, or a museum sign (lesson 6)
 - A cardboard ice card and paper slides for the model presentation (lesson 7)
 - A timer
+- Things from around the house: three bowls, masking tape, two place mats, a cutting board, about 15 blocks or cups, a wooden spoon, a bookmark and a notebook
+- An LED flashlight that stands on its end, a white cup and a metal bowl (lesson 6)
 - A phone, tablet or computer that can play or record a short sound, used with a grown-up (lesson 7 and the unit check)
 - A third person for some discussions and presentations: a sibling, a grandparent on a video call or a friend
 

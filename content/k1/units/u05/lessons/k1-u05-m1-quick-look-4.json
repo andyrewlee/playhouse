@@ -120,7 +120,7 @@
         "dots": 2,
         "layout": "dice",
         "flashMs": 1500,
-        "options": [1, 2, 3],
+        "options": [2, 3],
         "answer": 2
       },
       {
@@ -136,7 +136,7 @@
         "dots": 3,
         "layout": "dice",
         "flashMs": 1500,
-        "options": [2, 3, 4],
+        "options": [2, 3],
         "answer": 3
       },
       {
@@ -165,7 +165,7 @@
         "dots": 4,
         "layout": "dice",
         "flashMs": 2000,
-        "options": [3, 4, 5],
+        "options": [4, 5],
         "answer": 4
       },
       {
@@ -181,7 +181,7 @@
         "dots": 3,
         "layout": "dice",
         "flashMs": 1500,
-        "options": [2, 3, 4],
+        "options": [3, 4],
         "answer": 3
       },
       {

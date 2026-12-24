@@ -120,9 +120,9 @@ Scientists can't be everywhere, so they sometimes ask families to help count. He
 
 **Your child:** "The article had harder words, but the sentences around them helped. The story was harder, because nobody says what Grandpa feels." If they think his code was a real firefly code, reread "I never did learn theirs."
 
-### Step 5. Plan and write: the reading year, the log, and a writing calendar (7 min)
+### Step 5. Plan and write: the log, a quick note and a writing calendar (7 min)
 
-**Do:** Your child writes the six kinds of text (stories, plays, poems, history, science, technical) with one title or topic for each by June, then logs today's texts with their light and tallies. Set a timer for 3 minutes: in one sitting, your child writes a note asking a neighbor to switch off their porch light on summer evenings, with one reason from the article. Then fill in the calendar: three quick pieces in different subjects (that note, a science entry about a firefly count or the weather, a math explanation) and one long-haul piece, How to Count Fireflies: A Guide for a Younger Kid, with research (the article and a library book a grown-up helps choose), reflection (what would confuse a younger kid?), a draft, a test run and revision.
+**Do:** Your child logs today's texts with their light and tallies. Set a timer for 3 minutes: in one sitting, your child writes a note asking a neighbor to switch off their porch light on summer evenings, with one reason from the article. Then fill in the calendar: three quick pieces in different subjects (that note, a science entry about a firefly count or the weather, a math explanation) and one long-haul piece, How to Count Fireflies: A Guide for a Younger Kid, with research (the article and a library book a grown-up helps choose), reflection (what would confuse a younger kid?), a draft, a test run and revision. Before Day 2, at any quiet moment, finish the calendar and make the reading year list: the six kinds of text (stories, plays, poems, history, science, technical) with one title or topic for each by the end of the year.
 
 **Say:** "The note took one sitting. The guide needs research, a tryout and a second look. Who will test it?"
 

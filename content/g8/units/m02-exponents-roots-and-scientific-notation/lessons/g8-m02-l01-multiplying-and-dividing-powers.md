@@ -166,7 +166,7 @@ Each round, flip one card for the base (use only 2 to 5; put others back) and tw
 
 **You need:** a big sheet of paper, sticky notes or small paper squares, a marker
 
-Your child starts a pretend rumor: every 10 minutes, each person who heard it tells 2 new people. They build the tree with sticky notes for 3 rounds (2, then 4, then 8 new people) and write each round as a power of 2. Then ask "In round 10, how many new people hear it?" (2¹⁰ = 1,024.) "If it keeps going 10 more rounds, how many times bigger is round 20 than round 10?" (2²⁰ ÷ 2¹⁰ = 2¹⁰, about a thousand times.) Finish with "Why do real rumors stop growing?" (People run out: there are only so many people to tell.)
+Your child starts a pretend rumor: every 10 minutes, each person who has just heard it tells 2 new people, then stops telling. They build the tree with sticky notes for 3 rounds (2, then 4, then 8 new people) and write each round as a power of 2. Then ask "In round 10, how many new people hear it?" (2¹⁰ = 1,024.) "If it keeps going 10 more rounds, how many times bigger is round 20 than round 10?" (2²⁰ ÷ 2¹⁰ = 2¹⁰, about a thousand times.) Finish with "Why do real rumors stop growing?" (People run out: there are only so many people to tell.)
 
 ## Connect to life
 

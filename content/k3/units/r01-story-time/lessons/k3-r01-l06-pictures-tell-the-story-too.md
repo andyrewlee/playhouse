@@ -70,13 +70,13 @@ On day 2, read Rosie's Walk by Pat Hutchins if you have it: the words only follo
 
 ### Worksheet: Words and Pictures
 
-**How to run it:** Read the page to your child's item by item. For the matching, read each sentence on the left and they draw a line to the picture that goes with it. Then they circle or draw for the rest.
+**How to run it:** Read the page to your child item by item. For the matching, read each sentence on the left and they draw a line to the picture that goes with it. Then they circle or draw for the rest.
 
 **What is on the page (with answers):**
 
-1. Match the words to the picture. (left: Poppy packs a picnic basket., Poppy walks down the path., Poppy shares her red apple.; right: apple (picture), basket (picture), path (picture))
-2. The words never said it, but the pictures showed a sneaky friend. Circle him. (pictures: cat, mouse, fox)
-3. Which picture goes with these words: It was a rainy day? (pictures: sun, rain, snowflake)
+1. Match the words to the picture. (left: Poppy packs a picnic basket., Poppy walks down the path., Poppy shares her red apple.; right: apple (picture), basket (picture), path (picture)) Answer: packs to basket, walks to path, shares to apple.
+2. The words never said it, but the pictures showed a sneaky friend. Circle him. (pictures: cat, mouse, fox) Answer: mouse.
+3. Which picture goes with these words: It was a rainy day? (pictures: sun, rain, snowflake) Answer: rain.
 4. The words say: Poppy sat under a tree. Draw it. Add one surprise the words don't say.
 5. Draw how Poppy felt when she shared her apple.
 
@@ -110,7 +110,7 @@ You are a robot that only takes in the words it hears. It has no camera, so it c
 
 | If your child... | Try this |
 |---|---|
-| Names things in the picture that don't matter to the story (the color of the blanket) and misses the clue. | Ask "What is happening here that Poppy doesn't know?" That points her to the story part of the picture. |
+| Names things in the picture that don't matter to the story (the color of the blanket) and misses the clue. | Ask "What is happening here that Poppy doesn't know?" That points them to the story part of the picture. |
 | Thinks the words and the picture always say exactly the same thing. | Read page 3's words and ask "Do the words say who took the cheese? Does the picture?" Let them find the difference. |
 | Later, reading words themselves, looks at the picture to guess a word. | Cover the picture and point to the first letter: "Pictures help us understand the story. To read a word, we look at the letters." |
 

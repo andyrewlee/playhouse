@@ -177,7 +177,7 @@ Put the scoring table and the passage out of sight. Your child should do the add
 
 - **"Everything is a 3."** It all *feels* important. Hand over 6 beans to share among the criteria. Now choosing hurts a little, as it should.
 - **"My favorite lost, so the table is wrong."** Sometimes it is! Ask which criterion is missing. If they can name one, add it and score *all* the designs on it.
-- **"The lens makes more light."** The spot is brighter, so it seems so. Cover half the room's walls in your mind: they've gone darker. The light was moved, not made.
+- **"The lens makes more light."** The spot is brighter, so it seems so. Look at the walls to the side when the lens goes in: they've gone darker. The light was moved, not made.
 
 ## Quick check
 

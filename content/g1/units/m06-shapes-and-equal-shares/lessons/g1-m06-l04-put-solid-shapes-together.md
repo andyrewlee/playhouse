@@ -142,9 +142,9 @@ Your child makes price tags: cube 1 penny, rectangular prism 2, cylinder 3, cone
 
 ### Copy My Build (6 min)
 
-**You need:** two matching sets of solids, a book to hide behind, 6 dried beans
+**You need:** two matching sets of 3 or 4 solids (such as 2 cubes, a can and a small box each), a book to hide behind, 6 dried beans
 
-Build something small behind the book with 3 or 4 solids. Describe it piece by piece ("a rectangular prism on the bottom, a cylinder standing on it, a cone on top"). Your child builds from your words alone. Lift the book: if the builds match, the builder wins a bean; if they don't, the describer gets it for a clearer next try. Swap roles. First to 3 beans wins.
+Build something small behind the book with your set. Describe it piece by piece ("a rectangular prism on the bottom, a cylinder standing on it, a cube on top"). Your child builds from your words alone. Lift the book: if the builds match, you win a bean as a team. If they don't, find the words that would have been clearer. Swap roles each time. Can you win all 6 beans?
 
 ## Connect to life
 

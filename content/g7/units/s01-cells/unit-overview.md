@@ -23,7 +23,8 @@ At one lesson a week, with three days each, the unit takes about four weeks, plu
 
 - A phone with a camera, and a magnifying glass or microscope if you own one
 - A red onion, a leaf, a raw potato, a grape, salt and sugar
-- One packet of dry baker's yeast, two small bottles and two balloons
+- Two packets of dry baker's yeast (one for lesson 2, one for the Bread Race), two small bottles and two balloons
+- Flour and two tall narrow glasses for the Bread Race
 - A stiff clear food box, zip bags in two sizes, plastic wrap, cups
 - Dry beans, coins and short pasta, about 40 of each
 - An envelope, string, slips of paper, a die, a timer

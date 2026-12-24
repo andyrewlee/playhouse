@@ -16,23 +16,23 @@ Kindergarten asks children to describe things that can be measured, like length 
 ## Materials
 
 - **A hanger balance:** a plastic clothes hanger with a grocery bag hung from each end (or a paper cup on a string at each end), hung on a door knob so it can tip freely.
-- **Pairs of things to weigh:** a can of food and a sponge; a shoe and a sock; a book and a crayon; a potato (or an apple) and a big balloon or a pillow.
+- **Pairs of things to weigh:** a can of food and a sponge; a shoe and a sock; a book and a crayon; a potato (or an apple) and a big balloon or a big empty cereal box. (Not a pillow: most pillows are heavier than a potato.)
 - **3 or 4 containers** of clearly different sizes: a small cup, a mug, a bowl, a pot.
 - Dry rice or beans (or water at the sink) and a scoop or spoon. A tray or towel for spills.
 - The 2-circle mat from `sort-mats` for sorting heavy and light.
 
-- Safety: dry beans and rice are choking hazards for children under 3; keep them away from younger siblings. Stay with your child near water.
+- Safety: dry beans and rice are choking hazards for children under 3; keep them away from younger siblings. Children under 8 can choke on a balloon that is not blown up or has popped, so blow it up yourself and throw away any pieces at once. Stay with your child near water.
 
 ## Before you start (2 minutes)
 
 1. Hang the hanger balance and check it hangs level when both bags are empty. If it tips, slide a bag a little.
 2. Put the weighing pairs in one basket and the containers on the tray with the rice and scoop.
-3. Try the balloon-and-potato pair yourself so you know which way it tips. Then put the balloon (or pillow) in one grocery bag and the potato in another, so they look like two mail packages.
+3. Try the balloon-and-potato pair yourself so you know which way it tips. Then put the balloon (or empty box) in one grocery bag and the potato in another, so they look like two mail packages.
 
 ## Lesson script
 
 ### Warm-up: quick review (2 min)
-**Do:** Set the two package bags on the floor, the big puffy one and the small lumpy one. Don't let your child touch them yet.
+**Do:** Set the two package bags on the floor, the big one and the small lumpy one. Don't let your child touch them yet.
 **Say:** "Two packages came for the mail carrier. One is heavy, one is light. Just look. Which one do you think is heavier?"
 **Listen for:** almost every child points to the big one. Say: "Good guess. Keep it in your head. We'll test it soon."
 **Do:** Hold up 2 spoons of different lengths. **Say:** "Here's an easier one. Which spoon is longer? How can we check?"
@@ -44,7 +44,7 @@ Kindergarten asks children to describe things that can be measured, like length 
 **Say:** "The can pulls my hand down. The can is heavier. The sponge is lighter."
 **Do:** Put the can in one bag of the hanger balance and the sponge in the other. Let go.
 **Say:** "Look! The heavy side goes down. The light side goes up. The can is heavier."
-**Do:** Now bring out the two package bags from the warm-up and take out the balloon (or pillow) and the potato.
+**Do:** Now bring out the two package bags from the warm-up and take out the balloon (or empty box) and the potato.
 **Say:** "You guessed the big one is heavier. Let's check!"
 **Do:** Hang them on the balance. The potato side goes down.
 **Say:** "Which side went down? So which one is heavier?" **Listen for:** "The potato!" **Say:** "Surprise! The potato is heavier, even though it's smaller. Big doesn't always mean heavy."
@@ -112,9 +112,9 @@ In the app, your child picks the heavier or lighter thing and the container that
 
 ### The machine that learned a shortcut (5 min)
 
-**You need:** the hanger balance, a book and a crayon, a shoe and a sock, a big balloon (or pillow) and a potato, a can of food
+**You need:** the hanger balance, a book and a crayon, a shoe and a sock, a big balloon and a potato, a can of food, an empty cereal box
 
-You are a learning machine. Show it three examples on the balance: book and crayon, shoe and sock, can and sock. Each time the bigger thing goes down, and the machine says, "I learned it! Bigger is always heavier." Now your child asks the machine about the balloon and the potato. "The balloon. It is bigger." Your child tests it, the potato side goes down, and they tell the machine what it got wrong. They teach it with the balloon and potato as a new example, and you ask the machine about a pillow and a can: "Bigger is not enough. I need to test."
+You are a learning machine. Show it three examples on the balance: book and crayon, shoe and sock, can and crayon. Each time the bigger thing goes down, and the machine says, "I learned it! Bigger is always heavier." Now your child asks the machine about the balloon and the potato. "The balloon. It is bigger." Your child tests it, the potato side goes down, and they tell the machine what it got wrong. They teach it with the balloon and potato as a new example, and you ask the machine about the empty cereal box and the can: "Bigger is not enough. I need to test."
 
 > **Say:** “Beep. I am a learning machine. I only know what my examples showed me, and every example had the bigger thing heavier. Why did I get the balloon wrong? What example could you show me so I learn better?”
 

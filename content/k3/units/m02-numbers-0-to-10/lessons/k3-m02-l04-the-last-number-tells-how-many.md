@@ -79,7 +79,7 @@ On day 2, play Count and Cover (below), then do the page. On the app's counting 
 
 ### Worksheet: The Last Number Tells How Many
 
-**How to run it:** Your child can't read the lines yet, so read them to their one at a time. For each group, they count (crossing off each picture), then circle or write how many. Ask "How many?" after each one and let them answer without recounting. For the drawing boxes, read the prompt and they draw; you can write the number they tell you.
+**How to run it:** Your child can't read the lines yet, so read them aloud, one at a time. For each group, they count (crossing off each picture), then circle or write how many. Ask "How many?" after each one and let them answer without recounting. For the drawing boxes, read the prompt and they draw; you can write the number they tell you.
 
 **What is on the page (with answers):**
 
@@ -114,7 +114,7 @@ Your child picks where to start and counts all 12, telling you their path out lo
 
 > **Say:** "Tell me your plan. Which toy will you start with, and which way will you go? My path is different. Will I get a different number?"
 
-**Look for:** Your child describes them start and their path in words, predicts 12 for your path before you finish, and explains that every toy still gets counted once.
+**Look for:** Your child describes their start and their path in words, predicts 12 for your path before you finish, and explains that every toy still gets counted once.
 
 ## Common mistakes and fixes
 
@@ -152,7 +152,7 @@ Two players: a mixer and a guesser. The mixer puts out 5 to 10 toys and the gues
 
 **You need:** a staircase, front steps or a slide ladder
 
-Count the steps together on the way up. At the top, your child predicts how many there will be going down, then counts down the steps one by one to check. Next time, start halfway: "We counted 12 going up. If we count from the bottom step this time, how many?"
+Count the steps together on the way up. At the top, your child predicts how many there will be going down, then counts down the steps one by one to check. Another day, count only on the way down, and let your child say how many there will be going up before you climb.
 
 ## Connect to life
 

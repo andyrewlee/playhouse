@@ -38,7 +38,7 @@ About 10 minutes.
 
 ### Step 2. Cut: same fraction, different wholes (6 min)
 
-**Do:** Now cut a fourth of the index card and a half of the full sheet. Compare. Then put the card aside and cut a half and a fourth from two same-size strips of paper.
+**Do:** Now cut a fourth of the index card (half of the half that's left), and push two of the sheet's fourths together to make half of the full sheet. Compare. Then put the card aside and cut a half and a fourth from two same-size strips of paper.
 
 **Say:** "When does the half win, and when does the fourth win? What has to be true for 1/2 > 1/4 to be true?"
 

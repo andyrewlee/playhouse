@@ -35,9 +35,9 @@
     },
     {
       "id": "g4-m13-l05-c2",
-      "prompt": "Say: 'Can a triangle have two right angles? Try to draw one and tell me what happens.'",
-      "lookFor": "No, with a reason such as 'the two sides coming up from the square corners are parallel, so they never meet to close the triangle.'",
-      "ifNotYet": "Draw a segment and stand a perpendicular side up from each end together. Ask 'Will these two sides ever meet?' Connect it to parallel lines from lesson 3, then ask again another day.",
+      "prompt": "Say: 'Can a triangle have one right angle and one obtuse angle? Try to draw one and tell me what happens.'",
+      "lookFor": "No, with a reason such as 'two square corners already make the sides parallel, and a wider corner makes them lean even farther apart, so they never meet to close the triangle.'",
+      "ifNotYet": "Draw a segment and stand a perpendicular side up from each end together. Ask 'Will these two sides ever meet? What if I tip one of them outward?' Connect it to parallel lines from lesson 3, then ask again another day.",
       "standards": ["4.G.A.2"],
       "milestone": "Explains in their own words with the word parallel."
     }

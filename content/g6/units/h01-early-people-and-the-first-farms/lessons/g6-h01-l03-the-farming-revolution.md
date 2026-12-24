@@ -61,7 +61,7 @@ About 10 minutes.
 2. *Sow.* For every penny and bean you gathered, put two in the field.
 3. *Record.* Write the year and the number of each.
 
-The beans go 2, 4, 8, 16, 32. The pennies jump about, but usually stay near where they began.
+The beans go 2, 4, 8, 16, 32. The pennies jump about, but usually stay near where they began. (If you run out of pennies, stop at 30: the field is full.)
 
 **Say:** "Is the farmer choosing the beans on purpose? Then what is doing the choosing?"
 

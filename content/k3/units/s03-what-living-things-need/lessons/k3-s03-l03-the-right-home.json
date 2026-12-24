@@ -90,7 +90,7 @@
       },
       {
         "type": "choose",
-        "say": "Who made this? An animal changed a place to keep its eggs safe.",
+        "say": "An animal made one of these to keep its eggs safe. Which one?",
         "options": [{ "picture": "cloud" }, { "picture": "rock" }, { "picture": "nest" }],
         "answer": 2,
         "hints": ["Which one was built?", "A bird carries twigs one by one. What does it make?"]

@@ -14,7 +14,7 @@ These games are for any day of the unit, on top of the lessons. Pick one or two 
 
 Lay all the cards face down in a grid. Players take turns flipping two cards. If a change card and its multiplier match, the player keeps the pair and earns a bonus point by using the multiplier on $80 (for example, 25% off $80 is 0.75 × 80 = $60). If not, they turn both cards back over, and everyone tries to remember where they were. The player with the most pairs and points wins.
 
-**Make it easier:** Use only the six cards for 10%, 25% and 40% changes (tax, off and markup) and their multipliers.
+**Make it easier:** Use only the cards for 25% off, 10% off and 40% markup, with their three multipliers.
 
 **Make it harder:** Add cards with two changes in a row, such as "20% off, then 10% off" (0.72) and "10% up, then 10% down" (0.99).
 

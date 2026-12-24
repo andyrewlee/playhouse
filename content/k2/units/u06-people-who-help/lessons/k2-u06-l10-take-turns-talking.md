@@ -19,6 +19,7 @@ Kindergarten speakers "follow agreed-upon rules for discussions (listening to ot
 - Teddy, a stuffed animal who is not very good at taking turns yet.
 - 3 or 4 picture cards or small toys to talk about (a dog, a cake, a car, a ball).
 - `story-cards`: the Who? card (to remind your child to ask a question about the other person). `picture-cards`: any 4 pictures.
+- The jar with the tight lid from the last lesson, for the warm-up.
 - A sand timer or kitchen timer for long talkers (optional).
 
 ## Before you start (2 minutes)

@@ -58,7 +58,7 @@ About 10 minutes.
 
 **Say:** "What do you think will happen to the coins? How many will be left?"
 
-**Your child:** Slides 15 away and looks at the 5 in the jar. "That's one day. They did this for more than a year. Suppose you ran the company. What would you be thinking?"
+**Your child:** Slides 15 away and drops the 5 that are left in the jar. "That's one day. They did this for more than a year. Suppose you ran the company. What would you be thinking?"
 
 ### Step 4. Weigh: which reasons are more likely? (5 min)
 
@@ -88,7 +88,7 @@ She wasn't the first. Others had been arrested before, and a teacher named Jo An
 
 On Monday, nearly all the Black riders stayed off. It worked so well that they decided to go on.
 
-It wasn't easy. Some people walked for miles, in the rain and in the heat. Others shared cars. Churches collected money for gas. One old woman said, "Now my feet are tired, and my soul is resting."
+It wasn't easy. Some people walked for miles, in the rain and in the heat. Others shared cars. Churches collected money for gas. One old woman, Mother Pollard, said that her feet were tired, but her soul was rested.
 
 A week passed, then a month, then a season. The bus company lost thousands of fares every day. Still the city wouldn't change the rule.
 

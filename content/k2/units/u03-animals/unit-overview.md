@@ -91,11 +91,11 @@ Read aloud every day if you can, using the talk-with style from lesson 4: pause,
 
 ## Materials for the whole unit
 
-**Printables (from `k2/manipulatives/`):** `letter-cards` (o d g h plus m s a t p i n c), `picture-cards` (sets for m s t p c o d g h), `story-cards`, `handwriting-paper`, `five-frame`, `counters`, `numeral-cards` (0 to 6), `dot-cards` (dice layout 1 to 6 and scattered dots), `race-board` (1 to 10), `position-cards`, plus `shape-cards` and `pattern-tiles` for warm-ups.
+**Cards to print (they are on this unit's page):** `letter-cards` (o d g h plus m s a t p i n c), `picture-cards` (sets for m s t p c o d g h), `story-cards`, `handwriting-paper`, `five-frame`, `counters`, `numeral-cards` (0 to 6), `dot-cards` (dice layout 1 to 6 and scattered dots), `race-board` (1 to 10), `position-cards`, plus `shape-cards` and `pattern-tiles` for warm-ups.
 
 **Household items:** a small mirror; a tray with salt, flour or sand; a flashlight; a cool mirror or window to fog; stuffed animals and toy animals; a shoebox; an egg carton; a die from any board game; building blocks; paper plates; crayons and paper; animal crackers or another small snack (check for allergies); a blanket and pillows for an obstacle course; a paper cup or sock for "Hen's hat."
 
-**Student pages:** one per lesson, rendered from each lesson file into `k2/printables/u03/`.
+**Lesson pages:** each lesson has one to print, on the lesson's own page.
 
 ## Spaced review this unit
 

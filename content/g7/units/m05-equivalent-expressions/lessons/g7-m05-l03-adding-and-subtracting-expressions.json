@@ -43,9 +43,9 @@
     },
     {
       "id": "g7-m05-l03-c3",
-      "prompt": "Say: 'Sam simplified (7a + 2) − (3a − 6) and got 4a − 4. Is Sam right? Convince me, and fix it if not.'",
-      "lookFor": "Sam is wrong. Subtracting −6 is adding 6, so it is 7a + 2 − 3a + 6 = 4a + 8. A test value shows it too: when a = 0, (2) − (−6) = 8, not −4.",
-      "ifNotYet": "Have your child find the difference with a = 0 first, using only numbers: 2 − (−6). Then ask 'Which sign did Sam forget to change?' Critique one worked example a day for a week, then ask again.",
+      "prompt": "Say: 'Sam simplified (8a + 3) − (5a − 2) and got 3a + 1. Is Sam right? Convince me, and fix it if not.'",
+      "lookFor": "Sam is wrong. Subtracting −2 is adding 2, so it is 8a + 3 − 5a + 2 = 3a + 5. A test value shows it too: when a = 0, (3) − (−2) = 5, not 1.",
+      "ifNotYet": "Have your child find the difference with a = 0 first, using only numbers: 3 − (−2). Then ask 'Which sign did Sam forget to change?' Critique one worked example a day for a week, then ask again.",
       "standards": ["7.EE.A.1", "MP3"],
       "milestone": "All checks right on one day, with the line that removes the parentheses shown."
     }

@@ -10,7 +10,7 @@
   "durationMin": 30,
   "sessions": 2,
   "materials": [
-    "Paper play money made from index cards: 4 bills of $1,000, 30 of $100 and 30 of $10",
+    "Paper play money made from index cards: 4 bills of $1,000, 35 of $100 and 30 of $10",
     "6 envelopes or cups",
     "Index cards and a marker",
     "Paper and a pencil",
@@ -36,17 +36,17 @@
     },
     {
       "id": "g4-m06-l01-c2",
-      "prompt": "Say: 'Find 450 ÷ 5. Then tell me a multiplication that checks your answer.'",
-      "lookFor": "90, because 450 is 45 tens and 45 ÷ 5 = 9, so 9 tens. Check: 5 × 90 = 450.",
-      "ifNotYet": "Share 45 ten disks into 5 cups. Ask 'How many tens in each cup?' Then turn it around: '5 cups of 9 tens is how much?' Do one tens problem a day for a week.",
+      "prompt": "Say: 'Find 360 ÷ 4. Then tell me a multiplication that checks your answer.'",
+      "lookFor": "90, because 360 is 36 tens and 36 ÷ 4 = 9, so 9 tens. Check: 4 × 90 = 360.",
+      "ifNotYet": "Share 36 ten disks (or $10 bills) into 4 cups. Ask 'How many tens in each cup?' Then turn it around: '4 cups of 9 tens is how much?' Do one tens problem a day for a week.",
       "standards": ["4.NBT.B.6"],
       "milestone": "All checks right on one day, with the unit named."
     },
     {
       "id": "g4-m06-l01-c3",
-      "prompt": "Write 1,800 ÷ 3 = 60. Say: 'Teddy wrote this. Is Teddy right? How do you know?'",
-      "lookFor": "No. 1,800 is 18 hundreds, and 18 ÷ 3 = 6, so the answer is 6 hundreds, 600. Or: 3 × 60 = 180, not 1,800.",
-      "ifNotYet": "Have your child check Teddy's answer by multiplying: 3 × 60. Ask 'Is that 1,800?' Then find the right unit with disks. Check one Teddy answer a day for a week.",
+      "prompt": "Write 1,500 ÷ 5 = 30. Say: 'Teddy wrote this. Is Teddy right? How do you know?'",
+      "lookFor": "No. 1,500 is 15 hundreds, and 15 ÷ 5 = 3, so the answer is 3 hundreds, 300. Or: 5 × 30 = 150, not 1,500.",
+      "ifNotYet": "Have your child check Teddy's answer by multiplying: 5 × 30. Ask 'Is that 1,500?' Then find the right unit with disks. Check one Teddy answer a day for a week.",
       "standards": ["4.NBT.B.6"],
       "milestone": "All checks right on one day, with the unit named."
     }

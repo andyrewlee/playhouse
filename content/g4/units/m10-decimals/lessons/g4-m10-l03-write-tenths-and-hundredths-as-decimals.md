@@ -54,7 +54,7 @@ About 10 minutes.
 
 ### Step 4. Puzzle: 0.7 or 0.07 (5 min)
 
-**Do:** Turn over 7/10 and 7/100 together. Your child shades 0.7 on one grid and 0.07 on the other. Then turn over 50/100: they write 0.50, then 5/10 as 0.5, and trade 5 dimes for 50 pennies.
+**Do:** Turn over 7/10 and 7/100 together. Your child shades 0.7 on one grid and 0.07 on the other. Then turn over 50/100: they write 0.50, then 5/10 as 0.5, lay out 5 dimes and work out how many pennies they would trade for.
 
 **Say:** "Which grid has more shading? Now 0.5 and 0.50: are they the same amount? What does the zero at the end tell us?"
 
@@ -117,7 +117,7 @@ Together, write three rules on the index card: "If the bottom is 10, write 0, a 
 
 - **Writing 7/100 as 0.7.** Ask "How many dimes is 7/100?" Build it on the chart: no dimes, 7 pennies, so 0.07. Then shade 0.7 and 0.07 side by side.
 - **Writing 62/100 as 0.062 or 62.0.** Point to the chart: only two places after the dot, one for dimes and one for pennies. 62 cents fills exactly those two.
-- **Thinking 0.50 is more than 0.5 because it has more digits.** Trade 5 dimes for 50 pennies in front of them. The zero adds nothing.
+- **Thinking 0.50 is more than 0.5 because it has more digits.** Shade 5 columns of a grid, then count the small squares in them by 10s: 50. Same shading, so the zero adds nothing.
 - **Reading decimals as "point six two".** Say the place value name every time, "sixty-two hundredths", and ask your child to say it back. The name tells the size, which helps when comparing later.
 
 ## Quick check

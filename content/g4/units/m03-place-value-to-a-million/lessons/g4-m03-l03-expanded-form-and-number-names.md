@@ -68,7 +68,7 @@ About 20 minutes, once.
 
 **Say:** "How many hundreds make a thousand? So what number is 12 hundreds? Where does the whole 34 go?"
 
-**Your child:** "12 hundreds is 1 thousand and 2 hundreds, 1,200. 34 thousands is 34,000, plus 6 hundreds is 34,600." A common wrong answer is 3,460. Say "Thousands go before the comma, and all of 34 goes there."
+**Your child:** "12 hundreds is 1 thousand and 2 hundreds, 1,200. 34 thousands is 34,000, plus 6 hundreds is 34,600. 25 tens is 2 hundreds and 5 tens, 250." A common wrong answer is 3,460. Say "Thousands go before the comma, and all of 34 goes there."
 
 ### Step 6. Fix: back to Teddy (3 min)
 
@@ -117,7 +117,7 @@ In the app game, your child moves between the three forms on screen. If a sum is
 
 **You need:** index cards or sticky notes, a pencil
 
-Your child picks a six-digit number, such as 482,035, and writes each nonzero part on its own card with a label for the place ("hundred thousands: 400,000"). They shuffle the cards and send them across the table, and you rebuild the number. Then you send 607,190 but quietly keep the "hundreds: 100" card back. Your child rebuilds it, notices a packet is missing and asks you to send it again.
+Your child picks a six-digit number, such as 482,035, and writes each nonzero part on its own card with a label for the place ("hundred thousands: 400,000"). They shuffle the cards and send them across the table, and you rebuild the number. Then you send 607,190 as four packets. Number them too ("packet 1 of 4", "packet 2 of 4" and so on), the way real networks do, but quietly keep back the packet that says "hundreds: 100". Your child notices that one of the four is missing and asks you to send it again.
 
 > **Say:** "Your packets came in all mixed up. How did you know where each one goes? How could you tell one was missing?"
 
@@ -127,7 +127,7 @@ Your child picks a six-digit number, such as 482,035, and writes each nonzero pa
 
 - **Losing the zeros going back (700,000 + 5,000 + 60 written as 75,060 or 7,560).** Put each part in its own column on the chart first, then fill every empty column with 0 and count: six digits.
 - **Giving a digit the wrong value (48,092 as 40,000 + 8,000 + 900 + 2).** Stack and pull apart the arrow cards. The card itself says 90, so the mistake shows on the table.
-- **Squeezing the thousands into too few places (34 thousands and 6 hundreds as 3,460).** Put 34 thousands disks on the table: that's 34,000 before you add a thing. The whole 34 sits before the comma.
+- **Squeezing the thousands into too few places (34 thousands and 6 hundreds as 3,460).** Build it with 3 ten thousands disks and 4 thousands disks: that's 34,000 before you add a thing. The whole 34 sits before the comma.
 - **Writing the name as one long string of numbers (seventy thousand, three hundred eight as 70,000,308).** The word thousand marks the comma; there are only three places after it.
 
 ## Quick check

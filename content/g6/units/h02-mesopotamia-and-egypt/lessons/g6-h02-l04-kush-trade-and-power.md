@@ -192,7 +192,7 @@ Your child works alone, with maps, voices and passage put away. Read them proble
 
 ### Cataract (20 min)
 
-**You need:** the river map with 6 stops marked from Meroe to the sea, 20 counters, a die, 6 goods cards for each player (2 gold, 2 ivory, 2 grain)
+**You need:** the river map with 6 stops marked from Meroe to the sea, two of them rapids, 20 counters, a die, 6 goods cards for each player (2 gold, 2 ivory, 2 grain)
 
 Each player begins at an end: one at the sea, one at Meroe. Gold and ivory are worth 1 at Meroe and 5 at the sea. Grain is worth 1 at the sea and 4 at Meroe. On your turn, roll and move up to that many stops, or stay and trade. At the two stops marked as rapids you must stop and unload, and pay 1 counter to whoever got there first, who becomes the gatekeeper. Players who meet may swap cards at any rate they agree on. At your far end, sell your cards for counters. Start with 3 counters each. After 12 turns each, the most counters win. Will you race to be the gatekeeper, or race to the market?
 

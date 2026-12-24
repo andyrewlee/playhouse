@@ -52,7 +52,7 @@ Reading "sun" means saying s, u, n and blending them into one word; this lesson 
 
 ### You do: your child's turn (3 min)
 **Say:** "Robot Bug is hiding things in its house now. When it says the sounds, you find the right picture and pull it out. Then it's fixed!"
-**Do:** Put 3 pictures out (sun, mom, van). Your child blends and picks one. Then 3 more rounds with new pictures: m-a-p (map, nut, sun), n-u-t (nut, net, sun), d-o-g (dog, log, pig).
+**Do:** Put 3 pictures out (sun, mom, van). Your child blends and picks one. Then 4 more rounds with new pictures: f-a-n (fan, van, cat), m-a-p (map, nut, sun), n-u-t (nut, net, sun), d-o-g (dog, log, pig).
 **Listen for:** The whole word, not just the first sound. "Got it" is 4 of 5 right with quick blending. Words that end in a stop sound (map, net, dog) are harder; dog and log is a good test, because only the first sound is different.
 
 ### Wrap-up (1 min)
@@ -62,7 +62,7 @@ Reading "sun" means saying s, u, n and blending them into one word; this lesson 
 ## Questions to ask
 
 - **Warm-up:** In the robot voice, say "/m/ ... /a/ ... /p/" and "/d/ ... /o/ ... /g/" with no pictures. Both right? Go straight to the bug house game. Only "mmm", or the sounds repeated back? Start with two-part slides (/m/ ... ap) and 2 pictures.
-- **Ask, don't tell:** "Robot Bug says /b/ ... /u/ ... /s/. What do you think the word will be?" With the pig and pin cards out: "How do you know it's pig and not pin?" Then Robot Bug hears /s/ /u/ /n/ and shouts "Sock! Is Robot Bug right?"
+- **Ask, don't tell:** "Robot Bug says /b/ ... /u/ ... /s/. What do you think the word will be?" With the net and nut cards out: "How do you know it's net and not nut?" Then Robot Bug hears /s/ /u/ /n/ and shouts "Sock! Is Robot Bug right?"
 - **If your child is stuck:** "Touch the three cups as I say each sound. Now sweep under all three, faster." Then offer two: "Is it sun or fan?" Blend one together, then hand Robot Bug's next word to your child alone.
 - **When they get it right:** "Why did you pick the dog and not the log? They both end in og." Then take it off the table: at dinner, "Please pass the /k/ ... /u/ ... /p/"; on a walk, "I see a /k/ ... /a/ ... /t/!"
 - **Come back to it:** In a day or two, at bath time, say a robot word with no warning ("/t/ ... /u/ ... /b/") and see if your child blends it. Later in the week, let your child be Robot Bug and say the sounds for you.
@@ -110,7 +110,7 @@ Your child is a listening robot (a stiff robot walk helps). You give orders, and
 | What you might see | Why it happens | What to do |
 |---|---|---|
 | Says only the first sound ("sss!") | Holding three sounds in memory is hard; the first one crowds out the rest | Say the sounds again closer together and sweep your hand under the cups as you blend. Let your child echo you. |
-| Says a word that starts the same (hears s-u-n, says "sock") | Guessing from the first sound: smart, but not yet enough | "Sock starts with sss too! Listen to the end: sss-uuu-NNN." Stress the last sound, and put out pairs like dog and log that differ only at the start. |
+| Says a word that starts the same (hears s-u-n, says "sock") | Guessing from the first sound: smart, but not yet enough | "Sock starts with sss too! Listen to the end: sss-uuu-NNN." Stress the last sound, and put out two pictures that start the same, like sun and sock, so the first sound is not enough. |
 | Repeats the sounds back but does not join them ("sss, uuu, nnn") | Thinks the game is copying Robot Bug | Make the switch loud and clear: "Robot talk: sss-uuu-nnn. People talk: sun!" Use your normal voice for the whole word. |
 | Adds "uh" to stop sounds ("cuh-a-tuh") | Copying how sounds are often said in songs and shows | Keep modeling the crisp /k/ with no voice. Don't correct; your clean sounds are the fix. |
 

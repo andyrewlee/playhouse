@@ -121,7 +121,7 @@ Write a program on a card: "Set score to 10. Make score 3 times as big. Take 4 a
 
 1. "There are 6 rows of 4 chairs, then 5 more chairs are brought in. Write one equation with a letter, then solve it." **Answer:** 6 × 4 + 5 = c, c = 29 chairs
 2. "Solve 40 - 3 × 8 = n." **Answer:** n = 16 (3 × 8 = 24 first)
-3. "What number is w in w + 3 × 6 = 25?" **Answer:** w = 7 (3 × 6 = 18, and 7 + 18 = 25)
+3. "What number is w in w + 4 × 7 = 33?" **Answer:** w = 5 (4 × 7 = 28, and 5 + 28 = 33)
 4. "Is 20 - 2 × 5 equal to 90 or 10? How do you know?" **Answer:** 10; multiply first, 2 × 5 = 10, then 20 - 10 = 10
 
 **Mastery:** 3 of 4 correct, including item 1. If not yet, put beans in a bag for the letter, as in step 3, one equation a day, and check again.

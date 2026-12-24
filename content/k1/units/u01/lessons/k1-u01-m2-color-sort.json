@@ -40,32 +40,32 @@
       {
         "title": "My Color Sort",
         "skill_ids": ["md-sort-classify", "lv-categories"],
-        "instruction_for_parent": "Talk about each picture's color. Under it are two boxes, one with a red dot, one with a yellow dot. Your child colors the matching box.",
+        "instruction_for_parent": "Talk about each picture's color. Under it are a red circle and a yellow circle. Ask: Which color is it? Your child makes a crayon mark on that circle.",
         "layout": "grid",
         "items": [
           {
             "pictures": ["strawberry"],
             "colors": ["red", "yellow"],
             "answer": "red",
-            "task": "color the red box"
+            "task": "mark the red circle"
           },
           {
             "pictures": ["banana"],
             "colors": ["red", "yellow"],
             "answer": "yellow",
-            "task": "color the yellow box"
+            "task": "mark the yellow circle"
           },
           {
             "pictures": ["apple"],
             "colors": ["red", "yellow"],
             "answer": "red",
-            "task": "color the red box"
+            "task": "mark the red circle"
           },
           {
             "pictures": ["sun"],
             "colors": ["red", "yellow"],
             "answer": "yellow",
-            "task": "color the yellow box"
+            "task": "mark the yellow circle"
           }
         ]
       }

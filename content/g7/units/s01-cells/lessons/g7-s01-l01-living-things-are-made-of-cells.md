@@ -46,7 +46,7 @@ About 10 minutes.
 
 ### Step 2. Build: a microscope from a drop (10 min)
 
-**Do:** Wipe the front camera of the phone. Lay the phone screen up, and use a straw to set one small drop of water right on the camera lens. Turn the phone over slowly and rest it on two books, with the drop hanging down in the gap. Keep the water on the lens and away from the ports.
+**Do:** Use the back camera, so that you can see the screen while you work. If the phone has more than one lens, open the camera app and cover the lenses one at a time with a finger to find the one it is using. Wipe that lens. Lay the phone screen down, and use a straw to set one small drop of water right on the lens. Turn the phone over slowly, screen up, and rest it on two books with the drop hanging down in the gap. Keep the water on the lens and away from the ports.
 
 **Say:** "The drop is round, so it bends light like a lens. Hold it over this printed word. What happens to the letters?"
 

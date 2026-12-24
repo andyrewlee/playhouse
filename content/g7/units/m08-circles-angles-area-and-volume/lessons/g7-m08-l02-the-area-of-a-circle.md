@@ -87,9 +87,9 @@ About 15 minutes.
 
 **Your child:** "Area uses the radius twice. Twice as wide is 4 times the pizza."
 
-**Say:** "Backward now. A round rug covers 50.24 square feet. How long is its radius?"
+**Say:** "Backward now. A round rug covers 113.04 square feet. How long is its radius?"
 
-**Your child:** A frequent wrong move is 50.24 ÷ 3.14 = 16, then 16 ÷ 2 = 8. Ask "Is r × r the same as r × 2?" Then: "16 is r × r, so r is 4 feet."
+**Your child:** A frequent wrong move is 113.04 ÷ 3.14 = 36, then 36 ÷ 2 = 18. Ask "Is r × r the same as r × 2?" Then: "36 is r × r, so r is 6 feet."
 
 ## Day 2: Practice
 

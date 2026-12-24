@@ -18,13 +18,13 @@ In Kindergarten, children understand that the last number said tells how many ob
 - 10 small toys of one kind (toy cars, small animals, blocks), or crackers.
 - A dish towel or cloth.
 - A stuffed animal or puppet ("Counting Bear" from the last lesson).
-- A basket or bowl: Bear's suitcase.
+- A basket or bowl: Bear's suitcase, and 5 socks or spoons to pack in it.
 - `dot-cards` 1 to 4 (dice layout) for the warm-up quick look.
 - `counters` (or coins, buttons) if you'd like extra things to count.
 
 ## Before you start (2 minutes)
 
-1. Put 10 toys in the basket and lay the towel nearby.
+1. Put 10 toys in the basket and lay the towel nearby. Take the toys out before Bear packs, so the basket can be his suitcase.
 2. Practice the key move: count, then say the last number again, louder, while you sweep your hand around the whole group: "1, 2, 3, 4, 5. **Five** cars!" The sweep shows that "five" is about all the cars, not just the last one.
 3. Flash yourself one dot card to get your timing back.
 
@@ -57,7 +57,7 @@ In Kindergarten, children understand that the last number said tells how many ob
 **Say:** "Let's play Hide and Tell. You count the toys, then they hide under the towel, and you tell Bear how many are hiding."
 **Do:** Put out 5 toys. Your child counts them. Cover them with the towel. **Say:** "How many under the towel?"
 **Listen for:** "Five!" from memory. If your child wants to peek and count, say: "You already counted. What was the last number you said?" Then lift the towel and count together to check.
-**Do:** Play again with 6, 8, then 10. Then switch: your child hides toys and asks you. Get one wrong on purpose so your child can explain: "No! You counted 6, so it's 6!" Each right answer earns a toy for Bear's suitcase; when the suitcase holds 5 toys, Bear is ready for his trip.
+**Do:** Play again with 6, 8, then 10. Then switch: your child hides toys and asks you. Get one wrong on purpose so your child can explain: "No! You counted 6, so it's 6!" Each right answer packs one sock or spoon in Bear's suitcase (not a toy: you need all 10 for the last round). When the suitcase holds 5 things, Bear is ready for his trip.
 
 ### Wrap-up (1 min)
 **Say:** "Today we learned a big counting secret: the last number you say tells how many. How many fingers on your hand? Let's count." (1 to 5.) "So how many?" ("Five!")

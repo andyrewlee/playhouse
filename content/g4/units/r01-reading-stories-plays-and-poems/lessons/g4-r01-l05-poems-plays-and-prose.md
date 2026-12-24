@@ -116,11 +116,11 @@ SAM: Turn them off again!
 
 **Say:** "That steady pattern of beats is the meter. Now tell me the differences with these words. What does the play have that the prose doesn't? What does the poem have?"
 
-**Your child:** "The play has a cast list and a setting at the top, then dialogue and stage directions, no narrator. The prose has a narrator and paragraphs. The poem is in verse, in stanzas, with rhyme and the same beat every line." Many children say the prose has no rhythm at all. Clap a prose sentence: "There's a rhythm, but does it repeat in a steady pattern?"
+**Your child:** "The play has a cast list and a setting at the top, then dialogue and stage directions, no narrator. The prose has a narrator and paragraphs. The poem is in verse, in stanzas, with rhyme and a steady beat." (If they count, the lines go four beats, three beats, four, three, all the way down.) Many children say the prose has no rhythm at all. Clap a prose sentence: "There's a rhythm, but does it repeat in a steady pattern?"
 
 ### Step 4. Rehearse: director with a script (9 min)
 
-**Do:** Perform the play at the table with the flashlight, your child as director holding the script. First run: you play Dad and Sam and miss two directions on purpose: say "I don't like the dark" loudly, and stay under the table when Sam should crawl out. Second run: your child plays Sam and you check them against the script.
+**Do:** Perform the play at the table with the flashlight, your child as director holding the script. First run: your child reads Mia's lines from the script, and you play Dad and Sam and miss two directions on purpose: say "I don't like the dark" loudly, and stay under the table when Sam should crawl out. Second run: your child plays Sam and you check them against the script.
 
 **Say:** "You're the director. Where did I follow the stage directions exactly? Where didn't I?"
 

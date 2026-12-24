@@ -134,7 +134,7 @@ Two players: the Robot and the Fooler. Put one example in each bowl. The Robot m
 
 ### Can It Fly? (6 min)
 
-**You need:** toy animals or picture cards, including a penguin or a chicken, two pieces of paper labeled Can fly and Can't fly
+**You need:** toy animals or picture cards, including a penguin or an ostrich, two pieces of paper labeled Can fly and Can't fly
 
 Your child sorts a few animals into Can fly and Can't fly. You play a robot with one rule: if it has wings, then it can fly. Guess for new animals out loud. When the robot puts the penguin in Can fly, they explain the mistake and move it, so it becomes a new example. At the end, count each group and say which has more.
 

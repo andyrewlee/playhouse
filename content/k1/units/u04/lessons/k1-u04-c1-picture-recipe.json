@@ -19,7 +19,7 @@
     "a plate",
     "a sock for the silly step",
     "Picture Recipe page (to print)",
-    "crayons"
+    "scissors for you"
   ],
   "manipulatives": ["sequence-cards"],
   "vocabulary": ["first", "next", "last", "step", "recipe", "silly"],
@@ -40,7 +40,7 @@
       {
         "title": "Picture Recipe",
         "skill_ids": ["cs-steps-in-order"],
-        "instruction_for_parent": "Cut the 3 cards apart on the dashed lines. Mix them up. Your child puts the recipe in order on the strip and tells you first, next and last. Then swap one card for a silly picture and ask which step is silly.",
+        "instruction_for_parent": "Cut out the 3 boxes and leave the numbers off. Mix them up. Your child puts the recipe in order, left to right, and tells you first, next and last. Then swap one card for a silly picture and ask which step is silly.",
         "layout": "sequence",
         "items": [
           {"pictures": ["bread"], "step": 1, "caption_for_parent": "First: bread on the plate."},
@@ -93,15 +93,15 @@
       },
       {
         "type": "order",
-        "say": "A fruit snack: bowl, berries, spoon. Put it in order.",
+        "say": "Berries in a bowl! Bowl, berries, eat. Put it in order.",
         "hints": [
           "What do we need to hold the berries?",
           "Bowl first. What goes in the bowl?",
-          "Bowl, berries, spoon. Now you try."
+          "Bowl, berries, eat. Now you try."
         ],
-        "praise": "You put the fruit snack steps in order.",
+        "praise": "You put the berry snack steps in order.",
         "parentCard": "Ask: What would happen without the bowl?",
-        "items": [{"picture": "bowl"}, {"picture": "strawberry"}, {"picture": "spoon"}]
+        "items": [{"picture": "bowl"}, {"picture": "strawberry"}, {"picture": "eat"}]
       },
       {
         "type": "debug",

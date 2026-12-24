@@ -12,8 +12,8 @@
   "checks": [
     {
       "id": "g4-m05-check-01",
-      "prompt": "Say: 'What is 8 × 500? What is 50 × 80? Tell me how you know.'",
-      "lookFor": "4,000 for both. 8 × 5 hundreds is 40 hundreds, which is 4,000. 5 tens × 8 tens is 40 hundreds too. Your child explains where every zero comes from, including the one in 40.",
+      "prompt": "Say: 'What is 6 × 500? What is 50 × 60? Tell me how you know.'",
+      "lookFor": "3,000 for both. 6 × 5 hundreds is 30 hundreds, which is 3,000. 5 tens × 6 tens is 30 hundreds too. Your child explains where every zero comes from, including the one in 30.",
       "ifNotYet": "Revisit g4-m05-l01. Play Zero Power from this unit's activities a few times a week for a week, saying each product in units (40 hundreds) before writing it. Then ask again.",
       "standards": ["4.NBT.B.5", "MP7"],
       "lessons": ["g4-m05-l01"]
@@ -28,16 +28,16 @@
     },
     {
       "id": "g4-m05-check-03",
-      "prompt": "Write 5 × 2,618. Say: 'Find the product and show your partial products.'",
-      "lookFor": "13,090, from 10,000 + 3,000 + 50 + 40. Each partial product is lined up by place before adding.",
+      "prompt": "Write 4 × 3,628. Say: 'Find the product and show your partial products.'",
+      "lookFor": "14,512, from 12,000 + 2,400 + 80 + 32. Each partial product is lined up by place before adding.",
       "ifNotYet": "Revisit g4-m05-l03. For a week, split one four-digit number a day into thousands, hundreds, tens and ones on four lines before multiplying. Then ask again.",
       "standards": ["4.NBT.B.5"],
       "lessons": ["g4-m05-l03"]
     },
     {
       "id": "g4-m05-check-04",
-      "prompt": "Say: 'Draw an area model for 37 × 24 and find the product.'",
-      "lookFor": "Four boxes: 30 × 20 = 600, 30 × 4 = 120, 7 × 20 = 140 and 7 × 4 = 28, which add to 888.",
+      "prompt": "Say: 'Draw an area model for 46 × 28 and find the product.'",
+      "lookFor": "Four boxes: 40 × 20 = 800, 40 × 8 = 320, 6 × 20 = 120 and 6 × 8 = 48, which add to 1,288.",
       "ifNotYet": "Revisit g4-m05-l04. Play Area Model Garden from this unit's activities for a week, saying each box's two numbers before multiplying. Then ask again.",
       "standards": ["4.NBT.B.5", "MP4"],
       "lessons": ["g4-m05-l04"]
@@ -52,8 +52,8 @@
     },
     {
       "id": "g4-m05-check-06",
-      "prompt": "Say: 'Find 25 × 28 in a smart way. Tell me your way.'",
-      "lookFor": "700. For example 28 is 4 × 7, so 25 × 4 × 7 = 100 × 7 = 700. Any correct way your child can explain counts, such as 25 × 20 + 25 × 8 = 500 + 200.",
+      "prompt": "Say: 'Find 25 × 32 in a smart way. Tell me your way.'",
+      "lookFor": "800. For example 32 is 4 × 8, so 25 × 4 × 8 = 100 × 8 = 800. Any correct way your child can explain counts, such as 25 × 30 + 25 × 2 = 750 + 50.",
       "ifNotYet": "Revisit g4-m05-l05. Practice one friendly pair a day for a week (25 × 4, 5 × 2, 50 × 2), then look for it inside a bigger product. Then ask again.",
       "standards": ["4.NBT.B.5", "MP7"],
       "lessons": ["g4-m05-l05"]
@@ -68,8 +68,8 @@
     },
     {
       "id": "g4-m05-check-08",
-      "prompt": "Say: 'Kai says 6 × 4,000 = 2,400. Is Kai right? How do you know?'",
-      "lookFor": "No, it is 24,000. 6 × 4 thousands is 24 thousands. Your child may also say 2,400 is too small, because 6 × 4,000 must be more than 4,000.",
+      "prompt": "Say: 'Kai says 7 × 6,000 = 4,200. Is Kai right? How do you know?'",
+      "lookFor": "No, it is 42,000. 7 × 6 thousands is 42 thousands. Your child may also say 4,200 is too small, because 7 × 6,000 must be more than 6,000.",
       "ifNotYet": "Revisit g4-m05-l01. Say products in units for a week (6 × 4 thousands is 24 thousands) and write them on a place-value chart. Then ask again.",
       "standards": ["4.NBT.B.5"],
       "lessons": ["g4-m05-l01"]

@@ -143,7 +143,7 @@ In the app game, your child picks which written word says said, was or they. Bef
 
 **You need:** the tricky word cards and the cards cake, rain, jump
 
-You are a reading robot that knows only the sound rules. Your child holds up cards one at a time, and you read each one by the rules, letter by letter. You read cake, rain and jump perfectly. Then you read said as "sayd", was as "wass", of as "off" and one as "oh-nee". Your child catches each mistake, tells you the right way to say it, and you "store" it by writing it on a list called Words I Know By Heart. Then your child tests you again with the list.
+You are a reading robot that knows only the sound rules. Your child holds up cards one at a time, and you read each one by the rules, letter by letter. You read cake, rain and jump perfectly. Then you read said as "sayd", was as "wass", of as "off" and one as "own" (it thinks the e is a silent e). Your child catches each mistake, tells you the right way to say it, and you "store" it by writing it on a list called Words I Know By Heart. Then your child tests you again with the list.
 
 > **Say:** "Beep. I read by the rules, so this says sayd. Did I say it right? What should I remember so I don't get it wrong next time?"
 

@@ -19,7 +19,8 @@
     "A phone or small clock that plays a steady sound",
     "A dish towel, bubble wrap and cardboard",
     "Two matching jars and a kitchen thermometer",
-    "A sunny window or a lamp"
+    "A sunny window or a lamp",
+    "A scarf for a blindfold"
   ],
   "vocabulary": [
     {
@@ -119,7 +120,7 @@
           },
           {
             "type": "problem",
-            "text": "The same sound is played behind four materials. Which one works best? What two things might be happening to the sound?",
+            "text": "The same sound is played four times, once with nothing in the way and then behind three materials. Which one works best? What two things might be happening to the sound?",
             "answer": "lines",
             "lines": 3,
             "visual": {

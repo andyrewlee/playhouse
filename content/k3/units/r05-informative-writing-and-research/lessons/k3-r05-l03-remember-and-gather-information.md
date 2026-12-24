@@ -18,7 +18,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Read Nests, Eggs and Baby Birds to yourself. Find two shoebox lids or two trays. Draw a tree on a card for one ('Where do birds live?') and an egg on a card for the other ('How do baby birds grow?'). Have a pad of sticky notes, a pencil and crayons. On two new organizers, write the same two questions and draw a little key in the 'Where we found it' column: an eye for 'we saw it' and a book for 'we read it'. Turn the lesson 2 organizers face down on the table.
+Five minutes. Read Nests, Eggs and Baby Birds to yourself. Find two shoebox lids or two trays. Draw a tree on a card for one ('Where do birds live?') and an egg on a card for the other ('How do baby birds grow?'). Have a pad of sticky notes, a pencil and crayons. On two new organizers, write the same two questions and look at 'Where we found it' at the bottom: draw a little eye beside 'we looked' (we saw it) and use the book picture for 'a book' (we read it). Turn the lesson 2 organizers face down on the table.
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
@@ -75,8 +75,8 @@ On day 2, play Peek or Remember (below), then do the printable page and the app 
 **What is on the page (with answers):**
 
 1. Our questions: Where do birds live? How do baby birds grow?
-2. What can a bird use to build a nest? Circle all that it can use. (pictures: leaf, pizza, feather, shoe)
-3. What comes out of a bird's egg? (pictures: chick, pup, cub)
+2. What can a bird use to build a nest? Circle all that it can use. (pictures: leaf, pizza, feather, shoe) Answer: leaf and feather.
+3. What comes out of a bird's egg? (pictures: chick, pup, cub) Answer: chick.
 4. We saw it: draw a bird or nest you saw with your own eyes.
 5. We read it: draw a nest with eggs in a tree.
 6. We read it: draw a baby bird. Tell what it needs.

@@ -23,7 +23,7 @@ About 10 minutes.
 - **Ask, don't tell:** "What exactly is being picked: a letter or a tile? Are the tiles equally likely?" "Write every outcome before you count anything. How many are there?" "How many outcomes are in the event? How many in all?" "Why can't we give red, blue and yellow 1/3 each on this spinner?" Then play the skeptic: "What would you say to someone who thinks the chance of an A from BANANA is 1/3, because the letters are B, A and N?"
 - **If your child is stuck:** Lay the tiles in a row and touch each one: "Is this one as likely as that one? So how many equally likely outcomes are there?" Put a check on every tile that fits the event and count the checks, then count all the tiles. Write checks over tiles.
 - **When they get it right:** "Give me a different event from the same bag with the same probability." "What's the chance this event doesn't happen? Check it by counting." "What if I put one more A tile in the CAT bag? Which bag would you pick now?"
-- **Come back to it:** Two days later, ask "Your family's names are on slips in a hat for who picks the movie. What's the chance your name comes out?" Next week, ask "A gumball machine has 4 red, 6 yellow and 10 green gumballs. What's the chance of red? Of a gumball that isn't green?" (4/20 = 1/5; 10/20 = 1/2.)
+- **Come back to it:** Two days later, ask "Your family's names are on slips in a hat for who picks the movie. What's the chance your name comes out?" Next week, ask "A gumball machine has 3 red, 5 yellow and 12 green gumballs. What's the chance of red? Of a gumball that isn't green?" (3/20; 8/20 = 2/5.)
 
 ## Day 1: Teach
 

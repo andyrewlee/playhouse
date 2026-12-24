@@ -165,7 +165,7 @@ You play the robot; your child is the teacher. Your child puts "happy" and "grum
 
 ## Common mistakes and fixes
 
-- **Calling any describing word a feeling ("fluffy is a feeling").** Ask "Is fluffy how someone is inside, or how something looks and feels?" Hand them a piece of popcorn: "Can the popcorn feel fluffy, or is it fluffy?"
+- **Calling any describing word a feeling ("fluffy is a feeling").** Ask "Is fluffy how someone is inside, or how something looks and feels?" Hand them a piece of popcorn: "Does the popcorn have a feeling inside? So what does fluffy tell us?"
 - **Calling "yummy" or "good" a taste word.** Those say you like it, not how it tastes. Taste two foods side by side (a cracker and an apple slice) and ask "Which is salty? Which is sweet?"
 - **Matching a word to the wrong sense.** Test it with the body: "Can you hear salty? Can you taste it?"
 - **Finding only words that name a feeling (scared, proud) and missing ones that show it.** Act out "his legs felt wobbly" together and ask "How do you feel when your legs do that?"

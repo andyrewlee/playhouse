@@ -16,6 +16,7 @@ Children move first and write later, so each stroke goes body, then finger, then
 
 - Road Trip page (to print). No printer? Draw a car (left) and a house (right) with a green dot by the car.
 - Road card (to print).
+- A scrap of green paper and a green crayon for the dots.
 - Masking tape, a toy car, a stuffed animal in a shoebox (Grandma Bear's house), a tray with a little flour, big paper, short chunky crayons, music and the 4 feeling faces.
 
 ## Before you start
@@ -41,7 +42,7 @@ A real problem. Put the toy car on the green dot. **Say: Vroom! Grandma Bear is 
 
 ### 3. Screen time (3-5 min, session A)
 
-Sit beside your child. On the app, they put their finger on the green dot and drive the car across to the house, keeping their finger down. Say it with them each time: **Say: Start at the dot. Zoom across.**
+Sit beside your child. On the app, they find the line that goes across like a road, then draw a road of their own with one finger, from left to right. Say it with them: **Say: Start here. Zoom across.**
 
 **Say: You went all the way across!** No screen? Trace the road card with one finger from the green dot.
 

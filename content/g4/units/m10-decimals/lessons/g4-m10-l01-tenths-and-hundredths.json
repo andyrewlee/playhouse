@@ -41,15 +41,15 @@
       "id": "g4-m10-l01-c2",
       "prompt": "Write 6/10 = ?/100 and ?/10 = 90/100 on paper. Say: 'Fill in the missing numbers. How do you know?'",
       "lookFor": "60 and 9: multiply the top and bottom of 6/10 by 10, and 90 hundredths is 9 groups of 10 hundredths, so 9 tenths.",
-      "ifNotYet": "Act it out with coins: 6 dimes traded for pennies, then 90 pennies traded for dimes. Ask 'How many pennies is one dime?' Practice two coin trades a day for a week, then ask again.",
+      "ifNotYet": "Act out smaller trades with coins: 3 dimes for pennies, then 20 pennies for dimes. Ask 'How many pennies is one dime?' Practice two coin trades a day for a week, then ask again.",
       "standards": ["4.NF.C.5"],
       "milestone": "All checks right on one day, each with a grid, coins or the multiplying as the reason."
     },
     {
       "id": "g4-m10-l01-c3",
-      "prompt": "Say: 'Teddy says 5/10 = 5/100, because the top number stays the same. Is Teddy right? Show me.'",
-      "lookFor": "No. 5/100 is only 5 small squares and 5/10 is 5 columns, or 50 small squares, so 5/10 = 50/100.",
-      "ifNotYet": "Shade 5/10 on one grid and 5/100 on another and lay them side by side. 'Are these the same amount?' Then count the small squares in the 5 columns. Ask again with 2/10 on a new day.",
+      "prompt": "Say: 'Teddy says 8/10 = 8/100, because the top number stays the same. Is Teddy right? Show me.'",
+      "lookFor": "No. 8/100 is only 8 small squares and 8/10 is 8 columns, or 80 small squares, so 8/10 = 80/100.",
+      "ifNotYet": "Shade 8/10 on one grid and 8/100 on another and lay them side by side. 'Are these the same amount?' Then count the small squares in the 8 columns by 10s. Ask again with 2/10 on a new day.",
       "standards": ["4.NF.C.5"],
       "milestone": "All checks right on one day, each with a grid, coins or the multiplying as the reason."
     }

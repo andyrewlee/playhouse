@@ -28,25 +28,25 @@
   "checks": [
     {
       "id": "g3-m06-l04-c1",
-      "prompt": "Say: 'Use your strips to find a fraction that is equivalent to 1/3. Show me how you know they are the same size.'",
-      "lookFor": "2/6, shown by laying 2 sixths under 1 third and seeing that they end at the same place.",
-      "ifNotYet": "Lay the sixths strip right under the thirds strip, lined up at the left. Put a finger at the end of 1/3. 'How many sixths fit under it?' Find one equivalent pair a day for a week, then ask again.",
+      "prompt": "Say: 'Use your strips to find a fraction that is equivalent to 2/8. Show me how you know they are the same size.'",
+      "lookFor": "1/4, shown by laying 2 eighths under 1 fourth and seeing that they end at the same place.",
+      "ifNotYet": "Lay the eighths strip right under the fourths strip, lined up at the left. Put a finger at the end of 2/8. 'Which part of the fourths strip ends here?' Find one equivalent pair a day for a week, then ask again.",
       "standards": ["3.NF.A.3.b"],
       "milestone": "All checks right on one day, with a strip or number line as the reason."
     },
     {
       "id": "g3-m06-l04-c2",
-      "prompt": "Put the fourths and eighths number lines one above the other, lined up at 0 and 1. Say: 'Which fraction on the eighths line is at the same point as 3/4? What does that tell you?'",
-      "lookFor": "6/8, and 'they're equivalent, because they're at the same point on the number line.'",
-      "ifNotYet": "Lay a ruler straight down from 3/4 to the eighths line. 'Which mark does the ruler touch?' Find one matching point a day for a week, then ask again.",
+      "prompt": "Put the sixths and eighths number lines one above the other, lined up at 0 and 1. Say: 'Which fraction on the eighths line is at the same point as 3/6? What does that tell you?'",
+      "lookFor": "4/8, and 'they're equivalent, because they're at the same point on the number line.' Your child may add that both are 1/2.",
+      "ifNotYet": "Lay a ruler straight down from 3/6 to the eighths line. 'Which mark does the ruler touch?' Find one matching point a day for a week, then ask again.",
       "standards": ["3.NF.A.3.a"],
       "milestone": "All checks right on one day, with a strip or number line as the reason."
     },
     {
       "id": "g3-m06-l04-c3",
-      "prompt": "Say: 'Ava says 2/3 and 4/6 are equivalent. Is Ava right? Draw a picture to explain.'",
-      "lookFor": "Yes, with two same-sized rectangles or strips: one in thirds with 2 shaded, one in sixths with 4 shaded, and the shaded parts the same size.",
-      "ifNotYet": "Draw a rectangle split into thirds and shade 2. Then split each third in half with a pencil line. 'How many parts now? How many are shaded?' Draw one pair a day for a week, then ask again.",
+      "prompt": "Say: 'Ava says 2/4 and 3/6 are equivalent. Is Ava right? Draw a picture to explain.'",
+      "lookFor": "Yes, with two same-sized rectangles or strips: one in fourths with 2 shaded, one in sixths with 3 shaded, and the shaded parts the same size. Both are one half.",
+      "ifNotYet": "Draw two rectangles the same size, one above the other. Split one into fourths and shade 2, and split the other into sixths and shade 3. 'Where does the shading stop in each one?' Draw one pair a day for a week, then ask again.",
       "standards": ["3.NF.A.3.b"],
       "milestone": "All checks right on one day, with a strip or number line as the reason."
     }
@@ -79,32 +79,23 @@
       {
         "type": "choose",
         "say": "Which fraction is equivalent to 1/2?",
-        "options": [{"text": "2/3"}, {"text": "2/4"}, {"text": "1/4"}],
+        "options": [{"text": "2/3"}, {"text": "3/6"}, {"text": "1/4"}],
         "answer": 1,
-        "hints": [
-          "Lay your fourths strip under your halves strip. Where does 1/2 end?",
-          "How many fourths fit under one half?"
-        ]
+        "hints": ["Lay your sixths strip under your halves strip. Where does 1/2 end?", "How many sixths fit under one half?"]
       },
       {
         "type": "choose",
-        "say": "Fill in the missing number: 1/3 = ?/6",
-        "options": [{"text": "2"}, {"text": "1"}, {"text": "3"}],
+        "say": "Fill in the missing number: 1/4 = ?/8",
+        "options": [{"text": "2"}, {"text": "1"}, {"text": "4"}],
         "answer": 0,
-        "hints": [
-          "Lay your sixths strip under your thirds strip.",
-          "How many sixths fit under one third?"
-        ]
+        "hints": ["Lay your eighths strip under your fourths strip.", "How many eighths fit under one fourth?"]
       },
       {
         "type": "choose",
-        "say": "On a number line, which fraction sits at the same point as 3/4?",
-        "options": [{"text": "3/8"}, {"text": "4/6"}, {"text": "6/8"}],
+        "say": "On a number line, which fraction sits at the same point as 3/6?",
+        "options": [{"text": "3/8"}, {"text": "4/6"}, {"text": "4/8"}],
         "answer": 2,
-        "hints": [
-          "Picture a fourths line above an eighths line. Each fourth is split into how many eighths?",
-          "Count the eighths from 0 up to the point where 3/4 is."
-        ]
+        "hints": ["Picture a sixths line above an eighths line. How many of the 6 parts have you gone past at 3/6? Is that halfway?", "Count the eighths from 0 up to the point where 3/6 is."]
       },
       {
         "type": "sort",
@@ -124,13 +115,10 @@
       },
       {
         "type": "choose",
-        "say": "Fill in the missing number: 4/6 = ?/3",
-        "options": [{"text": "4"}, {"text": "1"}, {"text": "2"}],
+        "say": "Fill in the missing number: 6/8 = ?/4",
+        "options": [{"text": "6"}, {"text": "2"}, {"text": "3"}],
         "answer": 2,
-        "hints": [
-          "Lay your thirds strip over your sixths strip. How many sixths make one third?",
-          "Group the 4 sixths into thirds. How many thirds do they fill?"
-        ]
+        "hints": ["Lay your fourths strip over your eighths strip. How many eighths make one fourth?", "Group the 6 eighths into fourths. How many fourths do they fill?"]
       },
       {
         "type": "choose",

@@ -1,6 +1,6 @@
 # Unit 1: All About Me (weeks 1 to 4)
 
-Welcome to K2! Your child has just finished K1, so this first unit starts with things your child can mostly already do (rhyming, clapping syllables, big letters, counting to 10, seeing 1 to 3 at a glance, sorting) and stretches each one a step further. The theme is your child: their name, their body, their things. Everything is play, and most of it happens away from a screen.
+Welcome to Pre-K 4! Your child has just finished Pre-K 3, so this first unit starts with things your child can mostly already do (rhyming, clapping syllables, big letters, counting to 10, seeing 1 to 3 at a glance, sorting) and stretches each one a step further. The theme is your child: their name, their body, their things. Everything is play, and most of it happens away from a screen.
 
 Throughout these pages, "[your child's name]" marks a place to say your child's name.
 
@@ -161,7 +161,7 @@ Ask: "How did Kit sort the basket? How many socks? How could you sort your toys?
 
 ## Materials for the whole unit
 
-**Cards to print** (they are on this unit\'s page; an adult cuts; small pieces are a choking hazard for children under 3):
+**Cards to print** (they are on this unit's page; an adult cuts; small pieces are a choking hazard for children under 3):
 - `rhyme-cards` (pairs listed in l01), `picture-cards` (the m, s, a and t sets), `letter-cards` (M, m, S, s, A, a, T, t), `alphabet-chart`
 - `name-card` (name strips and name puzzle page), `handwriting-paper` (draw-and-write page)
 - `number-path` (1-20), `dot-cards` (dice and scattered layouts, 1 to 4), `counters` (two-color and picture counters)
@@ -181,7 +181,7 @@ Ask: "How did Kit sort the basket? How many socks? How could you sort your toys?
 
 Every lesson starts with a 2-minute warm-up that revisits earlier skills, with gaps that grow.
 
-- **From K1 (last year):** clapping syllables in names (l01 warm-up), finishing nursery rhymes (l01), naming uppercase letters your child knows on the alphabet chart (l02), counting to 10 and showing fingers (l05), quick looks to 3 (l06), sorting by one rule (l08).
+- **From Pre-K 3 (last year):** clapping syllables in names (l01 warm-up), finishing nursery rhymes (l01), naming uppercase letters your child knows on the alphabet chart (l02), counting to 10 and showing fingers (l05), quick looks to 3 (l06), sorting by one rule (l08).
 - **Rhyme (l01)** comes back in the warm-ups of l02 and l03, in the review days of week 4, and in Unit 2's "Make a Rhyme."
 - **M and S (l02)** come back in l03, l04, the daily "letter of the day," and Letter Hop.
 - **A and T (l03)** come back in l04, Letter Hop, Playdough and Salt Tray Letters, and Unit 2 warm-ups.

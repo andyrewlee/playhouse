@@ -137,8 +137,8 @@
         "type": "order",
         "say": "Put the causes and effects from Why the Ground Shakes in order.",
         "items": [
+          {"text": "The plates' rough edges get stuck."},
           {"text": "The plates keep pushing."},
-          {"text": "Their rough edges get stuck."},
           {"text": "Stress builds up in the rocks."},
           {"text": "The rocks suddenly slip."},
           {"text": "Waves travel through the ground, and it shakes."}

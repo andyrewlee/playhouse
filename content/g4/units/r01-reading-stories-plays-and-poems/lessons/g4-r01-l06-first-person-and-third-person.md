@@ -39,7 +39,7 @@ He just shrugged and walked off to get the vinegar. I was so angry my face felt 
 
 When the judges came, I poured in the baking soda and vinegar, and the foam bubbled over the top. One judge leaned in close. "Why the bright colors?" she asked.
 
-I opened my mouth, but Marcus answered first. "Real volcanoes can have yellow sulfur near the top, and red and orange streaks where lava flowed," he said quietly. "We wanted to show that."
+I opened my mouth, but Marcus answered first. "Real volcanoes can have yellow sulfur near the top, and red and orange streaks where iron in the rock has rusted," he said quietly. "We wanted to show that."
 
 I stared at him. I hadn't known he'd read anything about volcanoes at all.
 
@@ -49,7 +49,7 @@ We got a blue ribbon. I still think gray would have looked better. But maybe, ju
 
 Jada had planned the volcano for two weeks, and she was proud of every inch of its gray clay sides. She had given her partner, Marcus, one job: paint it.
 
-Marcus took the volcano home and opened a library book about volcanoes. He studied the photographs carefully. Real volcanoes, he noticed, were not just gray. Some had yellow crusts of sulfur near the top, and red and orange streaks where lava had flowed. He mixed his paints until midnight.
+Marcus took the volcano home and opened a library book about volcanoes. He studied the photographs carefully. Real volcanoes, he noticed, were not just gray. Some had yellow crusts of sulfur near the top, and red and orange streaks where iron in the rock had rusted. He mixed his paints until midnight.
 
 The next morning, Jada opened the box and gasped. "Marcus! It's supposed to look like rock!"
 
@@ -57,7 +57,7 @@ Marcus shrugged and walked off to get the vinegar. He didn't trust himself to sp
 
 When the judges came, the foam bubbled over beautifully. "Why the bright colors?" one judge asked.
 
-"Real volcanoes can have yellow sulfur near the top, and red and orange streaks where lava flowed," Marcus said quietly. "We wanted to show that."
+"Real volcanoes can have yellow sulfur near the top, and red and orange streaks where iron in the rock has rusted," Marcus said quietly. "We wanted to show that."
 
 Jada stared at him. The judges smiled and wrote something on their clipboards. Later, as a blue ribbon was pinned to their poster, Jada and Marcus finally looked at each other, and both of them started to grin.
 

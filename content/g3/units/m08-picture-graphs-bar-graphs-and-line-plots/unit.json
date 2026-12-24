@@ -60,8 +60,8 @@
     },
     {
       "id": "g3-m08-check-07",
-      "prompt": "Show a bar graph of cans collected: Week 1 40, Week 2 25, Week 3 55, Week 4 30. Say: 'The goal was 180 cans. How many more cans did the class need? Tell me your steps.'",
-      "lookFor": "30. First the total: 40 + 25 + 55 + 30 = 150. Then 180 - 150 = 30. Your child names both steps.",
+      "prompt": "Show a bar graph of cans collected: Week 1 35, Week 2 20, Week 3 45, Week 4 30. Say: 'The goal was 160 cans. How many more cans did the class need? Tell me your steps.'",
+      "lookFor": "30. First the total: 35 + 20 + 45 + 30 = 130. Then 160 - 130 = 30. Your child names both steps.",
       "ifNotYet": "Revisit g3-m08-l04. Use plan cards for every two-step problem and play Graph Question Swap for a week, then ask again on a new day.",
       "standards": ["3.MD.B.3"],
       "lessons": ["g3-m08-l04"]

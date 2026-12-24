@@ -155,7 +155,7 @@
         "options": [3, 4, 5],
         "answer": 4,
         "hints": [
-          "Use your fingers. How many are in the first group? Hold up 1 fingers.",
+          "Use your fingers. How many are in the first group? Hold up 1 finger.",
           "Now put up 3 more and count on from 1. How many fingers are up?"
         ]
       },
@@ -181,7 +181,7 @@
         "options": [4, 5, 6],
         "answer": 5,
         "hints": [
-          "Use your fingers. How many are in the first group? Hold up 0 fingers.",
+          "Use your fingers. How many are in the first group? Zero means no fingers yet.",
           "Now put up 5 more and count on from 0. How many fingers are up?"
         ]
       },
@@ -313,7 +313,7 @@
       {
         "type": "done",
         "say": "You did it! Now let's play away from the screen.",
-        "offscreen": "Balloon Fact Pop: Toss a balloon back and forth. Whoever catches it reads the fact and answers. When all the facts are answered, pop or keep the balloons. Write new facts for next time."
+        "offscreen": "Balloon Fact Pop: Toss a balloon back and forth. Whoever catches it reads the fact and answers. When all the facts are answered, put the balloons away (pick up the pieces if one pops). Write new facts for next time."
       }
     ]
   }

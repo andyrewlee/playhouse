@@ -84,7 +84,7 @@ Five minutes. Print, fold and staple the Big Pig mini-book and read it once your
 
 ## Day 2: Practice
 
-On day 2, your child rereads Big Pig (it should be smoother), then draws a picture in each page's box to show what that page says. Play Spot the Swap (below), and do the printable page. The app's story screen has them read the book again on their own and put the story's pictures in order.
+On day 2, your child rereads Big Pig (it should be smoother), then draws a picture in each page's box to show what that page says. Read them the small gray "Draw" line in the box for an idea, and don't skip the last one: it leads into the next book. Play Spot the Swap (below), and do the printable page. The app's story screen has them read the book again on their own and put the story's pictures in order.
 
 ### Worksheet: Big Pig: After Reading
 
@@ -133,7 +133,7 @@ Your child draws a quick farm map with a pit on it and puts Big Pig, Pat and Nat
 
 ## Check for understanding
 
-- **How:** On day 2, listen to your child's reread the book. Count words they misread and don't fix. Then ask them to tell you the story in their own words.
+- **How:** On day 2, listen to your child reread the book. Count words they misread and don't fix. Then ask them to tell you the story in their own words.
 - **Look for:** Your child reads with few uncorrected errors, blends unfamiliar words instead of guessing, and their retelling includes digging the pit, Pat and Nat coming, and the nap.
 - **Mastery:** About 9 of 10 words read correctly (no more than 5 uncorrected errors in the book), and a retell with at least two story events.
 - **If not yet:** Reread with echo reading for two more days, and practice the missed words on cards. Rereading is the best practice there is.
@@ -153,7 +153,7 @@ Your child draws a quick farm map with a pit on it and puts Big Pig, Pat and Nat
 
 **You need:** the Big Pig mini-book, 10 buttons for points
 
-Two players sit side by side with the book open. The reader reads one page aloud, either just right or with one word swapped ("Big Pig sat in the pot"). The listener follows with a finger and calls "Swap!" and points to the word, or says "Just right!" A right call wins a button; a wrong call gives the reader a button. Take turns being the reader, a page each. First to 5 buttons wins. When your child's the reader, they have to read the page right first to pick a word to swap.
+Two players sit side by side with the book open. The reader reads one page aloud, either just right or with one word swapped ("Big Pig sat in the pot"). The listener follows with a finger and calls "Swap!" and points to the word, or says "Just right!" A right call wins a button; a wrong call gives the reader a button. Take turns being the reader, a page each. First to 5 buttons wins. When your child is the reader, they have to read the page right first to pick a word to swap.
 
 ### Page Nine (8 min)
 

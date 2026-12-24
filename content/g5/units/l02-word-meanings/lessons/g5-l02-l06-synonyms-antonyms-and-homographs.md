@@ -147,7 +147,7 @@ Make two cards for each of eight homographs, one sentence for each meaning: bow 
 
 **You need:** a strip of paper, a pencil and a thesaurus or dictionary
 
-Write a starting word in the middle of the strip, such as happy. Players take turns adding one word, either above it (a stronger synonym: glad, joyful, thrilled) or below it (moving toward the opposite: calm, glum, sad, miserable), in the exact spot where it belongs. The other player may challenge a spot; check the thesaurus, and a wrong spot loses the turn. The last player able to add a word that fits wins the round. Play again with big or cold.
+Write a starting word in the middle of the strip, such as happy. Players take turns adding one word, either above it (a stronger synonym: joyful, thrilled, overjoyed) or below it (moving toward the opposite: calm, glum, sad, miserable), in the exact spot where it belongs. The other player may challenge a spot; check the thesaurus, and a wrong spot loses the turn. The last player able to add a word that fits wins the round. Play again with big or cold.
 
 ## Connect to life
 

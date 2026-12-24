@@ -61,7 +61,7 @@ Open the app and sit beside your child. They watch the story, tap what happens f
 
 *Likely:* your child puts the bears first, because the bears are the best part. Hop it with them and act it: **Say: "The bears come home... but nobody is there yet! Where should they go?"**
 
-**Feelings pause.** When the bears find your child, stop. **Say: "How does Goldilocks feel?"** *Scared!* **Say: "Yes, scared. What could she do?"** Accept any idea, and offer one: "Run home to her grown-up." This is the unit's feelings pause.
+**Feelings pause.** When the bears find Goldilocks, stop. **Say: "How does Goldilocks feel?"** *Scared!* **Say: "Yes, scared. What could she do?"** Accept any idea, and offer one: "Run home to her grown-up." This is the unit's feelings pause.
 
 **Real things.** End with their own day: **Say: "What did you do first today?"** Name it back: "First you ate breakfast!"
 

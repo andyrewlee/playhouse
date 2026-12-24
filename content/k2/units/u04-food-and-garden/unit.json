@@ -170,7 +170,7 @@
       "id": "k2-u04-m2",
       "prompt": "A ten frame, counters in two colors, and pictures of two foods. Say: Which one do you like best, and why? Now let's ask the family: put a counter for each vote. How many votes for each?\n\nYou need: a ten frame, counters in two colors, two food pictures",
       "lookFor": "Says which one and gives a reason (\"I like apples because they crunch\"), and tells both counts from the frame.",
-      "ifNotYet": "Ask \"Which do you like? Why?\" at snack time, and play Ten Frame Flash for a week.",
+      "ifNotYet": "Ask \"Which do you like? Why?\" at snack time, and flash the ten-frame dot cards for a two-second quick look (k2-u04-l07) each day for a week.",
       "standards": ["W.K.1", "K.CC.B.4.b", "K.CC.B.5"],
       "milestone": "gives an opinion with a reason and counts the votes on a ten frame",
       "skills": ["wr-opinion", "nbt-ten-frame", "cc-how-many"],

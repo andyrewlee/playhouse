@@ -115,7 +115,7 @@ The machine knows what each word means alone, nothing more. Your child plays it 
 ## Common mistakes and fixes
 
 - **Explaining only the literal words (an arm and a leg means body parts).** Have your child draw the literal picture first, then ask "Could that really happen? What's going on in the story?"
-- **Mixing up idioms and proverbs.** Ask, "Could you follow it as advice?" Yes means proverb. A phrase that means easy, sick or in trouble is an idiom.
+- **Mixing up idioms and proverbs.** Ask, "Is it advice people could use again and again?" Yes means proverb. A phrase that means easy, sick or in trouble is an idiom. Hold your horses and break a leg sound like orders, but they are idioms: they only mean wait and good luck.
 - **Knowing the proverb but not when to use it.** Ask for a real moment every time: "When would Grandma say that?"
 - **Thinking a proverb is only about its picture (look before you leap is about jumping).** Ask, "What else could leaping be? What big things do people jump into?"
 

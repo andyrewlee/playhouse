@@ -46,8 +46,8 @@
     },
     {
       "id": "g7-m09-l04-c3",
-      "prompt": "Say: 'Omar drew one random sample of 10 beans from a bag and 5 were white. He says the bag must be half white. What would you tell him?'",
-      "lookFor": "One small sample can be far off by chance. Samples of 10 from the same bag can easily range from 10% to 50% white. Omar should take more samples, or a bigger one, before deciding; he can say half is his best estimate so far, but the bag could easily be a quarter white or three quarters white.",
+      "prompt": "Say: 'Ines asked a random sample of 8 of the 400 students in a school, and 6 said math is their favorite subject. Ines says 300 of the 400 students must like math best. What would you tell Ines?'",
+      "lookFor": "The math is right (6 out of 8 is 75%, and 75% of 400 is 300), but 8 students is a very small sample, and one small random sample can be far off by chance: each student moves the percent by 12.5 points. Ines can say \"about 300\" is the best estimate so far, but not \"must\", and should take more samples, or a bigger one, before deciding.",
       "ifNotYet": "Show the Day 1 dot plot of samples of 10 and point to the 50% dot: 'This came from a bag that was only 25% white.' Do the bean bag draws again on a new day.",
       "standards": ["7.SP.A.2", "MP8"],
       "milestone": "Explains that a single small sample can miss by a lot."

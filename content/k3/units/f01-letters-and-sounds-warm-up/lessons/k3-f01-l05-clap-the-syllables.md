@@ -33,7 +33,7 @@ Five minutes. Sort the syllable cards into 1, 2, 3 and 4 parts so you know the a
 
 ### Step 1. Review sounds: rhyme check, then the big guess (2 min)
 
-**Do:** Say three words; your child tells you which two rhyme: cat, hat, sun; pig, dog, wig. Then hold up one finger for "cat" and ask them to guess how many fingers "caterpillar" needs. Write them guess down; you'll check it in Step 2.
+**Do:** Say three words; your child tells you which two rhyme: cat, hat, sun; pig, dog, wig. Then hold up one finger for "cat" and ask them to guess how many fingers "caterpillar" needs. Write their guess down; you'll check it in Step 2.
 
 > **Say:** “Cat, hat, sun. Which two rhyme? ... Now a guess. Cat is one beat. How many beats do you think caterpillar has? Show me with your fingers.”
 
@@ -73,7 +73,7 @@ Five minutes. Sort the syllable cards into 1, 2, 3 and 4 parts so you know the a
 
 ### Step 6. Quick check: the drum count (2 min)
 
-**Do:** Name 3 words your child hasn't clapped today: dinosaur, cup and banana. They drum the pot once for each part, on their own. Then they pick a word for you, and you drum it wrong on purpose once.
+**Do:** Name 3 words your child hasn't clapped today: dinosaur, cup and pencil. They drum the pot once for each part, on their own. Then they pick a word for you, and you drum it wrong on purpose once.
 
 > **Say:** “Drum dinosaur. ... Now give me a word, and I'll drum it. Check me!”
 
@@ -85,14 +85,14 @@ Play Syllable steps (below) first, then the worksheet. In the app your child hea
 
 ### Worksheet: Clap the Parts
 
-**How to run it:** Name each picture for your child's first. They say the word, clap it, and then do the task. For the matching row, read the dots as 'one clap, two claps, three claps'. For the cut and sort, read each heading to them.
+**How to run it:** Name each picture for your child first. They say the word, clap it, and then do the task. For the matching row, read the dots as 'one clap, two claps, three claps'. For the cut and sort, read each heading to them.
 
 **What is on the page (with answers):**
 
-1. Clap each picture's name. Draw a line to the dots that show how many claps. (left: sun (picture), carrot (picture), butterfly (picture); right: ● ● ●, ●, ● ●)
-2. Circle the pictures with 2 claps. (pictures: zebra, cat, pizza, dinosaur, cookie)
-3. Circle the pictures with 3 claps. (pictures: elephant, dog, kangaroo, spider, volcano)
-4. Cut out the pictures. Clap each one. Glue it under 1 clap, 2 claps or 3 claps. (groups: 1 clap ● / 2 claps ● ● / 3 claps ● ● ●; cards: fish picture, tiger picture, banana picture, bee picture, rocket picture, octopus picture)
+1. Clap each picture's name. Draw a line to the dots that show how many claps. (left: sun (picture), carrot (picture), butterfly (picture); right: ● ● ●, ●, ● ●) Answer: sun 1, carrot 2, butterfly 3.
+2. Circle the pictures with 2 claps. (pictures: zebra, cat, pizza, dinosaur, cookie) Answer: zebra, pizza, cookie.
+3. Circle the pictures with 3 claps. (pictures: elephant, dog, kangaroo, spider, volcano) Answer: elephant, kangaroo, volcano.
+4. Cut out the pictures. Clap each one. Glue it under 1 clap, 2 claps or 3 claps. (groups: 1 clap ● / 2 claps ● ● / 3 claps ● ● ●; cards: fish picture, tiger picture, banana picture, bee picture, rocket picture, octopus picture) Answer: 1 clap: fish, bee. 2 claps: tiger, rocket. 3 claps: banana, octopus.
 5. Draw something with 3 claps. Clap it for a grown-up.
 
 ## If your child needs more support

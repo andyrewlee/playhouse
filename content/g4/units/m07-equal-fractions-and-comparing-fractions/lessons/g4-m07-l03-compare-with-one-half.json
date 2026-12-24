@@ -27,25 +27,25 @@
   "checks": [
     {
       "id": "g4-m07-l03-c1",
-      "prompt": "Write 3/8 and 5/6 on paper. Say: 'Which is greater? Write it with >, = or <, and tell me how you know without making the denominators the same.'",
-      "lookFor": "3/8 < 5/6, because 3 of 8 is less than half (half of 8 is 4) and 5 of 6 is more than half (half of 6 is 3).",
+      "prompt": "Write 1/4 and 7/12 on paper. Say: 'Which is greater? Write it with >, = or <, and tell me how you know without making the denominators the same.'",
+      "lookFor": "1/4 < 7/12, because 1 of 4 is less than half (half of 4 is 2) and 7 of 12 is more than half (half of 12 is 6).",
       "ifNotYet": "For each fraction ask 'What is half of the denominator?' and write it under the fraction, then 'Is the numerator more or less than that?' Compare one pair a day for a week, then ask again.",
       "standards": ["4.NF.A.2"],
       "milestone": "All checks right on one day, each with a reason that uses 1/2."
     },
     {
       "id": "g4-m07-l03-c2",
-      "prompt": "Say: 'Sort these into less than 1/2, equal to 1/2 and more than 1/2: 2/5, 6/12, 7/10, 3/8, 4/6.'",
-      "lookFor": "Less: 2/5, 3/8. Equal: 6/12. More: 7/10, 4/6.",
+      "prompt": "Say: 'Sort these into less than 1/2, equal to 1/2 and more than 1/2: 3/5, 5/10, 2/6, 7/8, 5/12.'",
+      "lookFor": "Less: 2/6, 5/12. Equal: 5/10. More: 3/5, 7/8.",
       "ifNotYet": "Draw each fraction on a same-length strip with the halfway point marked in red. 'Does the shading pass the red mark?' Sort one card at a time like this, then ask again on a new day.",
       "standards": ["4.NF.A.2"],
       "milestone": "All checks right on one day, each with a reason that uses 1/2."
     },
     {
       "id": "g4-m07-l03-c3",
-      "prompt": "Say: 'Kai says 2/10 > 3/4 because 10 is bigger than 4. Is Kai right? Explain.'",
-      "lookFor": "No. 2/10 is less than half and 3/4 is more than half, so 2/10 < 3/4. A bigger denominator means smaller pieces, not a bigger fraction.",
-      "ifNotYet": "Draw 2/10 and 3/4 on same-length strips and lay them side by side. 'Which shaded part is longer? Why are the tenths so small?' Ask again with 2/8 and 2/3.",
+      "prompt": "Say: 'Kai says 3/12 > 2/3 because 12 is bigger than 3. Is Kai right? Explain.'",
+      "lookFor": "No. 3/12 is less than half and 2/3 is more than half, so 3/12 < 2/3. A bigger denominator means smaller pieces, not a bigger fraction.",
+      "ifNotYet": "Draw 3/12 and 2/3 on same-length strips and lay them side by side. 'Which shaded part is longer? Why are the twelfths so small?' Ask again with 2/8 and 3/4.",
       "standards": ["4.NF.A.2"],
       "milestone": "All checks right on one day, each with a reason that uses 1/2."
     }

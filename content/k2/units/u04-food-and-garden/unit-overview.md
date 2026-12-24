@@ -96,7 +96,7 @@ Point to the title or run your finger under a line once per book, too (print tal
 
 ## Materials for the whole unit
 
-**Printables (from `k2/manipulatives/`):** `syllable-cards`, `letter-cards`, `picture-cards` (f, l, e, r pages plus old letters), `story-cards`, `number-path` (1-50), `numeral-cards` (0-10), `dot-cards`, `five-frame`, `ten-frame`, `counters`, `race-board`, `sort-mats`, `position-cards`, `shape-cards`, `handwriting-paper`. Plus each lesson's printable student page.
+**Cards to print (they are on this unit's page):** `syllable-cards`, `letter-cards`, `picture-cards` (f, l, e, r pages plus old letters), `story-cards`, `number-path` (1-50), `numeral-cards` (0-10), `dot-cards`, `five-frame`, `ten-frame`, `counters`, `race-board`, `sort-mats`, `position-cards`, `shape-cards`, `handwriting-paper`. Plus each lesson's printable student page.
 
 **From home:**
 - A paper lunch bag or sock (Robot Chef puppet), two more paper bags (letter bags)
@@ -120,17 +120,17 @@ Every warm-up brings back earlier skills, with gaps that grow (a few days ago, l
 | First sounds | k2-u03-l01 | l01 warm-up; every letter game (f, l, e, r pictures) |
 | Letters m s a t | k2-u01-l02, k2-u01-l03 | l02 and l03 warm-ups; l02 printable match; Letter Garden |
 | Letters p i n c | k2-u02-l02, k2-u02-l03 | l02 and l03 warm-ups (i vs e contrast) |
-| Letters o d g h | k2-u03-l02, k2-u03-l03 | l01, l02 and l03 warm-ups |
+| Letters o d g h | k2-u03-l02, k2-u03-l03 | l02 and l03 warm-ups |
 | Name, book parts, words and spaces | k2-u01-l04, k2-u02-l04 | l04 warm-up and print talk in every read-aloud |
-| Characters and setting | k2-u03-l04 | l04 (Who? and Where? cards); l09 warm-up |
+| Characters and setting | k2-u03-l04 | l04 (Who? and Where? cards) |
 | Retelling (this unit) and my name on my work | k2-u04-l04, k2-u01-l04 | l09 warm-up |
 | Count to 30, give me some | k2-u02-l05 | l05 warm-up; Farm Stand and Seed Packet Store |
 | The last number tells how many | k2-u01-l07 | l05 (asked after every count) |
-| Quick looks and dice patterns | k2-u01-l06, k2-u03-l06 | l05 and l06 warm-ups; daily routine |
+| Quick looks and dice patterns | k2-u01-l06, k2-u03-l06 | the quick look you do every day |
 | Numerals 0 to 5 | k2-u02-l06 | l06 warm-up and number staircase |
-| Five frames | k2-u03-l05 | l06 and l07 warm-ups |
-| More, fewer, same | k2-u03-l07 | l07 warm-up; Egg Carton Shake |
-| Shapes and AB patterns | k2-u02-l07, k2-u02-l08 | l07 and l08 warm-ups |
+| Five frames | k2-u03-l05 | l07 warm-up |
+| More, fewer, same | k2-u03-l07 | Egg Carton Shake |
+| Shapes and AB patterns | k2-u02-l07, k2-u02-l08 | any spare minute: spot shapes in the kitchen, or lay carrot, pea, carrot, pea |
 | Position words | k2-u03-l08 | l08 warm-up |
 
 Unit 4 skills then come back in Unit 5 warm-ups (syllables before onset-rime, f l e r with b u k j, ten frames before "zero and one more" and partners of 5).
@@ -143,6 +143,6 @@ Unit 4 skills then come back in Unit 5 warm-ups (syllables before onset-rime, f 
 - **Pure sounds.** Say "fff" and "lll," not "fuh" and "luh"; "rrr," not "er"; E's sound in *egg* is "eh," not its name "ee." Your child copies what you say.
 - **About R and L in speech.** Many 4- and 5-year-olds still say "wabbit" for *rabbit* or "yemon" for *lemon*; a few hard sounds such as r and l are common at this age. That's a speech-sound difference, not a reading problem. Don't correct the speech; just say the word back clearly. If your child's speech is hard for others to understand, or you're worried, talk with your pediatrician.
 - **Counting to 40 is a stretch.** Many children this age count to 20 on their own [ELOF 2015]. Count to 40 together for fun and practice; counting real objects carefully to 15 matters more.
-- **Real food, real garden.** This unit is made for the kitchen. Count grapes before eating them, clap the names of vegetables at the store, retell how you made pancakes, compare carrots. If you can, plant a bean in a cup (see Bean Sprout Watch) and watch it grow taller all unit.
+- **Real food, real garden.** This unit is made for the kitchen. Count crackers before eating them, clap the names of vegetables at the store, retell how you made pancakes, compare carrots. If you can, plant a bean in a cup (see Bean Sprout Watch) and watch it grow taller all unit.
 - **Screen time.** The interactive lesson for each lesson takes about 5 minutes. Sit with your child and talk about it; children learn more from a screen when an adult joins in and connects it to real life. Off-screen play should be at least twice the screen time.
 - **Movement breaks.** Between the literacy and math lessons, play a quick stop-and-go game like **Sprout, Sprout, Freeze!** (in the unit's Activities). Games where children stop, wait and switch rules practice self-control and attention, and they work best when they get a little harder over time [Diamond & Lee 2011].

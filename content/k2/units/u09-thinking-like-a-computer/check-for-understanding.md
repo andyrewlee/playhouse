@@ -44,7 +44,7 @@ This is not a test. It is six short games, played at the end of the unit or a fe
 **Lessons:** k2-u09-l04 · **CCSS:** PK.CS, K.MD.3, PK.SCI
 **Play:** Robot Sorter. You are the robot.
 **You need:** two bowls, 4 fruits and 4 toys (one round and red), counters
-**Say:** "Teach me with 2 examples in each bowl. Now watch my guesses. Is each one right? Why did I guess that? How many are in each bowl?"
+**Say:** "Teach me with 2 examples in each bowl. Now watch my guesses. Is each one right? Why did I guess that? How many are in each bowl? Is a robot alive?"
 - **Got it:** sorts the examples, judges every guess, fixes the wrong one with a reason ("It's red like the apple, but it's a toy"), counts each group and says a robot is a machine, not alive. **Next:** let your child pick a tricky item and predict the robot's mistake.
 - **Almost:** judges and fixes guesses but can't say why yet, or needs help counting. **Next:** offer a choice of reasons: "Did the color trick the robot, or the shape?"
 - **Not yet:** agrees with every guess or can't sort the examples. **Next:** sort by one rule together (k2-u01-l08) before playing robot.
@@ -53,7 +53,7 @@ This is not a test. It is six short games, played at the end of the unit or a fe
 **Lessons:** k2-u09-l05 · **CCSS:** PK.CS, RF.K.2a
 **Play:** Guess and Check. You wear the computer mask.
 **You need:** a rhyme book, a paper bag mask (optional)
-**Say:** "Finish it: Baa, baa, black... Now the computer guesses 'ship.' Is it right? If a computer tells you something, what do we do?"
+**Say:** "Finish it: Twinkle, twinkle, little... Row, row, row your... Baa, baa, black... Now the computer guesses 'ship.' Is it right? If a computer tells you something, what do we do?"
 - **Got it:** finishes 3 familiar rhymes, says the silly guess is wrong with a reason, and says "check with a grown-up." **Next:** everyday sentences where more than one word fits.
 - **Almost:** finishes the rhymes but agrees with a silly guess until asked "Are you sure?", or doesn't name checking. **Next:** play the silly computer every day for a week; end each round with "Let's check."
 - **Not yet:** can't finish familiar rhymes. **Next:** sing nursery rhymes daily and go back to Rhyme Time (k2-u01-l01).
@@ -83,8 +83,9 @@ These two games put two skills from this unit into one task. Play them last, wit
 ### k2-u09-m2: Checks the computer's next-word guesses and sorts them into rhymes and not rhymes
 **Lessons:** k2-u09-l05, k2-u09-l06 **Builds toward:** PK.CS, RF.K.2a, K.MD.3
 **Game:** "Guessing Computer." Two baskets labeled with a smile (rhymes) and a cross (doesn't rhyme), and picture cards star, car, cup, moon, spoon, sock.
-**Say:** "The computer guesses the end of the line: "Twinkle, twinkle, little..." It says car. Does car rhyme with the line? Put it in a basket. If it rhymes, it goes here; if not, it goes there. (Then "Hey diddle diddle, the cow jumped over the..." with cup and moon.)"
-- **Got it:** Puts each guess in the right basket and says the computer was wrong when the word doesn't fit.
+Put the star and moon cards face up where you can both see them.
+**Say:** "The computer guesses the end of my rhyme. If its word rhymes, it goes in the smile basket. If not, it goes in the cross basket. 'I looked up high and saw a star. Then I rode home inside a...' It says sock! Which basket? Now it says car! Which basket?" Then: "'I sat and looked up at the moon. I ate my soup with a big...' It says cup! Now it says spoon!"
+- **Got it:** Puts sock and cup in the cross basket and car and spoon in the smile basket, and says the computer was wrong when the word doesn't rhyme.
 - **Almost:** Sorts after you say the line again, or after one example basket.
 - **Not yet:** Agrees with every guess, or sorts at random.
 - **Next step:** Finish rhymes in songs each day, and let a toy robot make one silly guess for your child to catch.

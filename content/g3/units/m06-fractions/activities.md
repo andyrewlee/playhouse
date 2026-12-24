@@ -10,7 +10,7 @@ These games are for any day of the unit, on top of the lessons. Each one uses th
 
 **Standards:** 3.NF.A.1
 
-**You need:** a "1 whole" strip for each player, a cut-up set of halves, fourths and eighths pieces from spare fraction strips, a die
+**You need:** a "1 whole" strip for each player, two sets of halves, fourths and eighths pieces cut from spare fraction strips, a die
 
 Each player has a whole strip. On your turn, roll the die: 1 or 2 means you may take 1/2, 3 or 4 means 1/4, 5 or 6 means 1/8. Lay the piece on your strip and say how much is covered so far in eighths ("5/8 covered"). You may pass instead of taking, and a piece that won't fit must go back. The first player to cover the whole strip exactly, with no gaps, wins. Near the end, think before you roll: with 1/8 left, only a 5 or 6 helps you.
 

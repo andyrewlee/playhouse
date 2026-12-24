@@ -126,7 +126,7 @@ Write four answers from a pretend computer helper: "1 1/4 + 2 2/4 = 3 3/4. 2 3/4
 ## Quick check
 
 1. "3 1/6 + 2 4/6 = ?" **Answer:** 5 5/6
-2. "2 3/4 + 1 2/4 = ?" **Answer:** 4 1/4
+2. "3 3/4 + 2 3/4 = ?" **Answer:** 6 2/4
 3. "2 7/10 + 3/10 = ?" **Answer:** 3
 4. "A puppy slept 1 8/10 hours in the morning and 2 5/10 hours in the afternoon. How long did it sleep?" **Answer:** 4 3/10 hours
 

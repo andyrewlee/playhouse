@@ -34,8 +34,8 @@
   "checks": [
     {
       "id": "g3-m09-l02-c1",
-      "prompt": "Draw a rectangle 3 squares by 5 squares on centimeter grid paper. Say: 'What is the area of this rectangle? Say the unit too.'",
-      "lookFor": "'15 square centimeters', found by counting the squares or by rows.",
+      "prompt": "Draw a rectangle 4 squares by 6 squares on centimeter grid paper. Say: 'What is the area of this rectangle? Say the unit too.'",
+      "lookFor": "'24 square centimeters', found by counting the squares or by rows.",
       "ifNotYet": "Measure one grid square with the centimeter side of the ruler together: 'This is a square centimeter.' Count the squares with a dot on each, then say the whole answer together. Measure one small drawing a day for a week.",
       "standards": ["3.MD.C.6"],
       "milestone": "2 of 3 checks right on one day."
@@ -50,9 +50,9 @@
     },
     {
       "id": "g3-m09-l02-c3",
-      "prompt": "Cover a placemat with sticky notes and count them. Say: 'If I covered it with bigger index cards instead, would I need more or fewer? Why?'",
+      "prompt": "Cover a tray or a big book with sticky notes and count them. Say: 'If I covered it with bigger index cards instead, would I need more or fewer? Why?'",
       "lookFor": "'Fewer, because each card covers more space.' Your child writes the first area with its unit, such as 'about 12 sticky notes'.",
-      "ifNotYet": "Cover half the placemat with sticky notes and the other half with cards, and count each half. 'Which half took fewer? Which pieces are bigger?' Try again with two other units the next day.",
+      "ifNotYet": "Cover half the tray with sticky notes and the other half with cards, and count each half. 'Which half took fewer? Which pieces are bigger?' Try again with two other units the next day.",
       "standards": ["3.MD.C.5.b", "3.MD.C.6"],
       "milestone": "2 of 3 checks right on one day."
     }
@@ -120,11 +120,11 @@
         "type": "count",
         "say": "Each square is a square centimeter. What is the area of this rectangle in square centimeters?",
         "picture": "block",
-        "count": 15,
+        "count": 18,
         "arrangement": "array",
-        "columns": 5,
-        "options": [10, 15, 20],
-        "answer": 15,
+        "columns": 6,
+        "options": [12, 18, 24],
+        "answer": 18,
         "hints": [
           "How many squares are in one row? How many rows are there?",
           "Count the first row, then keep counting through the next two rows."

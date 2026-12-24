@@ -40,7 +40,7 @@ About 10 minutes.
 
 **Do:** Lay out the root cards, meaning side down. Read each one together, then flip it. Point out the tricky sounds: ph says /f/ in phon and graph, and the s in vis often says /z/ (vision, visible).
 
-**Say:** "A root is the main part of a word, and it carries the meaning. Many came from Latin, the language of ancient Rome, or from Greek. A root is spelled the same way in every word, so once you know struct, you can spot it anywhere."
+**Say:** "A root is the main part of a word, and it carries the meaning. Many came from Latin, the language of ancient Rome, or from Greek. A root is spelled the same way in almost every word, so once you know struct, you can spot it anywhere."
 
 **Your child:** Reads most in one go. Struct is often read slowly letter by letter. Have them say it three times fast, like a word: "struct, struct, struct."
 
@@ -138,7 +138,7 @@ Each sheet holds one card at a time. The program is one line: "Read PREFIX + ROO
 
 ### Root family go fish (10 min)
 
-**You need:** a deck of word cards with four words in each of six root families (port, rupt, struct, spect, tract, graph), for example transport, portable, export, passport; erupt, interrupt, disrupt, rupture
+**You need:** a deck of word cards with four words in each of six root families (port, rupt, struct, spect, tract, graph), 24 cards in all: transport, portable, export, passport; erupt, interrupt, disrupt, rupture; instruct, structure, construct, destruction; inspect, respect, spectator, inspector; tractor, attract, distract, subtract; autograph, paragraph, photograph, graphic
 
 Deal five cards each and put the rest face down in a pile. On your turn, ask for a root you already hold: "Do you have a struct word?" If the other player has one, they read it aloud before handing it over, and you go again. If not, they say "Go fish" and you draw. When you hold all four words of a family, read them aloud and lay them down. The choice is which root to ask for: the one you hold most of, or the one you think your partner just picked up. The player with the most families when the pile runs out wins.
 

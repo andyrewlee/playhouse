@@ -26,8 +26,8 @@
   "checks": [
     {
       "id": "g7-m10-l06-c1",
-      "prompt": "Say: 'You roll two number cubes. What is the probability of a sum of 8? Of a sum greater than 10? Show me the outcomes you counted.'",
-      "lookFor": "A sum of 8: (2, 6), (3, 5), (4, 4), (5, 3), (6, 2), so 5/36. A sum greater than 10: (5, 6), (6, 5), (6, 6), so 3/36 = 1/12. Your child uses the 36-outcome table.",
+      "prompt": "Say: 'You roll two number cubes. What is the probability of a sum of 6? Of a sum greater than 10? Show me the outcomes you counted.'",
+      "lookFor": "A sum of 6: (1, 5), (2, 4), (3, 3), (4, 2), (5, 1), so 5/36. A sum greater than 10: (5, 6), (6, 5), (6, 6), so 3/36 = 1/12. Your child uses the 36-outcome table.",
       "ifNotYet": "Color the boxes for the event in the two-cube table, count the colored boxes, then write 'colored boxes over 36'. Do one two-cube event a day for a week, then ask again.",
       "standards": ["7.SP.C.8.a"],
       "milestone": "All checks right on one day, with the outcomes shown."
@@ -42,9 +42,9 @@
     },
     {
       "id": "g7-m10-l06-c3",
-      "prompt": "Say: 'Mia says: when you roll two number cubes, the sum can be 2, 3, 4 and so on up to 12. That's 11 sums, so the chance of a sum of 7 is 1/11. What's wrong with Mia's thinking? What is the real probability?'",
-      "lookFor": "The 11 sums are not equally likely: a sum of 2 happens in only one way, (1, 1), but a sum of 7 happens in six ways. Using the 36 equally likely outcomes, a sum of 7 is 6/36 = 1/6.",
-      "ifNotYet": "Have your child count how many boxes in the table give a sum of 2 and how many give a sum of 7. Ask 'If 7 has more boxes, can its chance be the same as 2's?' Ask again in a few days.",
+      "prompt": "Say: 'Mia says: when you roll two number cubes, either you get doubles or you don't. That's 2 results, so the chance of doubles is 1/2. What's wrong with Mia's thinking? What is the real probability?'",
+      "lookFor": "The 2 results are not equally likely: doubles can happen in only 6 ways, (1, 1) to (6, 6), but \"not doubles\" can happen in 30 ways. Using the 36 equally likely outcomes, doubles is 6/36 = 1/6.",
+      "ifNotYet": "Have your child color the doubles in the table and count the colored and the plain boxes. Ask 'If the plain boxes are far more, can the two chances be the same?' Ask again in a few days.",
       "standards": ["7.SP.C.8.a", "MP3"],
       "milestone": "All checks right on one day, with the outcomes shown."
     }

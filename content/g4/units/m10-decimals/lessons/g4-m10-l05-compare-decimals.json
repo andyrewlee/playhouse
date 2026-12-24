@@ -13,7 +13,7 @@
     "Paper hundredths grids",
     "Colored pencils",
     "10 dimes",
-    "20 pennies",
+    "30 pennies",
     "The masking tape number line from 0 to 1 from the last lesson",
     "Sticky notes",
     "Index cards",
@@ -29,25 +29,25 @@
   "checks": [
     {
       "id": "g4-m10-l05-c1",
-      "prompt": "Write 0.5 and 0.45 on paper. Say: 'Which is greater? Write it with >, = or <, and explain how you know.'",
-      "lookFor": "0.5 > 0.45, with a reason about size: 0.5 has 5 tenths and 0.45 has 4, or 0.5 = 0.50 and 50 hundredths is more than 45 hundredths, or a grid or number line that shows it.",
-      "ifNotYet": "Shade both on two hundredths grids and lay them side by side. Then write 0.5 as 0.50. Play Decimal War (in this unit's activities) for a week, then ask again.",
+      "prompt": "Write 0.7 and 0.66 on paper. Say: 'Which is greater? Write it with >, = or <, and explain how you know.'",
+      "lookFor": "0.7 > 0.66, with a reason about size: 0.7 has 7 tenths and 0.66 has 6, or 0.7 = 0.70 and 70 hundredths is more than 66 hundredths, or a grid or number line that shows it.",
+      "ifNotYet": "Shade both on two hundredths grids and lay them side by side. Then write 0.7 as 0.70. Play Decimal War (in this unit's activities) for a week, then ask again.",
       "standards": ["4.NF.C.7"],
       "milestone": "All checks right on one day, each with a reason about size."
     },
     {
       "id": "g4-m10-l05-c2",
-      "prompt": "Write 0.07 and 0.7 on paper. Say: 'Write >, = or < between them. Prove it two ways.'",
-      "lookFor": "0.07 < 0.7, proved two ways, such as 7 pennies against 7 dimes, 7 small squares against 7 columns, or 0.07 near 0 and 0.7 near 1 on the line.",
+      "prompt": "Write 0.08 and 0.8 on paper. Say: 'Write >, = or < between them. Prove it two ways.'",
+      "lookFor": "0.08 < 0.8, proved two ways, such as 8 pennies against 8 dimes, 8 small squares against 8 columns, or 0.08 near 0 and 0.8 near 1 on the line.",
       "ifNotYet": "Build both with coins and ask 'Which would you rather have?' Then mark both on the number line. Ask again with 0.04 and 0.4 on a new day.",
       "standards": ["4.NF.C.7"],
       "milestone": "All checks right on one day, each with a reason about size."
     },
     {
       "id": "g4-m10-l05-c3",
-      "prompt": "Write 0.3 and 0.30 on paper. Say: 'Write >, = or < between them, and explain.'",
-      "lookFor": "0.3 = 0.30, because 3 tenths is 30 hundredths; the zero adds no hundredths.",
-      "ifNotYet": "Shade 0.3 and 0.30 on two grids, or trade 3 dimes for 30 pennies. Ask 'Did the amount change?' Ask again with 0.8 and 0.80 on a new day.",
+      "prompt": "Write 0.9 and 0.90 on paper. Say: 'Write >, = or < between them, and explain.'",
+      "lookFor": "0.9 = 0.90, because 9 tenths is 90 hundredths; the zero adds no hundredths.",
+      "ifNotYet": "Shade 0.9 and 0.90 on two grids, or trade 3 dimes for 30 pennies. Ask 'Did the amount change?' Ask again with 0.8 and 0.80 on a new day.",
       "standards": ["4.NF.C.7"],
       "milestone": "All checks right on one day, each with a reason about size."
     }

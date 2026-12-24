@@ -77,8 +77,8 @@ On day 2, your child lays the pencil and crayon on the right names in three book
 
 **What is on the page (with answers):**
 
-1. Match the job to what the person does. (left: Author, Illustrator; right: crayon (picture), write (picture))
-2. Circle the things an illustrator might use. (pictures: crayon, paint, spoon, camera)
+1. Match the job to what the person does. (left: Author, Illustrator; right: crayon (picture), write (picture)) Answer: Author to write, Illustrator to crayon.
+2. Circle the things an illustrator might use. (pictures: crayon, paint, spoon, camera) Answer: crayon and paint. (Camera counts too if they say it makes the photos.)
 3. Be the illustrator. The author wrote: Ollie flew over the moon. Draw it.
 4. Be the author AND the illustrator. Draw your story. Tell a grown-up your words to write.
 5. Trace 'by', then write your name. That's you, the author! by by
@@ -176,7 +176,7 @@ On each thing your child looks for 'by', and you read the name after it. Sort th
 >
 > “That’s it!” said Poppy. “The words and the pictures go together now.”
 >
-> Last of all, they made the front cover. Ollie wrote the title: The Big Red Ball. Under it, Poppy wrote: “by Poppy.” And under that, Ollie wrote: “illustrated by Ollie.”
+> Last of all, they made the front cover. Poppy wrote the title: The Big Red Ball. Under it, she wrote: “by Poppy.” And under that, Ollie wrote: “illustrated by Ollie.”
 >
 > They showed the book to Benny. Benny laughed and laughed. “I’m in a book!” he said. “Who made it?”
 >

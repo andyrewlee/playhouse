@@ -36,9 +36,9 @@
     },
     {
       "id": "g4-m02-l05-c2",
-      "prompt": "Write 3, 6, 12, 24. Say: 'What rule could make this pattern? What are the next two numbers?'",
-      "lookFor": "Start at 3 and multiply by 2 (or double), so the next two are 48 and 96. Your child checks the rule works for every step, not just the first.",
-      "ifNotYet": "Write the change above each jump: 3 to 6, 6 to 12, 12 to 24. Ask 'Is it the same amount added each time? Then what is the same?' Practice finding rules for two patterns a day, then ask again.",
+      "prompt": "Write 4, 12, 36. Say: 'What rule could make this pattern? What are the next two numbers?'",
+      "lookFor": "Start at 4 and multiply by 3, so the next two are 108 and 324. Your child checks the rule works for every step, not just the first.",
+      "ifNotYet": "Write the change above each jump: 4 to 12, then 12 to 36. Ask 'Is it the same amount added each time? Then what is the same?' Practice finding rules for two patterns a day, then ask again.",
       "standards": ["4.OA.C.5"],
       "milestone": "2 of 2 checks right on one day."
     }
@@ -106,12 +106,12 @@
       },
       {
         "type": "choose",
-        "say": "Here is a pattern: 75, 68, 61, 54. Which rule makes it?",
-        "options": [{"text": "Start at 75, subtract 7"}, {"text": "Start at 75, add 7"}, {"text": "Start at 75, subtract 6"}],
+        "say": "Here is a pattern: 82, 76, 70, 64. Which rule makes it?",
+        "options": [{"text": "Start at 82, subtract 6"}, {"text": "Start at 82, add 6"}, {"text": "Start at 82, subtract 7"}],
         "answer": 0,
         "hints": [
           "Are the numbers getting bigger or smaller?",
-          "How far is it from 75 down to 68? Is it the same from 68 to 61?"
+          "How far is it from 82 down to 76? Is it the same from 76 to 70?"
         ]
       },
       {

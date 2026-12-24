@@ -159,7 +159,7 @@ In a robot voice, read out a review you write as you go: two true reasons and on
 
 **You need:** 3 index cards with opinions ("Summer is the best season", "Dogs make great pets", "Pizza is the best dinner"), 12 paper slips with reasons, four that fit each opinion
 
-For 2 or 3 players. Lay the opinion cards face up. Shuffle the reason slips and deal 3 to each player. On your turn, play a slip under the opinion it fits and say the bridge aloud: the first reason under an opinion is joined with because, the second with also, the third with another reason is. Then draw. A wrong linking word or a misplaced reason goes back to your hand. Each slip played scores 1 point, and whoever plays the third reason under an opinion says a conclusion ("That is why dogs make great pets") for 2 more. The choice: play an easy first reason now, or hold a slip to be the one who finishes an opinion. Most points when the slips run out wins.
+For 2 or 3 players. Lay the opinion cards face up. Shuffle the reason slips and deal 3 to each player. On your turn, play a slip under the opinion it fits and say the bridge aloud: the first reason under an opinion is joined with because, the second with also, the third (and a fourth) with another reason is. Then draw. A wrong linking word or a misplaced reason goes back to your hand. Each slip played scores 1 point, and whoever plays the third reason under an opinion says a conclusion ("That is why dogs make great pets") for 2 more. The choice: play an easy first reason now, or hold a slip to be the one who finishes an opinion. Most points when the slips run out wins.
 
 ### Convince the judge (8 min)
 

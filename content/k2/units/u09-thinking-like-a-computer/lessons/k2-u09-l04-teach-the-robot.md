@@ -18,7 +18,7 @@ Some computers learn by looking at examples, a bit like a game of "guess my grou
 - Two baskets or bowls, and a sort-mat if you have one
 - 4 pieces of fruit (or pictures): an apple, a banana and two more
 - 4 small toys, including a toy car and a red ball
-- Toy animals or picture-cards of animals that live in water and on land, including a whale and an elephant, and a towel to be the water
+- 7 or more toy animals or animal cards, some that live in water and some on land, including a whale and an elephant (the whale is in **rhyme-cards**, the rest in **picture-cards**), and a towel to be the water
 - **counters** for counting each group
 - Optional: a box "robot mask" for you
 
@@ -51,7 +51,7 @@ Some computers learn by looking at examples, a bit like a game of "guess my grou
 
 ### You do: your child's turn (3 min)
 **Do:** Spread out the towel for water. Hand them the animals. They teach you "water animals" (on the towel) and "land animals" (on the floor) with 2 examples each, including the whale in the water.
-**Do:** Guess 3 new animals out loud, one wrong on purpose: "Big and gray, like the whale. Elephant goes in the water!"
+**Do:** Guess 3 new animals out loud, one wrong on purpose: "Big, like the whale. Elephant goes in the water!"
 **Say:** "Did the robot guess right? How do you know? What should the robot look at?"
 **Listen for:**
 - The examples in the right groups.
@@ -104,7 +104,7 @@ Some computers learn by looking at examples, a bit like a game of "guess my grou
 
 During You do or on Day 2:
 - Ask: "Teach the robot with 2 examples in each group. Now watch its guesses. Is each one right?"
-- **Got it:** sorts the examples correctly, judges each guess, fixes the wrong one and gives a reason ("It's gray like the whale, but it walks on land").
+- **Got it:** sorts the examples correctly, judges each guess, fixes the wrong one and gives a reason ("It's big like the whale, but it walks on land").
 - **Almost:** judges the guesses and fixes them but can't say why yet.
 - **Not yet:** agrees with every guess or can't sort the examples. Go back to sorting by one rule.
 Record it on the unit check sheet. Never a test; notice it during play.
@@ -119,5 +119,5 @@ Record it on the unit check sheet. Never a test; notice it during play.
 
 ## Off-screen and everyday
 
-- **Grocery robot:** unpacking the shopping, they teach you "fridge" and "cupboard" with two examples each, then checks your guesses about the yogurt and the cereal.
+- **Grocery robot:** unpacking the shopping, they teach you "fridge" and "cupboard" with two examples each, then check your guesses about the yogurt and the cereal.
 - **Alive or not:** on a walk, ask "Is that alive? How do you know?" (a dog, a car, a tree, a robot vacuum).

@@ -180,7 +180,7 @@ The game is only about food. The rest of this story isn't something to play.
 
 **You need:** the 12 food and animal cards, 12 more slips, a pencil
 
-Make a second copy of each card. Shuffle, deal 4 each, and put the rest face down. You are cooking for a dinner in 1491, so every card in your meal must come from the *same* side of the ocean. On your turn, take the top card or ask the other player for a card by name. If they have it, they must give it to you. Then throw one card away. The first player to show 4 different cards from one side, and say a meal that uses at least two of them, wins the round. The other player may challenge any card. If the challenge is right, the challenger wins. Best of five. Does asking give away your side?
+Make a second copy of each card. Shuffle, deal 4 each, and put the rest face down. You are cooking for a dinner in 1491, so every card in your meal must come from the *same* side of the ocean. On your turn, take the top card or ask the other player for a card by name. If they have it, they must give it to you, and they take the top card to replace it. Then throw one card away. The first player to show 4 different cards from one side, and say a meal that uses at least two of them, wins the round. The other player may challenge any card. If the challenge is right, the challenger wins. Best of five. Does asking give away your side?
 
 ### Kitchen Atlas (10 min)
 

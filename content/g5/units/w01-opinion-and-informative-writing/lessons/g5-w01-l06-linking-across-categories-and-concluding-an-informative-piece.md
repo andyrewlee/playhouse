@@ -167,7 +167,7 @@ You are a robot that learns only from your child's examples. Write four training
 
 **You need:** the bridge cards, two objects from around the house, such as a spoon and a fork
 
-Deal three cards to each player and set the two objects on the table. On your turn, play a card and say a sentence about the objects that uses it for its job ("Both are made of metal." "While a spoon holds soup, a fork spears food."). A right sentence keeps the card as points: 1 for most cards, 2 for while, just as and especially. A wrong one lets the other player steal the card with a correct sentence. Draw back up to three, and swap in new objects when you run out of ideas. First to 8 points wins. The 2-point cards are worth more but harder to use well.
+Deal three cards to each player and set the two objects on the table. On your turn, play a card and say a sentence about the objects that uses it for its job ("Both are made of metal." "While a spoon holds soup, a fork spears food."). A right sentence keeps the card as points: 1 for most cards, 2 for while, just as and especially. A wrong one lets the other player steal the card with a correct sentence. Draw back up to three, and swap in new objects when you run out of ideas. First to 7 points wins. The 2-point cards are worth more but harder to use well.
 
 ### Wrap it up (8 min)
 

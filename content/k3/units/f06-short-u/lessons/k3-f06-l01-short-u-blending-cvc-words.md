@@ -92,7 +92,7 @@ On day 2, warm up with one round of umbrella up, play Bug Catcher, then do the p
 **What is on the page (with answers):**
 
 1. Trace u: down, around, up, and down again. Say /u/ each time. u u u u
-2. Circle the pictures with /u/ in the middle. (pictures: sun, dog, cup, pig, rug, cat)
+2. Circle the pictures with /u/ in the middle. (pictures: sun, dog, cup, pig, rug, cat) Answer: sun, cup, rug.
 3. Picture: bug, 3 sound boxes (b-u-g)
 4. Picture: sun, 3 sound boxes (s-u-n)
 5. Read the word. Draw a line to its picture. (left: mug, nut, bus; right: bus (picture), mug (picture), nut (picture))

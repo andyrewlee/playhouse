@@ -35,9 +35,9 @@
     },
     {
       "id": "g3-m04-l03-c2",
-      "prompt": "Write w + 3 × 6 = 25. Say: 'What number is w? How do you know?'",
-      "lookFor": "w = 7. Your child finds 3 × 6 = 18 first, then thinks 'what plus 18 makes 25?' and checks: 7 + 18 = 25.",
-      "ifNotYet": "Cover w with a sticky note. Find 3 × 6 and write 18 under it, so the line reads ? + 18 = 25. Count up from 18 to 25 together. Try one each day for a week.",
+      "prompt": "Write w + 2 × 9 = 26. Say: 'What number is w? How do you know?'",
+      "lookFor": "w = 8. Your child finds 2 × 9 = 18 first, then thinks 'what plus 18 makes 26?' and checks: 8 + 18 = 26.",
+      "ifNotYet": "Cover w with a sticky note. Find 2 × 9 and write 18 under it, so the line reads ? + 18 = 26. Count up from 18 to 26 together. Try one each day for a week.",
       "standards": ["3.OA.D.8"],
       "milestone": "2 of 2 checks right on one day."
     }
@@ -72,13 +72,10 @@
       },
       {
         "type": "choose",
-        "say": "Tom buys 3 packs of 8 juice boxes. His family drinks 5. Let j be the juice boxes left. Which equation fits the story?",
-        "options": [{"text": "3 + 8 - 5 = j"}, {"text": "3 × 8 - 5 = j"}, {"text": "3 × 8 + 5 = j"}],
+        "say": "Nia buys 4 packs of 6 markers. She gives 3 away. Let m be the markers left. Which equation fits the story?",
+        "options": [{"text": "4 + 6 - 3 = m"}, {"text": "4 × 6 - 3 = m"}, {"text": "4 × 6 + 3 = m"}],
         "answer": 1,
-        "hints": [
-          "3 packs of 8 are equal groups. Should that part use + or ×?",
-          "Drinking 5 makes fewer. Should the 5 be added or taken away?"
-        ]
+        "hints": ["4 packs of 6 are equal groups. Should that part use + or ×?", "Giving 3 away makes fewer. Should the 3 be added or taken away?"]
       },
       {
         "type": "equation",
@@ -106,47 +103,35 @@
       },
       {
         "type": "choose",
-        "say": "Kim had some cards. She got 4 packs of 5 cards. Now she has 32 cards. Let c be the cards Kim had at first. Which equation fits?",
-        "options": [{"text": "c + 4 × 5 = 32"}, {"text": "c - 4 × 5 = 32"}, {"text": "4 + 5 + c = 32"}],
+        "say": "Kim had some cards. She got 3 packs of 6 cards. Now she has 27 cards. Let c be the cards Kim had at first. Which equation fits?",
+        "options": [{"text": "c + 3 × 6 = 27"}, {"text": "c - 3 × 6 = 27"}, {"text": "3 + 6 + c = 27"}],
         "answer": 0,
-        "hints": [
-          "Kim got more cards, so do we add or take away the packs?",
-          "4 packs of 5 are equal groups. Which equation has 4 × 5 added to c?"
-        ]
+        "hints": ["Kim got more cards, so do we add or take away the packs?", "3 packs of 6 are equal groups. Which equation has 3 × 6 added to c?"]
       },
       {
         "type": "equation",
-        "say": "Kim got 20 cards and now has 32. In c + 20 = 32, what number is c?",
-        "a": 12,
-        "b": 20,
+        "say": "Kim got 18 cards and now has 27. In c + 18 = 27, what number is c?",
+        "a": 9,
+        "b": 18,
         "op": "+",
         "unknown": "a",
-        "options": [12, 52, 22],
-        "answer": 12,
-        "hints": [
-          "Kim had fewer than 32 at first. Which answers are less than 32?",
-          "What number plus 20 makes 32? Take 20 away from 32."
-        ]
+        "options": [9, 45, 19],
+        "answer": 9,
+        "hints": ["Kim had fewer than 27 at first. Which answers are less than 27?", "What number plus 18 makes 27? Take 18 away from 27."]
       },
       {
         "type": "choose",
-        "say": "Solve (30 - 6) ÷ 4 = k. Do the part in parentheses first.",
-        "options": [{"numeral": 24}, {"numeral": 8}, {"numeral": 6}],
+        "say": "Solve (34 - 6) ÷ 4 = k. Do the part in parentheses first.",
+        "options": [{"numeral": 28}, {"numeral": 8}, {"numeral": 7}],
         "answer": 2,
-        "hints": [
-          "What is 30 - 6?",
-          "30 - 6 is 24. Now share 24 into 4 equal groups. How many in each?"
-        ]
+        "hints": ["What is 34 - 6?", "34 - 6 is 28. Now share 28 into 4 equal groups. How many in each?"]
       },
       {
         "type": "choose",
-        "say": "What is 18 + 6 × 2? Multiply before you add.",
-        "options": [{"numeral": 30}, {"numeral": 48}, {"numeral": 26}],
+        "say": "What is 14 + 5 × 2? Multiply before you add.",
+        "options": [{"numeral": 24}, {"numeral": 38}, {"numeral": 21}],
         "answer": 0,
-        "hints": [
-          "Find 6 × 2 first. What is it?",
-          "6 × 2 is 12. Now what is 18 + 12?"
-        ]
+        "hints": ["Find 5 × 2 first. What is it?", "5 × 2 is 10. Now what is 14 + 10?"]
       },
       {
         "type": "done",

@@ -147,7 +147,7 @@ Together, write the pseudocode: "Read x and y. IF y = 2x + 8 AND y = 4x + 2 THEN
 
 **You need:** 10 index cards for points, 16 for equations, a marker, scrap paper
 
-Point cards, laid face up: (0, 2), (1, 3), (2, 4), (2, 0), (1, 1), (3, 1), (0, 4), (4, 0), (2, 2), (1, 2). Equation cards, two of each, shuffled face down: y = x + 2, y = −x + 4, x + y = 2, y = x, y = x − 2, y = −2x + 4, y = 3x − 2, y = 2x. Each player holds 2 equation cards. On your turn, lay one equation from your hand on a point it passes through, saying the check out loud, then draw. If that point already had a different line on it, you have made a system with that point as its solution: take the point card. Laying the first line on a point sets up a steal for your opponent, so choose carefully, or discard and draw instead. If a check is wrong, the other player says "challenge" and takes that point. Most point cards when the deck runs out wins.
+Point cards, laid face up: (0, 2), (1, 3), (2, 4), (2, 0), (1, 1), (3, 1), (0, 4), (0, −2), (2, 2), (1, 2). Equation cards, two of each, shuffled face down: y = x + 2, y = −x + 4, x + y = 2, y = x, y = x − 2, y = −2x + 4, y = 3x − 2, y = 2x. Each player holds 2 equation cards. On your turn, lay one equation from your hand on a point it passes through, saying the check out loud, then draw. If that point already had a different line on it, you have made a system with that point as its solution: take the point card. Laying the first line on a point sets up a steal for your opponent, so choose carefully, or discard and draw instead. If a check is wrong, the other player says "challenge" and takes that point. Most point cards when the deck runs out wins.
 
 ### Rig the Tie (8 min)
 

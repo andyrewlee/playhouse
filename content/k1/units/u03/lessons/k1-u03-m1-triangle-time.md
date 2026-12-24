@@ -46,7 +46,7 @@ Lay four things in a row: the triangle snack, a small triangle card, a triangle 
 
 Sit beside your child. The app shows big, small and tipped triangles. **Say: This one is tipped over. Is it still a triangle? How do you know?** Wait. **Say: Big or small, tipped or flat. Still a triangle!**
 
-On the tap screens, if your child hesitates, count corners with their finger: *1, 2, 3.* On the gap screen, **Say: Is it closed?** *It has a hole!* **Say: Yes! A triangle is closed all the way round.**
+On the tap screens, if your child hesitates, count corners with their finger: *1, 2, 3.* Then show your drawing with the gap. **Say: Is it closed?** *It has a hole!* **Say: Yes! A triangle is closed all the way round.**
 
 No screen today? Do the same with the cards and your drawings.
 

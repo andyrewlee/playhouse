@@ -12,7 +12,7 @@
   "materials": [
     "A plastic cup",
     "10 dimes",
-    "30 pennies",
+    "40 pennies",
     "Index cards",
     "Paper hundredths grids",
     "Colored pencils in two colors",
@@ -28,9 +28,9 @@
   "checks": [
     {
       "id": "g4-m10-l02-c1",
-      "prompt": "Write 3/10 + 4/100 on paper. Say: 'Show me this with coins or a grid, then write the sum as one fraction.'",
-      "lookFor": "3 dimes and 4 pennies (or 3 columns and 4 squares), the tenths renamed as 30/100, and 30/100 + 4/100 = 34/100.",
-      "ifNotYet": "Trade the 3 dimes for pennies first, then count all the pennies. Write each step under the coins. Add one tenths-and-hundredths pair with coins each day for a week, then ask again.",
+      "prompt": "Write 2/10 + 8/100 on paper. Say: 'Show me this with coins or a grid, then write the sum as one fraction.'",
+      "lookFor": "2 dimes and 8 pennies (or 2 columns and 8 squares), the tenths renamed as 20/100, and 20/100 + 8/100 = 28/100.",
+      "ifNotYet": "Trade the 2 dimes for pennies first, then count all the pennies. Write each step under the coins. Add one tenths-and-hundredths pair with coins each day for a week, then ask again.",
       "standards": ["4.NF.C.5"],
       "milestone": "All checks right on one day, with the tenths renamed before adding."
     },
@@ -44,9 +44,9 @@
     },
     {
       "id": "g4-m10-l02-c3",
-      "prompt": "Say: 'Teddy says 2/10 + 3/100 = 5/110. Is Teddy right? What should it be?'",
-      "lookFor": "No. Tenths and hundredths are different-size pieces and denominators are never added. 2/10 = 20/100, so the sum is 23/100.",
-      "ifNotYet": "Build 2 dimes and 3 pennies and ask 'Is this 5 of anything?' Then trade the dimes for pennies and count. Ask again with 4/10 + 6/100 on a new day.",
+      "prompt": "Say: 'Teddy says 6/10 + 2/100 = 8/110. Is Teddy right? What should it be?'",
+      "lookFor": "No. Tenths and hundredths are different-size pieces and denominators are never added. 6/10 = 60/100, so the sum is 62/100.",
+      "ifNotYet": "Build 6 dimes and 2 pennies and ask 'Is this 8 of anything?' Then count the money in cents, the dimes by 10s first. Ask again with 4/10 + 6/100 on a new day.",
       "standards": ["4.NF.C.5"],
       "milestone": "All checks right on one day, with the tenths renamed before adding."
     }

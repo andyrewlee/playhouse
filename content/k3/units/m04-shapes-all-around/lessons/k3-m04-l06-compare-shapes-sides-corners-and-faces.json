@@ -13,7 +13,7 @@
   "materials": [
     "2D shape cards",
     "Small sticky dots or stickers for marking corners",
-    "4 straws or pencils of the same length",
+    "4 straws cut to the length of one side of the square card",
     "A hardcover book propped up as a ramp",
     "A can",
     "A ball",
@@ -189,7 +189,7 @@
       },
       {
         "type": "sort",
-        "say": "Does it roll, stack, or do both? Sort it.",
+        "say": "Does it roll or stack? Sort it.",
         "bins": [{"text": "rolls"}, {"text": "stacks"}],
         "items": [
           {"picture": "ball", "bin": 0},
@@ -199,7 +199,7 @@
         ],
         "hints": [
           "Does it have a round part that could roll? Does it have a flat part to stack on?",
-          "If it has both a flat part and a round part, which group is that?"
+          "Picture letting go of it at the top of a slide. Does it roll away? Then picture putting one on top of another. Do they stay?"
         ]
       },
       {

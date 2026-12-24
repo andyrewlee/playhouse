@@ -44,7 +44,7 @@ About 5 minutes.
 
 **Say:** "Both jobs say 20 ÷ 4 = 5. But the 5 means something different each time. What is it counting now?"
 
-**Your child:** "First it was grapes in a bowl. Then it was bowls." Some children say "It's the same thing." Point at the two tables: "In Job 1, how many bowls did we use? In Job 2?"
+**Your child:** "First it was grapes in a bowl. Then it was bowls." Some children say "It's the same thing." Point at the two labels: "In Job 1, how many bowls did we use? In Job 2?"
 
 ### Step 3. Label: what does the answer count? (6 min)
 
@@ -85,7 +85,7 @@ Read each one aloud if that helps. For 1 to 5, your child says "sharing" or "gro
 
 **Answer key:** 1. Sharing, 16 ÷ 4 = 4 crayons. 2. Grouping, 16 ÷ 4 = 4 boxes. 3. Grouping, 27 ÷ 3 = 9 bags. 4. Sharing, 36 ÷ 6 = 6 seeds. 5. Sharing, 48 ÷ 8 = 6 cards. 6. Any story with 30 things shared equally among 6, with 5 in each. 7. Any story with 30 things in groups of 6, making 5 groups. 8. "35 kids and 7 go home" does not fit; it is taking away (35 - 7 = 28), not making equal groups.
 
-The app game has a sorting screen like the two sheets from Day 1. After each story screen, ask "What does the answer count here?"
+The app game has a sorting screen too. Its two bins say what the story asks for, and the sheets from Day 1 say what the story already tells, so point that out first. After each story screen, ask "What does the answer count here?"
 
 ## If your child needs more support
 
@@ -107,7 +107,7 @@ The app game has a sorting screen like the two sheets from Day 1. After each sto
 
 **You need:** the sorted story cards from Day 1, the two labeled sheets, blank cards, a pencil
 
-Write a robot rule from the sorted cards, such as "If the story says 'each', it goes on WE KNOW HOW MANY IN EACH GROUP." Your child is the robot and sorts new cards by the rule alone. Include one that fools it: "40 apples go in 5 bags, with the same number in each bag." The rule sees "each" and files it wrong, but the story gives 5 bags. Your child explains the mistake and writes a better example card.
+Write a robot rule from the sorted cards, such as "If the story says 'shared' or 'equal', it goes on WE KNOW HOW MANY GROUPS. If not, it goes on WE KNOW HOW MANY IN EACH GROUP." Your child is the robot and sorts new cards by the rule alone. Include one that fools it: "40 apples go in 5 bags, with the same number in each bag." The rule finds neither word and files it wrong: the story gives 5 bags, so we know how many groups. Your child explains the mistake and writes a better example card.
 
 > **Say:** "The robot followed its rule exactly. Was it right? What would help it learn?"
 
@@ -115,7 +115,7 @@ Write a robot rule from the sorted cards, such as "If the story says 'each', it 
 
 ## Common mistakes and fixes
 
-- **Thinking the two kinds of story give different answers.** Do both grape jobs with the same 20 grapes and leave both tables set up side by side: 4 bowls of 5, and 5 bowls of 4.
+- **Thinking the two kinds of story give different answers.** Do both jobs again with 20 counters for each and leave them side by side, using bowls for one and cups for the other: 4 bowls of 5, and 5 bowls of 4.
 - **Writing a take-away story for a division (24 pencils, give away 6).** Ask your child to draw the story. If the drawing has no equal groups, it isn't division.
 - **Deciding the kind from one word ("each" means grouping).** Cover the question and ask "What does the story already give us: the number of groups or the size of a group?"
 - **Saying the answer without its meaning ("7").** Ask "7 what?" every time until your child says "7 stickers each" or "7 pages" without being asked.

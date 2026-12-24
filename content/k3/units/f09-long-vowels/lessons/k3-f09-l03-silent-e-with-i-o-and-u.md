@@ -91,9 +91,9 @@ Day 2 opens with Fish for an e (below). Then do sound boxes for bike and bone: t
 
 **What is on the page (with answers):**
 
-1. Picture: bike, 3 sound boxes
-2. Picture: bone, 3 sound boxes
-3. Picture: cube, 3 sound boxes
+1. Picture: bike, 3 sound boxes Answer: b, i, k in the boxes, e just outside.
+2. Picture: bone, 3 sound boxes Answer: b, o, n in the boxes, e just outside.
+3. Picture: cube, 3 sound boxes Answer: c, u, b in the boxes, e just outside.
 4. Read the word. Draw a line to its picture. (left: kite, kit, tube, tub; right: tub (picture), kite (picture), kit (picture), tube (picture))
 5. Your child reads “I like my bike.” Read it. Draw it.
 6. Your child reads “The dog hid a bone.” Read it. Draw it.

@@ -67,7 +67,7 @@ Kindergarten asks children to connect counting to "how many" (K.CC.4) and to cou
 - **Warm-up:** Fill the barn with 4 and ask "How many? How many empty?" Answers without touching each one? Go straight to Barn Doors. Counts each animal? Spend longer on the barn rules and "full means 5."
 - **Ask, don't tell:** "What do you think will happen if I take one animal out of a full barn?" and "How do you know it's 5 without counting?" Then Teddy fills the stalls from both ends and skips the middle one: "That's 4, the barn way!" Ask "Is Teddy right?"
 - **If your child is stuck:** "Is the barn full? Full is 5. How many empty stalls?" Then "So is it 5 or 4?" Build that one together, then hand your child the next number card.
-- **When they get it right:** "Show me another way to see 3: how many more animals to fill the barn?" Then try an egg carton: "Put in 5 eggs. How many cups are empty?"
+- **When they get it right:** "Show me another way to see 3: how many more animals to fill the barn?" Then try a row of 5 cups cut from an egg carton: "Put in 2 eggs. How many cups are empty?" (3.)
 - **Come back to it:** In a day or two, draw a five frame on a napkin at snack time, put 3 raisins in it and ask "How many? How many more to make 5?" without a warm-up.
 
 ## Day 2: practice in a new format
@@ -78,7 +78,7 @@ Kindergarten asks children to connect counting to "how many" (K.CC.4) and to cou
 2. Sing the traditional song "Five Little Ducks" (Five little ducks went out one day, over the hills and far away. Mother duck said "Quack, quack, quack, quack," but only four little ducks came back...).
 3. At the end of each verse, your child takes one duck out from the right end. **Say:** "How many ducks are left? How do you know?" **Listen for:** "4, one is empty," then "3, two are empty," and so on.
 4. At "no little ducks came back," **Say:** "How many now?" **Listen for:** "Zero!" Sing the last verse, where all 5 come back, and fill the carton. **Say:** "Full! How many?" **Listen for:** "5."
-5. Then play Barn Doors with the egg carton a few times: close the lid, peek, say how many.
+5. Then play Barn Doors with the egg carton a few times: cover it with a towel, lift it for a peek, say how many.
 6. Finish with the printable page.
 
 **Day 3:** play "Egg Carton Barn" from the unit's Activities.

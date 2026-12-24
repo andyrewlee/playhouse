@@ -107,9 +107,9 @@ Three markets, one idea. Once you see it, you can't stop seeing it: on the gas s
 
 **Do:** Shuffle the cards and deal out Round 1.
 
-**Say:** "Find the price without your table. Now take away two sellers of your choice. What happens?"
+**Say:** "Find the price without your table. Now take away any three of the sellers who said yes at that price. What happens?"
 
-**Your child:** Should say *up, and fewer sold* before counting.
+**Your child:** Should say *up, and fewer sold* before counting. *(From $6 with 4 sold to $8 with 3 sold, whichever three go.)*
 
 ### Step 2. Read: What the Egg Was Saying (13 min)
 

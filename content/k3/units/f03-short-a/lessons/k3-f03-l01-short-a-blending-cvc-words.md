@@ -85,7 +85,7 @@ Five minutes. Set out the letter tiles a, m, s, t, n, f, c, p, h, r and b (your 
 
 ## Day 2: Practice
 
-On day 2, play Cup Peek (below) with five new words: can, van, bat, rat and map. Then your child does the worksheet, and in the app they read words that pop up and taps their pictures, the same sound-and-slide job as the bags.
+On day 2, play Cup Peek (below) with six words, most of them new: can, van, bat, rat, map and pan. Then your child does the worksheet, and in the app they read words that pop up and tap their pictures, the same sound-and-slide job as the bags.
 
 ### Worksheet: I Can Read Short a Words
 
@@ -95,7 +95,7 @@ On day 2, play Cup Peek (below) with five new words: can, van, bat, rat and map.
 
 1. Read the word. Draw a line to its picture. (left: cat, fan, map; right: map (picture), cat (picture), fan (picture))
 2. Read the word. Draw a line to its picture. (left: hat, van, pan; right: pan (picture), hat (picture), van (picture))
-3. Cut out the words. Read each one. Is it an animal or a thing? (groups: Animal / Thing; cards: rat, map, bat, can, ram, cap)
+3. Cut out the words. Read each one. Is it an animal or a thing? (groups: Animal / Thing; cards: rat, map, bat, can, ram, cap) Answer: Animal: rat, bat, ram. Thing: map, can, cap. (Bat fits Thing too if they mean a baseball bat. Ask why.)
 4. Your child reads “Sam ran.” Read it. Draw Sam.
 
 ## If your child needs more support
@@ -153,15 +153,15 @@ You are a robot that can't read and does exactly what your child says, nothing m
 
 ### Cup Peek (6 min)
 
-**You need:** 6 plastic cups, 6 sticky notes, picture cards for mat, fan, cat, hat, map and pan, a pencil
+**You need:** 6 plastic cups, 6 sticky notes, picture cards for can, van, bat, rat, map and pan, a pencil
 
-Stick a word on each cup and hide its picture card under it. Star the words that start with a quick sound (cat, hat, pan): those cups are worth 2 points, the others 1. Two players take turns: pick any cup, read its label out loud, then lift it. If the picture matches what you read, keep it and score. If not, the cup goes back. When the cups are gone, the most points wins. Each turn you choose: an easy 1-point cup or a star cup for 2. Now and then misread a star cup on your turn ("ham!") so your child can catch you before you lift it.
+Stick a word on each cup and hide its picture card under it. Star the words that start with a quick sound (can, bat, pan): those cups are worth 2 points, the others 1. Two players take turns: pick any cup, read its label out loud, then lift it. If the picture matches what you read, keep it and score. If not, the cup goes back. When the cups are gone, the most points wins. Each turn you choose: an easy 1-point cup or a star cup for 2. Now and then misread a star cup on your turn ("cat!" for can) so your child can catch you before you lift it.
 
 ### Morning Mystery Label (2 min a day)
 
 **You need:** sticky notes, a marker
 
-Each morning this week, before your child wakes up, stick one short a word on the thing it names: mat on the bath mat, pan on a pan, can on a soup can. They read it, then moves it to a new spot that still fits. Keep a tally of how many they read on their own.
+Each morning this week, before your child wakes up, stick one short a word on the thing it names: mat on the bath mat, pan on a pan, can on a soup can. They read it, then move it to a new spot that still fits. Keep a tally of how many they read on their own.
 
 ## Connect to life
 

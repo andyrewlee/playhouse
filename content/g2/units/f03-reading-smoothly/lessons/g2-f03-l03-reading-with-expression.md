@@ -83,13 +83,13 @@ Biscuit sat by the stove and wagged her tail. She was hoping for another flying 
 
 **Your child:** "Groaned. Jay's sad, so I say it low and slow." Many children miss the dots and UP. Point: "Why do you think the writer used capital letters here?"
 
-### Step 3. Try on: Jay's three voices (4 min)
+### Step 3. Try on: three voices (4 min)
 
 **Do:** Read three lines with big expression, and your child echoes each one right after you: "Whoa!" shouted June. / "Oh no," groaned Jay. "I ruined it." / "Can I try again?" Jay whispered.
 
-**Say:** "Copy my voice exactly. Then tell me: how did Jay feel in that line?"
+**Say:** "Copy my voice exactly. Then tell me: how did that person feel?"
 
-**Your child:** Echoes, then says "upset" and "hopeful." A common slip is groaning the words "groaned Jay" too. Say, "Jay groans. The storyteller doesn't. Only the words inside the quotation marks get the groan."
+**Your child:** Echoes, then says "surprised," "upset" and "hopeful." A common slip is groaning the words "groaned Jay" too. Say, "Jay groans. The storyteller doesn't. Only the words inside the quotation marks get the groan."
 
 ### Step 4. Perform: the pancake show (6 min)
 
@@ -164,7 +164,7 @@ Write four short messages, as if a friend sent them about a game: "OK." "OK!" "O
 1. Write: "Is it time to go?" asked Kim. "Read this the way Kim would say it." **Answer:** every word right, voice going up at the question
 2. Write: "Shh," whispered Grandpa. "The bird is in the nest." "Read this to me." **Answer:** soft, quiet voice for Grandpa's words
 3. "What do three dots in a sentence tell your voice?" **Answer:** pause or wait a moment, as if something is coming
-4. Your child reads the first eight lines of Pancake Morning. **Answer:** every word right, an asking voice for Jay and a loud Whoa! for June
+4. Your child reads Pancake Morning from the start to June's "Whoa!" **Answer:** every word right, an asking voice for Jay and a loud Whoa! for June
 
 **Mastery:** 3 of 4 correct, including item 4. If not yet, play Said-word charades for a few days and try item 4 again.
 
@@ -180,7 +180,7 @@ Mix the cards face down and deal 3 to each player. On your turn, pick a sentence
 
 **You need:** the three end mark cards, paper strips with sentences and no end mark (We are going to the park, The dog ate my sock, It is snowing, You ate all the cookies)
 
-Take turns as the reader. The reader picks a strip, secretly turns over one end mark card and reads the sentence to match it. The listener points to the mark they heard. Each right guess scores a point for your team. Play 8 strips, write down your team score, and try to beat it tomorrow.
+Take turns as the reader. The reader picks a strip, secretly turns over one end mark card and reads the sentence to match it. The listener points to the mark they heard. Each right guess scores a point for your team. Play 8 turns, using each strip twice, write down your team score, and try to beat it tomorrow.
 
 ## Connect to life
 

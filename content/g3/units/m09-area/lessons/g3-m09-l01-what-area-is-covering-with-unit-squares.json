@@ -31,8 +31,8 @@
   "checks": [
     {
       "id": "g3-m09-l01-c1",
-      "prompt": "Give your child 12 paper squares and the 3 by 4 rectangle outline. Say: 'Cover the rectangle with squares, with no gaps and no overlaps. What is its area?'",
-      "lookFor": "Squares placed edge to edge inside the outline, each counted once, and the answer '12 square units'.",
+      "prompt": "Give your child 14 paper squares and a rectangle outline 2 inches by 7 inches. Say: 'Cover the rectangle with squares, with no gaps and no overlaps. What is its area?'",
+      "lookFor": "Squares placed edge to edge inside the outline, each counted once, and the answer '14 square units'.",
       "ifNotYet": "Start in a corner and place each square so it touches the last one. Put a pencil dot on each square as you count it together. Cover one outline a day for a week, then ask again.",
       "standards": ["3.MD.C.5.b"],
       "milestone": "2 of 3 checks right on one day, with the words square units."
@@ -47,7 +47,7 @@
     },
     {
       "id": "g3-m09-l01-c3",
-      "prompt": "Cover the L shape with 7 squares, but slide one square so it overlaps another and leave a gap. Say: 'I count 7 squares. Is the area 7 square units? How do you know?'",
+      "prompt": "Make a T from 8 paper squares, 5 across the top and 3 down, and trace around it. Then slide one square so it overlaps another and leaves a gap. Say: 'I count 8 squares. Do these squares show the area of the T now? How do you know?'",
       "lookFor": "Your child says the count can't be trusted because of the gap and the overlap, fixes the squares so they sit edge to edge, and counts again.",
       "ifNotYet": "Point to the gap: 'Is this part of the shape? Did a square cover it?' Then the overlap: 'How many times is this space covered?' Play the gap and overlap game from Step 5 for a few days, then ask again.",
       "standards": ["3.MD.C.5.b"],
@@ -117,11 +117,11 @@
         "type": "count",
         "say": "No gaps, no overlaps. What is the area of this rectangle in square units?",
         "picture": "block",
-        "count": 12,
+        "count": 16,
         "arrangement": "array",
         "columns": 4,
-        "options": [7, 12, 16],
-        "answer": 12,
+        "options": [8, 12, 16],
+        "answer": 16,
         "hints": [
           "How many squares are in one row? How many rows are there?",
           "Count the first row, then keep counting through the next rows."

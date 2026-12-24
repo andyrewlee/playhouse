@@ -13,11 +13,11 @@
   "checks": [
     {
       "id": "k3-m05-check-01",
-      "prompt": "Fill a five frame and put 2 more on the ten frame below it (7 in all). Flash it for 3 seconds. 'How many? How did you see it?'",
+      "prompt": "Fill the top row of a ten frame and put 2 more in the bottom row (7 in all). Flash it for 3 seconds. 'How many? How did you see it?'",
       "lookFor": "7 ('5 and 2 more').",
       "ifNotYet": "Revisit k3-m05-l01, k3-m01-l03, k3-m01-l04, k3-m02-l05, k3-m02-l06. Play: Quick looks with dot cards (k3-pr-dot-cards): flash for 2 seconds, 'How many? How did you see it?' Snack counting: 'Count out 8 crackers for your plate.' Then line them up, make a circle, and count again. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
       "standards": ["K.CC.B.5"],
-      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 points, or any item at 0. Not yet: fewer than 2 points.",
       "lessons": ["k3-m05-l01"]
     },
     {
@@ -35,7 +35,7 @@
       "lookFor": "4.",
       "ifNotYet": "Revisit k3-m05-l06. Play: Make-10 ten frame (k3-pr-ten-frame): fill some spaces, 'How many empty? So 6 and 4 make 10.' Ten fingers: hold up some fingers, 'How many are down?' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
       "standards": ["K.OA.A.4"],
-      "milestone": "Secure (mastered): 4 or more of 5 points, with no item at 0 (about 80%). Developing: 3 to 3 points, or any item at 0. Not yet: fewer than 3 points.",
+      "milestone": "Secure (mastered): 4 or more of 5 points, with no item at 0 (about 80%). Developing: 3 points, or any item at 0. Not yet: fewer than 3 points.",
       "lessons": ["k3-m05-l06"]
     },
     {
@@ -44,7 +44,7 @@
       "lookFor": "9 counters, with 1 empty space.",
       "ifNotYet": "Revisit k3-m05-l01, k3-m01-l03, k3-m01-l04, k3-m02-l05, k3-m02-l06. Play: Quick looks with dot cards (k3-pr-dot-cards): flash for 2 seconds, 'How many? How did you see it?' Snack counting: 'Count out 8 crackers for your plate.' Then line them up, make a circle, and count again. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
       "standards": ["K.CC.B.5"],
-      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
+      "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 points, or any item at 0. Not yet: fewer than 2 points.",
       "lessons": ["k3-m05-l01"]
     },
     {
@@ -62,7 +62,7 @@
       "lookFor": "7.",
       "ifNotYet": "Revisit k3-m05-l06. Play: Make-10 ten frame (k3-pr-ten-frame): fill some spaces, 'How many empty? So 6 and 4 make 10.' Ten fingers: hold up some fingers, 'How many are down?' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
       "standards": ["K.OA.A.4"],
-      "milestone": "Secure (mastered): 4 or more of 5 points, with no item at 0 (about 80%). Developing: 3 to 3 points, or any item at 0. Not yet: fewer than 3 points.",
+      "milestone": "Secure (mastered): 4 or more of 5 points, with no item at 0 (about 80%). Developing: 3 points, or any item at 0. Not yet: fewer than 3 points.",
       "lessons": ["k3-m05-l06"]
     },
     {
@@ -80,7 +80,7 @@
       "lookFor": "8.",
       "ifNotYet": "Revisit k3-m05-l06. Play: Make-10 ten frame (k3-pr-ten-frame): fill some spaces, 'How many empty? So 6 and 4 make 10.' Ten fingers: hold up some fingers, 'How many are down?' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
       "standards": ["K.OA.A.4"],
-      "milestone": "Secure (mastered): 4 or more of 5 points, with no item at 0 (about 80%). Developing: 3 to 3 points, or any item at 0. Not yet: fewer than 3 points.",
+      "milestone": "Secure (mastered): 4 or more of 5 points, with no item at 0 (about 80%). Developing: 3 points, or any item at 0. Not yet: fewer than 3 points.",
       "lessons": ["k3-m05-l06"]
     },
     {

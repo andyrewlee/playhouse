@@ -114,7 +114,7 @@ In the app game, each fact comes alone. Before your child taps, ask "Double or o
 
 **You need:** the 3s, 4s, 6s and 8s fact cards, paper, a pencil
 
-You are a robot that can only double and add, and only does what the rules say. Your child writes rules such as "If a factor is 4, find the 2s fact and double it" and "If a factor is 6, find the 5s fact and add one more group." Flip a card and follow the rules out loud, exactly. Then flip 3 × 4: two rules fit. Which should the robot use, and do both work? Last, flip 7 × 7 and stop: "No rule fits."
+You are a robot that can only double and add, and only does what the rules say. Your child writes rules such as "If a factor is 4, find the 2s fact and double it" and "If a factor is 6, find the 5s fact and add one more group." Flip a card and follow the rules out loud, exactly. Then flip 3 × 4: two rules fit. Which should the robot use, and do both work? Last, write 7 × 7 on a new card, read it and stop: "No rule fits."
 
 > **Say:** "Beep. My card is 7 × 7, and none of your rules fit. I'm stuck. What rule could you add so I know what to do?"
 

@@ -2,11 +2,11 @@
 
 ## Purpose
 
-These six words finish your child's K3 heart word list. Six is more than usual, but two of them are easier than they look: with can be sounded out now that they know th, and the number words connect to numbers they already know from math. Each word gets the same heart word routine, so it feels familiar.
+These six words finish your child's Kindergarten heart word list. Six is more than usual, but two of them are easier than they look: with can be sounded out now that they know th, and the number words connect to numbers they already know from math. Each word gets the same heart word routine, so it feels familiar.
 
 ## Why it matters
 
-Where, do, one, two, three and with are among the most common words in children's books, and do is one of the examples Common Core names for kindergarten. By the end of this lesson your child will know all 34 K3 heart words, which together with their decoding skills lets them read most of the words in simple 1st grade books.
+Where, do, one, two, three and with are among the most common words in children's books, and do is one of the examples Common Core names for kindergarten. By the end of this lesson your child will know all 34 Kindergarten heart words, which together with their decoding skills lets them read most of the words in simple 1st grade books.
 
 ## The evidence
 
@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Pull the six new word cards, the heart word cards she, they, are, what, said and here, and number cards 1, 2 and 3. Write each new word large on paper with sound boxes under it: where (2: /w/ /air/), do (2), one (3: /w/ /u/ /n/), two (2: /t/ /oo/), three (3: /th/ /r/ /ē/), with (3: /w/ /i/ /th/). Hide their hat somewhere easy to find. Set out a red crayon, a bowl of crackers and a teddy bear called Ted. For day 2, write the six new words twice each on twelve index cards, and Where is Ted? on one more.
+Pull the six new word cards, the heart word cards she, they, are, what, said and here, and number cards 1, 2 and 3. Write each new word large on paper with sound boxes under it: where (2: /w/ /air/), do (2), one (3: /w/ /u/ /n/), two (2: /t/ /oo/), three (3: /th/ /r/ /ē/), with (3: /w/ /i/ /th/). Hide your child's hat somewhere easy to find. Set out a red crayon, a bowl of crackers and a teddy bear called Ted. For day 2, write the six new words twice each on twelve index cards, and Where is Ted? on one more.
 
 ## Questions to ask
 
@@ -121,7 +121,7 @@ Mark a start spot. Your child hides Ted in a straight line or around one corner 
 
 > **Say:** “Plan it first: where will Ted be at the end? How many steps do I need? I'll do exactly what the cards say. Did I end up at Ted?”
 
-**Look for:** Your child says where Ted will be before they lay the cards, read each number word, and fix their own cards when the hunt misses Ted.
+**Look for:** Your child says where Ted will be before they lay the cards, reads each number word, and fixes their own cards when the hunt misses Ted.
 
 ## Common mistakes and fixes
 
@@ -154,7 +154,7 @@ Mark a start spot. Your child hides Ted in a straight line or around one corner 
 
 **You need:** Ted, the card Where is Ted?, the one, two and three index cards, twelve beans
 
-Two players take turns hiding Ted. The seeker starts with six beans and reads Where is Ted? out loud. To move, the seeker pays one bean, flips a step card, reads it and takes that many steps in any direction your child picks. The hider says "warm" or "cold" after each move. When the seeker finds Ted, they keep the beans they have left. Swap jobs. After two hunts each, the player who saved more beans wins.
+Two players take turns hiding Ted. The seeker starts with six beans and reads Where is Ted? out loud. To move, the seeker pays one bean, flips a step card, reads it and takes that many steps in any direction they pick. The hider says "warm" or "cold" after each move. When the seeker finds Ted, they keep the beans they have left. Swap jobs. After two hunts each, the player who saved more beans wins.
 
 ### Heart Pairs Fishing (6 min)
 

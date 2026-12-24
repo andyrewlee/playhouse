@@ -15,12 +15,12 @@ Patterns are not a separate Common Core Kindergarten standard, but they are a fo
 
 ## Materials
 
-- `pattern-tiles`: about 10 red circles, 10 blue circles, 6 yellow squares and 6 green triangles. (Two colors of anything work: blocks, crayons, pasta, buttons, cereal.)
+- `pattern-tiles`: the red circles, blue circles, yellow squares and green triangles (the set has 7 of each). (Two colors of anything work: blocks, crayons, pasta, buttons, cereal.)
 - `shape-cards` (a triangle and a square for the warm-up) and `dot-cards` (for a quick look).
 - 4 spoons and 4 forks.
 - A plastic cup, to hide a tile under.
 - A few socks and shoes, or two kinds of toys (cars and blocks).
-- Day 2: two kinds of snack (crackers and grapes, or two cereal shapes), and a long string or the edge of a couch for a "laundry line."
+- Day 2: two kinds of snack (crackers and grapes cut the long way into quarters, or two cereal shapes), and a long string or the edge of a couch for a "laundry line."
 
 ## Before you start (2 minutes)
 
@@ -42,7 +42,7 @@ Patterns are not a separate Common Core Kindergarten standard, but they are a fo
 **Do:** Point to each tile in the row, chanting with the beat.
 **Say:** "Red, blue, red, blue. The colors take turns. Red, blue is the part that repeats, and that's how you knew what was under the cup."
 **Do:** Add a red and a blue to the end: "Red, blue, red, blue, red, blue, red, blue, red, blue."
-**Do:** Make a short row that is NOT a pattern: red, red, blue, red, blue, blue.
+**Do:** Take 3 reds and 3 blues off the end and make a short row that is NOT a pattern: red, red, blue, red, blue, blue.
 **Say:** "Is this a pattern? Red, red, blue, red, blue, blue. Hmm. It doesn't take turns the same way every time. If I hid one of these under the cup, could you tell what it is? No. That's a mix-up, not a pattern."
 
 ### We do: together (4 min)
@@ -68,7 +68,7 @@ Patterns are not a separate Common Core Kindergarten standard, but they are a fo
 ## Questions to ask
 
 - **Warm-up:** Lay out red, blue, red, blue: "What comes next? Can you make one just like mine?" Extends and copies? Skip to making your own. Adds any color? Start with clapping a pattern.
-- **Ask, don't tell:** "What do you think is under the cup? Why?" Then "What is the part that repeats? Show me with your hands around it." Then make red, red, blue, blue, red and say "My pattern is done." Ask: "Is it right?"
+- **Ask, don't tell:** "What do you think is under the cup? Why?" Then "What is the part that repeats? Show me with your hands around it." Then lay out red, blue, red, red and say "My red, blue pattern is done." Ask: "Is it right?"
 - **If your child is stuck:** Say it before you build it. "Say it with me: red, blue, red, blue ... what do we say next?" Then point to the last two tiles: "What came after blue last time?" Then let your child add the next tile alone.
 - **When they get it right:** "How do you know it's a pattern?" Then "Make the same pattern with spoons and forks." Then take it to the door: line up shoes and socks in a pattern.
 - **Come back to it:** In a day or two, set snack as cracker, grape, cracker, grape and put a napkin over the next spot: "What's under the napkin?" Later in the week, clap a pattern in the car and see if your child joins in.

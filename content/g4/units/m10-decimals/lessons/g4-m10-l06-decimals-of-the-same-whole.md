@@ -133,9 +133,9 @@ Your child throws a paper airplane four times while you measure each flight to t
 
 ### Pizza Proof (10 min)
 
-**You need:** paper circles in two sizes (about 10 cm and 20 cm across), 6 index cards, scissors, a pencil
+**You need:** three or four paper circles in each of two sizes (about 10 cm and 14 cm across), 6 index cards, scissors, a pencil
 
-Make 6 cards: 0.25 of a small pizza, 0.5 of a small pizza, 0.75 of a small pizza, 0.25 of a big pizza, 0.5 of a big pizza, 0.75 of a big pizza. Shuffle them face down. On your turn, flip two cards and call it: "This one is more pizza," "they're the same," or "the decimals can't tell us, so we have to check." Then fold or cut the two slices (fold a circle in half for 0.5, in half again for 0.25) and lay one on top of the other. A right call scores a point. Shuffle both cards back in. First to 5 points wins. Before each call, ask "What's the whole?"
+Make 6 cards: 0.25 of a small pizza, 0.5 of a small pizza, 0.75 of a small pizza, 0.25 of a big pizza, 0.5 of a big pizza, 0.75 of a big pizza. Shuffle them face down. On your turn, flip two cards and say whether the wholes match. If they do, the decimals decide it. If they don't, you have to picture the slices. Then call it: "This one is more pizza" or "they're about the same." Cut the two slices (fold a circle in half for 0.5, in half again for 0.25) and lay one on top of the other, cutting them up to fit if you need to. A right call scores a point. Shuffle both cards back in. First to 5 points wins. Before each call, ask "What's the whole?"
 
 ### Measure and Rank (8 min)
 

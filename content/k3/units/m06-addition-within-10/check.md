@@ -61,7 +61,6 @@ Tick the score as you go.
 - *You need:* equation cards
 - *Your child:* Records with an equation.
 - *Answer:* 2 + 3 = 5.
-- *App option:* a `equation` activity ('Two dogs and three cats. How many animals?'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Builds 2 + 3 = 5 (3 + 2 = 5 is fine).
   - ☐ **1**: Builds it with one card fixed by you.
@@ -74,7 +73,6 @@ Tick the score as you go.
 - *You need:* pond story mat, counters
 - *Your child:* Solves an add-to problem with objects.
 - *Answer:* 7.
-- *App option:* a `word-problem` activity ('Listen to the story.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Acts it out or draws and gets 7.
   - ☐ **1**: Gets 7 after you retell the story.
@@ -104,7 +102,6 @@ Tick the score as you go.
 **07.** Quick facts, said out loud one at a time: '2 + 2? 3 + 1? 1 + 4? 2 + 3?'
 - *Your child:* Answers addition facts within 5 quickly.
 - *Answer:* 4, 4, 5, 5.
-- *App option:* a `equation` activity ('Quick! What's the answer?'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: All 4 right, each within about 3 seconds.
   - ☐ **1**: All right but your child counts on fingers for some.
@@ -125,7 +122,6 @@ Tick the score as you go.
 - *You need:* number line 0 to 10
 - *Your child:* Counts on from 6.
 - *Answer:* 9 (7, 8, 9).
-- *App option:* a `number-line` activity ('Start at 6. Hop forward 3.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Counts 7, 8, 9 and lands on 9.
   - ☐ **1**: Lands on 9 after counting the start square as a hop and fixing it.

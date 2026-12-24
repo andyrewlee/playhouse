@@ -12,7 +12,7 @@ Last year your child saw that a fraction's decimal ends or repeats. This year th
 
 About 10 minutes.
 
-- Coins: a $1 bill (or a slip of paper marked $1), 10 dimes and 10 pennies. A sticky note you can tear into 10 strips stands in for "tenths of a penny".
+- Coins: a $1 bill (or a slip of paper marked $1), 10 dimes and 20 pennies. A sticky note you can tear into 10 strips stands in for "tenths of a penny".
 - A paper plate and a marker. Write the numbers 0 to 6 around the rim like a clock.
 - Grid paper (one digit per square), colored pencils and a pencil with an eraser.
 - On index cards, write: 11/12, 3/14, 11/40, 0.36, 1.125, −4, 9/24, 7/30.
@@ -69,7 +69,7 @@ About 10 minutes.
 
 **Your child:** "11/12: remainders 2, 8, 8. The 8 came back right away, so it's 0.91666..., and only the 6 repeats." For 3/14: "Remainders 2, 6, 4, 12, 8, 10, 2. The 2 came back after six steps, so it's 0.2142857142857..., and the block is 142857 after the first 2."
 
-**Say:** "This one starts with 9 and 1 before the 6s settle in. We call that eventually repeating. Where does the bar go?"
+**Say:** "This one starts with 9 and 1 before the 6s settle in. We call that eventually repeating. A short way to write it is a bar drawn over just the digits that repeat. Where does the bar go?"
 
 **Your child:** Often "over 916". Point to the circled remainders: "Which remainder came back? Which digit did it make?" The bar goes over the 6 only.
 

@@ -23,7 +23,7 @@ About 10 minutes.
 - **Warm-up:** Push 13 pennies onto the mat. "Can the Pennies column keep all of these? What would the bank give you for 10 of them?"
 - **Ask, don't tell:** "Before we add, will 386 + 247 be more or less than 600? How do you know?" "Which column will need a trade?" "Show me which coin this small 1 stands for."
 - **If your child is stuck:** Shrink it to one column. "Just the pennies. How many? Is it 10 or more? What goes in the column, and what goes to the bank?" Build that column with coins, make the trade together, then let your child try the next column alone.
-- **When they get it right:** "Can you add it the other way, by place, and get the same answer?" Then something new: "A library has 467 picture books and 385 chapter books. How many books is that?"
+- **When they get it right:** "Can you add it the other way, by place, and get the same answer?" Then something new: "A park ranger counts 286 ducks and 439 geese. How many birds is that?" (725.)
 - **Come back to it:** In two days, ask for 357 + 468 with one sentence about each trade. Next week, write three sums and ask "Which one needs no trades?" before your child solves any.
 
 ## Day 1: Teach

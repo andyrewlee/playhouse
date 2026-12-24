@@ -18,7 +18,7 @@ Then make it a contest. Each player plans a chain of any length they like, and s
 
 **Make it easier:** Walk, and play only as far as the grasshopper.
 
-**Make it harder:** Drop 3 for every 4. How many pebbles does the sun need so that a hawk gets 2?
+**Make it harder:** Drop 3 for every 4. How many pebbles does the plant need so that a hawk gets 2? (For plant, grasshopper, bird, hawk: 2 × 4 × 4 × 4 = 128.)
 
 ## Neighborhood Web Walk
 

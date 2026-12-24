@@ -44,7 +44,7 @@ Because the human body conducts electricity, a fingertip changes the charge at t
 
 **Capacitive and Resistive Screens**
 
-Knowing how a capacitive screen works makes it easier to understand the older design it largely replaced. Many earlier devices, such as some car navigation units and handheld game systems, used resistive touchscreens. A resistive screen has two flexible layers separated by a tiny gap. Pressing the top layer pushes it against the bottom one, completing an electric circuit at that spot. As a result, a resistive screen responds to pressure from anything: a fingernail, a gloved hand or the tip of a pen. A capacitive screen, in contrast, responds to a change in charge, not to pressure, so a light touch works but a plastic pen does nothing. Similarly, a resistive screen usually senses only one touch at a time, whereas a capacitive screen can sense many.
+Knowing how a capacitive screen works makes it easier to understand the older design it largely replaced. Many earlier devices, such as some car navigation units and handheld game systems, used resistive touchscreens. A resistive screen has two flexible layers separated by a tiny gap. Pressing the top layer pushes it against the bottom one, completing an electric circuit at that spot. As a result, a resistive screen responds to pressure from anything: a fingernail, a gloved hand or the tip of a pen. A capacitive screen, in contrast, responds to a change in charge, not to pressure, so a light touch works but a plastic pen does nothing. In addition, a resistive screen usually senses only one touch at a time, whereas a capacitive screen can sense many.
 
 **When Touchscreens Get Confused**
 

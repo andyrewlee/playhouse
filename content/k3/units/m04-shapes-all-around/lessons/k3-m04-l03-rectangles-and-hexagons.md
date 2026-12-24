@@ -21,7 +21,7 @@ Five minutes. Cut out the paper pattern blocks: the yellow hexagon, a few square
 
 ## Questions to ask
 
-- **Warm-up:** "All six things on this table have 4 sides. How many are rectangles? Guess." Write your child guess where they can see it.
+- **Warm-up:** "All six things on this table have 4 sides. How many are rectangles? Guess." Write your child's guess where they can see it.
 - **Ask, don't tell:** "The card fits this corner. Does it fit all four? Why does that matter?" "This one is tall and skinny. Does that change its corners?" Then a mistake to catch: "Teddy says it's not a rectangle because it's too thin. Is Teddy right?"
 - **If your child is stuck:** Put the index card in their hand and guide it into one corner of the book: "See how it fits right in, no gap?" Then try the trapezoid together: "Gap or no gap?" Show them, then let them do the next one themselves.
 - **When they get it right:** "How do you know the trapezoid isn't a rectangle?" Then send your child off: "Bring me two rectangles from your room and test them."
@@ -77,13 +77,13 @@ On day 2, play Flip and Stop (below), then do the Rectangles and Hexagons page. 
 
 ### Worksheet: Rectangles and Hexagons
 
-**How to run it:** Read the page to your child's one row at a time. On the rectangle rows, they hold the index card's corner against each shape before coloring. On the hexagons, they put a dot on the first side and count around.
+**How to run it:** Read the page to your child one row at a time. On the rectangle rows, they hold the index card's corner against each shape before coloring. On the hexagons, they put a dot on the first side and count around.
 
 **What is on the page (with answers):**
 
 1. Color every rectangle green. (shapes: rectangle, trapezoid, rectangle, rhombus, rectangle)
 2. Color every hexagon yellow. (shapes: hexagon, circle, hexagon, square, hexagon)
-3. Circle the things shaped like a rectangle. (pictures: door, book, ball, phone, orange)
+3. Circle the things shaped like a rectangle. (pictures: door, book, ball, phone, orange; answer door, book, phone)
 4. Count the sides. Write the number inside each shape. (shapes: rectangle, hexagon, triangle)
 5. Draw a long, skinny rectangle and a hexagon.
 
@@ -144,7 +144,7 @@ Your child is a robot whose only sensor is the card's corner. For each shape the
 
 **You need:** the rectangle cards, hexagon cards, a trapezoid and a rhombus card (and any other fakes from the set), shuffled face down; an index card
 
-Two players. On your turn, flip cards one at a time. Every rectangle or hexagon you prove (card in each corner, or count to 6) goes in front of you. After each one you choose: stop and bank your cards, or flip again. If you flip a fake, your turn ends and the cards you haven't banked go back under the pile. First to bank 8 cards wins. The more cards in front of you, the harder it gets to keep flipping.
+Two players. On your turn, flip cards one at a time. Every rectangle or hexagon you prove (card in each corner, or count to 6) goes in front of you. After each one you choose: stop and bank your cards, or flip again. If you flip a fake, your turn ends and the cards you haven't banked go back under the pile. When every rectangle and hexagon has been won, the player with more banked cards wins. The more cards in front of you, the harder it gets to keep flipping.
 
 ### Six-Side Garden (6 min)
 

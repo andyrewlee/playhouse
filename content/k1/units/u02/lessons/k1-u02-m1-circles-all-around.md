@@ -29,7 +29,7 @@ Children learn shapes best from many examples in different sizes, colors and tur
 
 ### 1. Warm-up (1-2 min, sessions A and B)
 
-**Freeze dance in a named pose.** Stop the music and call a pose: **Say: Freeze like a big round circle!** (arms in a ring over your child's head). Try a circle, a ball, a tall tree. Stay at the freeze-dance step they reached last week (ladder in the unit guide).
+**Freeze dance in a named pose.** Stop the music and call a pose: **Say: Freeze like a big round circle!** (arms in a ring over your head). Try a circle, a ball, a tall tree. Stay at the freeze-dance step they reached last week (ladder in the unit guide).
 
 **Feelings check-in (10 seconds).** Point to the 4 faces. **Say: How do you feel today?** Every answer is fine. If your child picks sad or mad: **Say: Thanks for telling me. Let's sniff a flower and blow a candle out, nice and round.** Make that breath a daily habit, happy days included.
 
@@ -45,7 +45,7 @@ Your child reaches in. *They may pull out the first thing they touch.* **Say: Fe
 
 Show once with the cards: big, little and red circles. **Say: What is the same about all of these?** Wait. **Say: All circles: round, no corners.** Hold a square next to one. **Say: Bump! A corner. Not a circle.**
 
-Open the app beside your child. A circle spins, then they tap the circle in each pair.
+Open the app beside your child. They see a big circle and a little one, then tap the circle in each pair.
 
 **Say: Which one is the circle?** *Your child taps the round one.* **Say: You found the round one with no corners.**
 

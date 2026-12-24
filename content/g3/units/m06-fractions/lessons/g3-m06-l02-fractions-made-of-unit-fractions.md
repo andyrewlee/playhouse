@@ -10,12 +10,13 @@ Last lesson your child named one equal part. Now they see that every fraction is
 
 ## Prep
 
-About 5 minutes.
+About 10 minutes.
 
 - The paper fraction strips from lesson 1.
 - Three more strips of paper the same length. Fold one into fourths, one into eighths (fold in half three times) and one into thirds, and crease the folds.
 - A sandwich, tortilla or slice of toast, and a knife for you.
-- Eight index cards. Write one fraction on each: 1/4, 2/4, 3/4, 4/4, 1/8, 2/8, 3/8, 5/8.
+- Eight index cards. Write one fraction on each: 1/4, 2/4, 3/4, 1/8, 2/8, 3/8, 4/8, 5/8.
+- For the game, cut 4 more strips into pieces: two into fourths and two into eighths. Keep one blank strip for each player.
 - Crayons and a pencil.
 
 ## Questions to ask
@@ -60,9 +61,9 @@ About 5 minutes.
 
 **Your child:** "5 pieces of size 1/8. That's 5/8."
 
-**Say:** "Which is more paper: 5/8 or 5/4? Put the strips side by side."
+**Say:** "Which is more paper: 3/8 or 3/4? Put the strips side by side."
 
-**Your child:** Often "5/8, because 8 is bigger." Lay the strips next to each other: "Which pieces are bigger, eighths or fourths?" Let them see that eighths are smaller, so 5/8 is less.
+**Your child:** Often "3/8, because 8 is bigger." Lay the strips next to each other: "Which pieces are bigger, eighths or fourths?" Let them see that eighths are smaller, so 3/8 is less.
 
 ### Step 4. Play: a round of Fraction Grab (9 min)
 
@@ -146,9 +147,9 @@ The program is one line on paper: "Fold a strip into PIECES IN THE WHOLE. Color 
 
 ### Fraction Grab (8 min)
 
-**You need:** the fraction cards, two or three spare strips for each player cut into their pieces (fourths and eighths), a blank strip for each player
+**You need:** the fraction cards, 4 spare strips cut into their pieces (two into fourths, two into eighths), a blank strip for each player
 
-Put all the cut pieces in a pile in the middle. Shuffle the cards face down. On your turn, flip a card and take that much from the pile, say it out loud ("3/8 is three eighths") and lay the pieces on your blank strip. You can pass instead of taking. If your pieces would go past the end of your strip, you must put the card's pieces back. The first player to fill their strip exactly, with no gaps, wins. Talk about the choice: "You need 2/8 more. Would you take a 1/4 card?"
+Put all the cut pieces in a pile in the middle. Shuffle the cards face down, and shuffle them again when they run out. On your turn, flip a card and take that much from the pile, say it out loud ("3/8 is three eighths") and lay the pieces on your blank strip. You can pass instead of taking. If your pieces would go past the end of your strip, you must put the card's pieces back. The first player to fill their strip exactly, with no gaps, wins. Talk about the choice: "You need 2/8 more. Would you take a 1/4 card?"
 
 ### Snack Shares (5 min)
 

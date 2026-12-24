@@ -94,9 +94,9 @@ On day 2, your child writes a new sentence from the frame about a different thin
 **What is on the page (with answers):**
 
 1. Trace and write capital I and capital T. I I T T
-2. Your child reads “I see a pig.” Read it. Circle the capital letter. Draw it.
-3. Fix it! the cat is big.  (Write it again with a capital at the start.)
-4. Fix it! Tim and i sit.  (Write it again with a capital I.)
+2. Your child reads “I see a pig.” Read it. Circle the capital letter. Draw it. Answer: The word I.
+3. Fix it! the cat is big.  (Write it again with a capital at the start.) Answer: The cat is big.
+4. Fix it! Tim and i sit.  (Write it again with a capital I.) Answer: Tim and I sit.
 5. Write your own sentence: I like the \_\_\_. Draw it.
 
 ## If your child needs more support

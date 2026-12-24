@@ -29,6 +29,8 @@ This is a cheap unit. A trip to the grocery store and a patch of ground will do 
 - Index cards, string or yarn, tape and scissors
 - An old spoon, a white plate and gloves for the leaf hunt
 - For the project: a clear jar with a tight lid, small stones, potting soil, and moss or a small plant
+- Something wooden, a fresh leaf and a dry one, and a big sheet of paper
+- A kitchen scale, for the project
 - Paper, pencils and a ruler
 
 ## How you'll know it's working

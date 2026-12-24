@@ -62,7 +62,7 @@ Nia Thompson
 
 **Say:** "Which one doesn't belong? Why? Now pick a different card and make a case that it's the odd one out."
 
-**Your child:** Picks the text first ("it has an emoji"). Push for more: the email is the only one to a stranger, the sticky note the only rude one. Every card can be the odd one out. Then ask "Which one would work on someone who doesn't know you? What makes it work?"
+**Your child:** Picks the text first ("it spells you with one letter"). Push for more: the email is the only one to a stranger, the sticky note the only rude one. Every card can be the odd one out. Then ask "Which one would work on someone who doesn't know you? What makes it work?"
 
 ### Step 2. Spot: Nia's slips and the checklist (10 min)
 

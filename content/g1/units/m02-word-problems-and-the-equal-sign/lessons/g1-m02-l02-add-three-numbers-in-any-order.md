@@ -12,7 +12,7 @@ Adding three numbers left to right works, but it often leaves the hardest step f
 
 About 5 minutes.
 
-- 20 LEGO bricks or other blocks that stack (towers of pennies work too).
+- 28 LEGO bricks or other blocks that stack (towers of pennies work too).
 - Snap one tower of exactly 10 bricks and stand it at the side. This is the measuring tower.
 - Build three more towers: 6, 7 and 4 bricks. Keep them behind your back for Step 2.
 - A deck of playing cards with the tens and picture cards taken out (aces count as 1).
@@ -137,7 +137,7 @@ You are a robot that writes out its steps. For 6 + 7 + 4, write: "Step 1: 6 + 4 
 
 **You need:** the deck of cards with tens and picture cards removed
 
-Deal 4 cards face up to each player. On your turn, pick 3 of your 4 cards to play, and say your total starting with the pair you add first: "7 and 3 is 10, and 8 more is 18." Here is the catch: a hand only scores if it has a ten pair or a double in it. If it has neither, it scores 0. When both players have played, the higher total takes all the played cards. Throw out the unused cards, deal 4 new ones each and play again. When the deck runs out, the player with more cards wins. The choice: your three biggest cards might have no friendly pair, so do you play big or play safe?
+Deal 4 cards face up to each player. On your turn, pick 3 of your 4 cards to play, and say your total starting with the pair you add first: "7 and 3 is 10, and 8 more is 18." Here is the catch: a hand only scores if it has a ten pair or a double in it. If it has neither, it scores 0. (If a total goes past 20, count on together.) When both players have played, the higher total takes all the played cards. Throw out the unused cards, deal 4 new ones each and play again. When the deck runs out, the player with more cards wins. The choice: your three biggest cards might have no friendly pair, so do you play big or play safe?
 
 ### Muffin Tin Toss (6 min)
 

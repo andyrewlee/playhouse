@@ -154,7 +154,7 @@
       },
       {
         "type": "order",
-        "say": "Put the words in order to ask a question: Can we go?",
+        "say": "Put the words in order to ask a question: Is the pot hot?",
         "items": [{"text": "Is"}, {"text": "the"}, {"text": "pot"}, {"text": "hot?"}],
         "hints": [
           "Which word starts with a capital letter? That one goes first.",

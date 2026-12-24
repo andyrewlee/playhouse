@@ -111,7 +111,7 @@ After that the family crossed the Columbia. Her husband traded two pairs of oxen
 
 ### Step 2. Read: Too Unhandy to Carry (12 min)
 
-**Do:** Take turns. Stop after "a quiet night surprised her."
+**Do:** Write *1853 Amelia Knight goes to Oregon* on your last slip and hang it on the timeline. Take turns reading. Stop after "a quiet night surprised her."
 
 **Say:** "Why was she so frightened, when nothing happened? Where do fears like that come from?"
 
@@ -156,7 +156,7 @@ Put the lists, map and passage out of sight. Your child may use the calculator f
 
 ## If your child is ready for more
 
-- At 15 miles a day, how many days is 2,000 miles? The trip took four to six months. Where did the extra days go?
+- At 15 miles a day, how many days is 2,000 miles? The trip took four to six months. Where did the extra days go? (About 133 days, or four and a half months. Such as river crossings, storms, sickness, repairs and rest for the oxen.)
 - Read more of Amelia Knight's diary together. Find one line that shows a feeling she doesn't name.
 - "Were the emigrants brave, or were they taking part in something wrong, or both?" Let your child hold two answers at once.
 

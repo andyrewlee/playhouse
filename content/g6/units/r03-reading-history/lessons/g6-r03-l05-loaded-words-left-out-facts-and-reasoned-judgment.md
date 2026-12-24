@@ -33,13 +33,13 @@ About 10 minutes.
 
 ### Telling A: a Patriot handbill
 
-*In the style of a printer who opposed the British soldiers, sold on the streets a few days after the event.*
+*In the style of a printer who opposed the British soldiers, sold on the streets about two weeks after the event.*
 
-HORRID MASSACRE! On the evening of Monday last, the fifth of March, a party of bloodthirsty soldiers, without the least cause, fired upon a peaceful gathering of the good people of this town and murdered five of our innocent fellow citizens in cold blood. Their blood still cries out from King Street! How long will Boston endure an army of hired ruffians in her streets? Let every friend of liberty mourn, and remember.
+HORRID MASSACRE! On the evening of Monday, the fifth of March, a party of bloodthirsty soldiers, without the least cause, fired upon a peaceful gathering of the good people of this town and murdered five of our innocent fellow citizens in cold blood. Their blood still cries out from King Street! How long will Boston endure an army of hired ruffians in her streets? Let every friend of liberty mourn, and remember.
 
 ### Telling B: a Loyalist's letter
 
-*In the style of a Boston shopkeeper loyal to the king, writing to a brother in London a week after the event.*
+*In the style of a Boston shopkeeper loyal to the king, writing to a brother in London about two weeks after the event.*
 
 Dear Brother,
 

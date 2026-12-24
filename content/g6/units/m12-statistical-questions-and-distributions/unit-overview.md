@@ -26,7 +26,9 @@ Everything is household or paper. Keep the number line strips and data cards in 
 - Small sticky dots, or markers in two colors
 - About 30 linking cubes, coins or dry beans
 - Index cards, small sticky notes and a marker
-- A tape measure
+- A tape measure, and a kitchen scale if you have one
+- Two dice, a deck of playing cards and a calculator
+- A bag of apples or potatoes, and a pair of socks
 - A weather forecast (from a newspaper, radio or phone) for one week
 - Paper and a pencil
 

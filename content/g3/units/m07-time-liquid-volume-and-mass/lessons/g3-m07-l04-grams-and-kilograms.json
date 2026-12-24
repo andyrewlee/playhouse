@@ -32,9 +32,9 @@
   "checks": [
     {
       "id": "g3-m07-l04-c1",
-      "prompt": "Hand your child an apple. Say: 'Would you measure its mass in grams or kilograms? Estimate it, then measure it on the scale.'",
-      "lookFor": "Grams, because it is much lighter than the 1-liter bottle. An estimate between about 100 and 300 grams, then the scale read correctly with the unit (for example 182 grams).",
-      "ifNotYet": "Hold the apple in one hand and the 1-liter bottle in the other. 'Is the apple close to a kilogram, or much lighter?' Weigh one thing a day for a week, estimating first, then ask again.",
+      "prompt": "Hand your child a potato. Say: 'Would you measure its mass in grams or kilograms? Estimate it, then measure it on the scale.'",
+      "lookFor": "Grams, because it is much lighter than the 1-liter bottle. An estimate between about 100 and 400 grams, then the scale read correctly with the unit (for example 215 grams). With no scale, the hanger balance shows it is less than 1 kilogram.",
+      "ifNotYet": "Hold the potato in one hand and the 1-liter bottle in the other. 'Is the potato close to a kilogram, or much lighter?' Weigh one thing a day for a week, estimating first, then ask again.",
       "standards": ["3.MD.A.2"],
       "milestone": "All checks right on one day, each with its unit."
     },

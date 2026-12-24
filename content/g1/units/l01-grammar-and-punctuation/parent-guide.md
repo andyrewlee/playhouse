@@ -10,7 +10,7 @@ Speech comes with help built in. Your voice rises for a question, you pause, you
 
 **The words.** A **noun** names a person, place, animal or thing. A **pronoun** stands in for a noun, so we needn't say "Sam" six times: *he, she, they, it*. A **verb** tells what someone does or is. An **adjective** describes a noun: *a muddy boot*. Small joining words link ideas: *and* adds, *but* turns, *or* offers a choice, *so* gives a result and *because* gives a reason.
 
-**The agreement.** With one doer, the verb gets an s: *one dog runs*. With two, the noun takes the s and the verb doesn't: *two dogs run*. Verbs also show time: *I walked, I walk, I will walk*.
+**The agreement.** With one doer, the verb gets an s: *one dog runs*. With two, the noun takes the s and the verb doesn't: *two dogs run*. (*I* and *you* never take the s: *I run, you run*.) Verbs also show time: *I walked, I walk, I will walk*.
 
 **Spelling** has two halves. Many words follow a pattern, so *cake* helps you spell *lake*. A few common ones, like *said*, have a piece that must be remembered.
 

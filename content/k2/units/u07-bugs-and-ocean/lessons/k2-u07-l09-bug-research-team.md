@@ -40,7 +40,7 @@ Kindergarten children "participate in shared research and writing projects" (W.K
 ### Warm-up: quick review (2 min)
 **Do:** Open the book to the caterpillar on the chewed leaf (or put the real leaf on the table).
 **Say:** "Look closely. What do you notice? What do you wonder?"
-**Listen for:** "It has holes!" "A worm!" "Is it hungry?" Write each wonder at the bottom of the team page, word for word. A child who only says "a bug" may need a nudge: "What happened to this leaf?" If your child calls it a worm, say "It looks like a worm! It's a caterpillar. It turns into a butterfly."
+**Listen for:** "It has holes!" "A worm!" "Is it hungry?" Write each wonder at the bottom of the team page, word for word. A child who only says "a bug" may need a nudge: "What happened to this leaf?" If your child calls it a worm, say "It looks like a worm! It's a caterpillar. It turns into a butterfly or a moth."
 **Say:** "You wondered if it's hungry. That's a great question for a research team. What do bugs eat? Let's find out." Then a quick review: "When we want to find out something, what do we do?" (Ask a question, k2-u06-l09.)
 
 ### I do: show (3 min)
@@ -75,7 +75,7 @@ Kindergarten children "participate in shared research and writing projects" (W.K
 ## Day 2: practice in a new format
 
 **Look outside, then sort what we found.**
-1. **Bug look (6 minutes).** Go outside with the question in mind. Look slowly under leaves, on flowers and along the sidewalk, with a magnifying glass if you have one. **Say:** "What is that bug doing? Is it eating?" If you find ants, put one crumb of bread nearby and watch. Look only, or hold a bug in the jar for a minute, then let it go where you found it.
+1. **Bug look (6 minutes).** Go outside with the question in mind. Look slowly under leaves, on flowers and along the sidewalk, with a magnifying glass if you have one. **Say:** "What is that bug doing? Is it eating?" If you find ants, put one crumb of bread nearby and watch. Look only, or hold a bug in the jar for a minute, then let it go where you found it. Look at bees, wasps and spiders without touching or catching them. Too cold for bugs? Look for chewed leaves, webs and ant holes, or check a window sill indoors.
 2. **Report (3 minutes).** Back inside: "What did we find out outside?" Your child tells you; add the new facts to the team page with a drawing.
 3. **Sort (3 minutes).** On a 2-column `sort-mats` sheet, put a leaf at the top of one column and a flower at the other. Your child sorts bug pictures: caterpillar under the leaf, bee and butterfly under the flower.
 

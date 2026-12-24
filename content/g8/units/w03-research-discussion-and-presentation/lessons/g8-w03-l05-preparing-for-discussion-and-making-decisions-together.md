@@ -108,7 +108,7 @@ Your child answers on the printed page, with the article beside them. Items 7 an
 2. Neither, or both equally. The increase comes from the switch and the lost hour of sleep, so either permanent choice would end the switch. It supports stopping the change, not one choice over the other.
 3. For example: "One person speaks at a time." "Disagree with ideas, not people." Deciding: "Try for a choice everyone can accept by the deadline; if not, vote, and record the other view."
 4. For example: (a) "By minute 10, each person gives one piece of evidence about safety." (b) "By minute 18, the group chooses one option and writes it in one sentence."
-5. 6 + 7 + 5 = 18, so 20 − 18 = 2 minutes are left for wrapping up. If positions take 9 minutes, the group is 3 minutes behind. The tracker could suggest shortening the next part to 4 minutes and using the 2 wrap-up minutes, or agree as a group to extend the deadline.
+5. 6 + 7 + 5 = 18, so 20 − 18 = 2 minutes are left for wrapping up. If positions take 9 minutes, the group is 3 minutes behind. The tracker could suggest shortening the next part to 4 minutes, or cutting it to 6 and using the 2 wrap-up minutes, or agree as a group to extend the deadline.
 6. (a) facilitator (b) evidence checker (c) progress tracker (d) recorder.
 7. Answers vary. Look for evidence on more than one side with paragraph numbers and questions that dig under an idea rather than yes or no questions.
 8. Answers vary. Look for rules for talking and for deciding, goals with deadlines, roles for everyone, progress checked partway through without reminders, preparation used out loud and a decision recorded with the other view.
@@ -152,7 +152,7 @@ Three friends are building a simple app that warns users when the clocks change 
 ## Quick check
 
 1. "What does it mean to come to a discussion prepared?" **Answer:** Having read or researched the topic, with evidence on more than one side and questions ready to use.
-2. "Give one probing question about the article." **Answer:** For example: "Would ending the switch, in either direction, stop the rise in crashes after the spring change?"
+2. "Give one probing question about the article." **Answer:** For example: "If the crashes come from the lost hour of sleep, how would each permanent choice change them?"
 3. "What is one rule for deciding when a group disagrees?" **Answer:** For example: try for a choice everyone can accept by a set deadline, then vote, and record the other view.
 4. "Rewrite 'Have a good discussion' as a goal with a deadline." **Answer:** For example: "By minute 6, each person states a position with two pieces of evidence."
 5. "What does a progress tracker do when a goal is slipping?" **Answer:** Says how much time is left and suggests a next step to get back on track.

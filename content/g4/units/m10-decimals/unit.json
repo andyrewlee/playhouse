@@ -36,23 +36,23 @@
     },
     {
       "id": "g4-m10-check-04",
-      "prompt": "Write 4/10 + 35/100 on paper. Say: 'What is the sum, as one fraction? Show me your renaming step.'",
-      "lookFor": "75/100, from 4/10 = 40/100 and 40/100 + 35/100 = 75/100, with the bottom number kept at 100.",
-      "ifNotYet": "Revisit g4-m10-l02. Build the sum with dimes and pennies, then trade the dimes for pennies and count. Play Coin Grab (in lesson 2) for a week, then ask again on a new day.",
+      "prompt": "Write 2/10 + 63/100 on paper. Say: 'What is the sum, as one fraction? Show me your renaming step.'",
+      "lookFor": "83/100, from 2/10 = 20/100 and 20/100 + 63/100 = 83/100, with the bottom number kept at 100.",
+      "ifNotYet": "Revisit g4-m10-l02. Shade the sum on a hundredths grid in two colors and count the squares by 10s. Then build smaller sums with dimes and pennies. Play Coin Grab (in lesson 2) for a week, then ask again on a new day.",
       "standards": ["4.NF.C.5"],
       "lessons": ["g4-m10-l02"]
     },
     {
       "id": "g4-m10-check-05",
-      "prompt": "Draw a line from 0 to 1 split into tenths, and a second line from 0.2 to 0.3 split into 10 equal parts. Say: 'Put a dot at 0.7 and at 0.35 on the first line. On the second line, what decimal is at the fourth tick mark after 0.2?'",
-      "lookFor": "0.7 at the seventh tick mark, 0.35 halfway between 0.3 and 0.4, and 0.24 on the second line.",
-      "ifNotYet": "Revisit g4-m10-l04. Find each decimal on the meter stick first (70 cm, 35 cm, 24 cm), then on the paper line. Play Decimal Hop (in lesson 4) for a week, then ask again on a new day.",
+      "prompt": "Draw a line from 0 to 1 split into tenths, and a second line from 0.8 to 0.9 split into 10 equal parts. Say: 'Put a dot at 0.7 and at 0.35 on the first line. On the second line, what decimal is at the sixth tick mark after 0.8?'",
+      "lookFor": "0.7 at the seventh tick mark, 0.35 halfway between 0.3 and 0.4, and 0.86 on the second line.",
+      "ifNotYet": "Revisit g4-m10-l04. Find each decimal on the meter stick first (70 cm, 35 cm, 86 cm), then on the paper line. Play Decimal Hop (in lesson 4) for a week, then ask again on a new day.",
       "standards": ["4.NF.C.6"],
       "lessons": ["g4-m10-l04"]
     },
     {
       "id": "g4-m10-check-06",
-      "prompt": "Say: 'Lee ate 0.5 of a small box of crackers. Pat ate 0.4 of a big box of crackers. Lee says, I ate more, because 0.5 is greater than 0.4. Is Lee right?'",
+      "prompt": "Say: 'Lee ate 0.8 of a small box of crackers. Pat ate 0.7 of a big box of crackers. Lee says, I ate more, because 0.8 is greater than 0.7. Is Lee right?'",
       "lookFor": "You can't tell from the decimals alone: the boxes are different sizes, so the decimals are parts of different wholes. Pat may have eaten more.",
       "ifNotYet": "Revisit g4-m10-l06. Play Pizza Proof (in lesson 6), cutting slices from circles of two sizes, and ask 'What's the whole?' before every comparison for a week. Ask again on a new day.",
       "standards": ["4.NF.C.7"],
@@ -60,9 +60,9 @@
     },
     {
       "id": "g4-m10-check-07",
-      "prompt": "Say: 'A snail crawled 6/10 of a meter in the morning and 25/100 of a meter in the afternoon. How far did it crawl in all?'",
-      "lookFor": "85/100 of a meter, from 6/10 = 60/100 and 60/100 + 25/100 = 85/100, with the unit said.",
-      "ifNotYet": "Revisit g4-m10-l02. Shade the two crawls in two colors on one hundredths grid, or measure them on the meter stick (60 cm, then 25 cm more). Solve one story a day for a week, then ask again on a new day.",
+      "prompt": "Say: 'A snail crawled 4/10 of a meter in the morning and 38/100 of a meter in the afternoon. How far did it crawl in all?'",
+      "lookFor": "78/100 of a meter, from 4/10 = 40/100 and 40/100 + 38/100 = 78/100, with the unit said.",
+      "ifNotYet": "Revisit g4-m10-l02. Shade the two crawls in two colors on one hundredths grid, or measure them on the meter stick (40 cm, then 38 cm more). Solve one story a day for a week, then ask again on a new day.",
       "standards": ["4.NF.C.5"],
       "lessons": ["g4-m10-l02"]
     },
@@ -84,16 +84,16 @@
     },
     {
       "id": "g4-m10-check-m1",
-      "prompt": "Put down 3 dimes and 6 pennies. Say: 'Write this part of a dollar as tenths plus hundredths, then as one fraction, then as a decimal.'",
-      "lookFor": "3/10 + 6/100 = 30/100 + 6/100 = 36/100 = 0.36.",
+      "prompt": "Put down 5 dimes and 3 pennies. Say: 'Write this part of a dollar as tenths plus hundredths, then as one fraction, then as a decimal.'",
+      "lookFor": "5/10 + 3/100 = 50/100 + 3/100 = 53/100 = 0.53.",
       "ifNotYet": "Revisit g4-m10-l02 and g4-m10-l03. Put the coins on the place value chart, rename the dimes as pennies, and write each step under the coins. Practice one handful of coins a day for a week. Try the item again in a week.",
       "standards": ["4.NF.C.5", "4.NF.C.6"],
       "lessons": ["g4-m10-l02", "g4-m10-l03"]
     },
     {
       "id": "g4-m10-check-m2",
-      "prompt": "Say: 'Mia has 4/10 of a dollar and 5/100 of a dollar more. Ben has 0.5 of a dollar. Who has more money? Write it with >, = or < and explain.'",
-      "lookFor": "Ben: Mia has 4/10 + 5/100 = 45/100 = 0.45 of a dollar, and 0.45 < 0.5 because 0.5 = 0.50. Both amounts are parts of a dollar, so they can be compared.",
+      "prompt": "Say: 'Mia has 2/10 of a dollar and 7/100 of a dollar more. Ben has 0.3 of a dollar. Who has more money? Write it with >, = or < and explain.'",
+      "lookFor": "Ben: Mia has 2/10 + 7/100 = 27/100 = 0.27 of a dollar, and 0.27 < 0.3 because 0.3 = 0.30. Both amounts are parts of a dollar, so they can be compared.",
       "ifNotYet": "Revisit g4-m10-l02 and g4-m10-l05. Build both amounts with dimes and pennies, write each as a decimal and compare. Practice one 'who has more' money story a day for a week. Try the item again in a week.",
       "standards": ["4.NF.C.5", "4.NF.C.6", "4.NF.C.7"],
       "lessons": ["g4-m10-l02", "g4-m10-l05"]

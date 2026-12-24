@@ -33,7 +33,7 @@ About 10 minutes.
 
 **Say:** "This is our snack stand. What do you notice? What do you wonder?"
 
-**Your child:** "Popcorn costs the most." "I wonder how much everything costs together." "Can I buy stuff with 20 dollars?" Write down one wonder and promise to answer it.
+**Your child:** "The pretzel costs the most." "I wonder how much everything costs together." "Can I buy stuff with 20 dollars?" Write down one wonder and promise to answer it.
 
 ### Step 2. Act it out: pay with play money (7 min)
 
@@ -57,7 +57,7 @@ About 10 minutes.
 
 **Say:** "This one line holds the whole snack-stand story. What does c stand for? Why do we need the parentheses?"
 
-**Your child:** "c is my change. The parentheses make you find the whole order before you take it away from 20." If they skip the parentheses, write 20 - 3 × 3 + 5 and work it left to right together: 20 - 9 + 5 = 16. "Did I get 16 dollars of change?"
+**Your child:** "c is my change. The parentheses make you find the whole order before you take it away from 20." If they skip the parentheses, write 20 - 3 × 3 + 5 and work it by the usual rule: multiply and divide first, then add and subtract from left to right. That gives 20 - 9 + 5 = 16. "Did I get 16 dollars of change?"
 
 ### Step 5. Fix my equation: where do parentheses go? (7 min)
 

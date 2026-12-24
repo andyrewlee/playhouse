@@ -26,9 +26,9 @@
   "checks": [
     {
       "id": "g3-m04-l05-c1",
-      "prompt": "Point to 7 + 5 = 12 in the addition table. Say: 'Find two other places where the sum is 12. Why do they all make 12?'",
-      "lookFor": "Two facts such as 6 + 6, 8 + 4, 5 + 7 or 9 + 3, on the same slanting line. A reason such as 'one number goes up 1 and the other goes down 1, so the total stays the same.'",
-      "ifNotYet": "Make 7 + 5 with two piles of counters. Move one counter from the 5 pile to the 7 pile and ask 'What are the piles now? Did the total change?' Repeat a few times, then find the facts in the table.",
+      "prompt": "Point to 8 + 6 = 14 in the addition table. Say: 'Find two other places where the sum is 14. Why do they all make 14?'",
+      "lookFor": "Two facts such as 7 + 7, 9 + 5, 6 + 8 or 10 + 4, on the same slanting line. A reason such as 'one number goes up 1 and the other goes down 1, so the total stays the same.'",
+      "ifNotYet": "Make 8 + 6 with two piles of counters. Move one counter from the 6 pile to the 8 pile and ask 'What are the piles now? Did the total change?' Repeat a few times, then find the facts in the table.",
       "standards": ["3.OA.D.9"],
       "milestone": "2 of 2 checks right on one day."
     },

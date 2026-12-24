@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 7, over four or five short sittings of about 20 to 30 minutes each. Many items happen in real discussions and talks, so fold them into your days: a discussion at dinner, a talk after lunch, a recording on the weekend. For example, items 1 to 4 on one day, items 5, 7, 8 and 9 on the next, item 6 over two or three days, items 10 to 13 on another day, and items 14 to 16, M1 and M2 on the last.
+Do the check after lesson 7, over two or three weeks, in short sittings of about 20 to 30 minutes each. Many items happen in real discussions and talks, so fold them into your days: a discussion at dinner, a talk after lunch, a recording on the weekend. For example, items 1 to 4 on one day, items 5, 7, 8 and 9 on the next, item 6 over two or three days, items 10 and 11 on another day, item 12 over two or three days, items 13, 14 and 15 on days when a third person is there, and items 16, M1 and M2 on the last.
 
 - **Before you start:** read the items below yourself. Have index cards, a pencil, three sheets of paper for category mats, a short story or article for item 8 and another for item 13, a recording device, drawing paper and your child's research report and note cards from lessons 2 and 6.
 - **Some items need other people.** Items 13 and 15 go best with a third person, such as a sibling, a grandparent on a video call or a family friend.

@@ -66,7 +66,7 @@
     "worksheets": [
       {
         "title": "Point to It or Do It?",
-        "instructions_parent": "Read each direction to your child and name every picture first, so they are thinking about the word, not guessing what the picture is. For the sort, they cut out the cards and glue them under the pointing finger (naming words) or the running figure (action words). For the matching item, they draw a line from each thing to what it does and tell you the sentence ('The fish swims').",
+        "instructions_parent": "Read each direction to your child and name every picture first, so they are thinking about the word, not guessing what the picture is. For the sort, they cut out the cards and glue them under the pointing finger (naming words) or the running figure (action words). For the matching item, they draw a line from each thing to the action that goes with it and tell you a sentence ('The fish swims. I kick the ball.').",
         "items": [
           {
             "type": "cut-sort",
@@ -88,7 +88,7 @@
           },
           {
             "type": "match-lines",
-            "prompt": "Draw a line from the thing to what it does.",
+            "prompt": "Draw a line from the thing to the action that goes with it.",
             "left": ["pic:fish", "pic:book", "pic:ball"],
             "right": ["pic:kick", "pic:swim", "pic:read"]
           },
@@ -186,7 +186,7 @@
       },
       {
         "type": "sort",
-        "say": "Match each thing to what it does.",
+        "say": "Match each thing to the action that goes with it.",
         "bins": [
           {"picture": "swim"},
           {"picture": "read"},
@@ -200,13 +200,13 @@
           {"picture": "ball", "bin": 3}
         ],
         "hints": [
-          "What does that thing do? Act it out.",
+          "What does it do, or what do you do with it? Act it out.",
           "Which action goes with it, like a fish and swim?"
         ]
       },
       {
         "type": "sort",
-        "say": "Match each thing to what it does.",
+        "say": "Match each thing to the action that goes with it.",
         "bins": [{"picture": "eat"}, {"picture": "sleep"}, {"picture": "dance"}],
         "items": [
           {"picture": "spoon", "bin": 0},
@@ -214,13 +214,13 @@
           {"picture": "music", "bin": 2}
         ],
         "hints": [
-          "What does that thing do? Act it out.",
+          "What does it do, or what do you do with it? Act it out.",
           "Which action goes with it, like a fish and swim?"
         ]
       },
       {
         "type": "sort",
-        "say": "Match each thing to what it does.",
+        "say": "Match each thing to the action that goes with it.",
         "bins": [{"picture": "dig"}, {"picture": "ride"}, {"picture": "cook"}],
         "items": [
           {"picture": "shovel", "bin": 0},
@@ -228,7 +228,7 @@
           {"picture": "pot", "bin": 2}
         ],
         "hints": [
-          "What does that thing do? Act it out.",
+          "What does it do, or what do you do with it? Act it out.",
           "Which action goes with it, like a fish and swim?"
         ]
       },

@@ -11,7 +11,7 @@ You open an egg carton for two seconds, snap it shut and ask "How many eggs?" Yo
 
 ## Why it matters
 
-In Kindergarten your child connects counting to amounts (K.CC.4), counts to answer "how many?" (K.CC.5), and later finds the number that makes 10 with any number from 1 to 9 (K.OA.4). The ten frame makes all of this visible. Seeing an amount as parts ("5 and 2") is called conceptual subitizing, and it supports adding, subtracting and number sense [Clements 1999]. Building one step at a time on what a child already knows (here, five frames and quick looks to 5) is the learning-trajectory approach with strong evidence in preschool math [Clements & Sarama 2014]. The empty spaces are the start of the partners of 10 that K3 teaches [CCSS Progressions 2011]; today, making 10 is just something to notice.
+In Kindergarten your child connects counting to amounts (K.CC.4), counts to answer "how many?" (K.CC.5), and later finds the number that makes 10 with any number from 1 to 9 (K.OA.4). The ten frame makes all of this visible. Seeing an amount as parts ("5 and 2") is called conceptual subitizing, and it supports adding, subtracting and number sense [Clements 1999]. Building one step at a time on what a child already knows (here, five frames and quick looks to 5) is the learning-trajectory approach with strong evidence in preschool math [Clements & Sarama 2014]. The empty spaces are the start of the partners of 10 that Kindergarten teaches [CCSS Progressions 2011]; today, making 10 is just something to notice.
 
 ## Materials
 

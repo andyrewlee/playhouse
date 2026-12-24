@@ -35,7 +35,7 @@
   "checks": [
     {
       "id": "k3-r08-l01-c1",
-      "prompt": "Show a toy car, a bus picture and a boat picture. 'What group do these belong in?'",
+      "prompt": "Show a toy car, the bus card and the airplane card. 'What group do these belong in?'",
       "lookFor": "Things that go (vehicles).",
       "ifNotYet": "Spend another session sorting real objects into just two groups, saying 'because' each time, before the next lesson.",
       "standards": ["L.K.5.a", "PK.CS"],

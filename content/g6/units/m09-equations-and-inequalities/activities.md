@@ -26,11 +26,11 @@ Spread the number cards face up. Players take turns as the writer and the hunter
 
 **You need:** up to five envelopes, about 40 paper clips or dry beans, paper, a pencil, a one-minute timer
 
-The setter secretly fills envelopes (every envelope in a round holds the same number) and lays out two sides of the table that match, such as one envelope and 7 clips against 19 clips, or four envelopes against 28 clips. The solver starts the timer, writes the equation (x + 7 = 19, or 4x = 28) and solves it by doing the same thing to both sides before time runs out. Then the solver opens one envelope. A right answer in time scores 2 points for the solver; a wrong or late answer scores 1 point for the setter. Swap roles each round. First to 10 wins. Setters choose how hard to make it: more envelopes and bigger piles make the solver's minute tight.
+The setter secretly fills envelopes (every envelope in a round holds the same number) and lays out two sides of the table that match, such as one envelope and 7 clips against 19 clips, or four envelopes against 20 clips. The solver starts the timer, writes the equation (x + 7 = 19, or 4x = 20) and solves it by doing the same thing to both sides before time runs out. Then the solver opens one envelope. A right answer in time scores 2 points for the solver; a wrong or late answer scores 1 point for the setter. Swap roles each round. First to 10 wins. Setters choose how hard to make it: more envelopes and bigger piles make the solver's minute tight.
 
 **Make it easier:** Use only addition puzzles with one envelope, and answers under 10.
 
-**Make it harder:** Say each clip stands for 0.25 kilogram and write and solve the equation in kilograms (28 clips are 7 kilograms, so 4x = 7 and x = 1.75 kilograms).
+**Make it harder:** Say each clip stands for 0.25 kilogram and write and solve the equation in kilograms (20 clips are 5 kilograms, so 4x = 5 and x = 1.25 kilograms).
 
 ## Story Swap
 

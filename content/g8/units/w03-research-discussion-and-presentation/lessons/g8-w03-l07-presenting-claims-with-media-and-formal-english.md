@@ -42,7 +42,7 @@ Second, and this is the point I most want you to remember: much smaller storms h
 
 Some people say this is too rare to worry about. But in 2012, a cloud about as strong as the 1859 one crossed Earth's path roughly a week after Earth had passed that spot. Rare is not the same as impossible.
 
-So what protects us? A satellite called DSCOVR, about a million miles away, gives forecasters about 15 to 60 minutes of warning. In that time, power companies can adjust their grids. After 1989, Quebec strengthened its grid, and it is better prepared today.
+So what protects us? A satellite called SOLAR-1, about a million miles away, gives forecasters about 15 to 60 minutes of warning. In that time, power companies can adjust their grids. After 1989, Quebec strengthened its grid, and it is better prepared today.
 
 [Back to Slide 2, the timeline.] Remember these four dates. A storm like 1859 is coming someday. The real question is whether our grid will be ready. Warnings and a stronger grid are how we get there.
 
@@ -110,7 +110,7 @@ Your child answers on the printed page with the model beside them. Items 7 and 8
 3. A signal phrase ("this is the point I most want you to remember"), a map that shows the evidence, reasoning that links 1989 to today, and the timeline repeated in the conclusion.
 4. 48 ÷ 18 is about 2.7, so about 2.7 times faster than a two-day cloud. 96 ÷ 18 is about 5.3, so about 5.3 times faster than a four-day cloud.
 5. For example: "If the power fails, hospitals and other essential services would face serious problems."
-6. For example: a photo of a power transformer, shown when Jordan explains how storms damage the grid, which clarifies what a transformer is; or a short chart of how many minutes of warning DSCOVR gives, which strengthens the protection point.
+6. For example: a photo of a power transformer, shown when Jordan explains how storms damage the grid, which clarifies what a transformer is; or a short chart of how many minutes of warning SOLAR-1 gives, which strengthens the protection point.
 7. Answers vary. Look for a one-sentence claim, points that each support it with evidence and reasoning, a fair objection with an answer, a conclusion that returns to the claim, and media each tied to a moment and a purpose.
 8. Answers vary. Look for a focused, coherent talk with salient points emphasized, relevant evidence and well-chosen details, eye contact, enough volume and clear pronunciation, media integrated and explained, formal English, and a simple, true explanation for the young listener.
 

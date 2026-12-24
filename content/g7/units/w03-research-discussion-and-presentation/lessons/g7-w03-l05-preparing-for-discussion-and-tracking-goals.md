@@ -87,7 +87,7 @@ About 15 minutes.
 
 **Say:** "'Have a good talk' isn't a goal. What should be done by minute 5? With two of us, which roles do we really need?"
 
-**Your child:** Rules like "Challenge ideas, not people" and "It's okay to change your mind." Goal cards like "By minute 5: the strongest reason on each side" and "By minute 14: each position and the evidence that mattered most." Many children want all five roles. Ask "Who records while you facilitate and track?" Two people usually need only facilitator and progress tracker (your child) plus evidence checker (you).
+**Your child:** Rules like "Challenge ideas, not people" and "It's okay to change your mind." Goal cards like "By minute 5: the strongest reason on each side" and "By minute 9: each position and the evidence that mattered most." Many children want all five roles. Ask "Who records while you facilitate and track?" Two people usually need only facilitator and progress tracker (your child) plus evidence checker (you).
 
 ### Step 5. Talk: move the goal cards (10 min)
 

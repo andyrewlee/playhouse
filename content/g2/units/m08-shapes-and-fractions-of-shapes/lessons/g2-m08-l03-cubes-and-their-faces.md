@@ -97,8 +97,8 @@ The app game shows solids drawn flat, so some faces hide. Keep the paper cube ne
 ## If your child is ready for more
 
 - Count the edges (12) and corners (8) of the die, and explain a way to count that misses none.
-- Draw a different pattern of 6 squares that folds into a cube and test it. (A row of 6 won't work. Why?)
-- Stack 8 small cubes into a bigger cube. "Is it a cube? How many small squares cover one big face?"
+- Draw a different pattern of 6 squares that folds into a cube and test it. (A row of 6 won't work: it wraps around and leaves two sides open.)
+- Stack 8 small cubes into a bigger cube. "Is it a cube? How many small squares cover one big face?" (Yes; 4.)
 
 ## Computer science twist
 
@@ -143,7 +143,7 @@ Take turns being the curator. The curator has one minute to fetch an exhibit fro
 
 **You need:** 8 sugar cubes or small building blocks
 
-Your child builds a bigger cube from the 8 small ones (2 on every edge) and proves it is a cube by checking all 6 big faces. Then they make a tower of 4 in a row and explain why it's not a cube. Last challenge: "Can you make a cube from 4 blocks? From 6?"
+Your child builds a bigger cube from the 8 small ones (2 on every edge) and proves it is a cube by checking all 6 big faces. Then they make a tower of 4 in a row and explain why it's not a cube. Last challenge: "Can you make a cube from 4 blocks? From 6?" (No. The next cube up from 1 block takes 8.)
 
 ## Connect to life
 

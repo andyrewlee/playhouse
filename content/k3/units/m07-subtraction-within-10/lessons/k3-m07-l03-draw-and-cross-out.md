@@ -49,7 +49,7 @@ Before your child comes, draw Teddy's "cupcake picture" on paper: 7 circles, a g
 
 ### Step 3. Draw, X, count: three paper stories (4 min)
 
-**Do:** No crackers now. Tell three stories. Your child draws the start in pencil, crosses out with the red crayon and counts the ones left. "5 kites, 2 fly away." "9 grapes, she eats 4." "6 ducks, all 6 swim away."
+**Do:** No crackers now. Tell three stories. Your child draws the start in pencil, crosses out with the red crayon and counts the ones left. "5 kites, 2 fly away." "9 grapes, Mia eats 4." "6 ducks, all 6 swim away."
 
 > **Say:** "Draw the start first. Now cross out the ones that go away. How many have no X?"
 
@@ -109,7 +109,7 @@ On day 2, play Last Crumb (below), then do the printable page. In the app your c
 
 **You need:** paper, a pencil, a red crayon, counters for checking
 
-You are the drawing robot. Draw three stories, each with one bug. "9 grapes, she eats 4": draw 9 circles but X 5, and say 4 are left (bug in the X step). "6 fish, 2 swim away": draw 6, X 2, then count all 6 (bug in the count step). "10 cookies, Dad takes 4": draw only 9, X 4 and say 5 (bug in the draw step). For each one your child says which step went wrong and fixes it. Then they draw one with a bug for you.
+You are the drawing robot. Draw three stories, each with one bug. "9 grapes, Mia eats 4": draw 9 circles but X 5, and say 4 are left (bug in the X step). "6 fish, 2 swim away": draw 6, X 2, then count all 6 (bug in the count step). "10 cookies, Dad takes 4": draw only 9, X 4 and say 5 (bug in the draw step). For each one your child says which step went wrong and fixes it. Then they draw one with a bug for you.
 
 > **Say:** "Beep. I draw it, X it and count it, but I got this one wrong. Was it the drawing, the X-ing or the counting?"
 

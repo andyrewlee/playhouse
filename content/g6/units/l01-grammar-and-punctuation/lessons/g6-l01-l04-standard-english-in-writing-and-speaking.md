@@ -143,7 +143,7 @@ Play a careless grammar checker. Read sentences aloud and give its messages: for
 
 **You need:** 6 slips with situations (a text to a friend, a speech to the school board, a radio news report, a note to a grandparent, a job application, a locker-room cheer), 6 slips with news ("We won the game," "The dog ate my homework," "The store is closed today"), paper for the score
 
-Put the two piles face down. On your turn, draw one situation and one piece of news and say the news in a way that fits the situation, in two sentences. You may slip in one sentence that's in the wrong style on purpose, or play it straight. The listener names the style (standard or casual) and calls "Switcheroo!" if they think you slipped. A correct call scores the listener 2 points; a wrong "Switcheroo!" call gives you 1 point; a slip that sneaks past scores you 2. Most points after six turns each wins. The choice that matters: risk a slip for 2 points, or play it straight and wait for your opponent to make a wrong call.
+Put the two piles face down. On your turn, draw one situation and one piece of news and say the news in a way that fits the situation, in two sentences. You may slip in one sentence that's in the wrong style on purpose, or play it straight. The listener names the style (standard or casual) and calls "Switcheroo!" if they think you slipped. A correct call scores the listener 2 points; a wrong "Switcheroo!" call gives you 1 point; a slip that sneaks past scores you 2. When a pile runs out, shuffle it and use it again. Most points after six turns each wins. The choice that matters: risk a slip for 2 points, or play it straight and wait for your opponent to make a wrong call.
 
 ### Editing toolkit relay (8 min)
 

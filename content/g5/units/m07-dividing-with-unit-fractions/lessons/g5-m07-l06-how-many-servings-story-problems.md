@@ -136,7 +136,7 @@ Write a program together: "IF an amount is split equally among people or parts, 
 
 **You need:** the 5 story cards plus 3 new ones from each player (write some tricky ones, like the dog food), 20 dried beans for each player, a slip of paper for each player with S on one side and F on the other
 
-Shuffle the story cards face down, with a bank of 20 beans in the middle. Flip a story and read it aloud. Each player secretly turns their slip to S (sharing) or F (how many fit) and pushes 1, 2 or 3 beans forward as a bet. Reveal, then both write the equation and the answer with its unit. Right kind and right answer: take your bet back plus that many from the bank. Otherwise your bet goes to the bank. After the last card, the most beans wins. The choice is the bet: big on a story you're sure of, small on a tricky one.
+Shuffle the story cards face down, with a bank of 20 beans in the middle. Flip a story and read it aloud. Each player secretly turns their slip to S (sharing) or F (how many fit) and pushes 1, 2 or 3 beans forward as a bet. Reveal, then both write the equation and the answer with its unit. Right kind and right answer: take your bet back plus that many from the bank. Otherwise your bet goes to the bank. After the last card, or when the bank is empty, the most beans wins. The choice is the bet: big on a story you're sure of, small on a tricky one.
 
 ### Gift Bow Workshop (8 min)
 

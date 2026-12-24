@@ -1,6 +1,6 @@
 # Unit 4 activities: Food & Garden
 
-Hands-on games for **Day 3** of each lesson, the week 4 review days, and any time your child wants to play again. Each one takes 5 to 15 minutes and uses things from your kitchen or garden plus the K2 printables. Pick what your child enjoys; asking for the same game again is good practice, not wasted time.
+Hands-on games for **Day 3** of each lesson, the week 4 review days, and any time your child wants to play again. Each one takes 5 to 15 minutes and uses things from your kitchen or garden plus the Pre-K 4 printables. Pick what your child enjoys; asking for the same game again is good practice, not wasted time.
 
 A few reminders for every game:
 - Let your child lead the play while you steer with questions. That kind of guided play is how these games are meant to run [Weisberg et al. 2016].
@@ -171,7 +171,7 @@ A few reminders for every game:
 1. Before each shake, each player calls a color: red or yellow. That's your color this round.
 2. Put 6 to 10 counters in a cup. **Say:** "Shake, shake, shake... spill!" Your child spills them onto the table.
 3. Put them in the egg carton, top row first, reds first, then yellows. **Say:** "How many in all? How do you see it?" **Listen for:** "8: a full row and 3 more" or "5 red and 3 yellow."
-4. **Say:** "Are there more red or more yellow?" Whoever called the color with more wins the round and takes a bean for their pile.
+4. **Say:** "Are there more red or more yellow?" Whoever called the color with more wins the round and takes a bean for their pile. The same number of each? Shake again.
 5. **Say:** "How many empty cups? How many more to make 10?"
 6. Play 5 or 6 shakes. The player with the bigger bean pile at the end does the last, extra-loud shake.
 
@@ -213,6 +213,7 @@ A few reminders for every game:
 
 **Make it easier:** Just ask "Is it taller or shorter than last time?" and look together.
 **Make it harder:** Grow 2 cups (one in the sun, one in a dark cupboard) and compare which grows taller. Count how many marks you've made.
+**Safety:** These beans are for looking, not tasting. Raw kidney beans can make a child sick.
 **Why it works:** Comparing the same plant to a marked strip week after week shows that "taller" means comparing to something, and ties counting days to a real reason.
 
 ## Sprout, Sprout, Freeze!

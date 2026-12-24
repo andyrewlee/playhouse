@@ -18,14 +18,14 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Fifteen minutes, the night before. Count 10 cereal pieces into each of 10 paper cups. Blow up 6 balloons and write a fact on each: 2 + 3, 4 - 1, 5 - 5, 1 + 3, 3 + 2, 5 - 2. Lay the hundred chart on the floor and set out the equation cards. Make a certificate naming three things your child learned this year. Have them "I can" record page and some music they love.
+Fifteen minutes, the night before. Count 10 cereal pieces into each of 10 paper cups. Blow up 6 balloons and write a fact on each: 2 + 3, 4 - 1, 5 - 5, 1 + 3, 3 + 2, 5 - 2. Lay the hundred chart on the floor and set out the equation cards. Make a certificate naming three things your child learned this year. Have their "I can" record page and some music they love. Keep the balloons out of reach when you're done, and throw away the pieces if one pops, because a child can choke on them.
 
 ## Questions to ask
 
 - **Warm-up:** "Here are 10 cups. How many cereal pieces do you think there are in all?" Any guess is fine; you'll count them by tens together.
 - **Ask, don't tell:** "How did you know 3 plus 2 so fast? Did you count, or just know?" "Counting by tens, what comes after 90?" Then a mistake to catch: "Teddy says 80, 90, 91. Is Teddy right? How do you know?"
 - **If your child is stuck:** For a fact, show it on their fingers: "Put up 4. Now fold down 1. How many are still up?" For counting: "Say the last three numbers again, and the next one will come." Show them, then let them do the next one themselves.
-- **When they get it right:** "Show me another way to make 5." Then your child's the teacher: "Ask me a fact and check my answer."
+- **When they get it right:** "Show me another way to make 5." Then your child is the teacher: "Ask me a fact and check my answer."
 - **Come back to it:** Over the summer, count to 100 by tens in the car once a week. Two weeks from now, ask "How many more?" at snack time and see what your child remembers.
 
 ## Day 1: Teach, step by step (about 15 minutes)
@@ -38,7 +38,7 @@ Fifteen minutes, the night before. Count 10 cereal pieces into each of 10 paper 
 
 > **Say:** "Each cup has 10. There are 10 cups. How many pieces do you think there are in all? Make a guess."
 
-**Your child says or does:** Guesses range from "20" to "a million". Write them guess on the certificate's back: "Let's find out."
+**Your child says or does:** Guesses range from "20" to "a million". Write their guess on the certificate's back: "Let's find out."
 
 ### Step 2. Count by tens: tap each cup (3 min)
 
@@ -50,9 +50,9 @@ Fifteen minutes, the night before. Count 10 cereal pieces into each of 10 paper 
 
 ### Step 3. Parade: by ones on the hundred chart (4 min)
 
-**Do:** Music on low. Your child walks along the hundred chart counting by ones, jumping on each number that ends in zero.
+**Do:** Music on low. Your child marches around the hundred chart, counting by ones, while you slide a finger along the numbers. They jump at each number that ends in zero.
 
-> **Say:** "Now the long way, by ones, all the way to 100. Jump every time you land on a ten."
+> **Say:** "Now the long way, by ones, all the way to 100. Jump every time you get to a ten."
 
 **Your child says or does:** They count. Slips usually come at the turn of a ten: "...28, 29, 20" or "39, 50". Don't stop the parade. Say the right number with them as they walk and keep going.
 

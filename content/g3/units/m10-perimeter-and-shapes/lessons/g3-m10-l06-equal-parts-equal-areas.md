@@ -13,7 +13,7 @@ This lesson ties fractions (unit 6) to area (unit 9). Until now your child mostl
 About 5 minutes.
 
 - Make two slices of toast, or use two tortillas, and have a knife for you.
-- On grid paper, draw four rectangles that are 4 squares by 3 squares, and one square that is 4 squares by 4 squares.
+- On grid paper, draw five rectangles that are 4 squares by 3 squares, and one square that is 4 squares by 4 squares.
 - On another sheet, draw a 4 by 4 square split into a 4 by 2 rectangle and two 2 by 2 squares (three parts that are not equal).
 - Have 12 pennies or dry beans, Teddy, crayons, scissors, a ruler and a pencil.
 

@@ -75,7 +75,7 @@ Your child works the printed page and writes an estimate before anything else on
 2. Is 2/15 closest to 0, 1/2 or 1?
 3. Is 11/12 closest to 0, 1/2 or 1?
 4. A smoothie uses 1/2 cup of yogurt and 3/8 cup of berries. Estimate: will it all fit in a 1 cup measure?
-5. Zainab walked 7/8 mile to school and 5/6 mile home the long way. Estimate: did Zainab walk more or less than 2 miles?
+5. Zainab walked 7/8 mile to school and 5/6 mile home a shorter way. Estimate: did Zainab walk more or less than 2 miles?
 6. Estimate 2 1/8 + 3 4/5.
 7. Wren says 2/7 + 1/2 = 3/9. Use a benchmark to explain why that can't be right, then find the right answer.
 8. Pia says 5/6 - 1/3 = 4/3. Is that reasonable? Then find the right answer.

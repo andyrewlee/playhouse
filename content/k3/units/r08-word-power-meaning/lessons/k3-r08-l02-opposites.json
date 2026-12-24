@@ -75,7 +75,7 @@
     "worksheets": [
       {
         "title": "Opposites Match",
-        "instructions_parent": "Name every picture with your child's first. For the matching item, they draw a line from each picture to its opposite and say both words. For the circling items, read the direction; they circle the picture that is the opposite. For the drawing, they draw a full cup and an empty cup (or a full and empty basket), and you write 'full' and 'empty' under them as they say the words.",
+        "instructions_parent": "Name every picture with your child first. For the matching item, they draw a line from each picture to its opposite and say both words. For the circling items, read the direction; they circle the picture that is the opposite. For the drawing, they draw a full cup and an empty cup (or a full and empty basket), and you write 'full' and 'empty' under them as they say the words.",
         "items": [
           {
             "type": "match-lines",
@@ -85,12 +85,12 @@
           },
           {
             "type": "circle-picture",
-            "prompt": "Circle the opposite of night.",
+            "prompt": "Circle the picture that shows the opposite of night.",
             "pictures": ["moon", "sun", "star"]
           },
           {
             "type": "circle-picture",
-            "prompt": "Circle the opposite of laugh.",
+            "prompt": "Circle the picture that shows the opposite of laugh.",
             "pictures": ["clap", "cry", "dance"]
           },
           {"type": "draw-box", "prompt": "Draw something full. Draw something empty.", "lines": 1},
@@ -123,11 +123,11 @@
       {
         "type": "sort",
         "say": "Match each picture to its opposite.",
-        "bins": [{"picture": "slow-snail"}, {"picture": "cry"}, {"picture": "moon"}],
+        "bins": [{"picture": "slow-snail"}, {"picture": "cry"}, {"picture": "moon", "text": "night"}],
         "items": [
           {"picture": "fast-cheetah", "bin": 0},
           {"picture": "laugh", "bin": 1},
-          {"picture": "sun", "bin": 2}
+          {"picture": "sun", "text": "day", "bin": 2}
         ],
         "hints": [
           "Act out the first picture. What is the other way?",
@@ -191,21 +191,21 @@
       },
       {
         "type": "choose",
-        "say": "Listen to the sentence and tap the picture that shows the opposite. The snowman is cold. Tap something that is the opposite of cold. Which is hot?",
+        "say": "Listen to the sentence and tap the picture that shows the opposite. The snowman is cold. Tap something that is the opposite of cold.",
         "options": [{"picture": "snowflake"}, {"picture": "fire"}, {"picture": "ice"}],
         "answer": 1,
         "hints": ["What is the word in the sentence?", "Which picture is the other way from that?"]
       },
       {
         "type": "choose",
-        "say": "The mouse is little. Tap something that is the opposite of little. Which is big?",
+        "say": "The mouse is little. Tap something that is the opposite of little.",
         "options": [{"picture": "big-elephant"}, {"picture": "ant"}, {"picture": "bee"}],
         "answer": 0,
         "hints": ["What is the word in the sentence?", "Which picture is the other way from that?"]
       },
       {
         "type": "choose",
-        "say": "Mia felt sad. Then her friend came to play. Tap the picture that shows the opposite of sad. Which is happy?",
+        "say": "Mia felt sad. Then her friend came to play. Tap the picture that shows the opposite of sad.",
         "options": [{"picture": "cry"}, {"picture": "happy"}, {"picture": "sleepy"}],
         "answer": 1,
         "hints": ["What is the word in the sentence?", "Which picture is the other way from that?"]

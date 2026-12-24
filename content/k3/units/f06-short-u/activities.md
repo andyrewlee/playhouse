@@ -80,7 +80,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 1. Each player gets a set of tiles: b, h, c, g, t, p and the four vowels a, i, o, u.
 2. The actor builds a word behind a book where the other player can't see it: b_g, h_t or c_p with any vowel (bag, bug, big, hat, hut, hot, cap, cup and so on).
 3. The actor makes the toy act the word out: carry a bag, crawl like a bug, stretch tall and big, pat a hat on its head, hide under a hut of hands.
-4. The guesser builds the word they think it is with their own tiles and read it aloud. Lift the book. If the two words match, the guesser scores a point.
+4. The guesser builds the word they think it is with their own tiles and reads it aloud. Lift the book. If the two words match, the guesser scores a point.
 5. Swap jobs each round. The first to 5 points wins. The choice is the actor's: which vowel to pick, and how to act it so the other player can tell big from bug.
 
 **What your child learns:** They read words that look almost the same and tell them apart by the vowel in the middle. (RF.K.3d, RF.K.3b)

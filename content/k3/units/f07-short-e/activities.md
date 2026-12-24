@@ -46,7 +46,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 **How to play**
 
-1. Put a short e word in each egg of one color (hen, red, ten, pen, bed, net) and a mix of other vowels in the other color (wet, jet, leg, cup, pig, fox). Hide the one-color eggs far away, such as at the back of the yard, and the mixed eggs close by.
+1. Put a short e word in each egg of one color (hen, red, ten, pen, bed, net) and a mix of short e words and other words in the other color (wet, jet, leg, cup, pig, fox). Hide the one-color eggs far away, such as at the back of the yard, and the mixed eggs close by.
 2. Two players. On your turn, run and bring back one egg of either color, crack it open at your nest and read the word.
 3. A short e word you read right is worth 2 points. Any other word is worth 1 point if you read it and name its middle sound.
 4. The choice: a far egg is a sure 2 points but a long run, a near egg is quick but could be worth 1. Whoever has the most points when all the eggs are home wins.

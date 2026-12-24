@@ -13,7 +13,7 @@ Last lesson your child found a line of symmetry. Now they find every one, which 
 About 10 minutes.
 
 - Have two square paper napkins, or two squares cut from paper.
-- With a ruler, draw and cut out a long rectangle, a leaning rhombus (4 equal sides, no square corners), a leaning parallelogram (no square corners, two longer sides), a triangle with 3 equal sides, and a circle traced from a cup.
+- With a ruler, draw and cut out a long rectangle, a leaning rhombus (4 equal sides, no square corners), a leaning parallelogram (no square corners, two longer sides), a triangle with 3 equal sides, and a circle traced from a cup. (Lesson 4's paper shapes work here, and so do the tricks in its Prep.)
 - Write the capital letters A, B, C, E, H, I, N, S, X and Z large in block letters with a ruler. Keep the sheet face down until Step 4.
 - Put out thin paper, scissors, a ruler, a pencil and a small mirror if you have one.
 
@@ -61,7 +61,7 @@ About 10 minutes.
 
 ### Step 5. Spot the pattern: regular shapes (6 min)
 
-**Do:** Your child folds the triangle with 3 equal sides from each corner to the middle of the opposite side, then folds the circle in half through its center several different ways.
+**Do:** Your child folds the triangle with 3 equal sides so the crease runs through one corner and the middle of the side across from it, does the same from each corner, then folds the circle in half through its center several different ways.
 
 **Say:** "The square has 4 equal sides and 4 lines. How many lines does the triangle have? What do you notice? What about the circle?"
 
@@ -141,7 +141,7 @@ Divide the sheet into four boxes: 0 lines, 1 line, 2 lines and more than 2 lines
 
 **You need:** square paper, scissors, a pencil
 
-Fold a square in half corner to corner, then in half again, then once more. Before cutting, your child writes a guess for how many lines of symmetry the snowflake will have. Cut small notches along the folded edges and open it. Your child counts the creases where the design matches on both sides and compares with the guess. Then fold one more time before cutting and predict again: more lines or fewer?
+Fold a square in half corner to corner, then in half again, then once more. Before cutting, your child writes a guess for how many lines of symmetry the snowflake will have. Cut small notches along the folded edges and open it. Your child counts the creases where the design matches on both sides and compares with the guess. Then fold one more time before cutting and predict again: more lines or fewer? (Three folds give 4 lines, and four folds give 8.)
 
 ## Connect to life
 

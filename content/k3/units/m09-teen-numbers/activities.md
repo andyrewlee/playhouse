@@ -208,7 +208,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 1. Tape the cards for 11 to 19 on the floor in a mixed-up scatter.
 2. Your child hops from card to card in counting order, saying each number as they land: 11, 12, 13...
 3. Pick the cards up and your child lays them back down in a straight line, in order, like a path.
-4. Stand on two different cards. "Who is on the greater number? How do you know?" (Both have one ten, so look at the ones.) The one on the greater number calls the next two squares.
+4. Stand on two different cards. "Who is on the greater number? How do you know?" (Both have one ten, so look at the ones.) The one on the greater number calls the next two cards.
 5. Finish by hopping backward from 19 to 11.
 
 **What your child learns:** They order and compare teen numbers using what they know about tens and ones. (K.NBT.A.1, K.CC.C.6)

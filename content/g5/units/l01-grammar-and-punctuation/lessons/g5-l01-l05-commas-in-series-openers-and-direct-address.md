@@ -70,7 +70,7 @@ About 7 minutes.
 
 **Say:** "Point to each comma and tell me its job."
 
-**Your child:** "Yes, Dad, after soccer we need water, oranges, and towels, don't we?" Then: "After yes. Around Dad. After the opener. In the list. Before the tag." If a comma has no job, ask "What is this one doing?" and let them take it out.
+**Your child:** "Yes, Dad, after soccer, we need water, oranges, and towels, don't we?" Then: "After yes. Around Dad. After the opener. In the list. Before the tag." If a comma has no job, ask "What is this one doing?" and let them take it out.
 
 ## Day 2: Practice
 

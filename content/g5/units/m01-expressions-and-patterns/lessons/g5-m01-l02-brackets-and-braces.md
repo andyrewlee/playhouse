@@ -93,7 +93,7 @@ In the app game, before each tap, ask "Which bag do you open first?"
 
 ## If your child is ready for more
 
-- Try four layers: 2 × {3 + [4 × (5 - 1)] - 7} = 24.
+- Try three layers with more steps: 2 × {3 + [4 × (5 - 1)] - 7} = 24.
 - Ask for a layered expression with a value of exactly 100 that uses all three kinds of marks.
 - Give a story with the brackets in the wrong place ("add 2 and 3, multiply by 4, then add 1" written as 2 + [3 × 4] + 1) and have your child fix it to [(2 + 3) × 4] + 1 = 21.
 

@@ -111,7 +111,7 @@ After the page, play the app's game. Before each tap, your child says the root w
 
 **You need:** the four labeled envelopes, the family word cards and three blank cards
 
-Your child is the computer in charge of the file: the four envelopes with the cards inside. You make requests. Search: "Read me every word in the play family." Add: "Store a new word, playmate." Your child writes it on a blank card and files it. Change: "Change helpful to helpless." Then sneak a mistake in: put actor in the help envelope. Your child searches, finds the misfiled card and moves it. Last, delete: "This word isn't in any family: lamp. Remove it."
+Your child is the computer in charge of the file: the four envelopes with the cards inside. You make requests. Search: "Read me every word in the play family." Add: "Store a new word, playmate." Your child writes it on a blank card and files it. Change: "Change helpful to helped." They write the new card and swap it for the old one. Then sneak a mistake in: put actor in the help envelope. Your child searches, finds the misfiled card and moves it. Last, delete: write lamp on a card and slip it into an envelope. "One word isn't in any family. Find it and remove it."
 
 > **Say:** "One word is stored in the wrong place in your file. Can you find it? How do you know where it belongs?"
 
@@ -143,7 +143,7 @@ Shuffle the family word cards and deal four to each player. Put the rest face do
 
 ### Package root hunt (8 min)
 
-**You need:** cereal boxes, snack bags, cleaning bottles or toy boxes from around the house, and a pencil
+**You need:** cereal boxes, snack bags or toy boxes from around the house, and a pencil (hold any cleaning bottles yourself)
 
 Your child hunts the kitchen and toy shelf for long words printed on packages: refillable, colorful, helpful, flavorful, washable, unbreakable. For each one, they read it, circle the root with a pencil (or point to it on a box you're keeping) and tell what the whole word means. Add the best finds to the family house drawing.
 

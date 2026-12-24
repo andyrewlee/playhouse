@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Today your child begins writing their story themselves, one sentence under each sketch. The new skill is marking where sentences begin and end: a capital letter at the start, a period at the end, and a capital I. They also learn the names and jobs of the three end marks, so they notice them when they read.
+Today your child begins writing their story themselves, starting with the sentence for the first sketch. They write the other two next lesson. The new skill is marking where sentences begin and end: a capital letter at the start, a period at the end, and a capital I. They also learn the names and jobs of the three end marks, so they notice them when they read.
 
 ## Why it matters
 
@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Write a note "from Teddy" with no capitals and no periods: "i see a cat the cat can run". Cut out the sentence builder cards for "the dog can run" and "I see a cat", plus the capital T, period, question mark and exclamation point cards. Have a green crayon (Big Cap) and a red one (Dot), and your child's lesson 2 sketches and sticky notes. For day 2, draw a big. ? and ! on three cards and find 10 dry beans or buttons. Read The Sentence Train once to yourself.
+Five minutes. Write a note "from Teddy" with no capitals and no periods: "i see a cat the cat can run". Cut out the sentence builder cards for "the dog can run" and "I see a cat", plus the capital T, period, question mark and exclamation point cards. Have a green crayon (Big Cap) and a red one (Dot), and your child's lesson 2 sketches and sticky notes. For day 2, draw a big . ? and ! on three cards and find 10 dry beans or buttons. Read The Sentence Train once to yourself.
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
@@ -33,7 +33,7 @@ Five minutes. Write a note "from Teddy" with no capitals and no periods: "i see 
 
 ### Step 2. Listen: The Sentence Train (3 min)
 
-**Do:** Read the story, rushing the tangled train in one breath again. Then draw. ? and ! big on paper and name each one in its own voice: flat for a period, rising for a question, excited for an exclamation point.
+**Do:** Read the story, rushing the tangled train in one breath again. Then draw . ? and ! big on paper and name each one in its own voice: flat for a period, rising for a question, excited for an exclamation point.
 
 > **Say:** "Who rides at the front of every sentence? Who rides at the end? Say each mark's name with me, in its voice."
 
@@ -49,13 +49,13 @@ Five minutes. Write a note "from Teddy" with no capitals and no periods: "i see 
 
 ### Step 4. Write: your child's First sentence under sketch 1 (5 min)
 
-**Do:** Your child copies their First sentence from the sticky note under their first sketch, stretching any new words by sounds. Watch how they form letters. Then they do the train check with their finger: Big Cap at the front? Every I tall? Spaces between words? Dot at the back?
+**Do:** Read your child their First sentence from the sticky note, then turn the note over. They write the sentence under their first sketch, stretching any new words by sounds. Watch how they form letters. Then they do the train check with their finger: Big Cap at the front? Every I tall? Spaces between words? Dot at the back?
 
 > **Say:** "Big Cap first! ... Now check your train. Touch each part as you check it."
 
-**Your child says or does:** They write "First I went owtsid with Grandpa" and stops at the edge of the paper with no period. "Where does your idea stop? Dot goes there, even at the edge."
+**Your child says or does:** They write "First I went owtsid with Grandpa" and stop at the edge of the paper with no period. "Where does your idea stop? Dot goes there, even at the edge."
 
-*Tip:* If your child forms a letter from the bottom up, show the starting dot once on the handwriting page, then let them keep going. Leave their sound spellings alone today.
+*Tip:* If your child forms a letter from the bottom up, show the starting dot once on the handwriting page, then let them keep going. Leave their sound spellings alone today. On the printed frame the word First is already there, so they write what comes after it.
 
 ### Step 5. Read it back: stop at the dot (1 min)
 
@@ -65,7 +65,7 @@ Five minutes. Write a note "from Teddy" with no capitals and no periods: "i see 
 
 ## Day 2: Practice
 
-Day 2 starts with Mark Slap (below). Then your child writes them Next and Last sentences under their other two sketches, with a train check after each. The printable page and the app come last.
+Day 2 starts with Mark Slap (below). Then your child reads you their First sentence, does the train check once more and fixes anything they find. Their Next and Last sentences wait for the next lesson. Do the check for understanding here too. The printable page and the app come last.
 
 ### Worksheet: Fix the Sentence Train
 
@@ -73,10 +73,10 @@ Day 2 starts with Mark Slap (below). Then your child writes them Next and Last s
 
 **What is on the page (with answers):**
 
-1. Your child reads “I see a big pig.” Read it. Circle the capital and the period. Draw it.
-2. Your child reads “We can go on the bus.” Read it. Circle the capital and the period. Draw it.
-3. Fix it! Make the first letter a capital and add a period:   i like my cat
-4. Fix it! Make the first letter a capital and add a period:   my dog can run
+1. Your child reads “I see a big pig.” Read it. Circle the capital and the period. Draw it. Answer: circle the I and the dot at the end. A big pig.
+2. Your child reads “We can go on the bus.” Read it. Circle the capital and the period. Draw it. Answer: circle the W and the dot at the end. People on a bus.
+3. Fix it! Make the first letter a capital and add a period:   i like my cat Answer: I like my cat.
+4. Fix it! Make the first letter a capital and add a period:   my dog can run Answer: My dog can run.
 5. The word I is always a capital. I I I I
 6. Write a sentence from your story. Check: capital at the start, spaces, period at the end.
 
@@ -115,7 +115,7 @@ You are a reading machine that follows only the marks: it stops at a period, goe
 
 ## Check for understanding
 
-- **How:** On day 2, your child fixes 'the cat is fat', names. ? and !, and writes 'I can go.' as you say it.
+- **How:** On day 2, your child fixes 'the cat is fat', names . ? and !, and writes 'I can go.' as you say it.
 - **Look for:** A capital T and a period; at least 2 of the 3 marks named; a capital I and a period in the dictated sentence.
 - **Mastery:** 3 of 4 check items, including writing the dictated sentence with a capital and period.
 - **If not yet:** Do one train check a day on a sentence you write together (the morning message, a fridge note) for a week.
@@ -123,7 +123,7 @@ You are a reading machine that follows only the marks: it stops at a period, goe
 ## Quick check
 
 1. Show 'the cat is fat' written without a capital or period. 'What does this train need?' **Answer:** A capital T at the start and a period at the end.
-2. Point to. then ? then ! 'What is each one called?' **Answer:** Period, question mark, exclamation point (2 of 3 is a pass).
+2. Point to . then ? then ! 'What is each one called?' **Answer:** Period, question mark, exclamation point (2 of 3 is a pass).
 3. 'Write: I can go.' **Answer:** Capital I, finger spaces, a period at the end (spelling of 'can' and 'go' may vary).
 4. 'Show me the capital and the period in your story sentence.' **Answer:** Points to the capital at the start and the period at the end.
 
@@ -133,7 +133,7 @@ You are a reading machine that follows only the marks: it stops at a period, goe
 
 ### Mark Slap (5 min)
 
-**You need:** three cards with a big. ? and ! drawn on them, 10 dry beans or buttons
+**You need:** three cards with a big . ? and ! drawn on them, 10 dry beans or buttons
 
 Two players. Lay the three cards in the middle and the beans in a pile. Take turns being the speaker. The speaker picks a short sentence that could take any mark ("You ate it", "The cat is here", "We can go") and says it in one voice: calm and dropping for a period, rising for a question, big and excited for an exclamation point. The listener slaps the matching card. A right slap wins the listener a bean. If the speaker uses the same mark three times in a row, the listener gets a bonus bean, so the speaker has to choose and mix them up. The first to 5 beans wins.
 
@@ -141,7 +141,7 @@ Two players. Lay the three cards in the middle and the beans in a pile. Take tur
 
 **You need:** a cereal box or a junk-mail flyer for each player, a green and a red crayon each, a one-minute song
 
-Two players race while the song plays. Hunt your box or flyer for sentence trains with both ends: a capital at the front and an end mark at the back. Circle the capital in green and the end mark in red. A big title with no end mark ("CRUNCHY OATS") doesn't count, so decide before you circle. When the song stops, each player reads one of their trains aloud, and the most whole trains wins.
+Two players race while the song plays. Hunt your box or flyer for sentence trains with both ends: a capital at the front and an end mark at the back. Circle the capital in green and the end mark in red. A big title with no end mark ("CRUNCHY OATS") doesn't count, so decide before you circle. When the song stops, you read each player's circled trains aloud, stopping at every end mark. The most whole trains wins.
 
 ## Read-aloud
 

@@ -145,7 +145,7 @@ Write a tiny program on a card with poor names: "a = 1.25, b = 6, c = a × b, sh
 
 **You need:** 10 index cards, a marker, paper for each player, a calculator for checking
 
-Make 8 price cards written as equations, such as "c = 0.75n (granola bars)", "c = 1.25n (juice boxes)", "c = 2n (gum)", "c = 0.5n (stickers)", "c = 1.5n (apples)", "c = 2.5n (notebooks)", and two trap cards with a fee, "c = 0.5n + 1 (delivered stickers)" and "c = 2n + 1 (gift-wrapped gum)". Lay four face up. On your turn, pick a card and a number from 1 to 4, say the equation with your number in it, and add that cost to your running total. Before buying, say whether the card is proportional; a wrong call loses the turn. Replace the card from the deck. The first player to reach exactly $10.00 wins; going over $10 means your total drops back to $5. The choice is which card and how many: with $7.75 spent, you need $2.25, so what will get you there?
+Make 8 price cards written as equations: "c = 0.25n (gumballs)", "c = 3n (sandwiches)", "c = 0.75n (granola bars)", "c = 1.25n (juice boxes)", "c = 2n (gum)", "c = 0.5n (stickers)", "c = 1.5n (apples)", "c = 2.5n (notebooks)". Add two trap cards with a fee, "c = 0.5n + 1 (delivered stickers)" and "c = 2n + 1 (gift-wrapped gum)". Lay four face up. On your turn, pick a card and a number from 1 to 4, say the equation with your number in it, and add that cost to your running total. Before buying, say whether the card is proportional; a wrong call loses the turn. Replace the card from the deck. The first player to reach exactly $10.00 wins; going over $10 means your total drops back to $5. The choice is which card and how many: with $7.75 spent, you need $2.25, so what will get you there?
 
 ### Heartbeat Equation (8 min)
 

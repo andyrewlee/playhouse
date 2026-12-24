@@ -34,8 +34,8 @@
     },
     {
       "id": "g4-m03-l04-c2",
-      "prompt": "Say: 'Put these in order from least to greatest: 45,302; 45,032; 54,203; 4,532.'",
-      "lookFor": "4,532; 45,032; 45,302; 54,203. Your child notices that 4,532 has the fewest digits.",
+      "prompt": "Say: 'Put these in order from least to greatest: 61,208; 61,028; 62,108; 6,812.'",
+      "lookFor": "6,812; 61,028; 61,208; 62,108. Your child notices that 6,812 has the fewest digits.",
       "ifNotYet": "Write each number on a card and line the cards up on the right edge. Sort first by how many digits, then compare from the left. Play Place Value Race from this unit's activities for a week, then ask again.",
       "standards": ["4.NBT.A.2"],
       "milestone": "All checks right on one day, each with the deciding place named."
@@ -99,7 +99,7 @@
       {
         "type": "order",
         "say": "Put the numbers in order from least to greatest.",
-        "items": [{"text": "98,765"}, {"text": "125,000"}, {"text": "152,000"}, {"text": "512,000"}],
+        "items": [{"text": "87,654"}, {"text": "134,000"}, {"text": "143,000"}, {"text": "413,000"}],
         "hints": [
           "Which number has only five digits?",
           "The six-digit numbers all have a different digit in the hundred thousands or ten thousands place. Compare those."

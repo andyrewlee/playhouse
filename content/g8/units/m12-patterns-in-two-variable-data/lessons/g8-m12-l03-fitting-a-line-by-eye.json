@@ -45,7 +45,7 @@
     {
       "id": "g8-m12-l03-c3",
       "prompt": "Say: 'Would you fit a straight line to the braking distances: 5, 20, 45, 80, 125 and 180 feet at 10, 20, 30, 40, 50 and 60 mph? Convince me.'",
-      "lookFor": "No. The pattern is curved (the jumps 15, 25, 35, 45, 55 keep growing), so any straight line would be too high in the middle and too low at both ends, or the other way round. A straight line only makes a good model when the scatter plot looks linear.",
+      "lookFor": "No. The pattern is curved (the jumps 15, 25, 35, 45, 55 keep growing), so any straight line through the dots would be too high in the middle and too low at both ends. A straight line only makes a good model when the scatter plot looks linear.",
       "ifNotYet": "Plot the braking data and try three spaghetti lines. Ask 'Can any one of them keep dots above and below it all along?'",
       "standards": ["8.SP.A.2"],
       "milestone": "Explains that a line is a good model only for a linear-looking plot."

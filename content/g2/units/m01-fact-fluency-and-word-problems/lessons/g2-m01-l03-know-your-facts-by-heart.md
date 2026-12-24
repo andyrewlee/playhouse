@@ -114,7 +114,7 @@ In the app game, any fact your child stops to work out goes into the Learning bo
 
 **You need:** the fact cards, the Know it box, a marker, two blank index cards
 
-Your child is the computer and the box is its memory. Give commands. "Store: 7 + 6 = 12." Write that card, wrong on purpose, and your child files it. "Find: 7 + 6." Your child pulls it out and reads it. Ask "Is the data right?" They check with a trick (6 + 6 is 12, and 1 more is 13) and you command "Change it." Then sneak in a second 9 + 9 card: "Find all the 9 + 9 cards." Your child finds two, and you say "Delete the copy."
+Your child is the computer and the box is its memory. Take the real 7 + 6 card out first. Give commands. "Store: 7 + 6 = 12." Write that card, wrong on purpose, and your child files it. "Find: 7 + 6." Your child pulls it out and reads it. Ask "Is the data right?" They check with a trick (6 + 6 is 12, and 1 more is 13) and you command "Change it." Then sneak in a second 9 + 9 card: "Find all the 9 + 9 cards." Your child finds two, and you say "Delete the copy."
 
 > **Say:** "A computer gives back exactly what is stored. If someone stored a wrong fact, what would it say every time? How do we keep the data right?"
 

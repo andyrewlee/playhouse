@@ -10,7 +10,7 @@ Prime numbers are the building blocks of every whole number: each composite numb
 
 ## Prep
 
-About 10 minutes.
+About 20 minutes. Your child can number the cards and draw the chart.
 
 - Cut 30 small paper squares, all the same size.
 - Draw a hundred chart on paper (10 rows of 10, 1 to 100).
@@ -70,7 +70,7 @@ About 10 minutes.
 
 ## Day 2: Practice
 
-Your child does the printed page. For each composite number, they write a factor pair other than 1 and the number itself.
+Your child does the printed page. For 1 to 5 and 7, they write prime, composite or neither. For each composite number, they also write a factor pair other than 1 and the number itself.
 
 1. 5
 2. 12

@@ -130,7 +130,7 @@ Your child draws what their hands did with the cards as a flowchart: Start, "Fin
 
 ## Quick check
 
-1. "Active or passive: The tickets were sold out by noon." **Answer:** Passive (were sold).
+1. "Active or passive: The tickets were sold at the gate." **Answer:** Passive (were sold).
 2. "Make it passive: Our neighbor fixed the fence." **Answer:** The fence was fixed by our neighbor.
 3. "Make it active: The essay is being written by Jun." **Answer:** Jun is writing the essay.
 4. "Is 'The singer was nervous' passive? Why or why not?" **Answer:** No. Nervous is an adjective describing the singer, and by someone doesn't fit.

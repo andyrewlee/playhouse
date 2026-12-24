@@ -74,7 +74,7 @@ Cut two index cards in half and draw a line across the middle of each to make fo
 
 ## Day 2: Practice
 
-On day 2, play Fishing for Five (below), then do the printable page. The app shows each fact on a frame and asks your child to "use a smart trick", so ask them which trick after a few screens. Come back to one game for 3 to 5 minutes on several days this week and next; short, spread-out turns are what make facts quick.
+On day 2, play Fishing for Five (below), then do the printable page. The app builds numbers on a frame, then gives facts and asks your child to "use a smart trick", so ask them which trick after a few screens. Come back to one game for 3 to 5 minutes on several days this week and next; short, spread-out turns are what make facts quick.
 
 ### Worksheet: Facts to 5
 
@@ -109,7 +109,7 @@ On day 2, play Fishing for Five (below), then do the printable page. The app sho
 
 **You need:** 6 paper squares, a pencil, an envelope with MEMORY written on it, the five frame and counters
 
-Your child writes facts they know on the squares, such as 2 + 2 = 4, and put them in the envelope. You play the computer: they ask a fact and you look it up. For one that isn't there, like 1 + 3, the computer works it out slowly on the five frame, and they write a new square. Then slip in a wrong square, 2 + 3 = 6, and answer 6 every time they ask. They find it, check it on the five frame and fix it.
+Your child writes facts they know on the squares, such as 2 + 2 = 4, and puts them in the envelope. You play the computer: they ask a fact and you look it up. For one that isn't there, like 1 + 3, the computer works it out slowly on the five frame, and they write a new square. Then slip in a wrong square, 2 + 3 = 6, and answer 6 every time they ask. They find it, check it on the five frame and fix it.
 
 > **Say:** "I'm a computer, and this envelope is my memory. Ask me a fact. Hmm, I keep saying 6 for 2 + 3. What is wrong in my memory?"
 

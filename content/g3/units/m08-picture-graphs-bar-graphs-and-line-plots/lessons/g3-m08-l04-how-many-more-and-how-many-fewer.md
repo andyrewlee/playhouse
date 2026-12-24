@@ -83,12 +83,12 @@ Your child works the printed page. Problems 1 to 5 and 9 use the cans graph (Wee
 4. How many more cans were collected in weeks 1 and 3 together than in weeks 2 and 4 together?
 5. Suppose the goal had been 175 cans. How many more cans would the class have needed?
 6. How many votes did tacos get?
-7. How many more votes did pizza get than salad and soup together?
-8. How many fewer votes did tacos get than pizza and salad together?
+7. How many more votes did tacos and soup get together than pizza?
+8. How many fewer votes did soup get than tacos and salad together?
 9. Which is more: the cans in week 3, or the cans in weeks 2 and 4 together? By how many?
 10. Write your own two-step question about the cans graph. Solve it and show your plan cards.
 
-**Answer key:** 1. 30. 2. 5. 3. 80. 4. 40 (95 - 55). 5. 25 (175 - 150). 6. 45. 7. 10 (60 - 50). 8. 35 (80 - 45). 9. Neither: both are 55, so the difference is 0. 10. Answers will vary; check that the question needs two steps and that each step's equation is right.
+**Answer key:** 1. 30. 2. 5. 3. 80. 4. 40 (95 - 55). 5. 25 (175 - 150). 6. 45. 7. 15 (75 - 60). 8. 35 (65 - 30). 9. Neither: both are 55, so the difference is 0. 10. Answers will vary; check that the question needs two steps and that each step's equation is right.
 
 The app game uses the same cans data. For its two-step screens, have your child say the first plan card out loud before tapping anything.
 

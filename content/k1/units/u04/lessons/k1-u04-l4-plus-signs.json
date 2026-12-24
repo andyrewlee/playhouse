@@ -84,39 +84,37 @@
     "screens": [
       {
         "type": "show",
-        "say": "Watch. Down. Then across. A cross!",
-        "hints": ["Watch again.", "Watch the line go down.", "Down, then across."],
-        "praise": "You watched a cross go on the cookie.",
+        "say": "A line down. A line across. Together they make a cross!",
+        "hints": ["Watch again.", "One goes down.", "Down, then across."],
+        "praise": "You watched down and across.",
         "parentCard": "Move your arm down, then across, with your child.",
-        "show": {"picture": "cookie"}
+        "show": [{"picture": "line-down"}, {"picture": "line-across"}, {"text": "+"}]
       },
       {
-        "type": "place",
-        "say": "Drag the down line to the cookie.",
+        "type": "choose",
+        "say": "Which line goes down, like rain?",
         "hints": [
-          "Hmm, let's try again.",
-          "The cookie is right here.",
-          "Let's move it together. Drop it on the cookie."
+          "Hmm, let's look again.",
+          "Move your arm down. Which line looks like that?",
+          "This one goes down. Tap it."
         ],
-        "praise": "You put the down line on the cookie!",
+        "praise": "You found the down line. Rain goes down!",
         "parentCard": "Say: rain goes down.",
-        "items": [{"text": "│", "name": "the down line"}],
-        "spots": [{"picture": "cookie", "name": "the cookie"}],
-        "answer": [0]
+        "options": [{"picture": "line-across"}, {"picture": "line-down"}],
+        "answer": 1
       },
       {
-        "type": "place",
-        "say": "Now drag the across line.",
+        "type": "choose",
+        "say": "Which line goes across, like a road?",
         "hints": [
-          "Hmm, let's try again.",
-          "It goes across the middle.",
-          "Let's move it together. Drop it on the cookie."
+          "Hmm, let's look again.",
+          "Move your arm side to side. Which line looks like that?",
+          "This one goes across. Tap it."
         ],
-        "praise": "Down and across. You made a plus!",
+        "praise": "You found the across line. A road goes across!",
         "parentCard": "Say: the road goes across.",
-        "items": [{"text": "─", "name": "the across line"}],
-        "spots": [{"picture": "cookie", "name": "the cookie"}],
-        "answer": [0]
+        "options": [{"picture": "line-across"}, {"picture": "line-down"}],
+        "answer": 0
       },
       {
         "type": "trace",

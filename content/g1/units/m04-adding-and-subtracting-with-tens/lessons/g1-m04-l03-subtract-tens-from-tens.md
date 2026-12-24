@@ -142,7 +142,7 @@ Each player starts with 9 bundles or 9 bags: 90. On your turn, roll both dice an
 
 **You need:** 18 cards with 10 to 90 on them (two of each)
 
-Deal 4 cards to each player and stack the rest face down. On your turn, draw a card. If you hold three cards that make a family, two that add up to the third (like 20, 50 and 70), lay them down and say all four facts: "20 + 50 = 70, 50 + 20 = 70, 70 - 50 = 20, 70 - 20 = 50." That family scores a point. Then discard one card face up. The other player may take your discard instead of drawing. First to 3 families wins. The choice is which card to throw away without helping the other player.
+Deal 4 cards to each player and stack the rest face down. On your turn, draw a card. If you hold three cards that make a family, two that add up to the third (like 20, 50 and 70), lay them down and say all four facts: "20 + 50 = 70, 50 + 20 = 70, 70 - 50 = 20, 70 - 20 = 50." That family scores a point. End your turn by discarding one card face up. After a family, draw back up to 4 cards. The other player may take your discard instead of drawing. When the stack runs out, shuffle the used cards back in. First to 3 families wins. The choice is which card to throw away without helping the other player.
 
 ## Connect to life
 

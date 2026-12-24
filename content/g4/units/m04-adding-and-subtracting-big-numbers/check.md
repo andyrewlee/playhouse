@@ -17,7 +17,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 1. **Add, regrouping (4.NBT.B.4).** "Write 3,648 + 2,795 in columns and add. What does each carried 1 stand for?" **Answer:** 6,443; 1 ten, 1 hundred and 1 thousand
 2. **Subtract, regrouping (4.NBT.B.4).** "Subtract 8,452 - 3,876. Tell me each place where you regroup." **Answer:** 4,576; regroup for the ones, tens and hundreds
 3. **Add six digits (4.NBT.B.4).** "Add 386,759 + 245,368." **Answer:** 632,127
-4. **Subtract across zeros (4.NBT.B.4).** "Subtract 50,000 - 23,684. Show how you renamed 50,000." **Answer:** 26,316; 4 ten thousands, 9 thousands, 9 hundreds, 9 tens and 10 ones
+4. **Subtract across zeros (4.NBT.B.4).** "Subtract 60,000 - 27,415. Show how you renamed 60,000." **Answer:** 32,585; 5 ten thousands, 9 thousands, 9 hundreds, 9 tens and 10 ones
 5. **Check two ways (4.NBT.B.4).** "Jo says 63,105 - 27,489 = 36,716. Check it with an estimate and with addition. Which check catches the mistake? What is the right answer?" **Answer:** the estimate (about 36,000) is close and misses it; addition gives 64,205, not 63,105; the right answer is 35,616
 6. **Word problem (4.NBT.B.4).** "A stadium sold 48,275 tickets on Saturday and 39,860 on Sunday. How many on both days? How many more on Saturday?" **Answer:** 88,135 tickets; 8,415 more
 7. **Subtract six digits (4.NBT.B.4).** "Subtract 715,342 - 286,517." **Answer:** 428,825
@@ -34,7 +34,7 @@ Date: ____________
 | 1 | g4-m04-l01 | 6,443 | | |
 | 2 | g4-m04-l03 | 4,576 | | |
 | 3 | g4-m04-l02 | 632,127 | | |
-| 4 | g4-m04-l04 | 26,316 | | |
+| 4 | g4-m04-l04 | 32,585 | | |
 | 5 | g4-m04-l05 | 35,616; addition catches it | | |
 | 6 | g4-m04-l06 | 88,135; 8,415 | | |
 | 7 | g4-m04-l03 | 428,825 | | |

@@ -11,7 +11,7 @@ Your child meets two new letters. B says /b/, a quick lip pop, like in ball and 
 
 ## Why it matters
 
-By the end of Kindergarten, children name every upper- and lowercase letter (RF.K.1d), give each consonant's main sound (RF.K.3a), and know the short sound of each vowel (RF.K.3b). Teaching a letter's name and sound together helps children learn the sound, especially for letters like B whose name starts with its sound ("bee" holds /b/) [Piasta & Wagner 2010b], and B is one of the easiest sounds for that reason [Treiman et al. 1998]. Alphabet knowledge is one of the strongest early predictors of reading [NELP 2008]. Making the letters freehand, not only tracing, is the kind of writing practice linked to letter learning in the brain [James & Engelhardt 2012]. U completes four of the five short vowels your child knows (a, i, o, e, and now u).
+By the end of Kindergarten, children name every upper- and lowercase letter (RF.K.1d), give each consonant's main sound (RF.K.3a), and know the short sound of each vowel (RF.K.3b). Teaching a letter's name and sound together helps children learn the sound, especially for letters like B whose name starts with its sound ("bee" holds /b/) [Piasta & Wagner 2010b], and B is one of the easiest sounds for that reason [Treiman et al. 1998]. Alphabet knowledge is one of the strongest early predictors of reading [NELP 2008]. Making the letters freehand, not only tracing, is the kind of writing practice linked to letter learning in the brain [James & Engelhardt 2012]. With U, your child has met all five short vowels (a, i, o, e and now u).
 
 ## Materials
 

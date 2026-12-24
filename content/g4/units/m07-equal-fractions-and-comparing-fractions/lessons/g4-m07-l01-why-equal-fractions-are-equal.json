@@ -44,9 +44,9 @@
     },
     {
       "id": "g4-m07-l01-c3",
-      "prompt": "Say: 'Teddy multiplied only the top number of 1/3 by 2 and got 2/3. Teddy says 1/3 and 2/3 are equivalent. Is Teddy right? Show me.'",
-      "lookFor": "No. A drawing shows 2/3 is twice as much as 1/3. To keep the same amount, every part is split, so the bottom number is multiplied too: 1/3 = 2/6.",
-      "ifNotYet": "Shade 1/3 and 2/3 on two same-size rectangles and put them side by side. 'Are these the same amount?' Then split each third of the first one in half and count. Ask again with 1/4 on a new day.",
+      "prompt": "Say: 'Teddy multiplied only the top number of 1/4 by 3 and got 3/4. Teddy says 1/4 and 3/4 are equivalent. Is Teddy right? Show me.'",
+      "lookFor": "No. A drawing shows 3/4 is three times as much as 1/4. To keep the same amount, every part is split, so the bottom number is multiplied too: 1/4 = 3/12.",
+      "ifNotYet": "Shade 1/4 and 3/4 on two same-size rectangles and put them side by side. 'Are these the same amount?' Then split each fourth of the first one into 3 and count. Ask again with 1/3 on a new day.",
       "standards": ["4.NF.A.1"],
       "milestone": "All checks right on one day, each with a drawing as the reason."
     }

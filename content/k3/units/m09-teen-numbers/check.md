@@ -23,7 +23,7 @@ This check covers: **K.NBT.A.1** (Compose and decompose numbers 11-19 into ten o
 
 ## Unit check: What you need
 
-- ☐ Double ten frame mat (printable `k3-pr-double-ten-frame`)
+- ☐ Double ten frame mats, two copies (printable `k3-pr-double-ten-frame`)
 - ☐ Ten sticks and ones (printable `k3-pr-ten-sticks`)
 - ☐ Teen number hide-zero cards (printable `k3-pr-teen-cards`)
 - ☐ 30 counters (printable `k3-pr-counters`), or buttons or dry pasta
@@ -44,7 +44,6 @@ Tick the score as you go.
 - *You need:* double ten frame, 14 counters
 - *Your child:* Sees a teen number as ten and some ones.
 - *Answer:* 14: 10 and 4.
-- *App option:* a `build-on-frame` activity ('Show 14. Fill a ten first!'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Says 14 and '10 and 4'.
   - ☐ **1**: Counts to 14 by ones but needs help to say '10 and 4'.
@@ -63,7 +62,6 @@ Tick the score as you go.
 - *You need:* paper
 - *Your child:* Records teen numbers as equations.
 - *Answer:* 16 and 8.
-- *App option:* a `equation` activity ('Eighteen equals ten plus what?'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Both right.
   - ☐ **1**: One right.
@@ -118,7 +116,6 @@ Tick the score as you go.
 - *You need:* two double ten frames, counters
 - *Your child:* Compares groups of teen size.
 - *Answer:* 16, it has more ones after the ten.
-- *App option:* a `compare-groups` activity ('Which side has more?'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Picks 16 and explains (more extra ones, or counted).
   - ☐ **1**: Picks 16 but can't say why.
@@ -204,7 +201,7 @@ Tick the score as you go.
 - Count-and-label: count a handful of pasta, write the number on a sticky note, check together. Include an empty bowl for 0.
 - Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.
 
-**K.CC.C.6** (Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%).)
+**K.CC.C.6** (Secure (mastered): all 3 points.)
 - Revisit: k3-m09-l05, k3-m01-l05, k3-m03-l01, k3-m03-l02, k3-m03-l03
 - Match-up: line two groups up one-to-one (forks and spoons, cars and people) and look for leftovers.
 - Snack share: 'Who has more grapes?' Count and check by matching.

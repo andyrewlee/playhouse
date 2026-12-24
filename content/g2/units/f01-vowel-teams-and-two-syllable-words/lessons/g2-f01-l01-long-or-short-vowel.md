@@ -108,7 +108,7 @@ In the app game, your child says the clue out loud before each tap: closed, sile
 
 **You need:** the word cards from Day 1 and a strip of paper
 
-Write the robot's rule on the strip: "If the word ends in e, read the vowel long. If not, read it short." Your child is the robot and follows the rule exactly. Hope, hop, cute and cut come out right. Then feed it go, she and rain, and the robot reads "gah", "sheh" and "ran". Your child adds the missing lines ("If the vowel is at the end, read it long." "If two vowels are a team, read it long.") and tests the new rule on every card.
+Write the robot's rule on the strip: "If the word ends in e, read the vowel long. If not, read it short." Your child is the robot and follows the rule exactly. Hope, hop, cute and cut come out right. Then feed it go, hi and rain, and the robot reads "gah", "hih" and "ran". Your child adds the missing lines ("If the vowel is at the end, read it long." "If two vowels are a team, read it long.") and tests the new rule on every card.
 
 > **Say:** "The robot did exactly what the rule said and still read go wrong. Is the robot broken, or is the rule missing a step?"
 
@@ -137,7 +137,7 @@ Write the robot's rule on the strip: "If the word ends in e, read the vowel long
 
 **You need:** cards with go, she, hi, no, me, we, be and so; six sticky notes with t, d, m, b, p and n; 2 players
 
-Shuffle the word cards face down. Each player takes three letter notes. On your turn, flip a word and read it with its long, open vowel. Then choose one of your letters to stick after it and close the door: go and t make got, she and d make shed, hi and m make him. Read the new word with its short vowel. If it's a real word, keep the card and put your note back in the middle. If none of your letters makes a real word, swap one note for one from the middle and your turn ends. The first player to win 4 cards wins. The choice is which letter to spend: t fits go, no, me and hi, but p fits hardly any.
+Shuffle the word cards face down. Each player takes three letter notes. On your turn, flip a word and read it with its long, open vowel. Then choose one of your letters to stick after it and close the door: go and t make got, she and d make shed, hi and m make him. Read the new word with its short vowel. If it's a real word, keep the card. You keep your letters too. If none of your letters makes a real word, put the card at the bottom of the pile and swap one letter with the other player. The first player to win 4 cards wins. The choice is which letter to give away: t fits go, no, me and hi, but p fits hardly any.
 
 ### Long and short plates (6 min)
 

@@ -145,8 +145,8 @@ Read each question aloud and let your child answer in a word, a drawing, or by t
 ## If your child is ready for more
 
 - Stretch three rubber bands of different thickness around the box. Which one sounds lowest? What do they notice about how it shakes?
-- Slide the ruler so that less of it sticks out. What happens to the sound? Ask them to find a rule.
-- "Can you think of anything that makes a sound with *nothing* shaking?" Let them hunt for a week.
+- Slide the ruler so that less of it sticks out. What happens to the sound? Ask them to find a rule. (A shorter end shakes faster and sounds higher.)
+- "Can you think of anything that makes a sound with *nothing* shaking?" Let them hunt for a week. (There isn't one, so ask what is shaking in each thing they bring you.)
 
 ## Common mistakes and fixes
 

@@ -51,6 +51,7 @@ About 15 minutes.
 **C.** Private Spotswood Rice, to his daughters still held in Missouri, 1864: "be assured that I will have you if it cost me my life".
 **D.** Army records: about 179,000 Black soldiers and 19,000 sailors served.
 **E.** A movie about a Black regiment, made in 1989.
+Then add what the line from A doesn't show: it also let Black men join the army, and it left out the slave states that had stayed in the Union.
 
 **Say:** "Who made each of these? When? For whom?"
 
@@ -66,7 +67,7 @@ About 15 minutes.
 
 ### Step 4. Add: to the timeline (6 min)
 
-**Do:** Hang *January 1863 Proclamation; July 1863 Fort Wagner; June 1864 equal pay; June 1865 Juneteenth; December 1865 13th Amendment.*
+**Do:** Hang *January 1863 Proclamation; July 1863 Fort Wagner; June 1864 equal pay; June 1865 Juneteenth; December 1865 13th Amendment.* Explain two of them. At Fort Wagner, in South Carolina, Black soldiers led a famous attack. Juneteenth is June 19, 1865, when a Union general in Texas announced that all enslaved people there were free.
 
 **Say:** "How long was it between the Proclamation and Juneteenth? Why would freedom take so long to arrive?"
 

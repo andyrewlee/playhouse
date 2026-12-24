@@ -77,10 +77,10 @@ On day 2, reread the story. Your child taps their ear for any word they want to 
 
 **What is on the page (with answers):**
 
-1. I heard the bell ring. Circle this ring. (pictures: ring, bell-ring, cake)
-2. Grandma has a ring on her finger. Circle this ring. (pictures: bell-ring, ring, rope)
-3. Woof! Woof! Circle who made the bark. (pictures: dog, tree, fish)
-4. The bark is rough and bumpy. Circle where this bark is. (pictures: sun, dog, tree)
+1. I heard the bell ring. Circle this ring. (pictures: ring, bell-ring, cake) Answer: the bell ringing.
+2. Grandma has a ring on her finger. Circle this ring. (pictures: bell-ring, ring, rope) Answer: the finger ring.
+3. Woof! Woof! Circle who made the bark. (pictures: dog, tree, fish) Answer: dog.
+4. The bark is rough and bumpy. Circle where this bark is. (pictures: sun, dog, tree) Answer: tree.
 5. Draw a duck on the pond. Then draw Poppy ducking down!
 6. Draw something that glimmers.
 
@@ -121,7 +121,7 @@ You are a talking speaker that knows only one meaning for each word. Your child 
 
 ## Check for understanding
 
-- **How:** On day 2, read four sentences ('The duck swam in the pond.' 'Duck under the branch!' 'Grandma's ring is gold.' 'I heard the phone ring.') and ask which meaning each uses. Then read a nonfiction page with a word your child probably doesn't know. do they ask? Then ask what it means and which sentence helped.
+- **How:** On day 2, read four sentences ('The duck swam in the pond.' 'Duck under the branch!' 'Grandma's ring is gold.' 'I heard the phone ring.') and ask which meaning each uses. Then read a nonfiction page with a word your child probably doesn't know. Do they ask? Then ask what it means and which sentence helped.
 - **Look for:** Your child picks the right meaning and tells a clue from the sentence, and they ask 'What does \_\_\_ mean?' about a new word (on their own or with a small hint like 'Any words you don't know?').
 - **Mastery:** 3 of 4 meanings correct and 1 question about an unknown word.
 - **If not yet:** Keep the word jar going for another week: catch one word a day from story time and act out two-meaning words at snack time, then check again.

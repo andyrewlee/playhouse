@@ -21,7 +21,7 @@ The unit takes about four weeks, with one lesson a week in three days of about 3
 
 ## Materials for the unit
 
-- Paper, pencils, colored pencils and about 40 slips of paper
+- Paper, pencils, colored pencils and about 45 slips of paper
 - 150 centimeters of string or taped paper, with clothespins or tape
 - 31 coins or counters, a ruler and a calculator
 - A tape measure, and string or tape for the floor

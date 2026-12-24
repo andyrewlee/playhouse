@@ -20,8 +20,8 @@
     },
     {
       "id": "g4-m13-check-02",
-      "prompt": "Cut out a paper heart. Write the capital letters A, F and E. Say: 'Draw a line of symmetry on each figure that has one. Which figure has none?'",
-      "lookFor": "A line down the middle of the heart and of A, a line across the middle of E, and F with no line.",
+      "prompt": "Cut out a paper heart. Write the capital letters Y, N and C. Say: 'Draw a line of symmetry on each figure that has one. Which figure has none?'",
+      "lookFor": "A line down the middle of the heart and of Y, a line across the middle of C, and N with no line.",
       "ifNotYet": "Revisit g4-m13-l06. Fold one paper shape or traced letter a day for a week, holding it to the light before creasing, then ask again.",
       "standards": ["4.G.A.3"],
       "lessons": ["g4-m13-l06"]
@@ -60,8 +60,8 @@
     },
     {
       "id": "g4-m13-check-07",
-      "prompt": "Give your child a paper square and a paper rectangle that is not a square. Say: 'Draw every line of symmetry on each shape. How do you know you found them all?'",
-      "lookFor": "4 lines on the square and 2 on the rectangle, with the rectangle's corner-to-corner fold tested and rejected.",
+      "prompt": "Give your child a paper triangle with 3 equal sides and a paper regular hexagon. Say: 'Draw every line of symmetry on each shape. How do you know you found them all?'",
+      "lookFor": "3 lines on the triangle, each through a corner and the middle of the side across from it, and 6 on the hexagon: 3 from corner to corner and 3 through the middles of opposite sides.",
       "ifNotYet": "Revisit g4-m13-l07. Run the fold checklist on one paper shape a day for a week, then ask again on a new day.",
       "standards": ["4.G.A.3"],
       "lessons": ["g4-m13-l07"]

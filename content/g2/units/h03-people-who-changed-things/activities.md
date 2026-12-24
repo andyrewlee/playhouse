@@ -12,7 +12,7 @@ The first activity is a talking game, and it stays with everyday mysteries on pu
 
 **You need:** a bowl, slips of paper, a pencil, 12 beans
 
-Fill the bowl with everyday changes: *The park has a new fence. Uncle grew a beard. The bus came late. We eat dinner earlier now.* Draw one. Going around the table, each player adds a possible reason that nobody has said yet. If you can't, you pass. When everyone has passed, vote with beans: each player has 3 and can put them on any reasons except their own. The rule is that you must say a clue, real or one you'd look for, with every bean. The reason with the most beans wins its owner a point. Then find out the true answer, if somebody knows it. First to 3 points.
+Fill the bowl with everyday changes: *The park has a new fence. Uncle grew a beard. The bus came late. We eat dinner earlier now.* Draw one. Going around the table, each player adds a possible reason that nobody has said yet. If you can't, you pass. When everyone has passed, vote with beans: each player has 3 and can put them on any reasons except their own. The rule is that you must say a clue, real or one you'd look for, with every bean. The reason with the most beans wins its owner a point. (Only two of you? Skip the beans and talk until you agree on the best reason.) Then find out the true answer, if somebody knows it. First to 3 points.
 
 **Make it easier:** Two reasons each round, and the parent begins.
 

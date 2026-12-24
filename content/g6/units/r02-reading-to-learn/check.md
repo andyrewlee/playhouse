@@ -31,7 +31,7 @@ Fleming guessed that the mold, a kind called Penicillium, was releasing a substa
 
 In 1939, a team at the University of Oxford, led by Howard Florey and Ernst Chain, took up the problem. Norman Heatley, a member of the team, invented ways to grow the mold and draw out the penicillin, using everything from bathtubs and milk churns to hospital bedpans. In May 1940, the team tested penicillin on eight mice infected with deadly bacteria. The four mice that received penicillin survived; the four that did not receive it died.
 
-In February 1941, the team tried penicillin on a human patient for the first time: Albert Alexander, a police officer whose scratch had turned into a severe infection. Within a day, he began to improve. But the team did not have enough penicillin. They even collected it from his urine so they could use it again. After five days the supply ran out, the infection returned, and he died. The lesson was painful and clear: penicillin worked, but the world needed far more of it.
+In February 1941, the team tried penicillin on a human patient for the first time: Albert Alexander, a police officer with a wound that had turned into a severe infection. Within a day, he began to improve. But the team did not have enough penicillin. They even collected it from his urine so they could use it again. After five days the supply ran out, the infection returned, and he died. The lesson was painful and clear: penicillin worked, but the world needed far more of it.
 
 #### From Oxford to Peoria
 
@@ -86,7 +86,7 @@ So please: don't pressure your doctor, never take leftover antibiotics, and neve
 
 *A poem written for this check.*
 
-Without the bed, the couch, the rug,
+Without the lamp, the couch, the rug,
 our living room forgets its manners:
 it answers every word we say
 a second time, more loudly, like

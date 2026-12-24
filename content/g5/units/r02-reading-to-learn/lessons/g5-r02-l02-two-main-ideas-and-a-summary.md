@@ -14,7 +14,7 @@ About 10 minutes.
 
 - Read Coral Reefs: Cities Under the Sea yourself once, and print or copy it in large type.
 - From the kitchen, gather 9 small things that fall into three groups, plus one odd one out. For example: a spoon, a whisk and a measuring cup; a toothbrush, a bar of soap and a comb; a sock, a mitten and a hat; and one battery.
-- Three envelopes, three index cards, tape, sticky notes, a pencil and a sheet of paper.
+- Three envelopes, about 12 index cards, tape, sticky notes, a pencil and a sheet of paper.
 - Keep your own three headlines in your head, not on the table: Reefs are built by polyps and algae; reefs are full of life and help people; warm water puts reefs in danger.
 
 ## Questions to ask

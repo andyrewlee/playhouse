@@ -14,14 +14,14 @@ The cards named like `this` are on the unit page, under the cards to print.
 
 - **Skill:** Claps the syllables in 1- and 2-syllable animal names.
 - **Builds toward:** RF.K.2.b · **Skill ids:** pa-syllable-count
-- **Materials:** `syllable-cards`: dog, monkey, pig, tiger, bunny.
+- **Materials:** `syllable-cards`: dog, monkey, duck, turtle, rabbit.
 - **One try:** your child's name, then 4 animal names, 5 words in all (research "clap it" check).
 
 **Game: Animal parade.** Clap your child's name together first.
 
-1. Show one card at a time. **Say: "Here comes the... tiger! Your turn to clap it."** *Your child claps 2 times.*
+1. Show one card at a time. **Say: "Here comes the... turtle! Your turn to clap it."** *Your child claps 2 times.*
 2. Watch the claps, not the words.
-3. **Say: "You clapped bun-ny. Two claps!"**
+3. **Say: "You clapped rab-bit. Two claps!"**
 
 - **On their own:** 4 of 5 words with the right number of claps.
 - **A little help:** 4 of 5 after you say the parts slowly ("mon... key") without clapping.

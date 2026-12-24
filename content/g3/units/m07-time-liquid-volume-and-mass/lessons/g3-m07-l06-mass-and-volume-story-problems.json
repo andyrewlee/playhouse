@@ -38,8 +38,8 @@
     },
     {
       "id": "g3-m07-l06-c2",
-      "prompt": "Say: 'A watermelon has a mass of 5 kilograms. A pumpkin has a mass of 9 kilograms. How much heavier is the pumpkin?'",
-      "lookFor": "9 - 5 = ? or 5 + ? = 9, and 4 kilograms. Your child draws two bars of different lengths and finds the difference.",
+      "prompt": "Say: 'A backpack has a mass of 8 kilograms. A suitcase has a mass of 17 kilograms. How much heavier is the suitcase?'",
+      "lookFor": "17 - 8 = ? or 8 + ? = 17, and 9 kilograms. Your child draws two bars of different lengths and finds the difference.",
       "ifNotYet": "Draw the two bars one above the other with the same starting edge, and shade the extra part of the longer one. Ask a new how-much-heavier story on another day.",
       "standards": ["3.MD.A.2"],
       "milestone": "All checks right on one day, each with an equation and a unit."
@@ -48,7 +48,7 @@
       "id": "g3-m07-l06-c3",
       "prompt": "Say: '36 liters of water are poured equally into 4 buckets. How many liters are in each bucket?'",
       "lookFor": "36 ÷ 4 = ? or 4 × ? = 36, and 9 liters in each bucket.",
-      "ifNotYet": "Draw 4 buckets and deal out the liters one ten at a time or with tally marks until all 36 are shared. Ask a new sharing story on another day.",
+      "ifNotYet": "Draw 4 buckets and deal out the 36 liters with tally marks, one in each bucket at a time, until all are shared. Ask a new sharing story on another day.",
       "standards": ["3.MD.A.2"],
       "milestone": "All checks right on one day, each with an equation and a unit."
     }
@@ -80,55 +80,43 @@
       {"type": "show", "say": "Read the story and draw it. Then choose plus, minus, times or divided by. Your answer keeps the same unit as the story.", "show": [{"text": "grams"}, {"text": "kilograms"}, {"text": "liters"}]},
       {
         "type": "equation",
-        "say": "A dog eats 350 grams of food in the morning and 275 grams at night. How many grams does the dog eat in all?",
-        "a": 350,
-        "b": 275,
+        "say": "A dog eats 425 grams of food in the morning and 250 grams at night. How many grams does the dog eat in all?",
+        "a": 425,
+        "b": 250,
         "op": "+",
-        "options": [525, 625, 75],
-        "answer": 625,
-        "hints": [
-          "Add the hundreds first: 300 and 200. Then add the rest.",
-          "300 and 200 is 500. 50 and 75 is 125. What is 500 and 125?"
-        ]
+        "options": [575, 675, 175],
+        "answer": 675,
+        "hints": ["Add the hundreds first: 400 and 200. Then add the rest.", "400 and 200 is 600. 25 and 50 is 75. What is 600 and 75?"]
       },
       {
         "type": "equation",
-        "say": "A fish tank holds 60 liters. It has 38 liters of water in it now. How many more liters will fill it?",
-        "a": 60,
-        "b": 38,
+        "say": "A fish tank holds 70 liters. It has 43 liters of water in it now. How many more liters will fill it?",
+        "a": 70,
+        "b": 43,
         "op": "-",
-        "options": [22, 32, 98],
-        "answer": 22,
-        "hints": [
-          "Count up from 38 to 60. How far is it from 38 to 40?",
-          "38 to 40 is 2, and 40 to 60 is 20. Add those."
-        ]
+        "options": [27, 37, 113],
+        "answer": 27,
+        "hints": ["Count up from 43 to 70. How far is it from 43 to 50?", "43 to 50 is 7, and 50 to 70 is 20. Add those."]
       },
       {
         "type": "equation",
-        "say": "Each bottle holds 2 liters. How many liters are in 8 bottles?",
-        "a": 8,
-        "b": 2,
+        "say": "Each jug holds 3 liters. How many liters are in 6 jugs?",
+        "a": 6,
+        "b": 3,
         "op": "×",
-        "options": [10, 16, 18],
-        "answer": 16,
-        "hints": [
-          "There are 8 equal groups of 2 liters. Count by 2s, once for each bottle.",
-          "2, 4, 6, 8, 10, 12, 14... what comes next for the 8th bottle?"
-        ]
+        "options": [9, 18, 21],
+        "answer": 18,
+        "hints": ["There are 6 equal groups of 3 liters. Count by 3s, once for each jug.", "3, 6, 9, 12, 15... what comes next for the 6th jug?"]
       },
       {
         "type": "equation",
-        "say": "40 kilograms of rice is shared equally into 5 bags. How many kilograms are in each bag?",
-        "a": 40,
-        "b": 5,
+        "say": "42 kilograms of rice is shared equally into 6 bags. How many kilograms are in each bag?",
+        "a": 42,
+        "b": 6,
         "op": "÷",
-        "options": [8, 35, 45],
-        "answer": 8,
-        "hints": [
-          "Sharing equally means dividing. What times 5 makes 40?",
-          "Count by 5s until you reach 40. How many 5s did you count?"
-        ]
+        "options": [7, 36, 48],
+        "answer": 7,
+        "hints": ["Sharing equally means dividing. What times 6 makes 42?", "Count by 6s until you reach 42. How many 6s did you count?"]
       },
       {
         "type": "choose",
@@ -142,30 +130,24 @@
       },
       {
         "type": "equation",
-        "say": "6 equal bags of sand have a mass of 30 kilograms in all. What is the mass of each bag?",
-        "a": 6,
-        "b": 5,
+        "say": "5 equal bags of sand have a mass of 35 kilograms in all. What is the mass of each bag?",
+        "a": 5,
+        "b": 7,
         "op": "×",
         "unknown": "b",
-        "options": [5, 6, 24],
-        "answer": 5,
-        "hints": [
-          "6 bags of the same mass make 30 kilograms. 6 times what number is 30?",
-          "Count by 6s: 6, 12, 18, 24, 30. How many 6s did you count?"
-        ]
+        "options": [7, 5, 30],
+        "answer": 7,
+        "hints": ["5 bags of the same mass make 35 kilograms. 5 times what number is 35?", "Count by 5s: 5, 10, 15, 20, 25, 30, 35. How many 5s did you count?"]
       },
       {
         "type": "equation",
-        "say": "A bag of flour has a mass of 900 grams. A baker uses 350 grams for bread. How many grams are left?",
-        "a": 900,
-        "b": 350,
+        "say": "A bag of flour has a mass of 800 grams. A baker uses 450 grams for bread. How many grams are left?",
+        "a": 800,
+        "b": 450,
         "op": "-",
-        "options": [550, 650, 1250],
-        "answer": 550,
-        "hints": [
-          "Take away the hundreds first: 900 take away 300.",
-          "900 take away 300 is 600. Now take away the last 50."
-        ]
+        "options": [350, 450, 1250],
+        "answer": 350,
+        "hints": ["Take away the hundreds first: 800 take away 400.", "800 take away 400 is 400. Now take away the last 50."]
       },
       {
         "type": "choose",

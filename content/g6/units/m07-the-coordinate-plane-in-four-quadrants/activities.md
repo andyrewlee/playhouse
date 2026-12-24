@@ -38,7 +38,7 @@ Your child designs a shape in quadrant I by listing 5 to 8 corner points in orde
 
 **Standards:** 6.NS.C.8
 
-**You need:** graph paper with axes from −8 to 8, two small toys, two dice, index cards with destinations such as Library (−6, 4), Pool (5, 5), Market (−3, −7), Park (7, −2), Zoo (−7, −1) and Home (0, 0)
+**You need:** graph paper with axes from −8 to 8, two small toys, two dice, index cards with destinations such as Library (−6, 4), Pool (5, 5), Market (−3, −7), Park (7, −2), Zoo (−7, −1) and Bakery (3, 6)
 
 Both players start at home, the origin. On your turn, if you have no destination, draw two destination cards, keep one and put the other at the bottom of the pile. Then say how many blocks are left on your walk along the streets, adding or subtracting absolute values for the east-west part and the north-south part; the other player checks on the graph. Roll both dice and move that many blocks along the grid lines toward your destination, splitting the moves between east-west and north-south however you like (extra blocks are lost when you arrive). A right block count earns 2 bonus blocks on that move. On reaching a destination, keep its card. The first player to reach three destinations wins. The choice is which card to keep: the closer destination, or the one that leaves you nearer to the next.
 

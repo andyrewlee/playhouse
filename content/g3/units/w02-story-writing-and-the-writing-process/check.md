@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, over four or five short sittings of about 20 to 30 minutes each. Writing and revising a whole story is tiring, so spread it out: for example, items 1 to 4 on one day, items 5, 6 and 8 on the next, item 7 on a third, items 9 to 12 on a fourth, and items 13, 14, M1 and M2 on a fifth. Item 14 runs over two or three days by design.
+Do the check after lesson 6, over about two weeks, in eight sittings of about 30 minutes each. Writing and revising a whole story is tiring, so spread it out: for example, items 1 and 2 on one day, items 3 and 4 on the next, then items 5, 6 and 8, then item 7, then items 9 and 10, then items 11 and 12, then items 13 and M1, and M2 last. Item 14 takes two or three days more by design.
 
 - **Before you start:** have lined paper, a pencil, two colored pencils, the ARMS and CUPS cards, the time phrase cards, the TAP cards, the story starter jar, a timer, a copy of The Night the Lights Went Out from lesson 1, and the computer or tablet with a simple writing program ready. Read the items below yourself.
 - **Your child writes on their own.** Spelling the best they can is fine on items 1 to 4, 6 to 9, 12 and M1; you are checking the parts of each story and how they fit together. Spelling, capitals and punctuation count on items 10 and 11, which are editing items. If you can't read a word, ask your child to read it to you.

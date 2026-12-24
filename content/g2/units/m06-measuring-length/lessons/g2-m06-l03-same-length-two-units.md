@@ -105,11 +105,11 @@ In the app game (about 7 minutes), your child picks which number goes with which
 
 ### Two pictures, one length (6 min)
 
-**You need:** the list of measurements from Day 1, squared paper or plain paper, crayons
+**You need:** the book, the board and a pencil, a ruler, squared paper or plain paper, crayons
 
-Your child picks 3 things from the list. For each, they draw a bar in inches (one square for each inch) in one color, and a bar in centimeters in another color. The inch bars and centimeter bars are different lengths, but which thing is longest is the same in both pictures. Then you draw the pencil's centimeter bar shorter than its inch bar. Your child finds the mistake and explains why it can't be right.
+Your child writes down each thing's length in inches and in centimeters. For each, they draw a bar in inches (one square for each inch) in one color, and a bar in centimeters in another color. The inch bars and centimeter bars are different lengths, but which thing is longest is the same in both pictures. Then you draw the pencil's centimeter bar shorter than its inch bar. Your child finds the mistake and explains why it can't be right.
 
-> **Say:** "Your list says the table is longest, and so do your bars. If I drew a centimeter bar shorter than its inch bar, would that match the list? How do you know?"
+> **Say:** "Your list says the board is longest, and so do your bars. If I drew a centimeter bar shorter than its inch bar, would that match the list? How do you know?"
 
 **Look for:** Your child draws bars that match the numbers, says the order of the things stays the same in both units, and spots the bar that can't be right because the centimeter number is always the bigger one.
 

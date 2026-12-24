@@ -13,7 +13,7 @@ Signal words are small, but they carry the logic of a text. "Owls hunt at night;
 About 10 minutes, plus 10 minutes of waiting.
 
 - Pour a glass of ice water and set it on a plate about 10 minutes before the lesson, so drops form on the outside. Don't mention it.
-- On cards in three colors, write these signal words, one per card. Contrast color: however, although, in contrast, nevertheless, on the other hand. Addition color: moreover, furthermore, in addition, also. Cause-and-result color: therefore, as a result, consequently, so. On white cards: for example, similarly, eventually.
+- On cards in three colors, write these signal words, one per card. Contrast color: however, although, in contrast, nevertheless, on the other hand. Addition color: moreover, furthermore, in addition, also. Cause-and-result color: therefore, as a result, consequently, so. On white cards: in fact, for example, similarly, eventually.
 - Write Contrast, Addition and Cause and result on three sticky notes, the heads of three piles.
 - Three highlighters to match the card colors, a timer, paper and a pencil.
 
@@ -168,7 +168,7 @@ Start with one sentence about a topic: "Recess is my favorite part of the day." 
 
 **You need:** two short articles for kids (science, history or news), highlighters, a timer and paper
 
-Each player takes an article. Set 4 minutes and highlight every signal word you can find in its family's color. Then swap articles and check each other's. Each correct signal word scores 1 point, and any word on the white cards (for example, similarly, eventually) scores 2. Most points wins. Afterward, talk about which family each article used most and why: an explanation leans on result words, an opinion on contrast and addition.
+Each player takes an article. Set 4 minutes and highlight every signal word you can find in its family's color. Then swap articles and check each other's. Each correct signal word scores 1 point, and any word on the white cards (in fact, for example, similarly, eventually) scores 2. Most points wins. Afterward, talk about which family each article used most and why: an explanation leans on result words, an opinion on contrast and addition.
 
 ## Connect to life
 

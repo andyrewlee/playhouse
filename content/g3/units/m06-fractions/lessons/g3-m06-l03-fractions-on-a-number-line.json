@@ -12,7 +12,7 @@
   "materials": [
     "The fraction strips from lesson 1",
     "A ruler with centimeters",
-    "5 strips of paper, each about 30 centimeters long, for number lines",
+    "5 strips of paper, each about 28 centimeters long, for number lines",
     "A toy car or other small toy",
     "Sticky notes",
     "Paper and a pencil"
@@ -35,9 +35,9 @@
     },
     {
       "id": "g3-m06-l03-c2",
-      "prompt": "Give your child a number line from 0 to 1 marked in sixths but not labeled. Say: 'Show me 5/6. How did you find it?'",
-      "lookFor": "Five lengths of 1/6 counted from 0 (not five marks counted from 0), landing on the mark just before 1.",
-      "ifNotYet": "Hop a toy from 0, one space at a time, saying '1/6, 2/6, 3/6' with each hop. Remind your child that 0 is the start, not a hop. Hop one fraction a day for a week, then ask again.",
+      "prompt": "Give your child a number line from 0 to 1 marked in eighths but not labeled. Say: 'Show me 7/8. How did you find it?'",
+      "lookFor": "Seven lengths of 1/8 counted from 0 (not seven marks counted from 0), landing on the mark just before 1.",
+      "ifNotYet": "Hop a toy from 0, one space at a time, saying '1/8, 2/8, 3/8' with each hop. Remind your child that 0 is the start, not a hop. Hop one fraction a day for a week, then ask again.",
       "standards": ["3.NF.A.2.b"],
       "milestone": "All checks right on one day, with equal spaces and labels."
     },
@@ -97,13 +97,10 @@
       },
       {
         "type": "choose",
-        "say": "Start at 0 and mark off 5 lengths of 1/6. Where do you land?",
-        "options": [{"text": "1/6"}, {"text": "6/5"}, {"text": "5/6"}],
+        "say": "Start at 0 and mark off 7 lengths of 1/8. Where do you land?",
+        "options": [{"text": "1/8"}, {"text": "8/7"}, {"text": "7/8"}],
         "answer": 2,
-        "hints": [
-          "Each jump is 1/6. Count the jumps by sixths: 1/6, 2/6, and keep going.",
-          "How many jumps did you make? That is the top number."
-        ]
+        "hints": ["Each jump is 1/8. Count the jumps by eighths: 1/8, 2/8, and keep going.", "How many jumps did you make? That is the top number."]
       },
       {
         "type": "order",

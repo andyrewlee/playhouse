@@ -61,7 +61,7 @@ Ten minutes. Draw three houses on paper and write -et, -en and -ed on the roofs.
 
 > **Say:** "Slide and read! Real word or silly word?"
 
-**Your child says or does:** They read ten words fast and grins. If they get stuck on one, ask what the chunk says, then add the first sound: "/v/... et?"
+**Your child says or does:** They read ten words fast and grin. If they get stuck on one, ask what the chunk says, then add the first sound: "/v/... et?"
 
 ### Step 5. Read: move into the family houses (3 min)
 
@@ -89,10 +89,10 @@ Warm up with three odd-one-out rounds by ear and one pass of the word slider. Pl
 
 **What is on the page (with answers):**
 
-1. Read the word. Draw a line to the picture that rhymes. (left: pet, men, fed; right: bed (picture), jet (picture), hen (picture))
+1. Read the word. Draw a line to the picture that rhymes. (left: pet, men, fed; right: bed (picture), jet (picture), hen (picture)) Answer: pet to jet, men to hen, fed to bed.
 2. Picture: net, 3 sound boxes (n-e-t)
 3. Picture: ten, 3 sound boxes (t-e-n)
-4. Cut, read and sort into the families. (groups: -et / -en / -ed; cards: get, den, led, vet, Ben, Ted)
+4. Cut, read and sort into the families. (groups: -et / -en / -ed; cards: get, den, led, vet, Ben, Ted) Answer: -et: get, vet. -en: den, Ben. -ed: led, Ted.
 5. Your child reads "Ten wet men get in bed." Read it. Draw it.
 
 ## If your child needs more support

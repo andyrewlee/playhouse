@@ -152,7 +152,7 @@ Your child works the printed page. Items 9 and 10 take longest; the Day 1 arc is
 9. Answers vary. Look for a distance with a reason, a want and a fear, a real clock (such as bedtime), three events that pass the so, but, because or therefore test, two setups that pay off and a fact to check.
 10. Answers vary. Look for a real change of distance or narrator and a reason about the reader.
 
-**In the app:** The game (about 8 minutes) has your child reorder Kai's events and throw out the one that doesn't belong, like the domino row.
+**In the app:** The game (about 8 minutes) has your child put Kai's events back in order and then find an event in another story that doesn't belong, like the odd card in the domino row.
 
 ## If your child needs more support
 

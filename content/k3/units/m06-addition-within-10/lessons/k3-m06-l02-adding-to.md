@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Yesterday's lesson put together two groups that were already there. Today the story moves in time: a group is there at the start, then more come, and the group gets bigger. This is the add-to story, the kind children meet most in everyday life and in books.
+The last lesson put together two groups that were already there. Today the story moves in time: a group is there at the start, then more come, and the group gets bigger. This is the add-to story, the kind children meet most in everyday life and in books.
 
 ## Why it matters
 

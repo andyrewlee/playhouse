@@ -58,7 +58,7 @@ Gutenberg did not invent printing, but by combining metal movable type, oil-base
 
 ### Step 1. Hook: the mystery bag (4 min)
 
-**Do:** Let your child peek into the bag without you seeing which tool they look at. Then they describe it so you can guess it, without naming it. Play dumb on every vague word.
+**Do:** Let your child peek into the bag. Then they describe the tool, without naming it, so that someone who can't see it could guess. You know what you put in, but play dumb on every vague word.
 
 **Say:** "Describe it so well that I can guess it. You can't say its name."
 
@@ -114,7 +114,7 @@ Your child writes on the printed page, with the five labeled cards nearby. Item 
 4. Rewrite with precise words: "Some guy in the 1800s came up with a thing that let you talk to people far away through a wire."
 5. Explain the expert word in this sentence with an appositive: "The ship's hull was damaged."
 6. Jae-won's report has a section called "How Bees Make Honey." Which sentence does not belong? (a) "Worker bees collect nectar, a sugary liquid made by flowers." (b) "Bees fan their wings to dry the nectar into thick honey." (c) "My uncle is allergic to bee stings."
-7. Fix this quotation: Benjamin Franklin said that an investment in knowledge is good.
+7. In 1863, Abraham Lincoln's words were "government of the people, by the people, for the people, shall not perish from the earth." Fix this student's quotation: In the Gettysburg Address, Lincoln said that "the government of the people will never die."
 8. Isabela wrote this for a health class poster. Circle the vague words and replace each one: "The heart is a big thing that moves blood around a lot."
 9. Develop a second section of your own informative piece with at least three kinds of information and two explained expert words.
 
@@ -126,7 +126,7 @@ Your child writes on the printed page, with the five labeled cards nearby. Item 
 4. Answers vary, such as "In 1876, Alexander Graham Bell patented the telephone, a device that sends a voice over a wire as an electrical signal."
 5. Answers vary, such as "The ship's hull, the main body of the ship that sits in the water, was damaged."
 6. (c). It is about the writer's uncle, not about how bees make honey.
-7. Use the exact words in quotation marks and say where they came from: Benjamin Franklin is often quoted as saying, "An investment in knowledge pays the best interest." If you can't find the exact words in a credible source, say it in your own words instead.
+7. The marks may hold only Lincoln's exact words: In the Gettysburg Address, Lincoln said that "government of the people, by the people, for the people, shall not perish from the earth." Taking the marks off and keeping it in the student's own words is also a correct fix.
 8. Vague words: big, thing, moves, around, a lot. A fix: "The heart is a muscle about the size of a fist that pumps blood through the body's blood vessels."
 9. Answers vary: three kinds of relevant information, any quotation exact and credited, and two expert words explained where they first appear.
 

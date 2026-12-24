@@ -12,7 +12,7 @@ This check covers: **RF.K.3b** (Associate the long and short sounds with the com
 ## Unit check: How to run it
 
 - Make a 'hen house' from a box; your child 'collects an egg' (a paper circle) after each part. They read only CVC words with any short vowel and the sight words taught so far.
-- If your child fades, stop after part 5 and finish the next day.
+- If your child fades, stop where you are in the play order and finish the next day.
 - Pick a time when your child is rested and fed, such as mid-morning. Sit side by side, not across a table, so it feels like playing together.
 - Call it a game, never a test. Say: 'I want to see all the things you've learned. Let's play!'
 - Read your lines in the 'Say' parts in your own natural voice. You can repeat any question once.
@@ -52,7 +52,6 @@ Tick the score as you go.
 - *Your child reads (show them these words):* **hen bed net**
 - *Your child:* Reads each word by blending its sounds.
 - *Answer:* hen, bed, net.
-- *App option:* a `read-word` activity ('Read the word. Tap its picture.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Reads all 3, blending on their own (saying the sounds first is fine).
   - ☐ **1**: Reads 2 of 3, or needs one 'say the sounds' hint.
@@ -63,7 +62,6 @@ Tick the score as you go.
 - *Your child reads (show them these words):* **jet red leg**
 - *Your child:* Reads each word by blending its sounds.
 - *Answer:* jet, red, leg.
-- *App option:* a `read-word` activity ('Read the word. Tap its picture.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Reads all 3, blending on their own (saying the sounds first is fine).
   - ☐ **1**: Reads 2 of 3, or needs one 'say the sounds' hint.
@@ -84,7 +82,6 @@ Tick the score as you go.
 - *You need:* sound boxes
 - *Your child:* Segments.
 - *Answer:* /w/ /e/ /b/.
-- *App option:* a `blend-word` activity ('Listen. Tap the picture.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **1**: All 3 in order.
   - ☐ **0**: Not yet, or only with your help.
@@ -130,7 +127,6 @@ Tick the score as you go.
 - *You need:* sight word cards
 - *Your child:* Finds the sight word you say.
 - *Answer:* here.
-- *App option:* a `sight-word` activity ('Tap the word here.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **1**: Points to 'here' right away.
   - ☐ **0**: Not yet, or only with your help.
@@ -163,7 +159,6 @@ Tick the score as you go.
 - *You need:* sound boxes, paper and pencil
 - *Your child:* Spells hen by sounds.
 - *Answer:* hen. A sensible sound spelling (such as k for c) earns 1.
-- *App option:* a `build-word` activity ('Build the word hen.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Writes hen correctly.
   - ☐ **1**: Writes 2 of the 3 sounds, or a sensible sound spelling (k for c).
@@ -173,7 +168,6 @@ Tick the score as you go.
 - *You need:* sound boxes, paper and pencil
 - *Your child:* Spells jet by sounds.
 - *Answer:* jet. A sensible sound spelling (such as k for c) earns 1.
-- *App option:* a `build-word` activity ('Build the word jet.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Writes jet correctly.
   - ☐ **1**: Writes 2 of the 3 sounds, or a sensible sound spelling (k for c).
@@ -217,7 +211,6 @@ Tick the score as you go.
 - *Your child reads (show them these words):* **The red hen is in the pen. The hen is wet.**
 - *Your child:* Reads two sentences and answers.
 - *Answer:* Reads it; 'in the pen', 'wet' (or red).
-- *App option:* a `read-book` activity ('Read the book.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Reads both and answers both questions.
   - ☐ **1**: Needs hints, or answers one.

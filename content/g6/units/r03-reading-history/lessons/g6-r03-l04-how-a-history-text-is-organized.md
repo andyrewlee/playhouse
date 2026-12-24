@@ -15,7 +15,7 @@ About 10 minutes.
 - Read the article yourself once. (4 min)
 - Copy or print it in large type. (2 min)
 - Highlighters or colored pencils in three colors (yellow, blue and pink are ideal), a timer, a pad of sticky notes and a large sheet of paper. (2 min)
-- Write the 12 cards for the game Shape Shout (see Hands-on activities). (2 min)
+- Copy the four starter cards for the game Shape Shout (see Hands-on activities) and set out eight blank ones. You and your child write the rest when you play. (2 min)
 
 ## Questions to ask
 
@@ -73,7 +73,7 @@ Not everyone welcomed the change. Some scribes lost their work. Some rulers and 
 
 **Say:** "Look at your colors. Which section is mostly yellow? Mostly blue? Mostly pink?"
 
-**Your child:** "Gutenberg's workshop is yellow, East and West is blue, What changed is pink." If they color "Then" in What changed, ask "Is that sentence telling when, or why?"
+**Your child:** "Gutenberg's workshop is yellow, East and West is blue, What changed is pink." If they color "In 1517" in What changed, ask "Is that sentence telling when, or why?"
 
 **Tip:** Real articles mix structures. A cause and effect section can still have dates in it. Name the structure by the question the section mostly answers.
 
@@ -171,7 +171,7 @@ Your child writes a code for the alphabet: A = 01, B = 02, all the way to Z = 26
 
 **You need:** 12 index cards, a pencil
 
-Write one short history passage on each card, four of each structure, without saying which. Some to start: "First the colonists sailed to Jamestown. Next they built a fort. Then a hard winter came." "Both Athens and Sparta were Greek city-states, but Sparta trained every boy as a soldier." "Because the river flooded each year, Egyptian farmland stayed rich." "The war ended, so soldiers came home and many towns grew." Shuffle and stack the cards face down. Take turns flipping a card and reading it aloud. Then either player may shout the structure (time order, comparison or cause and effect) and the signal word that proves it, and the first right shout wins the card. Line up your won cards by structure. A wrong shout costs you one card you already won, back under the stack, so don't shout for a structure you already hold unless you're sure. The first player to hold one card of each structure wins. Then each player writes a new, sneaky card for the other to try.
+Each card holds one short history passage, without saying its structure. Copy these four: "First the colonists sailed to Jamestown. Next they built a fort. Then a hard winter came." "Both Athens and Sparta were Greek city-states, but Sparta trained every boy as a soldier." "Because the river flooded each year, Egyptian farmland stayed rich." "The war ended, so soldiers came home and many towns grew." Then each of you writes four more from your history reading. Between you, write three in time order, three comparisons and two of cause and effect, so there are four of each. Shuffle and stack the cards face down. Take turns flipping a card and reading it aloud. Then either player may shout the structure (time order, comparison or cause and effect) and the signal word that proves it, and the first right shout wins the card. Line up your won cards by structure. A wrong shout costs you one card you already won, back under the stack, so don't shout for a structure you already hold unless you're sure. The first player to hold one card of each structure wins. Then each player writes a new, sneaky card for the other to try.
 
 ### Shelf Shape Hunt (10 min)
 

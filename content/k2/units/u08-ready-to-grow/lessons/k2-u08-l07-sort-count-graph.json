@@ -133,8 +133,8 @@
       },
       {
         "type": "teach-robot",
-        "say": "Teach the robot: animals that fly, or animals that swim?",
-        "groups": [{"picture": "bird", "text": "Fly"}, {"picture": "fish", "text": "Swim"}],
+        "say": "Teach the robot: animals that fly, or animals that live in water?",
+        "groups": [{"picture": "bird", "text": "Fly"}, {"picture": "fish", "text": "Water"}],
         "examples": [
           {"picture": "butterfly", "group": 0, "looks": ["wings", "colorful"]},
           {"picture": "bee", "group": 0, "looks": ["wings", "small"]},

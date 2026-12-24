@@ -11,7 +11,7 @@ Your child heard lots of rhymes last year. Today Rhyme Bear, a hungry stuffed an
 
 ## Why it matters
 
-In Kindergarten, the Common Core asks children to recognize and make rhyming words (RF.K.2a). Rhyme is the biggest, easiest sound chunk a child can hear inside a word, and children grow from big chunks like rhymes and syllables toward single sounds [Anthony et al. 2003]. Rhyming, clapping syllables and first-sound games all build one listening skill [Anthony & Lonigan 2004], and that skill is one of the strongest early predictors of later reading [NELP 2008]. K2 starts with rhyme on purpose: most children mostly have it, so the year opens with a win, and success is what makes practice work at this age.
+In Kindergarten, the Common Core asks children to recognize and make rhyming words (RF.K.2a). Rhyme is the biggest, easiest sound chunk a child can hear inside a word, and children grow from big chunks like rhymes and syllables toward single sounds [Anthony et al. 2003]. Rhyming, clapping syllables and first-sound games all build one listening skill [Anthony & Lonigan 2004], and that skill is one of the strongest early predictors of later reading [NELP 2008]. Pre-K 4 starts with rhyme on purpose: most children mostly have it, so the year opens with a win, and success is what makes practice work at this age.
 
 ## Materials
 
@@ -59,7 +59,7 @@ In Kindergarten, the Common Core asks children to recognize and make rhyming wor
 
 ### You do: your child's turn (3 min)
 **Say:** "Now you feed Bear. I'll put out three pictures. Find the one that rhymes with frog."
-**Do:** Put out log, fish and cup. Your child says the names, picks log, and feeds frog and log to Bear. Then:
+**Do:** First take cat, hat, goat and boat back out of Bear's bowl; you need them again. Put out log, fish and cup. Your child says the names, picks log, and feeds frog and log to Bear. Then:
 - rhymes with nose: sun, rose, bed
 - rhymes with cat: dog, hat, cup
 - rhymes with goat: boat, bee, fish

@@ -6,13 +6,13 @@
   "domain": "Phonics and Word Reading",
   "week": 27,
   "standards": ["RF.K.3.b", "RF.K.3.d", "PK.CS"],
-  "objective": "Your child uses the silent e rule they learned with a on the other vowels: i_e (kite, bike, pine, dime, ride, hide), o_e (bone, cone, home, rope, robe, rode) and u_e (cube, tube, mule, cute). They read pairs that differ only by the final e (kit/kite, pin/pine, hop/hope, not/note, cub/cube, tub/tube) and names the vowel sound that changed.",
+  "objective": "Your child uses the silent e rule they learned with a on the other vowels: i_e (kite, bike, pine, dime, ride, hide), o_e (bone, cone, home, rope, robe, rode) and u_e (cube, tube, mule, cute). They read pairs that differ only by the final e (kit/kite, pin/pine, hop/hope, not/note, cub/cube, tub/tube) and name the vowel sound that changed.",
   "objectiveChild": "I can read silent e words with i, o and u, like kite, bone and cube.",
   "durationMin": 15,
   "sessions": 2,
   "materials": [
     "Letter tiles",
-    "Word cards: kit, kite, pin, pine, hop, hope, not, note, cub, cube, tub, tube, bike, bone, home, rope",
+    "Word cards: kit, kite, pin, pine, hop, hope, not, note, cub, cube, tub, tube, bike, bone, home, rope, rod, rode, cone, mug, hen",
     "Picture cards: kite, bike, hive, bone, cone, rope, cube, tube, mule",
     "The e wand from last lesson",
     "Sound boxes",
@@ -217,7 +217,7 @@
         ],
         "hints": [
           "Find the vowel before the silent e. Which letter is it?",
-          "That vowel says its name. Which house has its name?"
+          "That vowel says its name. Which group has its name?"
         ]
       },
       {
@@ -279,8 +279,8 @@
         "type": "read-word",
         "say": "Quick check: read the word. Tap its picture.",
         "word": "robe",
-        "options": [{"picture": "rope"}, {"picture": "robe"}, {"picture": "bone"}],
-        "answer": 1,
+        "options": [{"picture": "robe"}, {"picture": "rope"}, {"picture": "bone"}],
+        "answer": 0,
         "hints": [
           "Peek at the end of the word first. Is there a silent e?",
           "A silent e makes the vowel say its name. Say each sound and slide. Which picture is it?"

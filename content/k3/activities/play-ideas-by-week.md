@@ -1,6 +1,6 @@
 # Play ideas by week (weeks 1 to 34)
 
-One suggested play activity per strand for every week of K3, matched to what the lessons teach that week (from the units' lessons). The activity is a suggestion, not homework: if your child would rather replay last week's favorite, do that. Each name links to its full write-up in the unit file.
+One suggested play activity per strand for every week of Kindergarten, matched to what the lessons teach that week (from the units' lessons). The activity is a suggestion, not homework: if your child would rather replay last week's favorite, do that. Each name links to its full write-up in the unit file.
 
 Weeks with no new lessons in a strand are unit check or review weeks; the suggestion there is a favorite from a recent unit.
 

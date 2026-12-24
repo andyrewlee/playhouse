@@ -15,6 +15,7 @@ About 10 minutes.
 - Copy or print both texts and read them once yourself.
 - On a tray or old newspaper: three or four dry beans, a small pot or paper cup with a hole poked in the bottom, potting soil, a clear jar, a paper towel and water.
 - Write the research question at the top of a large sheet of paper: "What does a bean need to grow?" Leave room below for the instructions.
+- The night before, put two of the beans in a cup of water to soak. Keep the others dry.
 - Sticky notes, a marker and a pencil.
 - Pick a real reader, such as a grandparent or cousin who would plant a bean too. The lesson calls them Grandma. Beans are for planting, not eating.
 
@@ -73,7 +74,7 @@ In a few days, the bean will split open. A tiny root will grow down. Later, a gr
 
 **Say:** "Did this text say anything the first one said? What's different? Wait, the jar text has no soil at all. Does a bean need soil to start growing?"
 
-**Your child:** "Both keep it wet! Both say warm and bright." Many say "The jar one is wrong, you need dirt." Ask "What does the jar text say will happen?" (A root grows.) Write the answer under the question: "A bean needs water, warmth and light to start growing." Ask "How do we know?" and wait for "Both texts said so."
+**Your child:** "Both keep it wet! Both say warm and bright." Many say "The jar one is wrong, you need dirt." Ask "What does the jar text say will happen?" (A root grows.) Write the answer under the question: "A bean needs water, warmth and light to grow." Ask "How do we know?" and wait for "Both texts said so."
 
 ### Step 4. Draft: write it for Grandma, and catch my mistake (6 min)
 
@@ -85,7 +86,7 @@ In a few days, the bean will split open. A tiny root will grow down. Later, a gr
 
 ### Step 5. Test: plant it exactly as written (3 min)
 
-**Do:** Read each step and do exactly what it says, no more. Then send a photo of the steps to your reader.
+**Do:** Read each step and do exactly what it says, no more. If your steps say to soak the bean, use one you soaked last night. Then send a photo of the steps to your reader.
 
 **Say:** "If a step is missing, we have to stop. Is any step missing or confusing for Grandma?"
 

@@ -151,7 +151,7 @@ Put the drawings and passage away. Your child answers from memory first, and may
 
 ## If your child is ready for more
 
-- Suppose roots could reach water two squares away instead of one. How wide could a field be now? What about three squares away? Look for a rule.
+- Suppose roots could reach water two squares away instead of one. How wide could a field be now? What about three squares away? Look for a rule. (4 squares wide, then 6: always twice as far as the roots can reach.)
 - Find Xochimilco on a satellite map. What shapes can you see? What has replaced the lake?
 - "Mexico City has very little lake left, and it sometimes runs short of water. If you were its mayor, would you bring some lake back? Where would people go?"
 

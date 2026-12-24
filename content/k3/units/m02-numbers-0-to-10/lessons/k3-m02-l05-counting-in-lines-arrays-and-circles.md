@@ -21,7 +21,7 @@ Five minutes. Put one cracker (or piece of cereal) in each cup of a 12-cup muffi
 
 ## Questions to ask
 
-- **Warm-up:** Before you lift the towel off the muffin tin, ask "How many do you think are under here?" Write your child guess down. A guess of 12 tells you they remember muffin tins; a wild guess is fine too.
+- **Warm-up:** Before you lift the towel off the muffin tin, ask "How many do you think are under here?" Write your child's guess down. A guess of 12 tells you they remember muffin tins; a wild guess is fine too.
 - **Ask, don't tell:** "Where will you start, and how will you know when to stop?" "Why is the circle the tricky one?" "How do you know you didn't count any twice?" Then a mistake to catch: "Teddy says there are 11. Is Teddy right?"
 - **If your child is stuck:** For rows, cover all but the top row with paper: "Count just this row." For the circle, put the raisin on the first cracker: "Start here. Stop when you get back to it." Show them, then let them do the next one themselves.
 - **When they get it right:** "How did you keep track?" "Can you show me a different plan that also works?" Then try the egg carton or the people around the dinner table.
@@ -81,7 +81,7 @@ Five minutes. Put one cracker (or piece of cereal) in each cup of a 12-cup muffi
 
 ## Day 2: Practice
 
-On day 2, play Arrangement Challenge (below), then do the page. The app shows its pictures in lines, scattered groups and dot patterns; before your child taps, ask them which plan they used.
+On day 2, play Arrangement Challenge (below), then do the page. The app shows its pictures in lines, rows, circles and scattered groups; before your child taps, ask them which plan they used.
 
 ### Worksheet: Count Every Way
 
@@ -106,7 +106,7 @@ On day 2, play Arrangement Challenge (below), then do the page. The app shows it
 
 - Count a scattered pile of 15 to 20 (beyond the kindergarten requirement).
 - Count the muffin tin by rows and say it as "3 rows of 4".
-- Count a circle with no marker, remembering the first cracker in your child's head.
+- Count a circle with no marker, remembering in their head which cracker was first.
 
 ## Computer science twist
 
@@ -127,7 +127,7 @@ Your child turns the pile into rows of 4, one row at a time, saying "That's a ro
 | If your child... | Try this |
 |---|---|
 | Keeps going around a circle, counting some twice. | Put a raisin or a different-colored piece on the first one. "When you get back to the raisin, stop." |
-| Skips or zigzags in rows. | Lay a paper strip under the row your child's counting and slide it down after each row. |
+| Skips or zigzags in rows. | Lay a paper strip under the row your child is counting and slide it down after each row. |
 | Loses track in a scattered pile. | Touch, say, move: your child slides each one to a "done" plate as they say its number. On paper, they cross each off. |
 | Slips in the teens when counting a long line. | Put the first 10 on a ten frame: "That's ten. Now 11, 12..." Count aloud to 20 together on walks. |
 

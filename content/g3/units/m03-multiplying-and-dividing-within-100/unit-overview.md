@@ -2,7 +2,7 @@
 
 ## What this unit is about
 
-This is the third math unit of Grade 3. In the first two units your child learned what multiplication and division mean. This unit makes them fast and useful. By the end, your child knows every times fact up to 10 × 10, divides by thinking of the times fact, finds an unknown number anywhere in an equation, multiplies by multiples of 10 such as 9 × 80, and solves word problems with a drawing and an equation.
+This is the third math unit of Grade 3. In the first two units your child learned what multiplication and division mean. This unit makes them fast and useful. By the end, your child can find every times fact up to 10 × 10, many of them from memory, divides by thinking of the times fact, finds an unknown number anywhere in an equation, multiplies by multiples of 10 such as 9 × 80, and solves word problems with a drawing and an equation.
 
 The first three lessons are about facts. Your child learns them in families, each built from the one before: the anchor facts (0s, 1s, 2s, 5s and 10s), then the 3s, 4s, 6s and 8s by doubling and adding one more group, then the 9s, the 7s and the square facts. Every fact is also used to divide: 56 ÷ 7 = 8 because 7 × 8 = 56. A times table chart that your child fills in lesson by lesson shows how few facts are really new.
 

@@ -55,7 +55,7 @@ Then do the screens together. Each plays two sounds, and your child taps the pic
 
 Start with very different sounds (pot lid and rice). Make about half the pairs the same. After each answer, bring the makers out so your child can check.
 
-**Swap turns.** Your child makes two sounds behind them back; you answer. Once, answer "Same!" for a clink and a shh-shh, and wait. They get to tell you you're wrong, which most 3-year-olds love.
+**Swap turns.** Your child makes two sounds behind their back; you answer. Once, answer "Same!" for a clink and a shh-shh, and wait. They get to tell you you're wrong, which most 3-year-olds love.
 
 **Movement break (1 min).** Freeze dance with a twist: your child dances while you shake the rice and freezes when you bang the pot lid.
 
@@ -105,7 +105,7 @@ End by naming each real sound maker as it goes back in the basket: spoons, rice,
 
 **You need:** two toy phones (a block or a banana works), 2 spoons, the rice jar, the pot and lid, Teddy
 
-You are Grandma, sitting behind a chair or around a corner, so she can only hear you, like a real call. Grandma says hello, then makes two sounds into her phone: spoon and spoon, or spoon and rice. Your child waits until both sounds are done, then answers into their phone, "Same!" or "Different!" Grandma answers back, "You're right. Thank you!" Play 4 calls. Then Teddy takes the phone and calls the rude way: he shouts "Same!" before the second sound, and when Grandma says hello, he says "Go away, Grandma!" She tells Teddy what to do: wait for both sounds, and say something kind.
+You are Grandma, sitting behind a chair or around a corner, so she can only hear you, like a real call. Grandma says hello, then makes two sounds into her phone: spoon and spoon, or spoon and rice. Your child waits until both sounds are done, then answers into their phone, "Same!" or "Different!" Grandma answers back, "You're right. Thank you!" Play 4 calls. Then Teddy takes the phone and calls the rude way: he shouts "Same!" before the second sound, and when Grandma says hello, he says "Go away, Grandma!" Your child tells Teddy what to do: wait for both sounds, and say something kind.
 
 > **Say:** “On a call, Grandma can't see us, so our ears do the work and our words have to be kind. Wait for both sounds. Same or different? Teddy said 'go away.' How would Grandma feel? What could Teddy say?”
 

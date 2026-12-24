@@ -104,7 +104,7 @@ Ask after reading: "Who had more shells at the start? How did they find out? Wha
 
 ## Materials for the whole unit
 
-**Printables from `k2/manipulatives/`:** letter-cards (with q and x), picture-cards (the q and x sets, plus the s, f, m, n, v, c, d, p, b, w, l sets for blending), alphabet-chart, sound-boxes, rhyme-cards, handwriting-paper, numeral-cards (0 to 10, two sets for card games), dot-cards, counters, ten-frame, five-frame, number-path (1 to 20), race-board (1 to 20), shape-cards, solid-shape-nets (cut out ahead of time), pattern-tiles (squares and triangles), sort-mats.
+**Cards to print (they are on this unit's page):** letter-cards (with q and x), picture-cards (the q and x sets, plus the s, f, m, n, v, c, d, p, b, w, l sets for blending), alphabet-chart, sound-boxes, rhyme-cards, handwriting-paper, numeral-cards (0 to 10, two sets for card games), dot-cards, counters, ten-frame, five-frame, number-path (1 to 20), race-board (1 to 20), shape-cards, solid-shape-nets (cut out ahead of time), pattern-tiles (squares and triangles), sort-mats.
 
 **From home:** a puppet or stuffed animal ("Robot Bug"), a small box with a lid, toy bugs or fish (or buttons and beans), a baking tray with salt or flour, a cup of water and a paintbrush, sidewalk chalk, sticky notes (square ones are best for cutting into triangles), a ball, a can, a block or die, a party hat or an ice cream cone, a pillowcase for a mystery bag, a big book for a ramp, blue paper, glue stick, safety scissors.
 
@@ -116,14 +116,14 @@ Every warm-up returns to earlier skills with growing gaps (a few days ago, last 
 
 | Lesson | Reviews | What comes back |
 |---|---|---|
-| l01 | k2-u06-l01, k2-u05-l01, k2-u03-l01 | last sounds, onset-rime blending, first sounds |
+| l01 | k2-u06-l01, k2-u05-l01 | last sounds, onset-rime blending |
 | l02 | k2-u07-l01, k2-u06-l03, k2-u06-l01, k2-u01-l02 | blending (fox, box), letters y z, m s |
 | l03 | k2-u07-l02, k2-u05-l02, k2-u03-l02, k2-u02-l02 | q and x, uppercase B, D and P |
 | l04 | k2-u07-l01, k2-u02-l01, k2-u01-l01, k2-u02-l04 | blending, making rhymes, hearing rhymes, words and spaces |
-| l05 | k2-u06-l05, k2-u05-l05, k2-u03-l06, k2-u02-l06 | counting 21 to 30, zero, dice quick looks, reading numerals 0 to 5 |
+| l05 | k2-u05-l05, k2-u03-l06, k2-u02-l06 | zero, dice quick looks, reading numerals 0 to 5 |
 | l06 | k2-u07-l05, k2-u04-l07, k2-u04-l06, k2-u03-l07 | writing a numeral, ten-frame quick looks, numerals 6 to 10, more and fewer |
-| l07 | k2-u07-l06, k2-u05-l07, k2-u02-l07, k2-u03-l08 | comparing numbers, flat shapes in any turn, sides and corners, position words |
-| l08 | k2-u07-l07, k2-u05-l08, k2-u05-l06, k2-u02-l07 | solid shapes, ABB patterns, partners of 5, corners |
+| l07 | k2-u07-l06, k2-u05-l07, k2-u02-l07 | comparing numbers, flat shapes in any turn, corners |
+| l08 | k2-u05-l08, k2-u02-l07 | ABB patterns, corners |
 | l09 | k2-u06-l09, k2-u05-l09, k2-u06-l04 | asking questions to find out, recalling what we saw, labels and author |
 
 Also keep the daily routines going: calendar count on the number path, a letter of the day (now any of the 26), a counting song, and a quick look at 1 or 2 dot cards. Add a 30-second "bed hands" check to a few letter warm-ups across the next weeks, because b and d take many short visits.

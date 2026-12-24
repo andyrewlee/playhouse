@@ -18,7 +18,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Ten minutes. Make the guessing machine: a shoebox or tissue box with a face drawn on it and a slot cut in the top. Make 6 picture cards on index cards, or use the printable rhyme cards: star, car, moon, spoon, boat, goat. Choose 3 or 4 rhymes your child knows well (Twinkle, Twinkle; Jack and Jill; Hey Diddle Diddle; Row, Row, Row Your Boat). For the game, have paper and a crayon for points.
+Ten minutes. Make the guessing machine: a shoebox or tissue box with a face drawn on it and a slot cut in the top. Make 6 picture cards on index cards, one each of star, car, moon, spoon, boat and goat. (The printable rhyme cards have star, car, boat and goat; draw moon and spoon.) Choose 3 or 4 rhymes your child knows well (Twinkle, Twinkle; Jack and Jill; Hey Diddle Diddle; Row, Row, Row Your Boat). For the game, have paper and a crayon for points.
 
 ## Day 1: Teach, step by step (about 15 minutes)
 

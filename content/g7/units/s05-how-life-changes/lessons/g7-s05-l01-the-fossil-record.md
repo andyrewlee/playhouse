@@ -52,7 +52,7 @@ About 10 minutes.
 | --- | --- |
 | Oldest fossils, of bacteria | 3,500 million years |
 | Animals with hard parts | 540 million years |
-| Four-legged animals | 375 million years |
+| Four-legged animals | 365 million years |
 | First dinosaurs | 230 million years |
 | Last big dinosaurs | 66 million years |
 | First people like us | 0.3 million years |
@@ -137,9 +137,9 @@ But what matters most is the way it was found. Anybody can explain a fossil afte
 | 510 to 500 | trilobites and shellfish |
 | about 280 | ferns, insects, tracks |
 
-**Say:** "There's no rock here at all from about 500 to 385. Did life stop?"
+**Say:** "The biggest gap in the table is from 1,255 to 510. There's another: no rock here at all from about 500 to 385. Did life stop?"
 
-**Your child:** Should say no: rock may never have formed there, or it wore away. Other places have layers of that age.
+**Your child:** From the bottom: mats, trilobites, armored fish, tracks, ferns. On the gap, your child should say no: rock may never have formed there, or it wore away. Other places have layers of that age.
 
 ### Step 4. Write: a claim about the record (14 min)
 
@@ -197,7 +197,7 @@ The string and the strips are packed away. A ruler is allowed.
 
 **You need:** 24 cards, a tray or table, 10 coins for each player
 
-Make 4 cards each for 6 layers: *bacteria mats, trilobites, armored fish, tracks, dinosaurs, mammals*. One player builds a secret site: a face-down grid of 6 columns by 4 rows, each column in the right order from bottom to top, but with some layers missing. The other pays 1 coin to turn over any card, and may at any time bet 3 coins on what is under a card before turning it. A right bet pays back 6. A dinosaur is worth 5 coins, and you may stop whenever you like. Swap roles. Most coins wins. "How did the card you turned over help you with the ones beside it?"
+Make 4 cards each for 6 layers: *bacteria mats, trilobites, armored fish, tracks, dinosaurs, mammals*. One player builds a secret site: a face-down grid of 6 columns by 4 rows, each column in the right order from bottom to top, but with some layers missing. The other pays 1 coin to turn over any card, and may at any time bet 3 coins on what is under a card before turning it. A right bet pays back 6. A dinosaur is worth 5 coins, and you may stop whenever you like. Swap roles. If you run out of coins, keep the score on paper. Most coins wins. "How did the card you turned over help you with the ones beside it?"
 
 ## Connect to life
 

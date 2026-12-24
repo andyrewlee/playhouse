@@ -15,7 +15,7 @@ About 5 minutes.
 - A torn shopping list: write muffin, napkin and basket on a strip of paper, then tear each word into its two parts (muf, fin, nap, kin, bas, ket) and mix the six scraps.
 - Paper strips, big enough to cut, one word each: rabbit, picnic, kitten, pumpkin, sunset, cupcake, insect.
 - Child-safe scissors, a crayon and a pencil.
-- Look at each word yourself first. In every one, two consonants sit between the two vowels, and the split goes between those consonants.
+- Look at each word yourself first. In every one, two consonants sit between the two vowels, and the split goes between those consonants. (Pumpkin has three in the middle. The tip in Step 2 covers it.)
 
 ## Questions to ask
 

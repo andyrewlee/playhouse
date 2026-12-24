@@ -70,7 +70,7 @@ About 15 minutes.
 
 **Your child:** "2a − 5. So 6a − 1 + 2a − 5, which is 8a − 6."
 
-**Do:** Show (0.5y + 3) − (1.5y − 2). Your child writes 0.5y + 3 − 1.5y + 2, then combines: −y + 5. Check with y = 2: (1 + 3) − (3 − 2) = 3, and −2 + 5 = 3. Then try ((3/4)c + 1) − ((1/4)c − 2) together: (1/2)c + 3.
+**Do:** Show (0.5y + 3) − (1.5y − 2). Your child writes 0.5y + 3 − 1.5y + 2, then combines: −y + 5. Check with y = 2: (1 + 3) − (3 − 2) = 3, and −2 + 5 = 3. Then try ((5/6)c + 1) − ((1/6)c − 3) together: (2/3)c + 4.
 
 ### Step 5. Stretch: two sets of parentheses (8 min)
 

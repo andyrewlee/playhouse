@@ -121,16 +121,16 @@
         "type": "choose",
         "say": "Which evidence supports the reason that milkweed has disappeared?",
         "options": [
-          {"text": "Monarchs cover much less forest in their winter home than in the 1990s."},
+          {"text": "Fields and roadsides have been plowed, paved over or mowed."},
           {"text": "A garden fits with science lessons."},
           {"text": "Milkweed comes back every year."}
         ],
         "answer": 0,
         "hints": [
-          "Which choice is about monarchs being in trouble?",
-          "Which choice is something scientists measure?"
+          "Milkweed used to grow in many places. What happened to those places?",
+          "Which choice tells how the milkweed was lost?"
         ],
-        "praise": "Right. That measurement backs up the reason."
+        "praise": "Right. Those changes show where the milkweed went."
       },
       {
         "type": "choose",

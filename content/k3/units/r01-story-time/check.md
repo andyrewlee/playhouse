@@ -36,9 +36,9 @@ This check covers: **RL.K.1** (With prompting and support, ask and answer questi
 
 Pip the little rabbit lived in a cozy burrow under a big oak tree with her Grandma Owl.
 
-One morning Pip woke up and ran to the door. "Today I will hop in the meadow!" they said. But drip, drop, drip, drop. Rain was falling everywhere.
+One morning Pip woke up and ran to the door. "Today I will hop in the meadow!" she said. But drip, drop, drip, drop. Rain was falling everywhere.
 
-"Drip, drop, rain, rain, stop!" sang Pip. The rain did not stop. Pip flopped down on the rug. "Rainy days are no fun," they grumbled.
+"Drip, drop, rain, rain, stop!" sang Pip. The rain did not stop. Pip flopped down on the rug. "Rainy days are no fun," she grumbled.
 
 Grandma Owl had an idea. She brought out a box of old socks, some buttons and some yarn. "Let's make puppets," she said. Pip made a sock puppet with button eyes and yarn hair. Grandma Owl made one with a big orange beak.
 
@@ -98,14 +98,14 @@ Tick the score as you go.
 - *Your child:* Listens while you talk, then takes their turn.
 - *Answer:* Waits without interrupting, then shares.
 - *Score (tick one):*
-  - ☐ **2**: Waits and then takes your child's turn.
+  - ☐ **2**: Waits and then takes their turn.
   - ☐ **1**: Interrupts once, then waits after a reminder.
   - ☐ **0**: Can't take turns yet today.
 
 **06.** Pass a 'talking spoon' back and forth for 2 more turns about the story: only the holder talks. *(observe)*
 - *You need:* a spoon
 - *Your child:* Follows the turn-taking rule.
-- *Answer:* Talks only when your child holds the spoon and listens otherwise.
+- *Answer:* Talks only when they hold the spoon and listens otherwise.
 - *Score (tick one):*
   - ☐ **2**: Follows the rule for all turns.
   - ☐ **1**: Needs one reminder.
@@ -125,7 +125,7 @@ Tick the score as you go.
 **08.** 'Where does the story happen? What was Pip's big problem?'
 - *You need:* story map (optional)
 - *Your child:* Names the setting and the major event.
-- *Answer:* In Pip's burrow/home on a rainy day; the rain meant your child couldn't play outside.
+- *Answer:* In Pip's burrow/home on a rainy day; the rain meant Pip couldn't play outside.
 - *Score (tick one):*
   - ☐ **2**: Gives setting and problem.
   - ☐ **1**: Gives one.

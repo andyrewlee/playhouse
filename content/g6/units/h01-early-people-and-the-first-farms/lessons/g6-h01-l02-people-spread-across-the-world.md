@@ -99,7 +99,7 @@ Other footprints in the same park have started a much bigger argument. They lie 
 
 Some experts were not convinced. Water plants, they pointed out, can take in old carbon from the water, and that can make seeds look older than they are. It was a fair point. So the team tried again, in two other ways. They dated pollen from trees on dry land, and they measured when grains of sand in the mud had last seen light. Both results came out close to the first. Many scientists now accept the early dates. Others still want more evidence.
 
-That is how it goes with this question. For years, one of the most famous early camps in the Americas was Monte Verde, in Chile, thought to be about 14,500 years old. In 2026 a new study argued that it was far younger. The scientist who had led the digging there replied that the new study had misread the site. The argument is still going on.
+That is how it goes with this question. For years, one of the most famous early camps in the Americas was Monte Verde, in Chile, thought to be about 14,500 years old. In 2026 a new study argued that it was far younger. The scientist who had led the digging there did not accept it. The argument is still going on.
 
 There is one more kind of knowledge here. Many Native nations have histories, handed down by word of mouth for longer than anyone can count, which say that their people have been on this land from the beginning. To people from tribes connected to White Sands, very old footprints were not much of a surprise. Some of them work with the park and the scientists to protect the tracks, which wind and weather are wearing away.
 

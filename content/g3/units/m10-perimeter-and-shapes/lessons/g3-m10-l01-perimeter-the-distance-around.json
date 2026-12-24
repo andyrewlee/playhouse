@@ -82,36 +82,27 @@
       },
       {
         "type": "equation",
-        "say": "A square has 4 sides, each 9 cm long. What is its perimeter in centimeters? 4 sides times 9.",
+        "say": "A square has 4 sides, each 7 cm long. What is its perimeter in centimeters? 4 sides times 7.",
         "a": 4,
-        "b": 9,
+        "b": 7,
         "op": "×",
-        "options": [13, 36, 81],
-        "answer": 36,
-        "hints": [
-          "Are all the sides of a square the same length?",
-          "You could add 9 + 9 + 9 + 9, or multiply the number of sides by the length of one side."
-        ]
+        "options": [11, 28, 49],
+        "answer": 28,
+        "hints": ["Are all the sides of a square the same length?", "You could add 7 + 7 + 7 + 7, or multiply the number of sides by the length of one side."]
       },
       {
         "type": "choose",
-        "say": "A rectangle is 8 inches long and 3 inches wide. What is its perimeter?",
-        "options": [{"text": "11 inches"}, {"text": "22 inches"}, {"text": "24 inches"}],
+        "say": "A rectangle is 9 inches long and 4 inches wide. What is its perimeter?",
+        "options": [{"text": "13 inches"}, {"text": "26 inches"}, {"text": "36 inches"}],
         "answer": 1,
-        "hints": [
-          "A rectangle has 4 sides. Only two are labeled. How long are the other two?",
-          "The sides across from each other match. Add 8 + 3 + 8 + 3."
-        ]
+        "hints": ["A rectangle has 4 sides. Only two are labeled. How long are the other two?", "The sides across from each other match. Add 9 + 4 + 9 + 4."]
       },
       {
         "type": "choose",
-        "say": "A shape has 5 sides: 4 cm, 6 cm, 3 cm, 5 cm and 2 cm. What is its perimeter?",
-        "options": [{"text": "18 cm"}, {"text": "22 cm"}, {"text": "20 cm"}],
+        "say": "A shape has 5 sides: 7 cm, 5 cm, 3 cm, 6 cm and 4 cm. What is its perimeter?",
+        "options": [{"text": "21 cm"}, {"text": "28 cm"}, {"text": "25 cm"}],
         "answer": 2,
-        "hints": [
-          "Count the sides first. Did you add 5 numbers?",
-          "Look for a ten: 4 + 6 makes a ten. What is left to add to it?"
-        ]
+        "hints": ["Count the sides first. Did you add 5 numbers?", "Look for tens: 7 + 3 makes a ten, and so does 6 + 4. What is left to add?"]
       },
       {
         "type": "choose",

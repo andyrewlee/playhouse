@@ -51,7 +51,7 @@ By the end of Kindergarten, the Common Core expects children to name every upper
 **Do:** Hand your child the tissue and the mirror. "Hold it up and say /p/. Watch your lips in the mirror: shut, then pop."
 **Say:** "Now the itch sound. Scratch: /i/ /i/ /i/."
 **Say:** "Four /p/ things are hiding in this room. When you find one, say its name and pop the sound into the tissue: pot, /p/!"
-**Do:** Your child hunts down the pot, pen, pillow and pencil. Say each one slowly together: "/p/ ... pen." If your child brings something else (a cup), test it with the tissue: "Cup. Did it jump at the start? Cup starts with /k/. Keep looking!"
+**Do:** Your child hunts down the pot, pen, pillow and pencil. Say each one slowly together: "/p/ ... pen." If your child brings something else (a cup), check it with the mirror, because /k/ pushes some air too: "Cup. Were your lips shut at the start? No. Cup starts with /k/. Keep looking!"
 **Do:** Read this rhyme together. Your child pops the tissue on every /p/ word and scratches on every /i/ word.
 
 > **Pip's Itch** (our own short rhyme)
@@ -70,7 +70,7 @@ By the end of Kindergarten, the Common Core expects children to name every upper
 
 ### Wrap-up (1 min)
 **Say:** "Show me P without a word." (A tissue pop.) "Show me I." (A scratch.)
-**Do:** Your child sticks the p and i cards on the fridge next to the Unit 1 letters. Name one thing they did: "You found all four /p/ things in the room, and you checked the cup with the tissue."
+**Do:** Your child sticks the p and i cards on the fridge next to the Unit 1 letters. Name one thing they did: "You found all four /p/ things in the room, and you checked how each word starts."
 
 ## Questions to ask
 

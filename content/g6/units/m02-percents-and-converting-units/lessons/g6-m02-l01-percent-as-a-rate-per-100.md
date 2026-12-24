@@ -12,7 +12,7 @@ Percents are on battery icons, juice cartons, report cards, sale signs and weath
 
 About 10 minutes.
 
-- 100 pennies (or 100 dried beans), and a baking sheet or tray to lay them out on.
+- About 130 pennies (or dried beans, with 25 pennies kept for Step 4, which uses heads and tails), and a baking sheet or tray to lay them out on.
 - Draw a 10 by 10 grid with a ruler on a sheet of paper, with squares about the size of a penny. Draw two more small 10 by 10 grids for later.
 - A sticky note with the hook written on it: "Kofi made 18 of 25 free throws. Lucía made 34 of 50. Who is the better shooter?"
 - Index cards and a marker for the game, a pencil, colored pencils, and a calculator for checking only.
@@ -157,9 +157,9 @@ Draw a battery bar split into 20 equal segments (each is 5%) and a second one sp
 
 ### Exactly 100 (10 min)
 
-**You need:** two hand-drawn 10 by 10 grids, a pencil each, about 24 index cards with amounts written different ways (such as 1/4, 0.3, 15%, 1/10, 0.05, 2/5, 20%, 3/20, 0.45, 1/2, 9 out of 25, 6 out of 50)
+**You need:** two hand-drawn 10 by 10 grids, a pencil each, about 24 index cards with amounts written different ways (such as 1/4, 0.3, 15%, 1/10, 0.05, 2/5, 20%, 3/20, 0.45, 1/2, 7 out of 20, 15 out of 50)
 
-Shuffle the cards into a face-down pile and turn one face up beside it as the discard. On your turn, take the top card of the pile or the face-up discard, then shade that many squares on your own grid and say the percent out loud ("9 out of 25 is 36 squares, 36%"). If the card would take you past 100 squares, you may not shade it: put it on the discard pile, and your turn is over. The first player to shade exactly 100 squares wins. The choice that matters comes late: with 15 squares left, do you take the 3/20 on the discard pile, or gamble on the pile?
+Shuffle the cards into a face-down pile and turn one face up beside it as the discard. On your turn, take the top card of the pile or the face-up discard, then shade that many squares on your own grid and say the percent out loud ("7 out of 20 is 35 squares, 35%"). If the card would take you past 100 squares, you may not shade it: put it on the discard pile, and your turn is over. The first player to shade exactly 100 squares wins. The choice that matters comes late: with 15 squares left, do you take the 3/20 on the discard pile, or gamble on the pile?
 
 ### Grid Art Percents (10 min)
 

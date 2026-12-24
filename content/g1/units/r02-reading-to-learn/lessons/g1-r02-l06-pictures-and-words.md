@@ -92,7 +92,7 @@ These pictures show a monarch butterfly, one kind of butterfly.
 
 Reread the text with the pictures. Then read each item aloud. For items 1 to 6, your child circles Pictures or Words. For items 7 to 9, your child answers using both.
 
-1. Ravi says the egg is smaller than a pea. Did he learn that from the pictures or the words?
+1. Ravi says the egg is a pale color. Did he learn that from the pictures or the words?
 2. A caterpillar hatches a few days after the egg is laid.
 3. Kalani draws the caterpillar with yellow, black and white stripes. Did Kalani learn those colors from the pictures or the words?
 4. The caterpillar sheds its skin several times.
@@ -164,7 +164,7 @@ First your child is a camera robot: they look at the pictures through the paper 
 
 **You need:** the 4 pictures turned face down, the text, 10 slips of paper with questions, paper for the score
 
-Write questions on the slips, some answered by the pictures and some by the words: "What color is the butterfly?" "What does the caterpillar do when its skin gets too small?" "What is the chrysalis hanging from?" "What happens to the wings at first?" On your turn, draw a slip and read it to the other player. Before answering, they choose: Peek (look at all the pictures for 5 seconds) or Listen (you read the words once). A right answer with their first choice scores 2 points. If they chose wrong and have to switch, a right answer scores only 1. First to 10 points wins. The smart move is deciding where the answer lives before you choose.
+Write questions on the slips, some answered by the pictures and some by the words: "What color is the butterfly?" "What does the caterpillar do when its skin gets too small?" "What colors are the caterpillar's stripes?" "What are the wings like at first?" "What color is the chrysalis?" "How long does the egg take to hatch?" "What color is the flower?" "What happens to the caterpillar's body inside the chrysalis?" "What color are the dots on the chrysalis?" "Where does the butterfly go when its wings are dry?" On your turn, draw a slip and read it to the other player. Before answering, they choose: Peek (look at all the pictures for 5 seconds) or Listen (you read the words once). A right answer with their first choice scores 2 points. If they chose wrong and have to switch, a right answer scores only 1. First to 10 points wins. The smart move is deciding where the answer lives before you choose.
 
 ### Life cycle wheel (10 min)
 

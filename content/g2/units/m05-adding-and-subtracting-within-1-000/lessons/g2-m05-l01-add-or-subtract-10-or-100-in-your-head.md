@@ -60,7 +60,7 @@ About 10 minutes, once.
 
 **Say:** "Ten dimes. What can we trade them for? So what is 395 plus 10?" Then: "802 has no dimes at all. How can I take one away?"
 
-**Your child:** Often "3105!" for the first one, writing 39 and then 10. Ask "Is that more than 400 dollars? We only added one dime." Lead them to trade for a dollar: 4 dollars, 0 dimes, 5 pennies, 405. For 802, they break a dollar into 10 dimes and take one: 792.
+**Your child:** Often "3105!" for the first one, writing 39 and then 10. Ask "Is that three thousand one hundred five? We only added one dime." Lead them to trade for a dollar: 4 dollars, 0 dimes, 5 pennies, 405. For 802, they break a dollar into 10 dimes and take one: 792.
 
 **Tip:** These two are the hardest kind. Count to five in your head before helping.
 
@@ -121,7 +121,7 @@ Write a program for you, the robot: "Start at 247. Repeat 3 times: add a dollar.
 
 - **Counting by ones (462, 463, 464...) to add 10.** The child doesn't yet see 10 as one thing. Hand them a single dime: "This is one coin. How many digits can one coin change?"
 - **Changing the wrong digit (538 + 100 written as 548).** Lay a dollar, a dime and a penny above the three digits, like labels. Ask "Which coin did we add? Which digit sits under it?"
-- **Writing 3105 for 395 + 10.** The child writes 39 tens and the new ten as two separate chunks. Make it with coins and trade the 10 dimes for a dollar. Ask "Did we really add hundreds of dollars?"
+- **Writing 3105 for 395 + 10.** The child writes 39 tens and the new ten as two separate chunks. Make it with coins and trade the 10 dimes for a dollar. Ask "Did one dime really take us from 395 past three thousand?"
 - **Freezing at a 0 (803 - 10).** There are no dimes to take. Break one dollar into 10 dimes on the table, take one, and count: 7 dollars, 9 dimes, 3 pennies, 793.
 
 ## Quick check
@@ -140,7 +140,7 @@ Write a program for you, the robot: "Start at 247. Repeat 3 times: add a dollar.
 
 **You need:** the number cards, the eight action cards, the coin bowl or place-value pieces for checking
 
-Each player flips a number card from the pile and lays it face up. Then each player draws two action cards and picks one to play, trying to end with the bigger number. Say your new number in your head: "462, plus 100, 562." The other player checks with coins. A wrong answer means your number doesn't change. The bigger number wins both number cards. Play six rounds; most cards wins. Every few games, switch the rule so the smaller number wins, and watch your child start choosing -100 on purpose.
+Each player flips a number card from the pile and lays it face up. Then each player draws two action cards and picks one to play, trying to end with the bigger number. Say your new number in your head: "462, plus 100, 562." The other player checks with coins. A wrong answer means your number doesn't change. The bigger number wins both number cards. Shuffle the action cards back together after each round. Play five rounds, which uses up the number cards; most cards wins. Every few games, switch the rule so the smaller number wins, and watch your child start choosing -100 on purpose.
 
 ### Hundred Hop (5 min)
 

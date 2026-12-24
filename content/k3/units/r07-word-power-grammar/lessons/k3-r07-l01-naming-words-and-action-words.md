@@ -70,13 +70,13 @@ On day 2, reread the story and let your child act out every action word, not jus
 
 ### Worksheet: Point to It or Do It?
 
-**How to run it:** Read each direction to your child and name every picture first, so they are thinking about the word, not guessing what the picture shows. For the sort, they cut out the cards and glue them under the pointing finger or the runner. For the matching item, they draw a line from each thing to what it does and tell you the sentence ("The fish swims").
+**How to run it:** Read each direction to your child and name every picture first, so they are thinking about the word, not guessing what the picture shows. For the sort, they cut out the cards and glue them under the pointing finger or the runner. For the matching item, they draw a line from each thing to the action that goes with it and tell you a sentence ("The fish swims. I kick the ball.").
 
 **What is on the page (with answers):**
 
-1. Cut and glue: naming words or action words? (groups: Naming word / Action word; cards: cat, hop, shoe, climb, car, laugh)
-2. Circle the pictures that show an action. (pictures: run, hat, jump, chair, swim)
-3. Draw a line from the thing to what it does. (left: fish (picture), book (picture), ball (picture); right: kick (picture), swim (picture), read (picture))
+1. Cut and glue: naming words or action words? (groups: Naming word / Action word; cards: cat, hop, shoe, climb, car, laugh) Answer: naming: cat, shoe, car. Action: hop, climb, laugh.
+2. Circle the pictures that show an action. (pictures: run, hat, jump, chair, swim) Answer: run, jump, swim.
+3. Draw a line from the thing to the action that goes with it. (left: fish (picture), book (picture), ball (picture); right: kick (picture), swim (picture), read (picture)) Answer: fish and swim, book and read, ball and kick.
 4. Draw yourself doing your favorite action. Tell me the action word and I will write it.
 
 ## If your child needs more support
@@ -114,7 +114,7 @@ You are a sentence machine with one rule: take the top naming card and the top a
 
 ## Check for understanding
 
-- **How:** At the end of day 2, mix 4 naming cards and 4 action cards your child hasn't sorted before. They sort them and tell you their trick. Then say "cat" and ask for a sentence that tells what a cat does.
+- **How:** At the end of day 2, mix 4 naming cards and 4 action cards your child hasn't sorted before. The other pages of the word meaning cards have plenty (cow, shirt, bus, pizza; walk, peek, whisper, eat). They sort them and tell you their trick. Then say "cat" and ask for a sentence that tells what a cat does.
 - **Look for:** Your child sorts most cards correctly, explains with the point-or-do idea in their own words, and says a sentence with both parts, such as "The cat naps."
 - **Mastery:** 7 of 8 cards sorted correctly and one complete naming-plus-action sentence.
 - **If not yet:** Spend one more session on Basket Hunt and Name It, Do It using only real objects and real actions before moving on.
@@ -156,7 +156,7 @@ Two players stand side by side. Flip the top card and read it aloud. If it's a n
 >
 > Mia runs to the swings. She sits. She kicks her legs. Up, up, up she swings! Grandpa pushes. Mia giggles.
 >
-> By the pond, the ducks swim. A big duck quacks. A little duck dives. Mia tosses bread, and the ducks gobble it up.
+> By the pond, the ducks swim. A big duck quacks. A little duck dives. Mia tosses peas, and the ducks gobble them up.
 >
 > Next, Mia climbs the ladder. She slides down the slide. Whoosh! Her hat flies off. Grandpa catches the hat. 'Got it!' he says.
 >

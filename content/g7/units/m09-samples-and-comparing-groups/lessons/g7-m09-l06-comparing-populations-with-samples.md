@@ -144,8 +144,8 @@ Write version 1: "If meanB is greater than meanA, print 'B is bigger'; otherwise
 ## Quick check
 
 1. "To compare word lengths in two books, which are skewed right, which measures should you use?" **Answer:** Medians and IQRs
-2. "Random samples: means of 9 and 7 hours, MADs about 0.7 hours. Is there a clear difference?" **Answer:** Yes; the gap is about 3 MADs
-3. "Random samples: means of 31 and 30 minutes, MADs of 5 minutes. Is the second place faster?" **Answer:** No clear evidence; the gap is only a fifth of a MAD
+2. "Random samples: means of 12 and 20 minutes, MADs of 2 minutes. Is there a clear difference?" **Answer:** Yes; the gap is 4 MADs
+3. "Random samples of two teams: mean heights of 64 and 65 inches, MADs of 4 inches. Is the second team taller?" **Answer:** No clear evidence; the gap is only a quarter of a MAD
 4. "Why are five pairs of samples that all agree more convincing than one pair?" **Answer:** One pair could differ by luck; many pairs pointing the same way are unlikely to be luck
 5. Bonus: "Write a careful conclusion for medians of 6 and 4 letters whose boxes overlap from 4 to 6." **Answer:** For example, "Words in the first book tend to be longer than in the second, but many words in both are short."
 

@@ -81,8 +81,8 @@ On day 2, play Feely Bag (below), then do the Solid Shape Hunt page. In the app 
 
 **What is on the page (with answers):**
 
-1. Circle the things shaped like a sphere. (pictures: ball, dice, orange, can, globe)
-2. Circle the things shaped like a cylinder. (pictures: can, cone, drum, candle, gift)
+1. Circle the things shaped like a sphere. (pictures: ball, dice, orange, can, globe; answer ball, orange, globe)
+2. Circle the things shaped like a cylinder. (pictures: can, cone, drum, candle, gift; answer can, drum, candle)
 3. Draw a line from each shape name to a thing with that shape. (left: sphere, cube, cylinder, cone; right: dice (picture), cone (picture), ball (picture), can (picture))
 4. Color the cones orange. Color the cubes green. (shapes: cone, cube, cone, cylinder, cube)
 5. Draw a ball above a box.

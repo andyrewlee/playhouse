@@ -25,6 +25,7 @@ Shared reading helps print knowledge most when it is frequent and interactive, s
 
 - Tape the envelope with the card to the front door or your child's bedroom door before they come in.
 - Put a green dot at the left end of each line of words, and have the marker and paper ready.
+- Make two quick drawings with no words on two sheets of paper, for the Mail Carrier game.
 
 ## Teach it
 
@@ -68,7 +69,7 @@ The game ends when the note goes in the envelope and your child "mails" it: in t
 
 ### 5. Talk about it (1-2 min, sessions A and B)
 
-**Say: When the mail carrier reads, does your child look at the picture or the words?**
+**Say: When the mail carrier reads, do they look at the picture or the words?**
 
 **Say: The words! You caught my purple banana mistake. The mail is sent, and reading time is all done.**
 

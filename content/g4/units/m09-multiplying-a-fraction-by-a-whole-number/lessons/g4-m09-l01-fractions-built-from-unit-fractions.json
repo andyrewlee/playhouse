@@ -36,9 +36,9 @@
     },
     {
       "id": "g4-m09-l01-c2",
-      "prompt": "Give your child two paper strips, each cut into 4 equal pieces. Say: 'Use the pieces to show 7/4. Is it more or less than 1 whole? Write it as a multiplication.'",
-      "lookFor": "7 pieces, each 1/4: one whole strip and 3 more pieces, so more than 1 whole, and 7/4 = 7 × 1/4.",
-      "ifNotYet": "Build 4/4 first and lay it on a whole strip: 'How many fourths make 1 whole?' Then add one piece at a time up to 7, saying each fraction. Ask again on a new day.",
+      "prompt": "Give your child two paper strips, each cut into 3 equal pieces. Say: 'Use the pieces to show 5/3. Is it more or less than 1 whole? Write it as a multiplication.'",
+      "lookFor": "5 pieces, each 1/3: one whole strip and 2 more pieces, so more than 1 whole, and 5/3 = 5 × 1/3.",
+      "ifNotYet": "Build 3/3 first and lay it on a whole strip: 'How many thirds make 1 whole?' Then add one piece at a time up to 5, saying each fraction. Ask again on a new day.",
       "standards": ["4.NF.B.4.a"],
       "milestone": "All checks right on one day, each written both ways."
     },

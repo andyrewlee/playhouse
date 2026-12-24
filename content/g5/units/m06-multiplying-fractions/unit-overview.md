@@ -23,7 +23,7 @@ The unit runs about six weeks at one lesson a week, each over two days (day 1 te
 
 Everything is household or paper. Keep the strips and paper pizzas in an envelope for the whole unit:
 
-- Paper circles to stand for pizzas, about 8, and scissors
+- 10 paper circles to stand for pizzas, and scissors
 - About 30 dry beans or other counters
 - Paper fraction strips (strips of paper the same length, folded or marked into halves, thirds, fourths and fifths)
 - Plain paper for folding, and colored pencils in at least two colors
@@ -31,7 +31,8 @@ Everything is household or paper. Keep the strips and paper pizzas in an envelop
 - A long strip of paper for a 0 to 24 number line
 - Measuring cups and a pitcher of water
 - A ruler, index cards, sticky notes and a marker
-- A die and a few stuffed animals or small toys
+- 3 dice, a deck of playing cards, and a few stuffed animals or small toys
+- String or yarn, and painter's tape or masking tape
 - Paper and a pencil
 
 ## How you'll know it's working

@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 - Playful learning, with children physically and mentally active, supports learning in early childhood. *Source: Hirsh-Pasek, Golinkoff, Berk & Singer (2009), A Mandate for Playful Learning in Preschool*
 
 ## Prep
-Three minutes. Clear a strip of floor or a hallway. At the far end, lay a doll or stuffed animal under a dish towel: the sleeping baby. Put Teddy at the other end. Cut out the walking-word action cards (walk, march, tiptoe, stomp, strut, prance, stroll, creep, dash). Practice the read-aloud once with a quick march, tiptoe and strut, so you are ready to move along.
+Seven minutes. Clear a strip of floor or a hallway. At the far end, lay a doll or stuffed animal under a dish towel: the sleeping baby. Put Teddy at the other end. Write nine walking words on index cards, one each: walk, march, tiptoe, stomp, strut, prance, stroll, creep, dash. You read them to your child each time. (The printed action cards have only walk and stroll. Their eating and talking rows are for day 2.) Practice the read-aloud once with a quick march, tiptoe and strut, so you are ready to move along.
 
 ## Day 1: Teach, step by step (about 15 minutes)
 *Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. 'The Parade of Feet' for Step 2 sits after Hands-on activities.*
@@ -63,7 +63,7 @@ Three minutes. Clear a strip of floor or a hallway. At the far end, lay a doll o
 **Your child says or does:** Tiptoe, walk, stomp. If they put walk first, do all three for them with your eyes closed and let them listen.
 
 ## Day 2: Practice
-On day 2, play Parade (below). At snack, try the eating words with crackers or grapes: nibble (tiny mouse bites), munch (crunchy chewing), gobble (fast, all at once). Then the talking words: whisper "please", say "please", shout "PLEASE!" Then do the printable page. The walking animals on the page are the ones from the story, so your child can act each one before they match it.
+On day 2, play Parade (below). At snack, try the eating words with crackers: nibble (tiny mouse bites) and munch (crunchy chewing). Act out gobble (fast, all at once) with an empty mouth and no food, so nobody chokes. Then the talking words: whisper "please", say "please", shout "PLEASE!" Then do the printable page. The walking animals on the page are the ones from the story, so your child can act each one before they match it.
 
 ### Worksheet: Ways to Walk
 
@@ -71,8 +71,8 @@ On day 2, play Parade (below). At snack, try the eating words with crackers or g
 
 **What is on the page (with answers):**
 
-1. Who moved this way in the parade? (left: stomped, marched, tiptoed, strolled; right: cat (picture), turtle (picture), elephant (picture), ant (picture))
-2. Circle the animals that would stomp, not tiptoe. (pictures: big-elephant, small-mouse, dinosaur, butterfly, bear)
+1. Who moved this way in the parade? (left: stomped, marched, tiptoed, strolled; right: cat (picture), turtle (picture), elephant (picture), ant (picture)) Answer: stomped: elephant. Marched: ant. Tiptoed: cat. Strolled: turtle.
+2. Circle the animals that would stomp, not tiptoe. (pictures: big-elephant, small-mouse, dinosaur, butterfly, bear) Answer: elephant, dinosaur, bear.
 3. Draw yourself tiptoeing past a sleeping puppy.
 4. Draw a mouse nibbling and a dog gobbling. Tell me how they are different.
 

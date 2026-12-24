@@ -34,7 +34,7 @@
     {
       "id": "g7-w03-l02-c1",
       "prompt": "Say: 'You want to find out whether Bazalgette's sewers helped end cholera. Write two strong searches.' Then show the trivia page (Source C) and the Daily Courier article (Source D) and say: 'Judge each one for credibility and for accuracy. Which facts in each would you check, and against what?'",
-      "lookFor": "Searches built from specific names, places, dates and key nouns, such as Bazalgette sewers cholera 1866 or \"Great Stink\" cholera London, with no filler words; Source C judged not credible (no author, written to get clicks) and not accurate (Parliament did not move to Oxford, and Bazalgette did not know germs caused cholera, as Sources A and B show); Source D judged credible (a named reporter, a newspaper, an expert quoted) but with one inaccurate detail (the system opened in 1865 but was not finished until about 1875), caught by checking it against Source A.",
+      "lookFor": "Searches built from specific names, places, dates and key nouns, such as Bazalgette sewers cholera 1866 or \"Great Stink\" cholera London, with no filler words; Source C judged not credible (no author, written to get clicks) and not accurate (Bazalgette did not know germs caused cholera, and cholera killed about 5,600 Londoners in 1866, as Sources A and B show; no credible source says Parliament moved to Oxford); Source D judged credible (a named reporter, a newspaper, an expert quoted) but with one inaccurate detail (the system opened in 1865 but was not finished until about 1875), caught by checking it against Source A.",
       "ifNotYet": "Play Search term surgery with two vague searches, then fact-check one claim at a time with the Two-source check activity: find the claim, find it in a second credible source, mark it Confirmed, Contradicted or Can't find.",
       "standards": ["W.7.8"],
       "milestone": "Uses effective search terms and judges the credibility and accuracy of each source."
@@ -43,7 +43,7 @@
       "id": "g7-w03-l02-c2",
       "prompt": "Give your child this sentence from page 113 of Thomas Adeyemi's book: 'The sewers were the product of a mistaken theory that happened to produce the right result.' Say: 'Write one honest paraphrase and one honest quotation of this conclusion, each with an in-text citation. Then write the Works Cited entry for the book.'",
       "lookFor": "A paraphrase in new words and a new sentence (no string of four or more words copied), such as 'Historian Thomas Adeyemi argues that the sewers worked against disease even though their builders were wrong about what caused it (113)'; a quotation of an exact phrase in quotation marks with (Adeyemi 113), or (113) when his name is in the sentence; and the entry: Adeyemi, Thomas. The River and the City: London's Water, 1800 to 1900. Northgate University Press, 2018.",
-      "ifNotYet": "Do the paraphrase move together: read, cover, say it aloud, write what you said, check it word by word. Then fill in the citation card's blanks for the book one part at a time. Play Paraphrase pass twice this week.",
+      "ifNotYet": "Do the paraphrase move together: read, cover, say it aloud, write what you said, check it word by word. Then fill in the citation card's blanks for the book one part at a time. Do the same with one new sentence from a library book on two days this week.",
       "standards": ["W.7.8"],
       "milestone": "Quotes and paraphrases others' data and conclusions without plagiarizing and follows a standard citation format."
     }
@@ -114,13 +114,13 @@
         "say": "Why is the trivia page inaccurate, not just weak-looking?",
         "options": [
           {"text": "Because it is on the internet."},
-          {"text": "Because it says Parliament moved to Oxford and that Bazalgette knew germs caused cholera, and the museum page and the book show both are false."},
+          {"text": "Because it says Bazalgette knew germs caused cholera and nobody in London caught it after 1858, and the museum page and the book show both are false."},
           {"text": "Because it uses capital letters."}
         ],
         "answer": 1,
         "hints": [
           "Accuracy is about the facts. Which choice names facts and checks them against other sources?",
-          "Being online or shouting in capitals doesn't make a fact false. What did the credible sources say about germs and about Parliament?"
+          "Being online or shouting in capitals doesn't make a fact false. What did the credible sources say about germs, and about the year 1866?"
         ],
         "praise": "Exactly. You checked its claims against credible sources, and they failed."
       },

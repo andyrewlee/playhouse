@@ -192,7 +192,7 @@
       },
       {
         "type": "choose",
-        "say": "More came. Is there more now or fewer now? 3 bees were on a flower. 2 more came. Now are there more bees or fewer bees?",
+        "say": "3 bees were on a flower. 2 more came. Now are there more bees or fewer bees?",
         "options": [{"text": "More"}, {"text": "Fewer"}],
         "answer": 0,
         "hints": [

@@ -26,7 +26,7 @@ This check covers: **W.K.1** (Use drawing, dictating and writing to compose opin
 
 ## Unit check: What you need
 
-- ☐ Opinion writing frame (I like... because...) (printable `k3-pr-writing-frames`)
+- ☐ Opinion writing frame (I like... because...), only to look at if they are stuck (its gray I like would give away items 05 and 06) (printable `k3-pr-writing-frames`)
 - ☐ Primary writing paper and crayons (printable `k3-pr-writing-paper`)
 - ☐ A phone, tablet or computer
 - ☐ A stuffed animal audience
@@ -335,7 +335,7 @@ Tick the score as you go.
 - Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.
 
 **Mixed items** (if your child is secure on each skill alone but not yet on a mixed item)
-- M1: revisit k3-r04-l02, k3-r04-l04. Fix-up friend: once a week, read one piece of your child writing together, add one thing and check the capitals.
+- M1: revisit k3-r04-l02, k3-r04-l04. Fix-up friend: once a week, read one piece of your child's writing together, add one thing and check the capitals.
 - M2: revisit k3-r04-l03, k3-r04-l05. Letter show and tell: your child writes the first letter of a toy, big and small, then tells the family about the toy.
 - Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.
 

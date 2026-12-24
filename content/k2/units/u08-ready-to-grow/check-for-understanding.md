@@ -3,8 +3,8 @@
 This page has two parts, and a third page goes with them:
 
 1. **The Unit 8 check** (items k2-u08-c01 to c10): one short game for each skill taught in this unit. Play them on Week 32, Day 1, or notice them during the Day 2 and Day 3 games of each lesson.
-2. **The End-of-K2 readiness check**: the 21 skills on the "Secure by the end of K2" list in the level guide, as short games over 4 days (the "Met, not yet secure" skills are listed to notice, not checked), with exactly which lessons to repeat if a skill is not yet solid before starting K3.
-3. **The End-of-K2 mixed review**: fifteen games in three short sittings, played after the readiness check, that put two or more K2 skills into one task to see that they hold up when they come mixed.
+2. **The End-of-Pre-K 4 readiness check**: the 21 skills on the "Secure by the end of Pre-K 4" list in the level guide, as short games over 4 days (the "Met, not yet secure" skills are listed to notice, not checked), with exactly which lessons to repeat if a skill is not yet solid before starting Kindergarten.
+3. **The End-of-Pre-K 4 mixed review**: fifteen games in three short sittings, played after the readiness check, that put two or more Pre-K 4 skills into one task to see that they hold up when they come mixed.
 
 ## How to use this page
 - **Play, don't test.** Your child should feel like you are playing games together. Never say "test", never time them, never show them the record sheet.
@@ -24,9 +24,9 @@ This page has two parts, and a third page goes with them:
 - **Play:** Robot Bug's sound boxes. Put the 3-box sound mat and 3 tokens out with Robot Bug (any toy).
 - **Say:** "Robot Bug wants to learn robot talk from you! Here's a picture: sun. Push a token into a box for each sound you hear." Then use map, net, dog, bus (picture cards).
 - **Got it:** pushes one token per sound and says 3 separate sounds for 4 of 5 words (/s/ /u/ /n/).
-- **Almost:** first and last sounds are right but the middle vowel needs your help, or 3 of 5 words. This is typical at the end of K2.
+- **Almost:** first and last sounds are right but the middle vowel needs your help, or 3 of 5 words. This is typical at the end of Pre-K 4.
 - **Not yet:** says the word whole or only the first sound.
-- **Next:** Got it: keep Robot Bug Says going for fun; K3 builds on it. Almost: stretch the middle sound in daily robot talk ("c-AAA-t"); this will firm up in K3. Not yet: repeat k2-u06-l01 (two-part splits, "/s/... un") for a week, then k2-u08-l01 again.
+- **Next:** Got it: keep Robot Bug Says going for fun; Kindergarten builds on it. Almost: stretch the middle sound in daily robot talk ("c-AAA-t"); this will firm up in Kindergarten. Not yet: repeat k2-u06-l01 (two-part splits, "/s/... un") for a week, then k2-u08-l01 again.
 
 ### k2-u08-c02 Names all upper- and lowercase letters (l02)
 - **Play:** Letter Pond. Mix the 26 lowercase cards face down on a towel. Play on 2 days: lowercase one day, uppercase the other.
@@ -49,7 +49,7 @@ This page has two parts, and a third page goes with them:
 - **Got it:** picks the tile for each sound (with at most one hint) and touches and blends the word.
 - **Almost:** builds with help on one or two tiles, or needs you to blend with them.
 - **Not yet:** cannot yet choose a tile for a sound.
-- **Next:** Any of the three is fine for starting K3: this skill is a preview. Got it or Almost: keep m, s, a, t on the fridge to build "sat" and "Sam" now and then. Not yet: play token splitting (k2-u08-l01) and letter-sound games (k2-u08-l02); K3 teaches word building from the start.
+- **Next:** Any of the three is fine for starting Kindergarten: this skill is a preview. Got it or Almost: keep m, s, a, t on the fridge to build "sat" and "Sam" now and then. Not yet: play token splitting (k2-u08-l01) and letter-sound games (k2-u08-l02); Kindergarten teaches word building from the start.
 
 ### k2-u08-c05 Makes a book: draws, dictates, writes name and first-sound letters (l04)
 - **Play:** Look at the finished "Look How I Grow" book and watch the Author's Chair Party.
@@ -123,23 +123,23 @@ These two games put two skills from this unit into one task. Play them last, wit
 - **Not yet:** Colors boxes at random, or tells nothing about the graph.
 - **Next step:** Sort-and-graph the laundry, then ask your child to tell Grandma what the graph shows.
 
-## End-of-K2 readiness check
+## End-of-Pre-K 4 readiness check
 
-These games check the **21 skills that should be secure by the end of K2**: the "Secure by the end of K2" list under "Where K2 starts and ends" in the level guide. Play them over 3 or 4 short days (about 15 minutes a day: a literacy part, a movement break, then a math part). Almost all of them are games your child already knows, so it feels like a "best of K2" week. Mark each skill on the record table at the end of this page.
+These games check the **21 skills that should be secure by the end of Pre-K 4**: the "Secure by the end of Pre-K 4" list under "Where Pre-K 4 starts and ends" in the level guide. Play them over 3 or 4 short days (about 15 minutes a day: a literacy part, a movement break, then a math part). Almost all of them are games your child already knows, so it feels like a "best of Pre-K 4" week. Mark each skill on the record table at the end of this page.
 
-Part 2 lists the skills your child **met** in K2 that K3 is meant to make secure. You don't check those, and they never hold back K3.
+Part 2 lists the skills your child **met** in Pre-K 4 that Kindergarten is meant to make secure. You don't check those, and they never hold back Kindergarten.
 
 **Before you start:** gather letter-cards (all 52), picture-cards, rhyme-cards, story-cards, the alphabet chart, a short favorite picture book, paper, crayons and sticky notes, numeral-cards 0-10, dot-cards, about 20 small things to count (buttons, coins or cereal), 6 big things (toy cars or blocks), two plates, a few stuffed animals, a toy car, shape-cards (including the turned, skinny and "not" cards), pattern-tiles, and two spoons, pencils or ribbons of different lengths.
 
 **Marks:** the same three as the rest of this page: **got it**, **almost**, **not yet**. One game is one look on one day. If you also saw the skill clearly in the lesson games during the year, a "got it" here makes it secure (2 different days, 2 kinds of play). If this is the first time you have seen it, notice it once more on another day, in daily life or in another game.
 
-### How to decide about starting K3
+### How to decide about starting Kindergarten
 
-Only the 21 Secure skills count. Part 2 skills never hold back K3.
+Only the 21 Secure skills count. Part 2 skills never hold back Kindergarten.
 
-- **Start K3** when most Secure skills are "got it" (about 16 of the 21 or more), the rest are "almost", and **none of the letters, sounds and counting games is "not yet"**. Those are k2-exit-01 to 03 (letter names and letter sounds), k2-exit-08 (first sounds) and k2-exit-04 to 06 (counting). K3 starts with warm-up units that review letters and counting, so "almost" skills firm up there. Keep their games going in daily routines.
-- **Start K3 with warm-ups** when the letters, sounds and counting games are all "got it" or "almost", but there are fewer got-its than that, or one or two other skills are "not yet". Begin K3, and for the first 2 to 3 weeks play the Day 2 game of each lesson listed for those skills as a 5-minute warm-up before the K3 lesson.
-- **Repeat first** when a letters, sounds or counting game is clearly "not yet", or when 3 or more skills are "not yet". Take 2 to 3 weeks to replay the lessons named for those skills (Day 1, Day 2 and Day 3 each, a little every day). Then play just those games again, on 2 different days. It's fine to start K3 math while repeating K2 letters, or the other way round. Mastery decides, not the calendar.
+- **Start Kindergarten** when most Secure skills are "got it" (about 16 of the 21 or more), the rest are "almost", and **none of the letters, sounds and counting games is "not yet"**. Those are k2-exit-01 to 03 (letter names and letter sounds), k2-exit-08 (first sounds) and k2-exit-04 to 06 (counting). Kindergarten starts with warm-up units that review letters and counting, so "almost" skills firm up there. Keep their games going in daily routines.
+- **Start Kindergarten with warm-ups** when the letters, sounds and counting games are all "got it" or "almost", but there are fewer got-its than that, or one or two other skills are "not yet". Begin Kindergarten, and for the first 2 to 3 weeks play the Day 2 game of each lesson listed for those skills as a 5-minute warm-up before the Kindergarten lesson.
+- **Repeat first** when a letters, sounds or counting game is clearly "not yet", or when 3 or more skills are "not yet". Take 2 to 3 weeks to replay the lessons named for those skills (Day 1, Day 2 and Day 3 each, a little every day). Then play just those games again, on 2 different days. It's fine to start Kindergarten math while repeating Pre-K 4 letters, or the other way round. Mastery decides, not the calendar.
 - A skill is ready once it is "got it" on 2 different days.
 - If a skill is still very hard after repeating its lessons, and especially if your child has lost a skill they once had, talk to their doctor and ask about a developmental screening. Most of the time, a skill that isn't clicking just needs more time and play.
 
@@ -337,23 +337,23 @@ Only the 21 Secure skills count. Part 2 skills never hold back K3.
 - **Not yet:** picks the one that sticks out further, even after the ends are lined up.
 - **If not yet:** repeat k2-u04-l08 (Longer, Shorter, Taller), always starting both things at the same line.
 
-**Finish the week** with a retry of any "not yet" game, if your child is in the mood. Then celebrate: the **Look How I've Grown Show** (in the unit's Activities) is the perfect end of K2.
+**Finish the week** with a retry of any "not yet" game, if your child is in the mood. Then celebrate: the **Look How I've Grown Show** (in the unit's Activities) is the perfect end of Pre-K 4.
 
-### Part 2: Also met in K2 (no check needed)
+### Part 2: Also met in Pre-K 4 (no check needed)
 
-Your child met these in K2, and some children already have them. They are **not expected to be secure yet: K3 teaches them**. "Not yet" or "almost" on any of them is normal at the end of K2 and never holds back K3. There is nothing to mark. Just notice them and enjoy them when they come up, in play or in the Unit 8 check above:
+Your child met these in Pre-K 4, and some children already have them. They are **not expected to be secure yet: Kindergarten teaches them**. "Not yet" or "almost" on any of them is normal at the end of Pre-K 4 and never holds back Kindergarten. There is nothing to mark. Just notice them and enjoy them when they come up, in play or in the Unit 8 check above:
 
 - All 26 letters in both cases, and every letter sound (c02 and c03 above show where things stand).
 - Short vowel sounds: a, e, i, o, u.
 - Splitting a word into 3 sounds (c01, Robot Bug's sound boxes).
 - Building CVC words with letter tiles (c04, Word Builder Café).
-- Counting to 30 and beyond (K2 lessons stretch to 50; keep the calendar count going).
+- Counting to 30 and beyond (Pre-K 4 lessons stretch to 50; keep the calendar count going).
 - Writing numerals 0 to 5 (Number Chef is a fun way to play with it).
 - Partners of 5 (Hide and Seek 5).
 - ABC patterns (c09, Pattern Band Leader).
 - Solid shapes: cube, sphere, cone and cylinder.
 
-When your child shows one of these, tell them what they did ("You split cat into 3 sounds!"). There is no need to drill them before K3.
+When your child shows one of these, tell them what they did ("You split cat into 3 sounds!"). There is no need to drill them before Kindergarten.
 
 ---
 
@@ -377,7 +377,7 @@ _For you, not your child. Print this page or copy it into a notebook. Mark Got i
 | k2-u08-m1 | Mixed: builds sat with tiles, takes one letter away, and says how many letters are left | k2-u08-l03, k2-u08-l05 | | | | |
 | k2-u08-m2 | Mixed: makes a book page with a picture graph and tells what it shows | k2-u08-l04, k2-u08-l07 | | | | |
 
-### End-of-K2 readiness check
+### End-of-Pre-K 4 readiness check
 
 | Id | Secure skill | Day | Date | Got it / Almost / Not yet | If not yet: lessons to repeat |
 |---|---|---|---|---|---|
@@ -403,6 +403,6 @@ _For you, not your child. Print this page or copy it into a notebook. Mark Got i
 | k2-exit-20 | Extends AB and ABB patterns | 4 | | | k2-u02-l08, k2-u05-l08 |
 | k2-exit-21 | Compares length by lining up ends | 4 | | | k2-u04-l08 |
 
-**Also met in K2 (Part 2, no marks needed).** Things I noticed and enjoyed: ________________
+**Also met in Pre-K 4 (Part 2, no marks needed).** Things I noticed and enjoyed: ________________
 
-**My decision before K3** (circle one): Start K3 now / Start K3 with K2 warm-ups for: ________ / Repeat these K2 lessons for 2 to 3 weeks, then recheck: ________
+**My decision before Kindergarten** (circle one): Start Kindergarten now / Start Kindergarten with Pre-K 4 warm-ups for: ________ / Repeat these Pre-K 4 lessons for 2 to 3 weeks, then recheck: ________

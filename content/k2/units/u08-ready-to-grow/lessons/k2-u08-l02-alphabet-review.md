@@ -2,7 +2,7 @@
 
 ## At a glance
 
-Your child has now met all 26 letters. This lesson is a happy round-up: you go "fishing" for letter cards, your child says each letter's name and sound, and each card goes into one of two baskets, "I know it!" and "Still growing". You end with a short list of letters to sprinkle into daily life before K3.
+Your child has now met all 26 letters. This lesson is a happy round-up: you go "fishing" for letter cards, your child says each letter's name and sound, and each card goes into one of two baskets, "I know it!" and "Still growing". You end with a short list of letters to sprinkle into daily life before Kindergarten.
 
 ## Objective
 
@@ -73,7 +73,7 @@ Knowing letter names and sounds is one of the strongest early predictors of late
 ## Day 2: practice in a new format
 
 **Big and Little Partners, plus Flashlight Hunt.**
-1. **Partner match (6 min).** Choose 6 pairs: the still-growing letters plus a few easy ones, including a vowel. Lay the 6 lowercase cards face up. Hand your child one uppercase card at a time. **Say:** "Big G lost its little partner. Which one is little g? What sound do they both make?" Then mix all 12 face down and play memory: a big and little pair is a match, and your child says the sound to keep it. Use different letters in round 2, so every letter is seen in both cases across the 2 days.
+1. **Partner match (6 min).** Choose 6 pairs: the still-growing letters plus a few easy ones, including a vowel. Lay the 6 lowercase cards face up. Hand your child one uppercase card at a time. **Say:** "Big G lost its little partner. Which one is little g? What sound do they both make?" Then mix all 12 face down and play memory: a big and little pair is a match, and your child says the sound to keep it. Use 6 different pairs in round 2. Then hold up the other big letters one at a time for a quick name, so every big letter gets a look across the 2 days.
 2. **Red letter club (2 min).** Pull the 5 vowel cards. **Say:** "Let's make the vowel faces. A, aaa, like at the doctor. E, ehh. I, iii, like itch. O, ooo, octopus. U, uuu, umbrella." Make a silly face for each.
 3. **Flashlight hunt (3 min).** Dim the lights. **Say:** "Shine on the letter that says /h/... now /y/." Then swap: your child shines, you say the sound, and sometimes you say the wrong one.
 
@@ -114,7 +114,7 @@ Your child fishes 3 cards without looking and lines them up left to right, say g
 | Says "see" or "jee" for c or g | Gives the letter name, not the sound | "That's its name! Its sound is /k/, like cat." Use the card's picture. |
 | Says "wuh" for y, or "duh" for w | Names of y and w do not hold their sounds [Treiman et al. 1998] | Use the card pictures: yarn and web. Say "y, yyy, yarn" together three times. |
 | Mixes b and d (or p and q) | They are the same shape turned around | Use the fist trick from k2-u07-l03: two fists, thumbs up. The left makes b, the right makes d. |
-| Says vowel names (a as "ay", i as "eye") | Vowel names are their long sounds | "Yes, that's its name. Its short sound is aaa, like apple." K3's first words use short sounds. |
+| Says vowel names (a as "ay", i as "eye") | Vowel names are their long sounds | "Yes, that's its name. Its short sound is aaa, like apple." Kindergarten's first words use short sounds. |
 | Knows lowercase but not uppercase (or the other way round) | Some pairs look very different (g, q, r, a) | Play the partner match with just those letters. Point out capital letters at the start of names on mail. |
 
 ## Check for understanding

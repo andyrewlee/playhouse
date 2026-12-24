@@ -15,7 +15,7 @@
     "a book of nursery rhymes or any rhyming book",
     "a box or paper bag to be a \"guessing computer\" mask (optional)",
     "a paper bag for the picture cards",
-    "picture cards of rhyme endings (star, sheep, hill, boat)"
+    "cards of rhyme endings: star and boat from the rhyme cards, and quick drawings of a sheep and a hill"
   ],
   "manipulatives": ["rhyme-cards", "picture-cards"],
   "vocabulary": ["guess", "next word", "rhyme", "check", "computer"],
@@ -23,7 +23,7 @@
   "checks": [
     {
       "id": "k2-u09-l05-check",
-      "prompt": "\"Finish the rhyme: Baa, baa, black... Now the computer says 'ship.' Is it right? What do we do when a computer tells us something?\"",
+      "prompt": "\"Finish the rhyme: Twinkle, twinkle, little... Row, row, row your... Baa, baa, black... Now the computer says 'ship.' Is it right? What do we do when a computer tells us something?\"",
       "lookFor": "finishes 3 rhymes, says the computer's silly guess is wrong with a reason, and says to check with a grown-up.",
       "ifNotYet": "Almost: finishes the rhymes but agrees with a silly guess until you ask \"Are you sure?\", or doesn't name checking.\nNot yet: can't finish familiar rhymes. Sing and read rhymes daily and go back to Rhyme Time (k2-u01-l01).",
       "standards": ["PK.CS", "RF.K.2.a"],

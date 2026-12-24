@@ -85,7 +85,7 @@ On day 2, play robot riddles at breakfast, then sound boxes with 5 new pictures 
 
 ### Worksheet: Robot Sounds
 
-**How to run it:** Name each picture with your child's first. For each set of boxes, they say the word, then say each sound slowly and color in one box (or draw a dot) for each sound, left to right. If they know the letter for a sound, they may write it in the box, but they don't have to; this is listening work. For the last item, you robot-talk a word and they draw it.
+**How to run it:** Name each picture with your child first. For each set of boxes, they say the word, then say each sound slowly and color in one box (or draw a dot) for each sound, left to right. If they know the letter for a sound, they may write it in the box, but they don't have to; this is listening work. For the last item, you robot-talk a word and they draw it.
 
 **What is on the page (with answers):**
 
@@ -163,4 +163,4 @@ Say a word. Your child jumps onto one sheet for each sound, left to right, sayin
 
 ## Connect to life
 
-Robot-talk everyday requests: "Get your /h/ /a/ /t/," "Time to /r/ /u/ /n/ to the car." At bedtime, let your child's robot-talk what they want to read about. On grocery day, they robot-talks one thing for the cart.
+Robot-talk everyday requests: "Get your /h/ /a/ /t/," "Time to /r/ /u/ /n/ to the car." At bedtime, let your child robot-talk what they want to read about. On grocery day, they robot-talk one thing for the cart.

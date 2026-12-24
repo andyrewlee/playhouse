@@ -99,7 +99,7 @@ About 10 minutes.
 
 **Say:** "Which is better, and why?"
 
-**Your child:** "25 millimeters. I can see it on a ruler, about how much a fingernail grows in a year."
+**Your child:** "25 millimeters. I can see it on a ruler. It's a little less than a fingernail grows in a year."
 
 **Say:** "A phone holds 1.28 × 10¹¹ bytes. A gigabyte is 10⁹ bytes. What's a better way to say it?"
 
@@ -180,7 +180,7 @@ On your turn, secretly type a multiplication with very big or very small numbers
 
 **You need:** 10 index cards, a ruler marked in millimeters
 
-Write measurements in awkward units on the cards: a coin is 1.5 × 10⁻⁶ kilometers thick; a road trip is 4.8 × 10⁵ meters; a tablet holds 6.4 × 10¹⁰ bytes; a fingernail grows 3 × 10⁻⁵ kilometers a year; a pencil is 1.9 × 10⁻¹ meters long; a flight lasts 2.7 × 10⁴ seconds; a grain of rice is 6 × 10⁻³ meters long; an elephant has a mass of 5 × 10⁶ grams; a bathtub holds 1.5 × 10⁵ milliliters; a movie lasts 7.2 × 10³ seconds. Shuffle them face down. On your turn, flip a card, rewrite it in a unit you think fits best, and give a reason (1.5 millimeters, 480 kilometers, 64 gigabytes, 30 millimeters a year, 19 centimeters, 7.5 hours, 6 millimeters, 5,000 kilograms, 150 liters, 2 hours). A correct conversion scores a point. The other player may name a different unit; if their reason is no better than yours, you score a bonus point. When the last card is flipped, the higher score wins.
+Write measurements in awkward units on the cards: a coin is 1.5 × 10⁻⁶ kilometers thick; a road trip is 4.8 × 10⁵ meters; a tablet holds 6.4 × 10¹⁰ bytes; a fingernail grows 4 × 10⁻⁵ kilometers a year; a pencil is 1.9 × 10⁻¹ meters long; a flight lasts 2.7 × 10⁴ seconds; a grain of rice is 6 × 10⁻³ meters long; an elephant has a mass of 5 × 10⁶ grams; a bathtub holds 1.5 × 10⁵ milliliters; a movie lasts 7.2 × 10³ seconds. Shuffle them face down. On your turn, flip a card, rewrite it in a unit you think fits best, and give a reason (1.5 millimeters, 480 kilometers, 64 gigabytes, 40 millimeters a year, 19 centimeters, 7.5 hours, 6 millimeters, 5,000 kilograms, 150 liters, 2 hours). A correct conversion scores a point. The other player may name a different unit; if their reason is no better than yours, you score a bonus point. When the last card is flipped, the higher score wins.
 
 ## Connect to life
 

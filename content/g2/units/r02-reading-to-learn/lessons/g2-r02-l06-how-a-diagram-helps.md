@@ -13,7 +13,7 @@ Your child will explain how a labeled diagram adds to and clarifies a text about
 About 10 minutes.
 
 - Draw the flagpole diagram on a sheet of paper, as described after the texts, with big dark arrows. Keep it face down.
-- For the hook: a mug with a few coins in it, a piece of string about 3 feet long, and a kitchen chair.
+- For the hook: a mug that won't break, with a few coins in it, a piece of string about 6 feet long, and a kitchen chair.
 - For the spool pulley: an empty thread spool, a pencil that fits through its hole, a second piece of string about 3 feet long, a small paper cup with a hole poked near the rim, and a few coins.
 - A red crayon.
 
@@ -33,7 +33,7 @@ Have you ever watched someone raise a flag up a tall flagpole? Nobody climbs to 
 
 A pulley is a wheel with a groove around its edge. A rope fits in the groove. On a flagpole, the pulley is fixed to the very top of the pole. The rope goes up one side of the pole, over the wheel and back down the other side. The flag is clipped to one side of the rope.
 
-When you pull down on one side, the wheel turns and the rope slides over it. The other side of the rope moves up, and it carries the flag with it. A pulley like this changes the direction of a pull: you pull down, and the load goes up. Pulling down is easier than lifting up, because you can use your body's weight to help.
+When you pull down on one side, the wheel turns and the rope moves over it. The other side of the rope moves up, and it carries the flag with it. A pulley like this changes the direction of a pull: you pull down, and the load goes up. Pulling down is easier than lifting up, because you can use your body's weight to help.
 
 Pulleys are all around us. People use them to raise sails on boats and to lift buckets out of wells. Big cranes use pulleys to lift heavy loads high into the air.
 
@@ -160,7 +160,7 @@ Write these steps and say you are a robot who follows them exactly: "1. Push the
 1. "Use the diagram. Where is the pulley on a flagpole?" **Answer:** At the very top of the pole.
 2. "What do the arrows on the diagram show?" **Answer:** You pull down on one side, and the flag goes up on the other side.
 3. "What does the diagram help you understand that is hard to get from the words alone?" **Answer:** The path of the rope (up one side, over the wheel, down the other), or which way each side moves.
-4. Show a window blind cord or draw one: "If I pull this cord down, which way will the blind go? How is it like the flagpole?" **Answer:** Up; you pull down and the load goes up, like a pulley.
+4. Draw a window blind with a cord, or show a real one (you hold the cord, and tie it up out of reach afterward): "If I pull this cord down, which way will the blind go? How is it like the flagpole?" **Answer:** Up; you pull down and the load goes up, like a pulley.
 
 **Mastery:** 3 of 4 correct, with your child pointing to the diagram for items 1 to 3. If not yet, rebuild the spool pulley and try again.
 

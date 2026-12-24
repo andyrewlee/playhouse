@@ -76,7 +76,7 @@
     },
     {
       "id": "k3-f02-check-02",
-      "prompt": "Close the book and hand it to your child's upside down. 'Get the book ready to read and show me the first page of the story. Now turn to the next page.'",
+      "prompt": "Close the book and hand it to your child upside down. 'Get the book ready to read and show me the first page of the story. Now turn to the next page.'",
       "lookFor": "Turns it right side up, opens from the front, turns pages one at a time.",
       "ifNotYet": "Revisit k3-f02-l01. Play: Finger-point reading: you read a big-print page while your child moves their finger under the words, left to right, then back to the next line. They 'read' a familiar book to a stuffed animal, turning pages one at a time. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
       "standards": ["RF.K.1.a"],

@@ -90,10 +90,10 @@
       },
       {
         "type": "choose",
-        "say": "A 20 cm string gave 17 swings. A 40 cm string gave 12. What is the best guess for 30 cm?",
-        "options": [{ "text": "10" }, { "text": "20" }, { "text": "14" }],
+        "say": "A 25 cm string gave 15 swings. A 45 cm string gave 11. What is the best guess for 35 cm?",
+        "options": [{"text": "9"}, {"text": "17"}, {"text": "13"}],
         "answer": 2,
-        "hints": ["30 is between 20 and 40. Where should its count be?", "Look for a number between 12 and 17."]
+        "hints": ["35 is between 25 and 45. Where should its count be?", "Look for a number between 11 and 15."]
       },
       {
         "type": "choose",

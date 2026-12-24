@@ -81,9 +81,9 @@ On day 2, play Pick Your Sign (below), then do the printable page. In the app yo
 
 **What is on the page (with answers):**
 
-1. 1. 4 fish are in a tank. 3 more fish are put in. How many fish now?   4 (+ or -) 3 = \_\_
-2. 2. 7 bees are on a flower. 4 fly away. How many are left?   7 (+ or -) 4 = \_\_
-3. 3. There are 2 cats and 6 dogs. How many pets in all?   2 (+ or -) 6 = \_\_
+1. Story 1: 4 fish are in a tank. 3 more fish are put in. How many fish now?   4 (+ or -) 3 = \_\_
+2. Story 2: 7 bees are on a flower. 4 fly away. How many are left?   7 (+ or -) 4 = \_\_
+3. Story 3: There are 2 cats and 6 dogs. How many pets in all?   2 (+ or -) 6 = \_\_
 4. 5 - 4 = \_\_ (answer 1)
 5. 3 + 1 = \_\_ (answer 4)
 6. 6 socks: some are white and some are blue. Draw one way. 6 = \_\_ + \_\_
@@ -108,7 +108,7 @@ On day 2, play Pick Your Sign (below), then do the printable page. In the app yo
 
 **You need:** paper and a pencil, the + and - cards, 10 counters, a toy to be the robot
 
-Draw your child's chart together: a box that asks "Did the group get bigger or smaller?", with an arrow to + for bigger and to - for smaller. The robot (you, moving the toy) follows only the chart. "9 apples on a tree. 5 fall down": smaller, subtract, 4. Kofi's sticker story: bigger, add, 7. "3 big dogs and 5 little dogs": nothing came or left, so the robot gets stuck. Help them add a step, such as "Are we putting two groups together? Then add," and run the dog story again: 8.
+Draw a choosing chart together: a box that asks "Did the group get bigger or smaller?", with an arrow to + for bigger and to - for smaller. The robot (you, moving the toy) follows only the chart. "9 apples on a tree. 5 fall down": smaller, subtract, 4. Kofi's sticker story: bigger, add, 7. "3 big dogs and 5 little dogs": nothing came or left, so the robot gets stuck. Help them add a step, such as "Are we putting two groups together? Then add," and run the dog story again: 8.
 
 > **Say:** "The robot can only do what the chart says. Uh oh, the robot is stuck on the dog story. What step should we add so it knows what to do?"
 
@@ -145,7 +145,7 @@ Draw your child's chart together: a box that asks "Did the group get bigger or s
 
 **You need:** the number line 0 to 5, one shared toy as the marker, the 1-to-3 spinner, the six paper squares numbered 0 to 5, face down
 
-Put the marker on 3 and flip one square: that's the target. On your turn, spin, then choose plus or minus and move the marker that way, saying the fact: "3 + 2 is 5." You can't go below 0 or past 5; if neither sign fits, you pass. Land on the target and you win that square, then flip a new target. The first player to win 2 squares wins. The choice is everything: you're on 4, the target is 1 and you spin 3. Plus or minus?
+Put the marker on 3 and flip one square: that's the target. (If it shows the number you're on, flip another.) On your turn, spin, then choose plus or minus and move the marker that way, saying the fact: "3 + 2 is 5." You can't go below 0 or past 5; if neither sign fits, you pass. Land on the target and you win that square, then flip a new target. The first player to win 2 squares wins. The choice is everything: you're on 4, the target is 1 and you spin 3. Plus or minus?
 
 ### Recipe Detective (5 min)
 

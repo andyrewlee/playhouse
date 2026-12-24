@@ -148,8 +148,8 @@
       {
         "type": "choose",
         "say": "mop Which one is mop?",
-        "options": [{"picture": "map"}, {"picture": "mop"}],
-        "answer": 1,
+        "options": [{"picture": "mop"}, {"picture": "map"}],
+        "answer": 0,
         "hints": [
           "Listen to the word again. What vowel sound is in the middle?",
           "Say each picture name. Which one has that middle sound?"
@@ -231,8 +231,8 @@
         "type": "read-word",
         "say": "Look at the middle letter. Read the word and tap its picture.",
         "word": "map",
-        "options": [{"picture": "mop"}, {"picture": "map"}, {"picture": "mug"}],
-        "answer": 1,
+        "options": [{"picture": "map"}, {"picture": "mop"}, {"picture": "mug"}],
+        "answer": 0,
         "hints": [
           "Find the vowel in the word. What sound does it make?",
           "Now start at the first letter and slide all the sounds together. Which picture is it?"
@@ -292,8 +292,8 @@
         "type": "read-word",
         "say": "Quick check: look at the middle letter. Read the word and tap its picture.",
         "word": "dog",
-        "options": [{"picture": "dig"}, {"picture": "dog"}, {"picture": "bag"}],
-        "answer": 1,
+        "options": [{"picture": "dig"}, {"picture": "bag"}, {"picture": "dog"}],
+        "answer": 2,
         "hints": [
           "Find the vowel in the word. What sound does it make?",
           "Now start at the first letter and slide all the sounds together. Which picture is it?"

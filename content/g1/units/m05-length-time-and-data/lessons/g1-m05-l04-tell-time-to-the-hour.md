@@ -135,7 +135,7 @@ For three times from your family's day (such as 3 o'clock, 7 o'clock and 10 o'cl
 
 **You need:** the paper plate clock, the time cards, a pencil and paper for points
 
-The caller flips a time card and says "Clock says 6 o'clock!" The setter sets the plate clock and names the short hand first: "Short hand on 6, long hand on 12." But if the caller leaves out "Clock says" ("8 o'clock!"), the setter must keep the hands still. The setter scores a point for each right setting; the caller scores a point when the setter moves on a trick call or sets a hand wrong. After 6 calls, swap. The caller's choice is when to sneak in a trick call. Most points wins.
+The caller flips a time card and says "Clock says 5 o'clock!" The setter sets the plate clock and names the short hand first: "Short hand on 5, long hand on 12." But if the caller leaves out "Clock says" ("8 o'clock!"), the setter must keep the hands still. The setter scores a point for each right setting; the caller scores a point when the setter moves on a trick call or sets a hand wrong. After 6 calls, swap. The caller's choice is when to sneak in a trick call. Most points wins.
 
 ### O'Clock Hunt (5 min)
 

@@ -110,7 +110,7 @@
         "type": "program",
         "say": "Program the bunny. Plan all the arrows, then press Go. The carrot is in the same row. How many squares away is it?",
         "grid": {"size": 3, "start": {"row": 1, "col": 0}, "goal": {"row": 1, "col": 2}},
-        "hints": ["Which way is the carrot?", "Count the squares between the bunny and the carrot."]
+        "hints": ["Which way is the carrot?", "Count the hops it takes to land on the carrot."]
       },
       {
         "type": "program",

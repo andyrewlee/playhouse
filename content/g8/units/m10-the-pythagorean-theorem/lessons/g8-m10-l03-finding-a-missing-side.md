@@ -57,7 +57,7 @@ About 10 minutes.
 
 **Your child:** "109.5, because you can't measure √12,000." Mark it and check with the broom.
 
-**Do:** Slide the foot out once more, to 100 cm, and let your child predict and check alone. (16,900 − 10,000 = 6,900, about 83.1 cm.)
+**Do:** Slide the foot out once more, to 100 cm, holding the broom's foot so it can't slip, and let your child predict and check. (16,900 − 10,000 = 6,900, about 83.1 cm.)
 
 ### Step 4. Add: the table's diagonal (8 min)
 

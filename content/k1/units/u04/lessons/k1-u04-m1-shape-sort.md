@@ -46,7 +46,7 @@ Lay 4 cards in a row: a big circle, a small circle, a small circle in another co
 ### 3. Screen time (3-5 min, never over 7, session A)
 
 Show once with a triangle card. Run your finger along its edges. **Say: "How many pointy corners? Let's count."** *1, 2, 3.* **Say: "Three pointy corners. A triangle!"** Tip it over. **Say: "Tipped over, still a triangle."**
-Open the app and sit beside your child. They sort, see a tipped triangle and a not-triangle, and say hello to the rectangle. If they tap the other shape, let the hint play, then run their finger around the edge.
+Open the app and sit beside your child. They sort, see a tipped triangle, and say hello to the rectangle. Show the gappy triangle you drew when the app shows the tipped one. If they tap the other shape, let the hint play, then run their finger around the edge.
 
 ### 4. Play it (5-8 min, off screen, session B)
 

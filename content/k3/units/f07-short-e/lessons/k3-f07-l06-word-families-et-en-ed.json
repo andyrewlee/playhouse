@@ -245,19 +245,19 @@
         "type": "next-word",
         "say": "Read it: A red hen sat in a... What comes next?",
         "words": "A red hen sat in a",
-        "options": [{"text": "pen"}, {"text": "pan"}, {"text": "pin"}],
+        "options": [{"text": "pen"}, {"text": "pet"}, {"text": "pin"}],
         "answer": 0,
         "hints": ["Read each word. Which one rhymes with hen?", "Which word ends with -en?"]
       },
       {
         "type": "sort",
         "say": "Match the words that rhyme.",
-        "bins": [{"text": "ten"}, {"text": "net"}, {"text": "red"}, {"text": "pen"}],
+        "bins": [{"text": "ten"}, {"text": "net"}, {"text": "red"}],
         "items": [
           {"text": "hen", "bin": 0},
           {"text": "jet", "bin": 1},
           {"text": "bed", "bin": 2},
-          {"text": "men", "bin": 3}
+          {"text": "men", "bin": 0}
         ],
         "hints": ["Say the word. What sound is at the end?", "Which word has the same ending?"]
       },

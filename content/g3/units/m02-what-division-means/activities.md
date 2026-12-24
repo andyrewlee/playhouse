@@ -24,9 +24,9 @@ Players take turns being the dealer. The dealer chooses a stack size, 12, 18, 24
 
 **Standards:** 3.OA.A.2
 
-**You need:** 40 counters, 8 cups or an egg carton cut into sections, 10 index cards with a box size on each (3, 3, 4, 4, 5, 5, 6, 6, 8, 8), paper and a pencil
+**You need:** 40 counters, 12 cups or an egg carton cut into its 12 sections, 10 index cards with a box size on each (3, 3, 4, 4, 5, 5, 6, 6, 8, 8), paper and a pencil
 
-Write these totals across the top of the paper: 12, 15, 16, 18, 20, 24, 30, 32, 36, 40. On your turn, draw a box-size card. Choose any total that hasn't been crossed off, count out that many counters and pack them into boxes of your size, one full box at a time. If it packs exactly, say what the answer counts ("32 in boxes of 8 is 4 boxes, not 4 counters"), score the number of boxes, and cross the total off. If counters are left over, you score nothing and the total stays open. When the box cards run out, the higher score wins. The choice: with a box of 3, do you take 36 for 12 points now, or leave it and hope for something bigger later?
+Write these totals across the top of the paper: 12, 15, 16, 18, 20, 24, 30, 32, 36, 40. On your turn, draw a box-size card. Choose any total that hasn't been crossed off, count out that many counters and pack them into boxes of your size, one full box at a time. If it packs exactly, say what the answer counts ("32 in boxes of 8 is 4 boxes, not 4 counters"), score the number of boxes, and cross the total off. If counters are left over, you score nothing and the total stays open. When the box cards run out, the higher score wins. The choice: with a box of 4, 40 scores the most for you, but crossing off 36 takes 12 points away from the next player who draws a 3.
 
 **Make it easier:** Use box sizes 2, 5 and 10 and totals up to 30.
 

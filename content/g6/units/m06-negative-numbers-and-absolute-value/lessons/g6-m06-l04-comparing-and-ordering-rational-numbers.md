@@ -154,7 +154,7 @@ Deal 5 cards to each player. Before each round, flip a coin: heads is a warm rou
 
 **You need:** a weather app or a newspaper weather page, index cards, the door-frame tape
 
-Your child picks five cities around the world where it is below freezing today, writes each city and its temperature on a card, and hangs the cards on the door-frame tape in their places. Then they write a short forecast for the family with three true inequalities ("Moscow is colder than Toronto: −11 < −6"), name the coldest city, and read it out at dinner.
+Your child picks five cities around the world where it is below freezing today (in July, look at Antarctica's research stations too), writes each city and its temperature on a card, and hangs the cards on the door-frame tape in their places. Then they write a short forecast for the family with three true inequalities ("Moscow is colder than Toronto: −11 < −6"), name the coldest city, and read it out at dinner.
 
 ## Connect to life
 

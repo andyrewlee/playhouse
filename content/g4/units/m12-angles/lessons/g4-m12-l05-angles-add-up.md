@@ -45,7 +45,7 @@ About 10 minutes.
 
 ### Step 3. Split: a ray inside a drawn angle (7 min)
 
-**Do:** Give your child the drawn 90° angle with the ray inside. They color the two parts different colors, measure each part, then the whole.
+**Do:** Give your child the drawn 90° angle with the ray inside. They color the two parts different colors, measure each part, then the whole. Then they do the same with the 110° and 150° drawings, but add the parts first and use the protractor to check.
 
 **Say:** "What does the blue part measure? The red part? The whole? What do you notice?"
 

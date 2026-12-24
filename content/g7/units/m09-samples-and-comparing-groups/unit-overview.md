@@ -26,13 +26,15 @@ Everything is household or paper. Keep the word grid card, the bean bag and the 
 - Index cards and a marker
 - The 36-word grid card your child makes in lesson 2
 - Two dice of different colors
-- Small slips of paper and a paper bag
-- About 40 dry beans in two colors (30 of one, 10 of another), the same size
+- Small slips of paper and two paper bags
+- A bag of 8 to 12 potatoes or apples and a kitchen scale (or use the produce scale at the store)
+- About 90 dry beans in two colors (60 of one, 30 of another), the same size. The lessons use 40 of them, and the games use the rest
 - A clear jar with a lid and about 60 coins or beans in two kinds
 - Long strips of paper for number lines
 - Small sticky notes in two colors
 - Colored pencils
-- A tape measure and printer paper for paper airplanes
+- A tape measure, masking tape, scissors and printer paper for paper airplanes
+- A long book or novel
 - Two books written for different ages
 - A calculator
 - Paper and a pencil

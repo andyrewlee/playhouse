@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Your child's second real book, this time with three vowels and twelve snap words. 'Hop, Dog, Hop' also has an exclamation point and several sentences per page, so they practice reading with expression and keeping track of a little story: Dot hops and hops, gets hot, drinks, and naps.
+Your child's third real book, this time with three vowels and twelve snap words. 'Hop, Dog, Hop' also has an exclamation point and several sentences per page, so they practice reading with expression and keeping track of a little story: Dot hops and hops, gets hot, drinks, and naps.
 
 ## Why it matters
 
@@ -74,19 +74,19 @@ Ten minutes, the night before. Print, fold and staple 'Hop, Dog, Hop' and read i
 
 ### Step 6. Quick check: talk about it and count the hops (2 min)
 
-**Do:** Close the book. Count the tally marks together (9 inside the book) and compare with your child's guess. Then ask the after-reading questions, and they retell on their fingers: first, next, last.
+**Do:** Close the book. Count the tally marks together (9 inside the book) and compare with your child's guess. Then open the last page and read them the small gray "Draw" line in the box, which says what the picture will show. Ask the after-reading questions, and they retell on their fingers: first, next, last.
 
-> **Say:** "Nine hops! Was your guess close? Where did Dot hop? Why did Dot get hot? What did Dot do to feel better? Look at the last page: what is on the cup?"
+> **Say:** "Nine hops! Was your guess close? Where did Dot hop? Why did Dot get hot? What did Dot do to feel better? Listen to what goes in the last picture: ... What is on the cup?"
 
 **Your child says or does:** "On a log, to the top and on Big Pig. Dot hopped a lot. Dot had a sip and a nap with Pat. A bug!" Expand their answer: "Yes, Dot hopped so much that Dot got hot."
 
 ## Day 2: Practice
 
-On day 2, your child rereads the book, smoother this time, then draws a picture in each page's box to show what that page says. Play Dot Dash to the Cot, then do the printable page and the app activities.
+On day 2, your child rereads the book, smoother this time, then draws a picture in each page's box to show what that page says. Read them the gray "Draw" line for an idea, and see that the bug goes on the cup on page 8. Play Dot Dash to the Cot, then do the printable page and the app activities.
 
 ### Worksheet: Hop, Dog, Hop: After Reading
 
-**How to run it:** Read each direction to your child's aloud. They read the sentences themselves (they are from the book) and draw. For the matching, they read each word and draw a line to its picture. The last box is for their favorite part.
+**How to run it:** Read each direction to your child aloud. They read the sentences themselves (they are from the book) and draw. For the matching, they read each word and draw a line to its picture. The last box is for their favorite part.
 
 **What is on the page (with answers):**
 
@@ -131,7 +131,7 @@ Help your child break the story into four steps, one per card, copying from the 
 
 ## Check for understanding
 
-- **How:** On day 2, listen to your child's reread the book. Note words they misread and don't fix. Then they retell the story with first, next, last.
+- **How:** On day 2, listen to your child reread the book. Note words they misread and don't fix. Then they retell the story with first, next, last.
 - **Look for:** Few uncorrected errors, blending (not guessing) on hard words, a voice change at the exclamation point, and a retell that includes hopping, getting hot, and the drink or nap.
 - **Mastery:** About 9 of 10 words read correctly (no more than 5 uncorrected errors in the book) and a retell with at least two events in order.
 - **If not yet:** Echo read for two more days and practice missed words on cards. Rereading is the best practice.

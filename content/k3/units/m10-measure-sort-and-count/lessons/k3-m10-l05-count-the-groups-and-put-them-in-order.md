@@ -17,12 +17,12 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Make a pile of 7 toy cars, 4 blocks and 9 crayons (or any three kinds, 10 or fewer of each, with different amounts). Print the picture graph mat and the three-group sorting mat. Have a pencil, 3 sticky notes, and Teddy or another stuffed toy. For the game, have a bowl of snack mix with 3 kinds (cereal rings, pretzels, raisins) and two small plates.
+Five minutes. Make a pile of 7 toy cars, 4 blocks and 9 crayons (or any three kinds, 10 or fewer of each, with different amounts). Print the picture graph mat and the three-group sorting mat. The squares on the mat are small. When things don't fit, your child puts a button or a coin in a square to stand for each one, so have about 20 ready. Have a pencil, 3 sticky notes, and Teddy or another stuffed toy. For the game, have a bowl of snack mix with 3 kinds (cereal rings, pretzels, raisins) and two small plates.
 
 ## Questions to ask
 
 - **Warm-up:** "Which kind do you think there's the most of in this pile? Guess before we count." Notice whether your child judges by how spread out the pile looks.
-- **Ask, don't tell:** "How can the graph show us which has the most without counting again?" "The cars column and the crayons column look close. How can we be sure which is taller?" Then a mistake to catch: "Teddy says crayons have the most because that column is spread out wide. Is Teddy right?"
+- **Ask, don't tell:** "How can the graph show us which has the most without counting again?" "The cars column and the crayons column look close. How can we be sure which is taller?" Then a mistake to catch: "Teddy says blocks have the most because they take up the most table. Is Teddy right?"
 - **If your child is stuck:** Point to one column and count the squares with them from the bottom, touching each one. Then point to the next column: "Is this one taller or shorter? So does it have more or fewer?" Show them, then let them do the next one themselves.
 - **When they get it right:** "How do you know crayons have the most?" Then take it to dinner: "Ask everyone if they want apples or bananas. Which gets more votes?"
 - **Come back to it:** In two days, graph the colors in a small bag of fruit snacks. Next week on a walk, count red, white and black cars and ask which there were most of.
@@ -41,7 +41,7 @@ Five minutes. Make a pile of 7 toy cars, 4 blocks and 9 crayons (or any three ki
 
 ### Step 2. Sort and stack: one in each square (4 min)
 
-**Do:** Your child sorts the pile into three groups on the three-group sorting mat. Put one of each kind under a column of the graph mat as its label. They place the cars up the first column, one per square, starting at the bottom. Then the blocks, then the crayons.
+**Do:** Your child sorts the pile into three groups on the three-group sorting mat. Put one of each kind under a column of the graph mat as its label. They place the cars up the first column, one per square, starting at the bottom (or one button for each car). Then the blocks, then the crayons.
 
 > **Say:** "One thing in each square, starting at the bottom. No skipping a square, no squishing two in one."
 
@@ -55,7 +55,7 @@ Five minutes. Make a pile of 7 toy cars, 4 blocks and 9 crayons (or any three ki
 
 > **Say:** "How many cars? Let's put the number at the top so anyone can read it."
 
-**Your child says or does:** "7 cars, 4 blocks, 9 crayons." If they miscount a column of 9, have them slide each crayon off the mat as they count it, then put them back.
+**Your child says or does:** "7 cars, 4 blocks, 9 crayons." If they miscount a column of 9, have them slide each one off the mat as they count it, then put them back.
 
 ### Step 4. Line up: fewest to most (3 min)
 
@@ -79,7 +79,7 @@ Day 2 starts with Handful Duel (below), then the worksheet. Before your child ci
 
 ### Worksheet: Count the Groups
 
-**How to run it:** Read your child's one line at a time. They cross off each picture as they count it, then write the number. For the last three, they circle or write their answer.
+**How to run it:** Read to your child one line at a time. They cross off each picture as they count it, then write the number. For the last three, they circle or write their answer.
 
 **What is on the page (with answers):**
 
@@ -88,7 +88,7 @@ Day 2 starts with Handful Duel (below), then the worksheet. Before your child ci
 3. Count the 3 moons and write 3
 4. Which group had the most? Circle it. (pictures: star, heart, moon)
 5. Which group had the fewest? Circle it. (pictures: star, heart, moon)
-6. Write the groups in order from fewest to most: \_\_ \_\_ \_\_
+6. Write the groups in order from fewest to most: \_\_ \_\_ \_\_ (answer 3, 6, 9: moons, stars, hearts)
 
 ## If your child needs more support
 

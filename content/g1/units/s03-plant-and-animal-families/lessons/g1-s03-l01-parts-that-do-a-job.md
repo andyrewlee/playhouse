@@ -24,7 +24,7 @@ About 6 minutes.
 - Three "foods": dry rice spread on a plate; 10 raisins or dried beans, each pushed halfway into the folds of a crumpled towel; and a narrow glass with a little clean water at the bottom.
 - An empty cup for each player, and a clock that counts seconds.
 - A plant to look at closely, indoors or out, such as a weed with its roots.
-- **Safety:** if you use food, wash hands and beaks first, and let your child use only their own straw. Keep beans and raisins away from children under four.
+- **Safety:** if you use food, wash hands and beaks first, and let your child use only their own straw. The straw may push or scoop the rice and raisins, but nobody sucks them up: they can choke. Keep beans and raisins away from children under four.
 
 ## Questions to ask
 
@@ -173,9 +173,9 @@ Read each question aloud. Your child may draw or tell most of these.
 
 ### One Beak for Life (10 min)
 
-**You need:** the three beaks, the three foods, a cup each, a coin
+**You need:** a spoon and a clothespin for each player, the rice, the raisins in the towel, a cup each, a coin
 
-Each player chooses a beak in secret, and then you show them at the same time. You keep it for the whole game. Before each round, flip a coin: heads, the food is rice; tails, it's raisins in the towel. Both birds feed at once for a count of 15, then count what's in the cup, with 1 point for a spoonful of rice and 1 for each raisin. After round 2, each bird may "fly away" by giving up 2 points to change its beak. Most points after 5 rounds survives the winter.
+The straw is only good for water, so it sits this game out. Each player chooses the spoon or the clothespin in secret, and then you show them at the same time. You keep it for the whole game. Before each round, flip a coin: heads, the food is rice; tails, it's raisins in the towel. Both birds feed at once for a count of 15, then count what's in the cup, with 1 point for a spoonful of rice and 1 for each raisin. After round 2, each bird may "fly away" by giving up 2 points to change its beak. Most points after 5 rounds survives the winter.
 
 ### Leaf, Root, Thorn (8 min)
 

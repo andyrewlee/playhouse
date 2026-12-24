@@ -33,7 +33,7 @@ By the end of this unit your child has met **m s a t | p i n c | o d g h | f l e
 | k2-u06-l07 | Take-From Stories | act out "some, and then some went away" stories starting from 5 or fewer, including zero; answer "How many now?" | K.OA.1, K.OA.2 |
 | k2-u06-l08 | Heavy, Light, Holds More | compare 2 things by weight (hand or hanger balance) and 2 containers by pouring; use heavier, lighter, holds more | K.MD.1, K.MD.2, K.MD.3 |
 
-No plus or minus signs and no written sums in this unit. "3 and 2 make 5" is said out loud; equations come in K3.
+No plus or minus signs and no written sums in this unit. "3 and 2 make 5" is said out loud; equations come in Kindergarten.
 
 ## Weekly plan
 
@@ -56,7 +56,7 @@ Each lesson runs 3 days: Day 1 teach (the lesson script), Day 2 practice in a ne
 | 23 | 5 | k2-u06-l09 Ask for Help, Ask to Find Out: Day 1 teach | (fifth day: Number Race and a favorite book) |
 | 24 | 1 | Review and play: "Mail a Last Sound" plus letter of the day with w v y z | Review and play: "Number Race to 20" (race board) |
 | 24 | 2 | k2-u06-l10 Take Turns Talking: Day 1 teach, then "Helper Says" (EF game) | Review and play: "Fire Truck Story Stop" mixing add-to and take-from |
-| 24 | 3 | Unit check, literacy items c01 to c06 , played as games | Unit check, math items c07 and c08 |
+| 24 | 3 | Unit check, literacy items c01 to c06, played as games | Unit check, math items c07 and c08 |
 | 24 | 4 | Re-play any "not yet" literacy item from its activity | Unit check, math items c09 to c12; re-play any "not yet" item |
 | 24 | 5 | l09 Day 2: Ask the Story and help moments; l10 Day 2: Talk Ball at dinner; then literacy items c13 and c14 (Day 3 of l10: "Talking Stick Circle" next week) | (fifth day: Number Race and a favorite book) |
 
@@ -124,11 +124,11 @@ CROWD prompts for "Busy Day on Maple Street":
 - **Wh-:** "Why did Yara feel lonely? What did the helpers do?" "Which was heavier, the box or the letter?"
 - **Distancing:** "Have you ever felt lonely? What could you do to help someone who feels lonely?"
 
-**Sound and math fun with the story:** after a few readings, say, "Listen for /v/ words: Val, van, Vee." "/y/ words: yawn, yellow, Yoli, Yara." "/z/ words: Zane, zooms, zips." "/w/ words: Wren, Wells, water, woo-woo." Then act out pages 2 and 3 with counters: "2 letters, and then 1 more. How many now?" "5 muffins, and then 2 are given away. How many now?"
+**Sound and math fun with the story:** after a few readings, say, "Listen for /v/ words: Val, van, Vee." "/y/ words: yawn, yellow, Yoli, Yara." "/z/ words: Zane, zooms, zips." "/w/ words: Wells, waves, water, woo-woo." (Farmer Wren is written with a W but starts with the sound /r/, so leave that name out.) Then act out pages 2 and 3 with counters: "2 letters, and then 1 more. How many now?" "5 muffins, and then 2 are given away. How many now?"
 
 ## Materials for the whole unit
 
-**Printables from `k2/manipulatives/`:** sound-boxes (the 2-box mat and tokens), rhyme-cards, picture-cards (w, v, y and z sets, plus t- and n-ending pictures from the rhyme cards), letter-cards (W w V v Y y Z z and all review letters), alphabet-chart, handwriting-paper (draw-and-write page), number-path (1-50, glued into one strip), ten-frame (2 mats), five-frame, counters, dot-cards, numeral-cards (0-10), part-whole-mat, race-board (1-20 board and spinner), sort-mats, measuring-strips.
+**Cards to print (they are on this unit's page):** sound-boxes (the 2-box mat and tokens), rhyme-cards, picture-cards (w, v, y and z sets, plus t- and n-ending pictures from the rhyme cards), letter-cards (W w V v Y y Z z and all review letters), alphabet-chart, handwriting-paper (draw-and-write page), number-path (1-50, glued into one strip), ten-frame (2 mats), five-frame, counters, dot-cards, numeral-cards (0-10), part-whole-mat, race-board (1-20 board and spinner), sort-mats, measuring-strips.
 
 **Household items:** a paper towel tube (stethoscope), small tokens (buttons, beans or pennies), 2 to 4 cups or bowls, shoeboxes or paper bags (mailboxes), a small mirror, a tray of salt or flour, a jacket with a zipper, a toy car or van, sticky notes, picture books from your shelf or the library, 25 small things to count (pasta, cereal), an egg carton, a muffin tin or plate, play dough, a shoebox with a slot (mailbox), paper "letters," a plastic clothes hanger with 2 grocery bags or cups and string (hanger balance), pairs of things to weigh (a can and a sponge, a shoe and a sock, a potato and a balloon), 3 or 4 containers of different sizes, dry rice or beans, a scoop, a towel.
 
@@ -140,15 +140,16 @@ Earlier skills come back in the warm-ups, with gaps that grow (yesterday, a few 
 
 | Lesson | Warm-up revisits | From |
 |---|---|---|
-| k2-u06-l01 | Sound Slide blending, first sounds, making a rhyme | k2-u05-l01, k2-u03-l01, k2-u02-l01 |
+| k2-u06-l01 | Sound Slide blending, first sounds | k2-u05-l01, k2-u03-l01 |
 | k2-u06-l02 | letters k j, f, m; splitting a word | k2-u05-l03, k2-u04-l02, k2-u01-l02, k2-u06-l01 |
 | k2-u06-l03 | letters w v, b u, g h, n c | k2-u06-l02, k2-u05-l02, k2-u03-l03, k2-u02-l03 |
-| k2-u06-l04 | book handling and where to start reading, writing my name, characters and setting | k2-u01-l04, k2-u02-l04, k2-u05-l04, k2-u03-l04 |
-| k2-u06-l05 | dice quick looks, one more, counting to 40, the last number tells how many | k2-u03-l06, k2-u05-l05, k2-u04-l05, k2-u01-l07 |
-| k2-u06-l06 | quick looks 1 to 4, partners of 5, five frames, one more | k2-u01-l06, k2-u05-l06, k2-u03-l05, k2-u05-l05 |
-| k2-u06-l07 | add-to stories, numerals 0 to 5, zero, ten-frame quick look | k2-u06-l06, k2-u02-l06, k2-u05-l05, k2-u04-l07 |
-| k2-u06-l08 | longer and shorter, more and fewer, shapes, sorting | k2-u04-l08, k2-u03-l07, k2-u05-l07, k2-u01-l08 |
-| k2-u06-l09 | author and illustrator, retelling the end, characters and setting | k2-u06-l04, k2-u04-l04, k2-u03-l04 |
+| k2-u06-l04 | book handling and where to start reading, writing my name | k2-u01-l04, k2-u02-l04, k2-u05-l04 |
+| k2-u06-l05 | dice quick looks, counting to 40 | k2-u03-l06, k2-u04-l05 |
+| k2-u06-l06 | quick looks 1 to 4, partners of 5 on a five frame | k2-u01-l06, k2-u05-l06, k2-u03-l05 |
+| k2-u06-l07 | add-to stories, numerals 0 to 5, zero | k2-u06-l06, k2-u02-l06, k2-u05-l05 |
+| k2-u06-l08 | longer and shorter, sorting (in the We do) | k2-u04-l08, k2-u01-l08 |
+| k2-u06-l09 | author and illustrator | k2-u06-l04 |
+| k2-u06-l10 | asking for help in words | k2-u06-l09 |
 
 Also keep the daily routines going: calendar count on the number path (count the days, then keep going to 50 once a week), letter of the day (now with w, v, y, z), the alphabet song while pointing to the chart, and a 2-dot-card quick look.
 
@@ -157,10 +158,10 @@ Also keep the daily routines going: calendar count on the number path (count the
 ## Notes for parents
 
 - **Pure sounds.** /w/ and /y/ are quick glides into the next sound; say them with no "uh" ("wuh," "yuh"). /v/ and /z/ are long and buzzy. Stop sounds at the end of words (/t/ in cat, /p/ in cup) are short puffs. Your clean sounds are your child's model.
-- **Last sounds are hard, and that's normal.** Many children who are almost 5 can tell you a first sound but not yet the last one. Start with stretchy endings (sun, bus, moon) and keep it playful. K3 makes it secure.
+- **Last sounds are hard, and that's normal.** Many children who are almost 5 can tell you a first sound but not yet the last one. Start with stretchy endings (sun, bus, moon) and keep it playful. Kindergarten makes it secure.
 - **Kid writing is real writing.** When your child writes "v" for van or "fr" for fire truck, that is correct for this age. Don't fix spelling; ask "What sound do you hear?" and celebrate every matching letter. Keep one labeled drawing from this unit with the date as a work sample.
 - **Count to 50 is a stretch goal.** A steady count to 30 at this age is right on track [CA PLF 2008]. Keep 31 to 50 playful (climbing the number path, jumping at the change-overs).
-- **Story math is acting, not memorizing.** Children this age solve "how many now?" by moving things and counting them all. Fingers and toys are the right tools, not a crutch. Skip plus and minus signs and worksheets of sums; K3 adds those once the stories make sense.
+- **Story math is acting, not memorizing.** Children this age solve "how many now?" by moving things and counting them all. Fingers and toys are the right tools, not a crutch. Skip plus and minus signs and worksheets of sums; Kindergarten adds those once the stories make sense.
 - **Praise the thinking, not the child.** Say what your child did: "You moved each cookie so you didn't count it twice," "You tested it on the balance instead of guessing." Skip "smart" and skip stickers or prizes for learning.
 - **Screens stay short and shared.** The app part of each lesson is a few minutes, with you alongside, then off to the real game. In the app, a wrong tap gets a gentle hint and your child always finishes the item successfully.
 - **EF game of the unit: "Helper Says" (head, toes, switch).** A Head-Toes-Knees-Shoulders game: first, touch the body part you name. When that's easy, play the opposite: "When I say head, touch your toes. When I say toes, touch your head." Step up only after about 4 of 5 good rounds. Play it twice a week as a movement break (full rules in the unit's Activities) [Diamond & Lee 2011].

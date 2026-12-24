@@ -14,7 +14,8 @@
     "A long strip of paper for a number line",
     "About 20 coins or dried beans",
     "A marker",
-    "An index card",
+    "Four index cards",
+    "A deck of playing cards",
     "Paper and a pencil"
   ],
   "vocabulary": [
@@ -107,7 +108,7 @@
           {"text": "The values go from 20 to 60.", "bin": 1},
           {"text": "The dots pile up in the middle and thin out on both sides.", "bin": 2},
           {"text": "The middle value of the ordered list is 35.", "bin": 0},
-          {"text": "Most values are within 10 of each other.", "bin": 1},
+          {"text": "Most values are from 25 to 45.", "bin": 1},
           {"text": "There is one value far away from all the others.", "bin": 2}
         ],
         "hints": [

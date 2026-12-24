@@ -12,7 +12,7 @@ Thousands of science and social studies words are built from the same few dozen 
 
 About 12 minutes.
 
-- About 20 building bricks, such as LEGO, in two colors. Put a strip of masking tape on each.
+- About 25 building bricks, such as LEGO, in two colors. Put a strip of masking tape on each.
 - Roots go on one color, with the meaning in small letters under the part: graph (write), tele (far), photo (light), auto (self), phon (sound), scope (see), peri (around), micro (small), bio (life), geo (earth), therm (heat), meter (measure), port (carry), spect (look), aud (hear), struct (build), rupt (break), dict (say).
 - Affixes go on the other color: trans- (across), inter- (between), pre- (before), -logy (the study of), -or (a person who), -able (can be), -ion (the act of). No bricks? Use index cards and slide them side by side.
 - On paper, write four words in a column: telephone, telescope, television, telling.

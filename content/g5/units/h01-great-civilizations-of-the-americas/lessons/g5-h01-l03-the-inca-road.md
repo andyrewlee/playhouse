@@ -21,7 +21,7 @@ So how do we know all this? Partly from things: roads, storehouses and hundreds 
 About 10 minutes.
 
 - A piece of string or yarn about 50 centimeters long. Tie on it, from the top: 3 knots close together, a gap, 2 knots, a gap, then 5 knots near the bottom end. This is your "message".
-- 4 more strings of about 40 centimeters and a longer one to hang them from.
+- 8 more strings of about 40 centimeters, and a longer one to hang some of them from. Tie three of them ahead of time for Step 4: 316, 240 and 58.
 - 3 index cards, copied from Day 2, Step 3.
 - A map of South America, on paper or a screen.
 - The timeline from lesson 1.

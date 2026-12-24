@@ -205,7 +205,7 @@ Your child reads all of Grandpa Oscar's lines aloud, then answers on the printed
 
 Your child writes one procedure: lightCue(brightness, source, seconds), where brightness is full, dim or off, source is lamp, flashlight or none, and seconds is how long the change takes. Then a cue sheet that calls it: Scene 1 opens with lightCue(full, lamp, 0); the flicker is lightCue(dim, lamp, 1) then lightCue(full, lamp, 1); the blackout is lightCue(off, none, 0); Scene 2 is lightCue(dim, flashlight, 3); the power returning is lightCue(full, lamp, 0); Noah's switch is lightCue(dim, flashlight, 2). Run the cue sheet with the real lamp and flashlight while you read the stage directions aloud.
 
-> **Say:** "You wrote the steps once and used them six times. If the director wants every change slower, what's the one thing you'd change?"
+> **Say:** "You wrote the steps once and used them seven times. If the director wants every change slower, what's the one thing you'd change?"
 
 **Look for:** The cue sheet calls the same procedure with different parameters for each moment, the run matches the stage directions, and your child sees that a parameter changes the feeling: a slow fade against a sudden snap.
 

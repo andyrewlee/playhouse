@@ -2,13 +2,13 @@
 
 ## What this is for
 
-At the end of Grade 6, this check answers one question: is your child ready for 7th grade, and if a few things are still wobbly, what should you go back to? It looks at all 121 Common Core Grade 6 standards (42 math and 79 English language arts, including 10 for reading history) in 151 short items, played one-on-one over 7 days. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
+At the end of Grade 6, this check answers one question: is your child ready for 7th grade, and if a few things are still wobbly, what should you go back to? It looks at all 121 Common Core Grade 6 standards (42 math and 79 English language arts, including 10 for reading history) in 151 short items, played one-on-one over 7 days. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal. Science and world history aren't in it: the check at the end of each of those units covers them.
 
 **When:** after the last units, or whenever your child has finished Grade 6. Spread the 7 days over two weeks or so, one day of the check at a time.
 
 ## How to split it
 
-Today gives this check 7 days: 3 for the math, after the last math unit, and 4 for the English, after the last English unit. Each day below takes about 40 minutes.
+Today gives this check 7 days: 3 for the math, after the last math unit, and 4 for the English, after the last English unit. Each math day has about 20 items with drawing and graphing in many of them, so split it into two sittings of about 40 minutes, on the same day or the next. The English days hold more reading and writing, so split each one into two or three sittings of about 40 minutes.
 
 - **Math day 1:** items 1 to 17 (ratios, rates, percents, dividing fractions, decimals, factors and multiples).
 - **Math day 2:** items 18 to 38 (negative numbers, the coordinate plane, expressions and equations).
@@ -20,7 +20,7 @@ Today gives this check 7 days: 3 for the math, after the last math unit, and 4 f
 
 Do the English days in order, because later days use texts and writing from earlier ones. Item 106 asks your child to reread the day before, so tell them at the end of English day 3.
 
-The writing for English day 3 (items 87, 90, 94, 98 and 101: an argument, a piece that explains how a honeybee colony works as a team, a story, a sign for the garden and a short research project) can be written ahead of time, during your usual writing time, and talked through afterward. The colony piece and the research project are each meant to take two or three days, and your child types the colony piece in item 100.
+The writing for English day 3 (items 87, 90, 94, 98 and 101: an argument, a piece that explains how a honeybee colony works as a team, a story, a sign for the garden and a short research project) can be written ahead of time, during your usual writing time, and talked through afterward. The colony piece and the research project are each meant to take two or three days, and your child types the colony piece in item 100, so it should run to about 750 words.
 
 Some items are mixed (51 to 59, 79 to 86, 131 to 139 and 150 to 151). They put skills from different lessons together, such as finding a discount and then adding tax to a decimal price, or checking a letter's numbers with a unit rate, the way 7th grade will ask your child to.
 

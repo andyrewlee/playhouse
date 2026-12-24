@@ -6,7 +6,7 @@ Your child has been writing letters all year inside other lessons. Today handwri
 
 ## Why it matters
 
-Clear letters make your child writing readable to someone else. When a letter starts at the top and is made the same way every time, their hand stops needing their attention, so in 1st grade their mind is free for spelling and ideas. The three sizes of small letters also help them tell look-alikes apart: h is tall, n is small.
+Clear letters make your child's writing readable to someone else. When a letter starts at the top and is made the same way every time, their hand stops needing their attention, so in 1st grade their mind is free for spelling and ideas. The three sizes of small letters also help them tell look-alikes apart: h is tall, n is small.
 
 ## The evidence
 
@@ -20,7 +20,7 @@ Five minutes. Pour a thin layer of salt, sugar or rice into a baking tray. On a 
 
 ## Questions to ask
 
-- **Warm-up:** "How many letters do you think you can write without looking? Guess!" Write your child guess on the sticky note. A big guess and a small guess are both fine.
+- **Warm-up:** "How many letters do you think you can write without looking? Guess!" Write your child's guess on the sticky note. A big guess and a small guess are both fine.
 - **Ask, don't tell:** "Why do you think we start letters at the top?" "Is small h tall or small? How do you know?" "Where does the tail of a g go?" Then a mistake to catch: write a small n twice as tall as the fence. "Is it h or n? How can you tell?"
 - **If your child is stuck:** Narrow it to the first stroke: "Put your pencil at the top. What goes first, a line down or a magic c?" Then say the strokes with their hand on yours, once, and let them write the next letter alone.
 - **When they get it right:** "How did you know where to start?" "Can you write it with your eyes closed in the salt?" Then try it somewhere new: a capital on a birthday card, a small letter on the shopping list.
@@ -36,7 +36,7 @@ Five minutes. Pour a thin layer of salt, sugar or rice into a baking tray. On a 
 
 > **Say:** "There are 26 big letters and 26 small letters. How many do you think you can write without looking at the chart? Guess, and we'll find out at the end of the week."
 
-**Your child says or does:** Most children guess "all of them" or a small number like 5. Write them guess on the note. If they write y as a short v with a stick, smile and say "Let's find out where y's tail goes."
+**Your child says or does:** Most children guess "all of them" or a small number like 5. Write their guess on the note. If they write y as a short v with a stick, smile and say "Let's find out where y's tail goes."
 
 ### Step 2. Read: The Letter House (3 min)
 
@@ -54,7 +54,7 @@ Five minutes. Pour a thin layer of salt, sugar or rice into a baking tray. On a 
 
 **Your child says or does:** They copy each letter and say the strokes. Many children start a at the bottom or draw o for the first part and add a stick. Say "Magic c first, then up and down," and smooth the tray for another try.
 
-*Tip:* Salt has no wrong marks to erase, so your child tries again happily.
+*Tip:* Salt has no wrong marks to erase, so your child tries again happily. "Start at the top" means the top of that letter: small a, c, d, g and o start with a curve near the fence. Only small e breaks the rule. It starts in its middle, with the line across.
 
 ### Step 4. Draw: the three sizes (4 min)
 
@@ -162,7 +162,7 @@ Take turns. One player slowly writes a letter on the other's back with a finger,
 >
 > The big letters lived in the whole house. B, D and M stood tall, with their heads in the sky and their feet on the ground. "We start at the top," said big T. "Every morning we stand up straight."
 >
-> The small letters were different. Some of them were tall, too. Small h, b, d, k and l reached all the way up to the sky. Small t tried to reach the sky as well, but it was a little shorter, so it wore a belt on the fence.
+> The small letters were different. Some of them were tall, too. Small h, b, d, f, k and l reached all the way up to the sky. Small t tried to reach the sky as well, but it was a little shorter, so it wore a belt on the fence.
 >
 > Some small letters liked to stay down low. Small a, c, e, m, n and o never climbed over the fence. "It is cozy down here," said small o, rolling around in a circle.
 >

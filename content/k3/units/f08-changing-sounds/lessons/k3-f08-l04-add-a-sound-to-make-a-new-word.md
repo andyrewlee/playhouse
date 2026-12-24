@@ -89,9 +89,9 @@ On day 2, line up the shoes again for three oral adds, front and back. Then play
 
 **What is on the page (with answers):**
 
-1. Say at. Add /b/ to the start. Circle the new word. (pictures: bat, bag, cat)
-2. Say ox. Add /b/ to the start. Circle the new word. (pictures: fox, box, bus)
-3. Read the short word. Find the new word with one more letter at the front. (left: an, up, it; right: sit, fan, cup)
+1. Say at. Add /b/ to the start. Circle the new word. (pictures: bat, bag, cat) Answer: bat.
+2. Say ox. Add /b/ to the start. Circle the new word. (pictures: fox, box, bus) Answer: box.
+3. Read the short word. Find the new word with one more letter at the front. (left: an, up, it; right: sit, fan, cup) Answer: an to fan, up to cup, it to sit.
 4. Picture: pup, 3 sound boxes (p-u-p)
 5. Picture: fin, 3 sound boxes (f-i-n)
 6. Your child reads “A pup sat in a big box.” Read it. Draw it.

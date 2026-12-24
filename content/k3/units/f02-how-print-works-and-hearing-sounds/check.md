@@ -49,7 +49,7 @@ Tick the score as you go.
   - ☐ **1**: Two of the three.
   - ☐ **0**: One or none.
 
-**02.** Close the book and hand it to your child's upside down. 'Get the book ready to read and show me the first page of the story. Now turn to the next page.'
+**02.** Close the book and hand it to your child upside down. 'Get the book ready to read and show me the first page of the story. Now turn to the next page.'
 - *You need:* picture book
 - *Your child:* Holds the book correctly and turns one page at a time.
 - *Answer:* Turns it right side up, opens from the front, turns pages one at a time.
@@ -104,7 +104,6 @@ Tick the score as you go.
 **07.** 'I'll say a word in two parts; you put it together. /m/ ... at. /s/ ... un. /p/ ... ig.'
 - *Your child:* Blends onset and rime.
 - *Answer:* Mat, sun, pig.
-- *App option:* a `listen-and-choose` activity ('Put the parts together. Which picture is it?'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: All 3.
   - ☐ **1**: 2 of 3.
@@ -133,7 +132,6 @@ Tick the score as you go.
 - *You need:* sound boxes, counters
 - *Your child:* Segments and blends three sounds.
 - *Answer:* /s/ /u/ /n/ (3 counters); cat.
-- *App option:* a `blend-word` activity ('Listen to the sounds. Tap the picture.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Both right.
   - ☐ **1**: One right.

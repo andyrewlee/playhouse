@@ -37,7 +37,7 @@ About 12 minutes.
 
 ### Step 2. Cut: snip the words apart (7 min)
 
-**Do:** Your child cuts the photograph, telephone and microscope strips at the joins (photo | graph, tele | phone, micro | scope) and lays the matching meaning card under each piece. Then they mix the six pieces and build new real words: telegraph, telescope, microphone, phonograph.
+**Do:** Your child cuts the photograph, telephone and microscope strips at the joins (photo | graph, tele | phone, micro | scope) and lays the matching meaning card under each piece. Then they mix the six pieces and build new real words: telegraph, telescope, microphone, phonograph (phone changes its e to an o before graph).
 
 **Say:** "Tele plus graph. Far plus write. What would a telegraph do?"
 

@@ -15,7 +15,7 @@ About 5 minutes, if you kept the play bills from lesson 3.
 - The play bills (1,000, 100, 10 and 1) from lesson 3. If you didn't make them, cut about 40 scrap-paper rectangles and write 1,000 on 6, 100 on 12, 10 on 12 and 1 on 12.
 - Grid paper, a pencil and a colored pencil.
 - Write on a scrap of paper: "Auntie's bakery wants to sell 10,000 cookies this year. So far it has sold 6,457."
-- Cut five index cards and write one round number on each: 5,000; 10,000; 40,000; 100,000; 1,000.
+- Cut five index cards and write one round number on each: 5,000; 10,000; 40,000; 60,000; 100,000.
 - A die.
 
 ## Questions to ask
@@ -137,7 +137,7 @@ Write 80,000 - 36,529 on a card. Your child solves it two ways, one small step p
 
 **You need:** the round-number cards, a die, grid paper and a pencil for each player
 
-Each round, flip a round-number card. The target is half of it (2,500 for 5,000; 5,000 for 10,000; 20,000 for 40,000; 50,000 for 100,000; skip the 1,000 card in the first game). Each player rolls the die four times (five times for 40,000 and 100,000) and arranges the digits into a number to take away (roll again if every order is too big). Both rename the round number in writing, then subtract. The other player checks your answer with the 9s shortcut. The difference closest to the target wins the round. Shuffle the card back in. The first to win 3 rounds is the Zero Hero. The choice is where each digit goes: a 6 in the thousands of a 10,000 round takes away too much, and a 2 there leaves too much.
+Each round, flip a round-number card. The target is half of it (2,500 for 5,000; 5,000 for 10,000; 20,000 for 40,000; 30,000 for 60,000; 50,000 for 100,000). Each player rolls the die four times (five times for 40,000, 60,000 and 100,000) and arranges the digits into a number to take away (roll again if every order is too big). Both rename the round number in writing, then subtract. The other player checks your answer with the 9s shortcut. The difference closest to the target wins the round. Shuffle the card back in. The first to win 3 rounds is the Zero Hero. The choice is where each digit goes: a 6 in the thousands of a 10,000 round takes away too much, and a 2 there leaves too much.
 
 ### Goal Thermometer (5 min a day for a week)
 

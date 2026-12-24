@@ -99,9 +99,9 @@ Like every insect, a honeybee has three main body parts and six legs. It has fou
 
 ## Day 2: Practice
 
-Your child writes items 1 to 7 on the printed page. Items 7 and 8 start their own project, finished in lesson 2; sit beside them for the online part.
+Your child writes items 1 to 7 on the printed page. Items 7 and 8 start their own project, finished in lesson 2; sit beside them for the online part. Item 8 can have a day of its own.
 
-1. Kofi is curious about whales. Which is a research question he could use? (a) "Is a whale big?" (b) "How do whales breathe under the sea?"
+1. Kofi is curious about whales. Which is a research question he could use? (a) "Is a whale big?" (b) "How do whales stay underwater so long?"
 2. Mei wants to learn about sharks. Is each one an experience, a print source or a digital source? (a) a shark magazine from the library (b) what she saw at the aquarium (c) a library's online encyclopedia
 3. Write a brief note for this sentence: "The queen is the largest bee in the hive, and her job is to lay eggs."
 4. Write a brief note for this sentence: "As bees fly from flower to flower, they carry pollen with them, and this helps plants make seeds and fruit."

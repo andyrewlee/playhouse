@@ -51,7 +51,7 @@ About 10 minutes.
 
 **Say:** "Which words could only belong to this story? Find one detail that captures fast action in just a few words."
 
-**Your child:** Circles rockweed, sliced, barnacle, bandanna, howled, ticked, rattled. Finds sound (Theo howled, rain ticked) and names "sliced his palm on a barnacle" as action in five words. If they circle only verbs, ask "Would 'seaweed' or 'stuff' make the beach as real as 'rockweed'?"
+**Your child:** Circles rockweed, sliced, barnacle, bandanna, howled, ticked, rattled. Finds sound (Theo howled, rain ticked) and names "sliced his palm on a barnacle" as action in six words. If they circle only verbs, ask "Would 'seaweed' or 'stuff' make the beach as real as 'rockweed'?"
 
 ### Step 4. Cut: take the filters out of Jonah's run (7 min)
 

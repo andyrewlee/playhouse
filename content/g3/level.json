@@ -365,7 +365,7 @@
     {
       "id": "g3-ready-39",
       "prompt": "Draw a square, a rectangle that is not a square and a rhombus that is not a square. 'What do these shapes all have in common? What are they all called?' Then: 'Is a square a rectangle? Is a square a rhombus?' Then: 'Draw a quadrilateral that is not a square, a rectangle or a rhombus.'",
-      "lookFor": "They all have 4 sides (and 4 angles), so they are all quadrilaterals. Yes and yes: a square has 4 square corners like a rectangle and 4 equal sides like a rhombus. Draws a 4-sided shape with no 4 square corners and no 4 equal sides, such as a trapezoid, a kite or an uneven quadrilateral.",
+      "lookFor": "They all have 4 sides (and 4 angles), so they are all quadrilaterals. Yes and yes: a square has 4 square corners like a rectangle and 4 equal sides like a rhombus. Draws a 4-sided shape that doesn't have 4 square corners or 4 equal sides, such as a trapezoid, a kite or an uneven quadrilateral.",
       "ifNotYet": "Go back to unit M10, lessons 4 and 5 (Quadrilaterals and what they share; Draw quadrilaterals of every kind). Sort paper shapes into groups by sides and corners, and ask 'Can this one belong to two groups?'",
       "standards": [
         "3.G.A.1"
@@ -725,7 +725,7 @@
     },
     {
       "id": "g3-ready-78",
-      "prompt": "'In scene 1 of The Missing Pumpkin, Jonah is sure the big kids stole the pumpkin. What did you think had happened? In Busy Bumblebees, the author says every garden should have a wild corner. Do you agree?'",
+      "prompt": "'In scene 1 of The Missing Pumpkin, Jonah is sure the big kids stole the pumpkin. What did you think had happened? In Busy Bumblebees, the author leaves a corner of the yard wild and wants you to try it too. Do you agree?'",
       "lookFor": "Gives their own view each time and tells it apart from Jonah's and from the author's, for example 'Jonah thought it was stolen, but I thought someone might have moved it.'",
       "ifNotYet": "Go back to unit R01, lesson 6 and unit R02, lesson 7. Use two sentence starters when you talk about any book: 'The character (or author) thinks...' and 'I think...'",
       "standards": [
@@ -1185,7 +1185,7 @@
     {
       "id": "g3-ready-128",
       "prompt": "'Put these in order, from least sure to most sure: knew, wondered, believed, suspected.' Then: 'From least scared to most scared: terrified, nervous, scared.'",
-      "lookFor": "wondered, suspected, believed, knew. nervous, scared, terrified.",
+      "lookFor": "wondered, suspected, believed, knew (suspected and believed may trade places with a good reason). nervous, scared, terrified.",
       "ifNotYet": "Go back to unit L02, lesson 7 (Shades of meaning: thinking words and how sure). Line word cards up on a paint-strip scale from light to strong.",
       "standards": [
         "L.3.5.c"

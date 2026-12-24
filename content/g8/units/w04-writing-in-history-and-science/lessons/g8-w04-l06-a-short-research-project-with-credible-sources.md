@@ -158,7 +158,7 @@ Your child writes their own research question at the top. Under it, three subque
 
 1. "Give a precise search for how icehouses kept ice frozen." **Answer:** For example: icehouse sawdust insulation 1800s.
 2. "Name one reason Source C is not credible and one claim in it that is not accurate." **Answer:** For example: no author, and it sells coolers; "before 1950, nobody could keep food cold" is contradicted by Sources A and B.
-3. "Paraphrase with a citation: 'Packed this way, ice could last through the summer.'" **Answer:** For example: "Sawdust or straw kept stored ice frozen until the next summer (Calloway)."
+3. "Paraphrase with a citation: 'Packed this way, ice could last through the summer.'" **Answer:** For example: "Sawdust or straw kept stored ice frozen all summer long (Calloway)."
 4. "You're researching how early people kept fire going. Write the research question and two focused follow-up questions." **Answer:** For example: "How did early people keep fire going?" and "Which materials burn slowly?" and "How did people carry fire from place to place?"
 
 **Mastery:** 3 of 4 correct, including item 2.

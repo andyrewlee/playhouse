@@ -36,8 +36,8 @@
     },
     {
       "id": "g4-m03-l01-c2",
-      "prompt": "Say: 'Write sixty thousand, four hundred five with digits. Then write ninety thousand, nine.'",
-      "lookFor": "60,405 and 90,009, each with five digits, a comma before the last three digits, and zeros in the empty places.",
+      "prompt": "Say: 'Write eighty thousand, three hundred six with digits. Then write seventy thousand, four.'",
+      "lookFor": "80,306 and 70,004, each with five digits, a comma before the last three digits, and zeros in the empty places.",
       "ifNotYet": "Draw six blanks with a comma before the last three, then fill each period from the name, one period at a time, writing 0 in any blank that has nothing. Practice two names a day for a week, then ask again.",
       "standards": ["4.NBT.A.2"],
       "milestone": "Both checks right on one day, with zeros in the right places."

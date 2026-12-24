@@ -39,9 +39,9 @@ Print The Fox and the Hen mini-book, fold and staple it, and read it yourself on
 
 **Your child says or does:** They may read was as "saw". Point to the w: "Start here." Feed the missed cards right before the book.
 
-### Step 2. New today: notice and wonder at the cover (2 min)
+### Step 2. New today: notice and wonder about the title (2 min)
 
-**Do:** Read the title with your child, pointing under each word. Ask what they notice and wonder about the cover. Write down one wonder. Then teach the word pal.
+**Do:** Read the title with your child, pointing under each word. The cover picture is an empty box your child draws later, so ask what they notice and wonder about the title. Write down one wonder. Then teach the word pal.
 
 > **Say:** "The Fox and the Hen. What do you notice? What do you wonder? In this book there's a word, pal. A pal is a friend. Are foxes and hens usually friends? What will happen?"
 
@@ -73,15 +73,15 @@ Print The Fox and the Hen mini-book, fold and staple it, and read it yourself on
 
 ### Step 6. Quick check: talk about feelings (2 min)
 
-**Do:** Ask the after-reading questions. Then your child retells the story on three fingers: beginning, middle, end. Last, go back to the wonder you wrote down.
+**Do:** Read your child the small gray "Draw" line on the last page, which says what the picture will show. Ask the after-reading questions. Then your child retells the story on three fingers: beginning, middle, end. Last, go back to the wonder you wrote down.
 
-> **Say:** "How did the fox feel when it sat down alone? What did Meg do? How did they feel at the end? Look at the last page: what is next to the fox? You wondered if the fox would eat the hen. Were you right?"
+> **Say:** "How did the fox feel when it sat down alone? What did Meg do? How did they feel at the end? In the last picture, what is next to the fox? You wondered if the fox would eat the hen. Were you right?"
 
 **Your child says or does:** "The fox was sad. Meg asked the fox to play tag. A kite!" Then first, next, last. If they retell only the end, flip back to page 3: "What happened here first?"
 
 ## Day 2: Practice
 
-On day 2, your child reads the book a third time, to you, a sibling or a stuffed animal, then illustrates each page, looking back at the words to decide what to draw. Play Race to the Sun (below) and do the worksheet. The app's story screen has the same pages for a fourth read.
+On day 2, your child reads the book a third time, to you, a sibling or a stuffed animal, then illustrates each page, looking back at the words and hearing the gray "Draw" line for an idea. Play Race to the Sun (below) and do the worksheet. The app's story screen has the same pages for a fourth read.
 
 ### Worksheet: The Fox and the Hen: After Reading
 
@@ -92,7 +92,7 @@ On day 2, your child reads the book a third time, to you, a sibling or a stuffed
 1. Your child reads “The hen hid in a box.” Read it. Draw it.
 2. Your child reads “The fox was sad, not bad.” Read it. Draw the fox.
 3. Read the word. Draw a line to the picture. (left: fox, log, sun, box; right: sun (picture), box (picture), fox (picture), log (picture))
-4. How did the fox feel at the start? At the end? Draw two faces.
+4. How did the fox feel at the start? At the end? Draw two faces. Answer: Start: sad (lonely). End: happy.
 5. What game could they play next? Write: We can play \_\_\_.
 
 ## If your child needs more support

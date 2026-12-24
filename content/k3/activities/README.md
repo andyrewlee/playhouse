@@ -1,6 +1,6 @@
-# K3 activities and play ideas
+# Kindergarten activities and play ideas
 
-Hands-on games and real-life play for K3 (age 5 to 6, Common Core Kindergarten). Every activity uses household things or the K3 printables, takes 5 to 30 minutes, and is tied to the lesson and standards it supports. Play is where your child practices what the lessons teach, so short, frequent, cheerful games matter more than long ones.
+Hands-on games and real-life play for Kindergarten (age 5 to 6). Every activity uses household things or the Kindergarten printables, takes 5 to 30 minutes, and is tied to the lesson and standards it supports. Play is where your child practices what the lessons teach, so short, frequent, cheerful games matter more than long ones.
 
 ## Files
 

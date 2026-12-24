@@ -14,14 +14,14 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 ## The check
 
-1. **Read and write (4.NBT.A.2).** Write 507,036. "Read this number aloud." Then "Write eighty-four thousand, nine hundred two with digits." **Answer:** five hundred seven thousand, thirty-six; 84,902
-2. **Ten times (4.NBT.A.1).** Write 3,300. "What is each 3 worth? How many times as much is the left 3 worth as the right 3?" **Answer:** 3,000 and 300; ten times as much
-3. **Round to the nearest thousand (4.NBT.A.3).** "Round 28,513 to the nearest thousand. Round 6,481 to the nearest thousand." **Answer:** 29,000; 6,000
-4. **Compare (4.NBT.A.2).** Write 409,512 ___ 410,000 and 72,350 ___ 72,305. "Write >, = or < in each blank. How do you know?" **Answer:** 409,512 < 410,000; 72,350 > 72,305
-5. **Expanded form (4.NBT.A.2).** Write 630,074 and 500,000 + 2,000 + 90 + 1. "Write the first in expanded form and the second with digits." **Answer:** 600,000 + 30,000 + 70 + 4; 502,091
-6. **Times 10 and divided by 10 (4.NBT.A.1).** "What is 400 × 10? What is 9,000 ÷ 10? What is 800 ÷ 80?" **Answer:** 4,000; 900; 10
-7. **Round to any place (4.NBT.A.3).** "Round 374,618 to the nearest hundred thousand, the nearest ten thousand and the nearest hundred." **Answer:** 400,000; 370,000; 374,600
-8. **One number, two places (4.NBT.A.3).** "A stadium holds 54,926 people. Round that to the nearest ten thousand, and then to the nearest thousand." **Answer:** 50,000; 55,000
+1. **Read and write (4.NBT.A.2).** Write 209,045. "Read this number aloud." Then "Write eighty-four thousand, nine hundred two with digits." **Answer:** two hundred nine thousand, forty-five; 84,902
+2. **Ten times (4.NBT.A.1).** Write 66,000. "What is each 6 worth? How many times as much is the left 6 worth as the right 6?" **Answer:** 60,000 and 6,000; ten times as much
+3. **Round to the nearest thousand (4.NBT.A.3).** "Round 37,624 to the nearest thousand. Round 5,392 to the nearest thousand." **Answer:** 38,000; 5,000
+4. **Compare (4.NBT.A.2).** Write 706,918 ___ 710,000 and 58,640 ___ 58,604. "Write >, = or < in each blank. How do you know?" **Answer:** 706,918 < 710,000; 58,640 > 58,604
+5. **Expanded form (4.NBT.A.2).** Write 408,035 and 200,000 + 6,000 + 10 + 9. "Write the first in expanded form and the second with digits." **Answer:** 400,000 + 8,000 + 30 + 5; 206,019
+6. **Times 10 and divided by 10 (4.NBT.A.1).** "What is 700 × 10? What is 40,000 ÷ 10? What is 600 ÷ 60?" **Answer:** 7,000; 4,000; 10
+7. **Round to any place (4.NBT.A.3).** "Round 583,274 to the nearest hundred thousand, the nearest ten thousand and the nearest hundred." **Answer:** 600,000; 580,000; 583,300
+8. **One number, two places (4.NBT.A.3).** "A concert series sold 84,730 tickets. Round that to the nearest ten thousand, and then to the nearest thousand." **Answer:** 80,000; 85,000
 9. **Mixed: round and compare (4.NBT.A.2, 4.NBT.A.3).** "Round 46,820 and 45,190 to the nearest thousand, and compare the rounded numbers with > or <. Then compare the exact numbers." **Answer:** 47,000 > 45,000; 46,820 > 45,190
 10. **Mixed: times 10, then round (4.NBT.A.1, 4.NBT.A.3).** "What is 3,700 × 10? Explain how the digits moved. Then round your answer to the nearest ten thousand." **Answer:** 37,000, each digit one place to the left; 40,000
 
@@ -31,14 +31,14 @@ Date: ____________
 
 | Item | Standard | Answer | Got it, Almost or Not yet | Notes |
 | --- | --- | --- | --- | --- |
-| 1 | 4.NBT.A.2 | five hundred seven thousand, thirty-six; 84,902 | | |
-| 2 | 4.NBT.A.1 | 3,000 and 300; ten times | | |
-| 3 | 4.NBT.A.3 | 29,000; 6,000 | | |
+| 1 | 4.NBT.A.2 | two hundred nine thousand, forty-five; 84,902 | | |
+| 2 | 4.NBT.A.1 | 60,000 and 6,000; ten times | | |
+| 3 | 4.NBT.A.3 | 38,000; 5,000 | | |
 | 4 | 4.NBT.A.2 | <; > | | |
-| 5 | 4.NBT.A.2 | 600,000 + 30,000 + 70 + 4; 502,091 | | |
-| 6 | 4.NBT.A.1 | 4,000; 900; 10 | | |
-| 7 | 4.NBT.A.3 | 400,000; 370,000; 374,600 | | |
-| 8 | 4.NBT.A.3 | 50,000; 55,000 | | |
+| 5 | 4.NBT.A.2 | 400,000 + 8,000 + 30 + 5; 206,019 | | |
+| 6 | 4.NBT.A.1 | 7,000; 4,000; 10 | | |
+| 7 | 4.NBT.A.3 | 600,000; 580,000; 583,300 | | |
+| 8 | 4.NBT.A.3 | 80,000; 85,000 | | |
 | 9 | 4.NBT.A.2, 4.NBT.A.3 | 47,000 > 45,000; 46,820 > 45,190 | | |
 | 10 | 4.NBT.A.1, 4.NBT.A.3 | 37,000; 40,000 | | |
 

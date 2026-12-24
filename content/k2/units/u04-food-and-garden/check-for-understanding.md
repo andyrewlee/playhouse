@@ -89,7 +89,7 @@ This is not a test. It's a few short games you play in week 16 while you quietly
 **The game:** Sprout, Sprout, Freeze!, or march along the number path.
 **Prompt:** "Count as high as you can. Let's see how tall you grow!" (Let your child count without joining in. If your child stops, wait 3 seconds, then say the next number and keep going together.)
 - **Got it:** Counts to 40 alone, including 29 to 30 and 39 to 40. **Next:** Count to 50 on the number path; count on from a middle number ("Start at 23").
-- **Almost:** Counts alone to 29 or into the thirties, and goes on to 40 with you. **Next:** This is right on track for K2. March the number path to 40 twice a week; pause at each "nine" and let your child say the new family.
+- **Almost:** Counts alone to 29 or into the thirties, and goes on to 40 with you. **Next:** This is right on track for Pre-K 4. March the number path to 40 twice a week; pause at each "nine" and let your child say the new family.
 - **Not yet:** Stops before 20, or numbers get mixed in the teens. **Next:** Count to 20 every day (stairs, calendar) and the teens slowly with a finger on the path. Counting to 20 on their own is a common goal at this age [ELOF 2015].
 
 ### k2-u04-c09: Counts a line and a pile to 15 and says how many
@@ -120,7 +120,7 @@ This is not a test. It's a few short games you play in week 16 while you quietly
 **Lessons:** k2-u04-l08 · **Builds toward:** K.MD.2, K.MD.1
 **The game:** Veggie Line-Up or the garden worm hunt.
 **Prompt:** Hand over a spoon and a fork (close in length), not lined up. "Which is longer? How do you know?" Then two stuffed animals: "Which is taller?" Then two same-length pencils, one shifted forward: "Which is longer?"
-- **Got it:** Lines up the ends without a reminder, picks correctly, says a "longer than / taller than" sentence, and finds that the shifted pencils are the same length. **Next:** Order 4 or 5 things by length; measure with beans or paper clips laid end to end (a K3 peek).
+- **Got it:** Lines up the ends without a reminder, picks correctly, says a "longer than / taller than" sentence, and finds that the shifted pencils are the same length. **Next:** Order 4 or 5 things by length; measure with beans or paper clips laid end to end (a Kindergarten peek).
 - **Almost:** Picks correctly after a reminder to line up the ends, or answers "that one" without a sentence. **Next:** Play Veggie Line-Up; always ask "Is it fair?" before comparing. Model full sentences.
 - **Not yet:** Picks the one that sticks out farthest, even after lining up together, or mixes up long and short. **Next:** Compare things with big differences (a broom and a spoon) pushed against a wall so the ends line up by themselves. One word at a time ("longer" for a few days).
 
@@ -146,10 +146,10 @@ These two games put two skills from this unit into one task. Play them last, wit
 - **Got it:** Says which one and gives a reason ("I like apples because they crunch"), and tells both counts from the frame.
 - **Almost:** Says a favorite with no reason until you ask "Why?", or counts the votes one by one instead of seeing 5 and some more.
 - **Not yet:** No choice, or can't say how many even after counting.
-- **Next step:** Ask "Which do you like? Why?" at snack time, and play Ten Frame Flash for a week.
+- **Next step:** Ask "Which do you like? Why?" at snack time, and flash the ten-frame dot cards for a two-second quick look (k2-u04-l07) each day for a week.
 
 ## If you're worried
-Every child grows at a different pace, and K2 goals are set a little above typical so your child is ready for K3. A "not yet" here usually just means more time and play. If your child can't tell a simple story with at least two events, can't count to 10 by age 5, or you have other concerns about language, attention or development, those are worth talking about with your pediatrician [CDC Milestones 2022].
+Every child grows at a different pace, and Pre-K 4 goals are set a little above typical so your child is ready for Kindergarten. A "not yet" here usually just means more time and play. If your child can't tell a simple story with at least two events, can't count to 10 by age 5, or you have other concerns about language, attention or development, those are worth talking about with your pediatrician [CDC Milestones 2022].
 
 ## Printable record sheet (for you, not your child)
 
@@ -177,4 +177,3 @@ Mark each item: **G** = got it (alone), **A** = almost (with a small hint), **N*
 
 Letters known so far (circle the ones your child names easily, uppercase and lowercase): m s a t p i n c o d g h **f l e r**
 
-## Check data

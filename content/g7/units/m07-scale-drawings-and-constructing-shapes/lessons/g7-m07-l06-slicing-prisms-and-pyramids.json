@@ -34,16 +34,16 @@
   "checks": [
     {
       "id": "g7-m07-l06-c1",
-      "prompt": "Say: 'A box is 8 cm long, 5 cm wide and 3 cm tall. Slice it parallel to the bottom. What shape is the slice, and how big? Now slice it parallel to the 5 cm by 3 cm end.'",
-      "lookFor": "An 8 cm by 5 cm rectangle, the same as the bottom. A 5 cm by 3 cm rectangle, the same as the end. Your child explains that a slice parallel to a face matches that face.",
-      "ifNotYet": "Make a clay block of about that size, predict the slice, then cut with floss and trace the cut face on paper to measure it. Do one parallel slice a day for a week, then ask again.",
+      "prompt": "Say: 'A box is 11 cm long, 7 cm wide and 5 cm tall. Slice it parallel to the bottom. What shape is the slice, and how big? Now slice it parallel to the 7 cm by 5 cm end.'",
+      "lookFor": "An 11 cm by 7 cm rectangle, the same as the bottom. A 7 cm by 5 cm rectangle, the same as the end. Your child explains that a slice parallel to a face matches that face.",
+      "ifNotYet": "Make a clay block about half that size, predict the slice, then cut with floss and trace the cut face on paper to measure it. Do one parallel slice a day for a week, then ask again.",
       "standards": ["7.G.A.3"],
       "milestone": "All checks right on one day, with each slice predicted before it is described and a reason given."
     },
     {
       "id": "g7-m07-l06-c2",
-      "prompt": "Say: 'A pyramid has a square base 6 cm on each side and is 6 cm tall. Slice it parallel to the base, halfway up. What is the slice? Now slice it straight down through the top point, parallel to one edge of the base. What is that slice?'",
-      "lookFor": "A square 3 cm on each side, a scaled copy of the base with a scale factor of 1/2. A triangle with a base of 6 cm and a height of 6 cm.",
+      "prompt": "Say: 'A pyramid has a square base 10 cm on each side and is 12 cm tall. Slice it parallel to the base, halfway up. What is the slice? Now slice it straight down through the top point, parallel to one edge of the base. What is that slice?'",
+      "lookFor": "A square 5 cm on each side, a scaled copy of the base with a scale factor of 1/2. A triangle with a base of 10 cm and a height of 12 cm.",
       "ifNotYet": "Build a clay pyramid and cut it halfway up, then lay the small square on the base to compare. Ask 'Halfway up, how far is the edge from the middle?' Do one pyramid slice a day for a week, then ask again.",
       "standards": ["7.G.A.3", "MP7"],
       "milestone": "All checks right on one day, with each slice predicted before it is described and a reason given."

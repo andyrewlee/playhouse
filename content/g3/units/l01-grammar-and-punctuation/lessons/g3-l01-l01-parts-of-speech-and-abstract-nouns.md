@@ -87,7 +87,7 @@ Your child works the printed page. Keep the five job cards on the table so they 
 2. Underline the verb: Tariq's little sister painted a rainbow on the sidewalk.
 3. What does the pronoun they stand for? The twins finished their pancakes, and then they raced to the bus.
 4. Underline the adverb and say what it tells: The soccer game will start soon.
-5. Name the job of every word that is not small: The sleepy baby giggled loudly.
+5. Name the job of each word after The: The sleepy baby giggled loudly.
 6. Is run a noun or a verb in each sentence? Grandpa Dmitri went for a long run. We run to the park every Saturday.
 7. Which nouns are abstract? honesty, ladder, curiosity, sandwich, fear
 8. Make an abstract noun from each word: kind, free, friend, child.

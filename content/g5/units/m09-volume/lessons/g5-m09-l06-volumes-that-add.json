@@ -28,7 +28,7 @@
   "checks": [
     {
       "id": "g5-m09-l06-c1",
-      "prompt": "Draw an L-shaped solid made of a box 4 by 3 by 2 units beside a box 2 by 3 by 2 units. Say: 'What is the volume of the whole solid? Show your work.'",
+      "prompt": "Draw an L-shaped solid made of a box 4 by 3 by 2 units beside a box 2 by 3 by 2 units, with the 2-unit edge of the small box against the 4-unit edge of the big one so they make an L. Say: 'What is the volume of the whole solid? Show your work.'",
       "lookFor": "4 × 3 × 2 = 24 and 2 × 3 × 2 = 12, so 24 + 12 = 36 cubic units.",
       "ifNotYet": "Build the two boxes from cubes in two colors and push them together. Find each volume, then count the whole solid to check the sum. Ask again on a new day with a different L.",
       "standards": ["5.MD.C.5.c"],
@@ -36,7 +36,7 @@
     },
     {
       "id": "g5-m09-l06-c2",
-      "prompt": "Build a step shape: a bottom box 5 by 3 by 2 cubes with a box 2 by 3 by 2 cubes on one end of it. Say: 'Find the volume by splitting it one way. Then split it a different way. Do you get the same answer?'",
+      "prompt": "Draw a step shape (or build it, if you have 42 cubes): a bottom box 5 by 3 by 2 cubes with a box 2 by 3 by 2 cubes on one end of it. Say: 'Find the volume by splitting it one way. Then split it a different way. Do you get the same answer?'",
       "lookFor": "Split flat: 30 + 12 = 42. Split upright: a tall part 2 by 3 by 4 = 24 and a short part 3 by 3 by 2 = 18, and 24 + 18 = 42. Both ways give 42 cubic units.",
       "ifNotYet": "Draw one split line on the drawing and color the two parts. Find each part, then try a second line together. Ask again in two days.",
       "standards": ["5.MD.C.5.c"],

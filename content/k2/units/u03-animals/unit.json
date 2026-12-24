@@ -93,7 +93,7 @@
     },
     {
       "id": "k2-u03-c09",
-      "prompt": "Put Bear under the box. (Then next to, behind, in front of, between the cups.) Where is Bear?\n\nYou need: a stuffed animal, a box, 2 cups",
+      "prompt": "Put Bear on the box. (Then under, next to, behind, in front of, and between the cups. Then you put Bear in three places and ask.) Where is Bear?\n\nYou need: a stuffed animal, a box, 2 cups",
       "lookFor": "Places the toy correctly for 5 of 6 words and says at least 3 different where-words.",
       "ifNotYet": "Move your child's own body first (stand next to, crawl under, hide behind) and add one new word every few days.",
       "standards": ["K.G.A.1", "L.K.1.e"],

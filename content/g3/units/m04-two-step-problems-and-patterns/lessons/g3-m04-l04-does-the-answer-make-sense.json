@@ -27,9 +27,9 @@
   "checks": [
     {
       "id": "g3-m04-l04-c1",
-      "prompt": "Say: 'Jon had 52 cards. He got 29 more, then gave away 38. Estimate first by rounding to the nearest ten. Then solve it exactly.'",
-      "lookFor": "Estimate: 50 + 30 - 40 = 40. Exact: 52 + 29 = 81, 81 - 38 = 43. Your child says 43 is close to 40, so it makes sense.",
-      "ifNotYet": "Round one number at a time on the hundred chart: find 52 and ask 'Is it closer to 50 or 60?' Do the estimate with tens only. Practice one estimate a day for a week.",
+      "prompt": "Say: 'Jon had 64 cards. He got 18 more, then gave away 39. Estimate first by rounding to the nearest ten. Then solve it exactly.'",
+      "lookFor": "Estimate: 60 + 20 - 40 = 40. Exact: 64 + 18 = 82, 82 - 39 = 43. Your child says 43 is close to 40, so it makes sense.",
+      "ifNotYet": "Round one number at a time on the tape measure: put the car on 64 and ask 'Is it closer to 60 or 70?' Do the estimate with tens only. Practice one estimate a day for a week.",
       "standards": ["3.OA.D.8"],
       "milestone": "2 of 2 checks right on one day."
     },
@@ -71,43 +71,31 @@
       },
       {
         "type": "choose",
-        "say": "Round 47 to the nearest ten.",
+        "say": "Round 68 to the nearest ten.",
+        "options": [{"numeral": 60}, {"numeral": 70}],
+        "answer": 1,
+        "hints": ["68 is between 60 and 70. Count from 68 to 70. Is that close?", "68 is 8 past 60 but only 2 away from 70. Which ten is nearer?"]
+      },
+      {
+        "type": "choose",
+        "say": "Round 43 to the nearest ten.",
         "options": [{"numeral": 40}, {"numeral": 50}],
-        "answer": 1,
-        "hints": [
-          "47 is between 40 and 50. Count from 47 to 50. Is that close?",
-          "47 is 7 past 40 but only 3 away from 50. Which ten is nearer?"
-        ]
+        "answer": 0,
+        "hints": ["43 is between 40 and 50. Which ten is it closer to?", "43 is only 3 past 40. Is it nearer to 40 or 50?"]
       },
       {
         "type": "choose",
-        "say": "Round 32 to the nearest ten.",
+        "say": "Round 35 to the nearest ten.",
         "options": [{"numeral": 30}, {"numeral": 40}],
-        "answer": 0,
-        "hints": [
-          "32 is between 30 and 40. Which ten is it closer to?",
-          "32 is only 2 past 30. Is it nearer to 30 or 40?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Round 85 to the nearest ten.",
-        "options": [{"numeral": 80}, {"numeral": 90}],
         "answer": 1,
-        "hints": [
-          "85 is exactly halfway between 80 and 90. What do we do with a number in the middle?",
-          "When a number ends in 5, we round up to the next ten. Which ten is next after 85?"
-        ]
+        "hints": ["35 is exactly halfway between 30 and 40. What do we do with a number in the middle?", "When a number ends in 5, we round up to the next ten. Which ten is next after 35?"]
       },
       {
         "type": "choose",
-        "say": "Jon had 52 cards. He got 29 more, then gave away 38. Round each number to the nearest ten. About how many cards does Jon have?",
-        "options": [{"numeral": 40}, {"numeral": 120}, {"numeral": 10}],
+        "say": "Ada had 41 shells. She found 28 more, then gave away 19. Round each number to the nearest ten. About how many shells does Ada have?",
+        "options": [{"numeral": 50}, {"numeral": 90}, {"numeral": 10}],
         "answer": 0,
-        "hints": [
-          "Round each number: 52 is about 50 and 29 is about 30. Which ten is 38 closest to?",
-          "Add the tens: 50 + 30 is 80. Now take away 38 rounded to the nearest ten. What is left?"
-        ]
+        "hints": ["Round each number: 41 is about 40 and 28 is about 30. Which ten is 19 closest to?", "Add the tens: 40 + 30 is 70. Now take away 19 rounded to the nearest ten. What is left?"]
       },
       {
         "type": "choose",
@@ -134,13 +122,10 @@
       },
       {
         "type": "choose",
-        "say": "A store had 92 apples. It sold 38, then got 25 more. Estimate first. Which answer makes sense?",
-        "options": [{"numeral": 155}, {"numeral": 29}, {"numeral": 79}],
+        "say": "A store had 83 melons. It sold 29, then got 18 more. Estimate first. Which answer makes sense?",
+        "options": [{"numeral": 130}, {"numeral": 36}, {"numeral": 72}],
         "answer": 2,
-        "hints": [
-          "Estimate: 92 is about 90, 38 is about 40, 25 rounds up to 30. What is 90 - 40 + 30?",
-          "The estimate is 80. Which answer is close to 80?"
-        ]
+        "hints": ["Estimate: 83 is about 80, 29 is about 30, 18 is about 20. What is 80 - 30 + 20?", "The estimate is 70. Which answer is close to 70?"]
       },
       {
         "type": "choose",

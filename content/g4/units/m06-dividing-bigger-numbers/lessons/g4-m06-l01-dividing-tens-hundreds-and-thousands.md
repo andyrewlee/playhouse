@@ -12,8 +12,8 @@ Every bigger division in this unit is built from small pieces like these: share 
 
 About 10 minutes, once. Keep everything in an envelope for the unit.
 
-- Make paper play money: cut index cards into bills and write $1,000 on 4 of them, $100 on 30 and $10 on 30. If you saved place-value disks from unit 3, they work the same way.
-- Get 6 envelopes (or 6 cups) for the "classes".
+- Make paper play money: cut index cards into bills and write $1,000 on 4 of them, $100 on 35 and $10 on 30. If you saved place-value disks from unit 3, they work the same way.
+- Get 7 envelopes (or 7 cups). Six are the "classes" in the story; 3,500 ÷ 7 needs all seven.
 - Write problem cards for the game on index cards: 2,400 ÷ 6, 3,500 ÷ 7, 450 ÷ 5, 1,800 ÷ 3, 4,000 ÷ 8, 640 ÷ 8, 2,700 ÷ 9, 5,600 ÷ 7, 300 ÷ 5, 4,200 ÷ 6, 810 ÷ 9 and 1,200 ÷ 4.
 - Have paper, a pencil, a long strip of paper and tape for the Fact Family Ladder.
 

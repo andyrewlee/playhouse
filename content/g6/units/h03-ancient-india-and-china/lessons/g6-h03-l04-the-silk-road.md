@@ -188,7 +188,7 @@ The cards, yarn and passage stay in the folder. Scrap paper is fine.
 
 ### Caravan (20 min)
 
-**You need:** a path of 12 squares drawn on paper, 2 tokens, a die, 20 coins, 12 slips: 4 *silk (weight 1, sells for 8)*, 4 *glass (weight 2, sells for 9)*, 4 *wheat (weight 3, sells for 4)*
+**You need:** a path of 12 squares drawn on paper, 2 tokens, a die, paper to keep each player's coins as a running total, 12 slips: 4 *silk (weight 1, sells for 8)*, 4 *glass (weight 2, sells for 9)*, 4 *wheat (weight 3, sells for 4)*
 
 Start with 6 coins each. Every slip costs 3 coins. A camel carries a total weight of 4. Buy what you like, then take turns to roll and move. If you land on square 4 or 9, an oasis, you may swap or sell one slip to the other player at any price you both agree on. If you roll a 1, robbers take one slip of your choice. At the end sell what's left at the price shown, go back to the start and buy again. When each player has made two trips, count coins. Did the winner carry the most, or the best?
 

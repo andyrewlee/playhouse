@@ -42,7 +42,6 @@ Tick the score as you go.
 - *You need:* category cards
 - *Your child:* Sorts into categories and names them.
 - *Answer:* Food, animals, clothes.
-- *App option:* a `sort` activity ('Sort them into groups.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Sorts all and names the groups.
   - ☐ **1**: Sorts but names only one or two groups.
@@ -179,7 +178,7 @@ Tick the score as you go.
 - *Watch for:* Does your child stay inside the animal group?
 - *Puts together:* L.K.5a and L.K.5b (from k3-r08-l01, k3-r08-l02)
 - *Score (tick one):*
-  - ☐ **2**: Names three animals, says slow, and sorts your child's animals into fast and slow.
+  - ☐ **2**: Names three animals, says slow, and sorts their animals into fast and slow.
   - ☐ **1**: Gets one of the two parts on their own, or both with one hint.
   - ☐ **0**: Not yet, even with a hint.
 

@@ -20,8 +20,8 @@
     },
     {
       "id": "g3-m09-check-02",
-      "prompt": "Draw a rectangle 4 squares by 6 squares on grid paper. Say: 'Find the area by counting the squares. Then show me a times fact that gives the same area.'",
-      "lookFor": "24 square units by counting, and 4 × 6 = 24 with 'there are 4 rows of 6'.",
+      "prompt": "Draw a rectangle 3 squares by 7 squares on grid paper. Say: 'Find the area by counting the squares. Then show me a times fact that gives the same area.'",
+      "lookFor": "21 square units by counting, and 3 × 7 = 21 with 'there are 3 rows of 7'.",
       "ifNotYet": "Revisit g3-m09-l03. Play Tile and Check for a week, predicting with a times fact before tiling, then ask again on a new day.",
       "standards": ["3.MD.C.7.a"],
       "lessons": ["g3-m09-l03"]
@@ -84,8 +84,8 @@
     },
     {
       "id": "g3-m09-check-10",
-      "prompt": "Give your child grid paper. Say: 'Draw a rectangle that shows 3 × 8 as an area. Then draw a different rectangle with the same area.'",
-      "lookFor": "A 3 by 8 rectangle with an area of 24 square units, and another such as 4 by 6, 2 by 12 or 1 by 24.",
+      "prompt": "Give your child grid paper. Say: 'Draw a rectangle that shows 2 × 10 as an area. Then draw a different rectangle with the same area.'",
+      "lookFor": "A 2 by 10 rectangle with an area of 20 square units, and another such as 4 by 5 or 1 by 20.",
       "ifNotYet": "Revisit g3-m09-l04. Play Rectangle Roll for a week, writing the times fact inside every rectangle, then ask again on a new day.",
       "standards": ["3.MD.C.7.b"],
       "lessons": ["g3-m09-l04"]

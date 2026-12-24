@@ -6,23 +6,23 @@
   "domain": "Reading, Writing, Speaking and Language",
   "week": 25,
   "standards": ["L.K.1.c", "L.K.4.b"],
-  "objective": "Your child says the plural of regular nouns out loud, adding a plain /s/ or /z/ sound (cat, cats; dog, dogs) or the extra-beat /ez/ ending after hissing and buzzing sounds (box, boxes; dish, dishes; bus, buses), and they use an -s or -es ending as a clue that a word, even a made-up one, mean more than one.",
+  "objective": "Your child says the plural of regular nouns out loud, adding a plain /s/ or /z/ sound (cat, cats; dog, dogs) or the extra-beat /ez/ ending after hissing and buzzing sounds (box, boxes; dish, dishes; bus, buses), and they use an -s or -es ending as a clue that a word, even a made-up one, means more than one.",
   "objectiveChild": "I can say words for more than one by adding -s or -es, like cats and boxes.",
   "durationMin": 15,
   "sessions": 2,
   "materials": [
     "Read-aloud poem 'One and More' (in this lesson)",
-    "Picture cards (pick cat, dog, cup, hat, box, fox, bus, dish, watch, brush)",
+    "Picture cards (pick cat, dog, cup, hat, box, fox, bus, dish and brush), plus a watch from the word meaning cards",
     "Sorting mat with two groups",
     "4 spoons",
     "A small box and a sock",
     "Paper and a crayon",
-    "A bowl of 12 small snack pieces (crackers, grapes or cereal)",
+    "A bowl of 12 small snack pieces (crackers, cereal or small cubes of cheese)",
     "A die",
     "A bag",
     "Optional picture book: Caps for Sale by Esphyr Slobodkina"
   ],
-  "manipulatives": ["k3-pr-picture-cards", "k3-pr-sorting-mats"],
+  "manipulatives": ["k3-pr-picture-cards", "k3-pr-word-meaning-cards", "k3-pr-sorting-mats"],
   "vocabulary": [
     {"word": "one", "meaning": "Just a single one."},
     {"word": "more than one", "meaning": "Two, three, or lots."},
@@ -95,7 +95,7 @@
         ]
       }
     ],
-    "manipulatives": ["k3-pr-picture-cards", "k3-pr-sorting-mats"]
+    "manipulatives": ["k3-pr-picture-cards", "k3-pr-word-meaning-cards", "k3-pr-sorting-mats"]
   },
   "interactive": {
     "screens": [
@@ -242,7 +242,7 @@
       {
         "type": "done",
         "say": "You did it! Now let's play away from the screen.",
-        "offscreen": "More Please: Give your child one piece. They ask for more using the right word: 'May I have three crackers, please?' Switch roles: they give you snacks and you ask, sometimes making a mistake ('two grape') for them to fix."
+        "offscreen": "More Please: Give your child one piece. They ask for more using the right word: 'May I have three crackers, please?' Switch roles: they give you snacks and you ask, sometimes making a mistake ('two cracker') for them to fix."
       }
     ]
   }

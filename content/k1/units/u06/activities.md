@@ -468,7 +468,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 
 **Materials:** the number-road board and spinner, two small toy cars as pieces. For the theme, draw a checkered flag past 10.
 
-**Setup:** The road goes from your child left to them right. "Engines on! Race to the flag!"
+**Setup:** The road goes from your child's left to their right. "Engines on! Race to the flag!"
 
 **The Number Road rules (the same every time):**
 - The road is a straight line, 1 on the left and 10 on the right.

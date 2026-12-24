@@ -36,9 +36,9 @@
     },
     {
       "id": "g3-m02-l02-c2",
-      "prompt": "Say: '35 eggs are packed in boxes of 5. How many boxes? Write the division and tell me what each number means.'",
-      "lookFor": "35 ÷ 5 = 7: 35 is all the eggs, 5 is how many go in a box, 7 is the number of boxes. Your child may count by 5s to 35 and count the 5s.",
-      "ifNotYet": "Draw a number line from 0 to 35 and make jumps of 5, counting the jumps. Practice with one jumping problem a day for a week.",
+      "prompt": "Say: '28 rolls are packed in bags of 4. How many bags? Write the division and tell me what each number means.'",
+      "lookFor": "28 ÷ 4 = 7: 28 is all the rolls, 4 is how many go in a bag, 7 is the number of bags. Your child may count by 4s to 28 and count the 4s.",
+      "ifNotYet": "Draw a number line from 0 to 28 and make jumps of 4, counting the jumps. Practice with one jumping problem a day for a week.",
       "standards": ["3.OA.A.2"],
       "milestone": "2 of 2 checks right on one day."
     }

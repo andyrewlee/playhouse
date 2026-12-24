@@ -45,7 +45,7 @@ A tree is not just a plant. It is a home for many animals, so we should take car
 
 Birds build nests on tree branches, up high where their eggs and chicks are away from many hungry animals on the ground. Squirrels make nests of leaves and twigs high in trees, too.
 
-Some animals live inside trees. A woodpecker pecks a hole in a trunk to make a home. Later, other animals, such as owls and raccoons, may move into old holes.
+Some animals live inside trees. A woodpecker pecks a hole in a trunk to make a home. Later, other animals, such as owls and squirrels, may move into old holes.
 
 Trees feed animals, too. Many insects eat the leaves or live under the bark, and birds come to the tree to eat those insects.
 
@@ -114,8 +114,8 @@ Your child reads Trees Are Homes aloud, then works the printed page. Keep the pl
 2. Trees keep us cool; trees help us breathe; trees give us things we use, such as food and wood.
 3. Leaves take in carbon dioxide and give off oxygen, the gas people need to breathe.
 4. A tree is a home for many animals, so we should take care of trees.
-5. Two of: birds and squirrels build nests in trees; some animals, such as woodpeckers, owls and raccoons, live inside trees; trees feed insects, and birds eat the insects.
-6. A woodpecker pecks a hole in a trunk to make a home, and owls and raccoons may move into old holes.
+5. Two of: birds and squirrels build nests in trees; some animals, such as woodpeckers, owls and squirrels, live inside trees; trees feed insects, and birds eat the insects.
+6. A woodpecker pecks a hole in a trunk to make a home, and owls and squirrels may move into old holes.
 7. Trees are important, and we should take care of them or plant more.
 8. Not quite. Both say trees matter, but Trees Help People tells how trees help people, and Trees Are Homes tells how trees help animals.
 9. Both do. The same: trees give food. Different: Trees Help People talks about food for people (apples, oranges and nuts), and Trees Are Homes talks about food for animals (leaves for insects, and insects for birds).

@@ -2,11 +2,11 @@
 
 ## Purpose
 
-So far, every letter your child has learned makes its own sound. This lesson shows them something new: sometimes two letters team up to make one sound. Sh is the friendliest one to start with because the sound is easy to hear and easy to make. It also explains a heart word they already know: they.
+So far, every letter your child has learned makes its own sound. This lesson shows them something new: sometimes two letters team up to make one sound. Sh is the friendliest one to start with because the sound is easy to hear and easy to make. It also explains a heart word they already know: she.
 
 ## Why it matters
 
-Kindergarten Common Core asks your child to know every consonant's main sound and to see that spoken words are written with letters in a set order. Digraphs like sh are a 1st grade standard, so this is a preview. A gentle start now makes 1st grade phonics feel like a next step, and it opens up words like ship, fish and they right away.
+Kindergarten Common Core asks your child to know every consonant's main sound and to see that spoken words are written with letters in a set order. Digraphs like sh are a 1st grade standard, so this is a preview. A gentle start now makes 1st grade phonics feel like a next step, and it opens up words like ship, fish and she right away.
 
 ## The evidence
 
@@ -47,7 +47,7 @@ Five minutes. Pull the s, h and sh tiles, plus i, p, f, d, o, e, u, t, w, a and 
 
 **Your child says or does:** Finger to lips, /sh/. If they say /s/ and /h/ fast ("suh-huh"), slide the tiles apart and back together: "Apart, two sounds. Touching, just one."
 
-*Tip:* Show your child the heart word they. "Now you know why! S and h say /sh/, and the e says its name." They can rub out the heart over sh on their heart-word card.
+*Tip:* Show your child the heart word she. "Now you know why! S and h say /sh/, and the e says its name." They can rub out the heart over sh on their heart-word card.
 
 ### Step 3. Blend: one tap for the team (2 min)
 
@@ -92,8 +92,8 @@ On day 2, play two rounds of Shh, Baby! (below). Your child maps dish and shut w
 **What is on the page (with answers):**
 
 1. Trace and write. Say /sh/ each time. sh sh sh sh
-2. Picture: ship, 3 sound boxes
-3. Picture: fish, 3 sound boxes
+2. Picture: ship, 3 sound boxes Answer: sh, i, p (sh goes in one box).
+3. Picture: fish, 3 sound boxes Answer: f, i, sh.
 4. Read the word. Draw a line to its picture. (left: ship, fish, dish; right: dish (picture), ship (picture), fish (picture))
 5. Your child reads “A fish is in a dish.” Read it. Draw it.
 

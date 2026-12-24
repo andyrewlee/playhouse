@@ -23,8 +23,8 @@ Letter knowledge strongly predicts reading. Children know their own first letter
 ## Before you start
 
 - Write your child's name in big capitals on the envelope and tuck the name card inside.
-- Pick a keyword for your child's first letter and practice its short, pure sound: A ant, B ball, D dog, E egg, F fish, G goat, H hat, J jar, L lion, M moon, N nose, P pig, S sun, T tiger.
-- Session B: put your child's tiles in a bowl. A long name is fine: they match, you help.
+- Pick a keyword for your child's first letter and practice its short, pure sound: A apple, B ball, C cat, D dog, E egg, F fish, G goat, H hat, I itch, J jar, K kite, L lion, M moon, N nose, O octopus, P pig, Q queen, R rabbit, S sun, T tiger, U up, V van, W web, X box (the sound is at the end), Y yo-yo, Z zebra. If their name starts with another sound, as Charlotte or Eve does, say the letter's name and then the sound it makes in their name.
+- Before you play: write your child's name and first letter on the printed pages, and put their tiles in a bowl. A long name is fine: they match, you help.
 
 ## Teach it
 
@@ -47,9 +47,9 @@ If your child says "That's Daddy's" or just stares, point to the first letter an
 
 ### 3. Screen time (3-5 min, never over 7): session A
 
-Sit beside your child. Run your finger under their name as it lights up. The app plays their letter's name, sound and keyword, like "M, /mmm/, moon." Say it with them in a mouse voice, then a lion voice.
+Sit beside your child. Run your finger under their name as it lights up. The app plays their letter's sound. You add its name and keyword, like "M, /mmm/, moon." Say it with them in a mouse voice, then a lion voice.
 
-Your child taps their letter, then drags each tile to their name. Name each letter as it lands.
+Your child taps their first letter, then drags it under their name. Name it as it lands.
 
 No screen today? Use your child's name card and letter cards.
 
@@ -73,7 +73,7 @@ Past 10 minutes? Play one minute of Red Light, Green Light.
 
 ## Guided play
 
-**Goal for you:** help your child's name their first letter and see that their name's letters always go in the same order.
+**Goal for you:** help your child name their first letter and see that their name's letters always go in the same order.
 **Ask:** "What do you notice about the engine letter?" "How do you know that tile goes next?" "Where else could your letter be hiding?"
 **Then:** let your child choose the next tile and the next hiding spot, and stop pointing once they check the model themselves.
 

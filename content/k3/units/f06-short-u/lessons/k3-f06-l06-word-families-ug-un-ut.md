@@ -89,8 +89,8 @@ On day 2, play Chunk Chooser, which mixes all three families and makes your chil
 
 **What is on the page (with answers):**
 
-1. Cut out the words. Read each one. Glue it in its family house. (groups: -ug / -un / -ut; cards: hug, jug, sun, bun, nut, but)
-2. Circle the pictures in the -ug family. (pictures: bug, sun, mug, nut, rug)
+1. Cut out the words. Read each one. Glue it in its family house. (groups: -ug / -un / -ut; cards: hug, jug, sun, bun, nut, but) Answer: -ug: hug, jug. -un: sun, bun. -ut: nut, but.
+2. Circle the pictures in the -ug family. (pictures: bug, sun, mug, nut, rug) Answer: bug, mug, rug.
 3. Read the word. Draw a line to its picture. (left: hut, run, hug; right: hug (picture), hut (picture), run (picture))
 4. Picture: nut, 3 sound boxes (n-u-t)
 5. Write a new word for one family. Draw it.

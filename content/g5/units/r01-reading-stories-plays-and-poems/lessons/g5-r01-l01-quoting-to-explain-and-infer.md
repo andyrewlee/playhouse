@@ -127,7 +127,7 @@ Your child reads from "The next Saturday" to the end alone, then works the print
 5. Proud or happy remembering it: "for the first time since September, she saw him smile."
 6. Very moved, close to tears: "Mrs. Petrova put both hands over her mouth," "She didn't say anything at all," "her eyes shining."
 7. He wants Lena to learn and to have the joy of fixing it herself; he is starting to teach her. "You do it," then later "bring a notebook. There is a lot to learn."
-8. She thinks Mr. Haddad will teach her real repairs. "Next Saturday, bring a notebook. There is a lot to learn."
+8. She thinks Mr. Haddad will teach her real repairs. "There is a lot to learn."
 
 **In the app:** The game's last screen hides one changed word in a quote, the same trap as the fridge note, so play it after the page while the habit of checking is fresh.
 
@@ -151,11 +151,11 @@ Your child reads from "The next Saturday" to the end alone, then works the print
 
 **You need:** the story, five index cards, a pencil
 
-Write five quotes from the story on cards and slip a bug into three: change "hardly ever spoke" to "never spoke," change "a bee waking up" to "a bird waking up," and drop "Gently" from Mr. Haddad's line. Your child tests each card against the page, marks it Pass or Bug, and writes the fix.
+Write five quotes from the story on cards and slip a bug into three: change "hardly ever spoke" to "never spoke," change "a bee waking up" to "a bird waking up," and drop "don't" from "I don't expect miracles." Your child tests each card against the page, marks it Pass or Bug, and writes the fix.
 
 > **Say:** "Beep. I am a copy robot. I am fast, but not always right. Which quotes pass the test? Which bug changes the story the most?"
 
-**Look for:** Your child checks against the page, catches all three bugs, and explains that "never spoke" changes who Mr. Haddad is.
+**Look for:** Your child checks against the page, catches all three bugs, and explains that a tiny bug can flip the meaning: without "don't," Mrs. Petrova expects a miracle.
 
 ## Common mistakes and fixes
 

@@ -49,7 +49,7 @@ About 5 minutes.
 
 ### Step 2. Predict and test: how steep is too steep? (8 min)
 
-**Do:** Your child guesses how many books it will take. Add them one at a time, lifting gently, and wait a few seconds each time. When it goes, measure the height of the raised end. Spread the rice out again and do it twice more.
+**Do:** Your child guesses how many books it will take. Add them one at a time, lifting gently, and wait a few seconds each time. When it goes, measure the height of the raised end. Spread the rice out again and do it twice more. If it hasn't moved at seven books, lift the end slowly by hand and measure that height instead.
 
 **Say:** "Nothing, nothing, nothing... How many more, do you think?"
 

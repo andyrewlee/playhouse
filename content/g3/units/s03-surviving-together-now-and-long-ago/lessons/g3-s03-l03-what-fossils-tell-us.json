@@ -66,10 +66,10 @@
       { "type": "show", "say": "Fossils are clues from long ago. They tell about the living thing, and about the place too.", "show": [{ "text": "who was here?" }, { "text": "what was it like?" }] },
       {
         "type": "choose",
-        "say": "You find fossils of coral, fish and sea snails in a dry field. What was this place long ago?",
+        "say": "You find fossils of sea urchins, a sea turtle and shark teeth in the rock of a dry field. What was this place long ago?",
         "options": [{ "text": "a desert" }, { "text": "a forest" }, { "text": "a sea" }],
         "answer": 2,
-        "hints": ["Where do all three of these live?", "Coral, fish and sea snails need salt water."]
+        "hints": ["Where do all three of these live?", "Sea urchins, sea turtles and sharks need salt water."]
       },
       {
         "type": "sort",

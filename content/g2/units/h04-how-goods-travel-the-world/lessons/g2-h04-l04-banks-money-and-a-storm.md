@@ -175,7 +175,7 @@ Put away the jar, the tray and the passage. If storms are a worry for your child
 
 **You need:** 30 coins or buttons, a jar, a die, paper, a pencil
 
-One player is the bank and starts with 10 coins in the jar. The other makes up customers. Each round, roll the die. On 1 or 2, a saver puts in 3 coins. On 3 or 4, a borrower asks for as many coins as they like, up to 5, and says what it's for; the banker says yes or no. On 5, every borrower pays back all of the loan and 1 extra. On 6, a saver wants 4 coins back at once. If the bank can't pay, the game ends and the customer wins. If the bank lasts for 12 rolls and has more than 10 coins, the banker wins. Swap jobs. How much will you keep in the jar, just in case?
+One player is the bank and starts with 10 coins in the jar. The other makes up customers. Each round, roll the die. On 1 or 2, a saver puts in 3 coins. On 3 or 4, a borrower asks for as many coins as they like, up to 5, and says what it's for; the banker says yes or no. On 5, every borrower pays back all of the loan and 1 extra. On 6, a saver wants 4 coins back at once. If the bank can't pay, the game ends and the customer wins. If the bank lasts for 12 rolls, has made at least 3 loans and has more than 10 coins, the banker wins. Swap jobs. How much will you keep in the jar, just in case?
 
 ### Our Ready Box (12 min)
 

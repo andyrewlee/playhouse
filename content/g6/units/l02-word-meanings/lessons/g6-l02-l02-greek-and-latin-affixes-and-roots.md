@@ -14,7 +14,7 @@ About 12 minutes.
 
 - Make part cards in three colors (or white cards with three marker colors), part on the front, meaning on the back.
 - Root cards: aud (hear), spect (look), port (carry), rupt (break), dict (say), struct (build), tract (pull), chron (time), graph (write), therm (heat), bio (life), vis (see).
-- Prefix cards: in- or im- (not, or into), re- (again or back), pre- (before), inter- (between), trans- (across), ex- (out), sub- (under), tele- (far), auto- (self), un- (not).
+- Prefix cards: in- or im- (not, or into), re- (again or back), pre- (before), inter- (between), trans- (across), ex- or e- (out), sub- (under), tele- (far), auto- (self), un- (not).
 - Suffix cards: -able or -ible (can be), -ion or -ation (the act of), -er or -or (one who), -logy (the study of), -ive (tending to), -ure (the result of).
 - Write on four index cards: audience, audible, audition, audacious.
 - Write each of these long words on its own paper strip, in big letters: transportation, unpredictable, interruption, construction, inspector, portable.

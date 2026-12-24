@@ -99,7 +99,7 @@
       },
       {
         "type": "choose",
-        "say": "A town puts in a speed bump. Cars slow down, but now the ambulance is slow too. What should the town do?",
+        "say": "A town puts out big new trash cans. The litter is gone, but now raccoons tip the cans over every night. What should the town do?",
         "options": [{ "text": "Pretend it isn't happening" }, { "text": "Look at the plan again and improve it" }, { "text": "Never fix anything again" }],
         "answer": 1,
         "hints": ["Which is the last step on the cards?", "A plan can solve one problem and make a new one."]

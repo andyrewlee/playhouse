@@ -338,7 +338,7 @@ How to read each activity: "Lessons" are the lesson ids it supports. "Manipulati
 - **Say: "Your rain line went all the way to the bottom."**
 - **Say: "Quick, the sun is drinking it! Paint another one."**
 
-**Make it easier:** Hold a dot at the top with your finger and say "start here". Or hold your child elbow lightly and pull down together.
+**Make it easier:** Hold a dot at the top with your finger and say "start here". Or hold your child's elbow lightly and pull down together.
 
 **Make it harder:** Make long rain and short rain. Make rain in a row, one line next to another.
 

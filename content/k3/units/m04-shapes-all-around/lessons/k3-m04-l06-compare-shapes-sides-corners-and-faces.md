@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Pull these card pairs: a big triangle and a small upside-down triangle; a square and a rectangle; a triangle and a square. Have a sheet of small sticky dots or stickers and 4 straws or pencils of the same length. Prop a hardcover book on a couple of other books as a ramp, and set a can, a ball, a small box and a block at the top. Put a cube (a die) and a square card aside for the last step.
+Five minutes. Pull these card pairs: a big triangle and a small upside-down triangle; a square and a rectangle; a triangle and a square. Have a sheet of small sticky dots or stickers and 4 straws, each cut to the length of one side of the square card. Prop a hardcover book on a couple of other books as a ramp, and set a can, a ball, a small box and a block at the top. Put a cube (a die) and a square card aside for the last step.
 
 ## Questions to ask
 

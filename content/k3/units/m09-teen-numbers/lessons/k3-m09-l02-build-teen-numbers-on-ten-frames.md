@@ -22,7 +22,7 @@ Three minutes. Before your child sits down, build 13 on the double ten frame mat
 ## Questions to ask
 
 - **Warm-up:** Flash an empty double ten frame and then the full top frame alone. "How many boxes in the top frame? How many counters if it's full?" If your child says 10 without counting, they're ready. If they count each box, count them together once and then flash it again.
-- **Ask, don't tell:** "Why do you think we always fill the top frame first?" "How do you know that is 16 without counting every counter?" Then a mistake to catch: "Teddy put 5 on top and 8 on the bottom. Is Teddy right?"
+- **Ask, don't tell:** "Why do you think we always fill the top frame first?" "How do you know that is 16 without counting every counter?" Then a mistake to catch: "Teddy built 13 with 5 on top and 8 on the bottom. He says you can see the ten. Is Teddy right?"
 - **If your child is stuck:** Point to the top frame: "Is it full? A full frame is ten." Then: "Start at ten and count the extras on the bottom one by one." Show them, then let them do the next one themselves.
 - **When they get it right:** "How did you see it?" or "Can you see it another way?" Then somewhere new: "This muffin tin holds 12. Is that ten and some more?"
 - **Come back to it:** Two days later, set out 14 grapes on two ten frames drawn on paper. Next week, play Teen Frame Race with cards 11 to 19.
@@ -142,7 +142,7 @@ Your child is the camera and gets one quick look, about 1 second. Build 16 the t
 
 **You need:** a double ten frame mat for each player, about 40 counters, one die, number cards 11 to 19
 
-Each player starts with a full top frame and an empty bottom frame. Flip one card face up: that's the target. On your turn, roll the die and choose: add that many counters to your bottom frame, or take that many away. Then say your number out loud: "Ten and 6 is sixteen." The first player to make the target exactly wins the card, and you flip a new target. The top frame never changes, so only the bottom matters. First to win 3 cards wins the game.
+Each player starts with a full top frame and an empty bottom frame. Flip one card face up: that's the target. On your turn, roll the die and choose: add that many counters to your bottom frame, or take that many away. Stay between 10 and 20; if neither works, pass. Then say your number out loud: "Ten and 6 is sixteen." The first player to make the target exactly wins the card, and you flip a new target. The top frame never changes, so only the bottom matters. First to win 3 cards wins the game.
 
 ### Ten-Cup Carton Snack (5 min)
 

@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This lesson ends the opinion writing unit by publishing: your child takes one piece they are proud of and share it with a real audience using a digital tool. Along the way they practice speaking audibly and clearly, which is a skill of its own. The technology is the parent's job to set up; their job is to make the picture, use their speaker voice and decide when their recording is good.
+This lesson ends the opinion writing unit by publishing: your child takes one piece they are proud of and shares it with a real audience using a digital tool. Along the way they practice speaking audibly and clearly, which is a skill of its own. The technology is the parent's job to set up; their job is to make the picture, use their speaker voice and decide when their recording is good.
 
 ## Why it matters
 
@@ -29,7 +29,7 @@ Ten minutes. Open the app's draw and speak-and-record screens (or a drawing app 
 
 > **Say:** “I recorded a secret message. What did I say? ... Hmm, why was it so hard to hear? Listen to this one. What did I do differently?”
 
-**Your child says or does:** 'I can't hear it!' or a funny guess ('I like peas?'), then 'You like tea!' Them why may be 'it's broken.' Ask 'Was my hand in the way? Which way was I facing?'
+**Your child says or does:** 'I can't hear it!' or a funny guess ('I like peas?'), then 'You like tea!' Their why may be 'it's broken.' Ask 'Was my hand in the way? Which way was I facing?'
 
 *Tip:* Name what your child found: 'loud enough, slow, face the microphone.' That's a speaker voice.
 
@@ -43,7 +43,7 @@ Ten minutes. Open the app's draw and speak-and-record screens (or a drawing app 
 
 ### Step 3. Rehearse: from across the room (3 min)
 
-**Do:** Your child picks the piece in their writing folder they are proudest of and practice it twice into the pretend microphone: next to you, then from across the room. Raise a hand each time you miss a word.
+**Do:** Your child picks the piece in their writing folder they are proudest of and practices it twice into the pretend microphone: next to you, then from across the room. Raise a hand each time you miss a word.
 
 > **Say:** “Which piece are you proudest of? Why that one? Read it to me from over there. If my hand goes up, I missed a word.”
 
@@ -71,7 +71,7 @@ Ten minutes. Open the app's draw and speak-and-record screens (or a drawing app 
 
 ## Day 2: Practice
 
-On day 2, play Radio Show (below), then your child publishes a second piece with less help, or records the same piece again with a new detail. Share it with the person they chose. In the app they put the publishing steps in order, the order they just followed. Then do the printable page. Look at them 'I can' record page together and color only the writing skills they have now shown on two different days.
+On day 2, play Radio Show (below), then your child publishes a second piece with less help, or records the same piece again with a new detail. Share it with the person they chose. In the app they put the publishing steps in order, the order they just followed. Then do the printable page. Look at their 'I can' record page together and color only the writing skills they have now shown on two different days.
 
 ### Worksheet: Ready to Publish!
 
@@ -81,7 +81,7 @@ On day 2, play Radio Show (below), then your child publishes a second piece with
 
 1. Draw the picture you will publish.
 2. My opinion: I like \_\_\_\_\_\_\_\_\_\_\_\_\_\_ because \_\_\_\_\_\_\_\_\_\_\_\_\_\_.
-3. Circle the tools we used to publish. (pictures: computer, phone, camera, crayon, pencil)
+3. Circle the tools we used to publish. (pictures: computer, phone, camera, crayon, pencil) Answer: any tools you really used.
 4. Speaker voice checklist:  Loud enough?   Slow and clear?   Faced the microphone?   Smiled?
 5. Who is your audience? Draw them. Write or tell me their name.
 
@@ -145,7 +145,7 @@ Two players: a host in the studio and a listener. The host flips a topic picture
 
 ### Volume Ladder (3 min)
 
-Draw a ladder with three steps: whisper at the bottom, speaker voice in the middle, shout at the top. On your turn, secretly pick a step and say 'I like apples' in that voice. The other player points to the step they heard and score a point if right. Take turns; the first to 3 points wins. When your child can find the speaker voice step every time, they have it.
+Draw a ladder with three steps: whisper at the bottom, speaker voice in the middle, shout at the top. On your turn, secretly pick a step and say 'I like apples' in that voice. The other player points to the step they heard and scores a point if right. Take turns; the first to 3 points wins. When your child can find the speaker voice step every time, they have it.
 
 ## Read-aloud
 

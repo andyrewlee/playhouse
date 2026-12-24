@@ -98,7 +98,7 @@ Your child reads The Amazing Octopus again first. Then do the page. In most sent
 7. Every Saturday, Nina and her dad walks the dog to the park.
 8. Read to the end, then fill in the blank with a word that makes sense: "The octopus pulls the clam ____ open with its suckers."
 
-**Answer key:** 1. no mistake 2. bed should be body (makes sense, looks right) 3. hide should be hides (sounds right) 4. collar should be color (makes sense, looks right) 5. cleaned should be cheered (makes sense, looks right) 6. wafer should be water (makes sense, looks right) 7. walks should be walk (sounds right: Nina and her dad walk) 8. shell or shells
+**Answer key:** 1. no mistake 2. bed should be body (makes sense, looks right) 3. hide should be hides (sounds right) 4. collar should be color (makes sense, looks right) 5. cleaned should be cheered (makes sense); clapped is right too 6. wafer should be water (makes sense, looks right) 7. walks should be walk (sounds right: Nina and her dad walk) 8. shell or shells
 
 In the app game, your child reads each sentence aloud before tapping and runs the three checks on it, the way they did with Teddy. On the reading-aloud screen, tap Got it if every word was right or your child fixed any slip on their own.
 

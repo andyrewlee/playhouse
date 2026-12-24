@@ -16,7 +16,7 @@ About 8 minutes.
 - Print or copy the story so your child can highlight it.
 - Wrap a sock around Teddy's leg like a bandage (any stuffed animal works) and set him on the table.
 - Have two highlighters in different colors, paper and crayons.
-- Write these sayings on eight index cards, one each, with one star on the easy ones and two on the hard ones: a piece of cake (1), raining cats and dogs (1), all ears (1), hold your horses (1), cold feet (2), on cloud nine (2), spill the beans (2), cost an arm and a leg (2).
+- Write these sayings on eight index cards, one each, with one star on the easy ones and two on the hard ones: a piece of cake (1), raining cats and dogs (1), all ears (1), hold your horses (1), cold feet (2), on cloud nine (2), spill the beans (2), cost an arm and a leg (2). What they mean, in the same order: very easy; raining very hard; listening closely; wait and slow down; suddenly too nervous to do something; very happy; tell a secret; cost a lot of money.
 
 ## Questions to ask
 

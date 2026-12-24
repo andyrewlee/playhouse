@@ -12,7 +12,7 @@ Real problems often give the total and hide a part: "I have 30 meters of fence a
 
 About 5 minutes.
 
-- Cut a piece of string exactly 24 cm long and tie or tape its ends together to make a loop.
+- Cut a piece of string about 30 cm long and tie its ends together so the loop is 24 cm around. (Pulled flat, it should reach 12 cm on the ruler.)
 - On paper, draw a four-sided garden and label three sides 8 m, 7 m and 6 m. Leave the fourth side blank and write "30 m of fence" beside it.
 - Draw a square with "Perimeter: 28 cm" beside it and no side labels.
 - Have a few sticky notes, a ruler and a pencil.

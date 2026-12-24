@@ -12,7 +12,7 @@ This lesson brings the whole unit together. Real problems rarely say "find the d
 
 About 10 minutes.
 
-- The masking tape floor grid from lesson 1, or lay it again: two crossing strips with tabs one big step apart, from −5 to 5 on each strip.
+- The masking tape floor grid from lesson 1, or lay it again: two crossing strips with tabs one small step (about 40 cm) apart, from −3 to 3 on each strip.
 - Write the garden's corners on four index cards: (−3, 2), (2, 2), (2, −2), (−3, −2). Have four cups or shoes to stand on the corners.
 - Graph paper with axes from −8 to 8, a ruler, colored pencils, a toy car or coin, sticky notes and a pencil.
 
@@ -36,7 +36,7 @@ About 10 minutes.
 
 ### Step 2. Pace: walk the fence on the floor (8 min)
 
-**Do:** Your child stands a cup on each corner of the floor grid, then walks the fence from corner to corner, one big step per unit, while you tally each side on a sticky note.
+**Do:** Your child stands a cup on each corner of the floor grid, then walks the fence from corner to corner, one tape tab per step, while you tally each side on a sticky note.
 
 **Say:** "How many steps along the top? Down the right side?"
 

@@ -356,7 +356,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 
 **Materials:** the number-road board and spinner, two small toys as pieces (a toy duck and a little figure in a raincoat are fun). For the theme, draw a little puddle on each square and a rainbow past 10.
 
-**Setup:** The road goes from your child left to them right. "Splash along the puddles to the rainbow!"
+**Setup:** The road goes from your child's left to their right. "Splash along the puddles to the rainbow!"
 
 **The Number Road rules (the same every time):**
 - The road is a straight line, 1 on the left and 10 on the right.

@@ -2,7 +2,7 @@
 
 ## What this is for
 
-At the end of Grade 4, this check answers one question: is your child ready for 5th grade, and if a few things are still wobbly, what should you go back to? It looks at all 109 Common Core Grade 4 standards (34 math and 75 English language arts) in 135 short items, played one-on-one over 7 days. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
+At the end of Grade 4, this check answers one question: is your child ready for 5th grade, and if a few things are still wobbly, what should you go back to? It looks at all 109 Common Core Grade 4 standards (34 math and 75 English language arts) in 135 short items, played one-on-one over 7 days. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal. Science and history aren't in it: each of those units ends with its own check.
 
 **When:** after the last units, or whenever your child has finished Grade 4. Spread the 7 days over two weeks or so, one day of the check at a time.
 

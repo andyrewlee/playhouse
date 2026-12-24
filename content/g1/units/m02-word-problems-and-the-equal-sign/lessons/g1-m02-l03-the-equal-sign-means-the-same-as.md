@@ -143,7 +143,7 @@ Pick 8. Your child makes as many cards as they can that show 8 in a different wa
 
 **You need:** the coat hanger balance, 30 pennies, two dice
 
-On your turn, roll both dice and put that many pennies in the left cup as two piles, saying them: "4 and 3." The other player must make the right cup level using piles that are different from yours (not 4 and 3, and not 3 and 4), then say it: "4 + 3 is the same as 5 + 2." Level with two piles scores 2 points. Level with three piles (2 + 2 + 3) scores 3 points, but if the hanger tips, you score nothing. Empty the cups and swap jobs. The first to 12 points wins. Three piles score more, but they're easier to miscount. Will you risk it?
+On your turn, roll both dice (two 1s, roll again) and put that many pennies in the left cup as two piles, saying them: "4 and 3." The other player must make the right cup level using piles that are different from yours (not 4 and 3, and not 3 and 4), then say it: "4 + 3 is the same as 5 + 2." Level with two piles scores 2 points. Level with three piles (2 + 2 + 3) scores 3 points, but if the hanger tips, you score nothing. Empty the cups and swap jobs. The first to 12 points wins. Three piles score more, but they're easier to miscount. Will you risk it?
 
 ### Same-Amount Memory (6 min)
 

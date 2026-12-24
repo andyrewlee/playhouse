@@ -95,7 +95,7 @@ On day 2, warm up with three rubber-band stretches (hug, sun, tub). Play Grab Ba
 3. Picture: bug, 3 sound boxes (b-u-g)
 4. Picture: rug, 3 sound boxes (r-u-g)
 5. Picture: hut, 3 sound boxes (h-u-t)
-6. Write the sentence I say. Draw it.
+6. Write the sentence I say. Draw it. Answer: The sentence to say is: I have a cup.
 
 ## If your child needs more support
 
@@ -107,7 +107,7 @@ On day 2, warm up with three rubber-band stretches (hug, sun, tub). Play Grab Ba
 
 - Mix in a, i and o words: dictate cap, pig, hot and bug, so your child has to choose each vowel.
 - Dictate two sentences: 'Look at the sun. It is hot.'
-- Your child writes every short u word they can think of, then read their list to you.
+- Your child writes every short u word they can think of, then reads their list to you.
 
 ## Computer science twist
 
@@ -133,7 +133,7 @@ Your child secretly picks two pictures and writes their names on a slip, stretch
 
 ## Check for understanding
 
-- **How:** At the end of day 2, dictate 5 short u words your child hasn't spelled today (tub, gum, pup, cub, jug). They write each on primary paper. Then dictate 'Look at the pup.'
+- **How:** At the end of day 2, dictate 5 short u words your child hasn't spelled today (dug, hum, pup, cub, jug). They write each on primary paper. Then dictate 'Look at the pup.'
 - **Look for:** All three sounds represented in each word, u used for /u/, u formed correctly, and the sentence with a capital, spaces and a period.
 - **Mastery:** 4 of 5 words spelled with all three sounds correct, and the sentence written with 'Look' and 'the' correct.
 - **If not yet:** Spend another day with counters and tiles before paper, then recheck.

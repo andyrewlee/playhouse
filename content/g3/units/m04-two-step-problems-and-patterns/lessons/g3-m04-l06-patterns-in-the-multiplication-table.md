@@ -53,7 +53,7 @@ About 10 minutes, or 5 with grid paper.
 
 ### Step 4. Fill: the table with shortcuts (7 min)
 
-**Do:** Your child fills in the rest of the table with every shortcut they know: count by 2s, 5s and 10s, double the 2s for the 4s and the 4s for the 8s, and copy each turnaround across the line. Leave the 9s for last.
+**Do:** Your child fills in the rest of the table with every shortcut they know: count by 2s, 5s and 10s, double the 2s for the 4s and the 4s for the 8s, and copy each turnaround across the line. If writing is slow, you write while they say the products. Leave the 9s for last.
 
 **Say:** "Before you fill the 5s, look at the ones digits you've written so far. What do the 5s and 10s always end in?"
 

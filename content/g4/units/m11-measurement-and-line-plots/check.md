@@ -14,13 +14,13 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 ## The check
 
-1. **Metric conversion table (4.MD.A.1).** "Make a two-column table with kilometers on the left and meters on the right, for 1 to 4 kilometers. Then tell me how many grams are in 5 kilograms." **Answer:** 1,000 m; 2,000 m; 3,000 m; 4,000 m; 5,000 g
-2. **Area and perimeter formulas (4.MD.A.3).** "A rug is 7 feet long and 5 feet wide. What is its area? What is its perimeter? Tell me which formula you used for each." **Answer:** 35 square feet; 24 feet
-3. **Liquid volume problem (4.MD.A.2).** "A jug holds 2 liters of milk. Each glass holds 250 milliliters. How many glasses can you fill? Draw a diagram." **Answer:** 8 glasses
+1. **Metric conversion table (4.MD.A.1).** "Make a two-column table with kilometers on the left and meters on the right, for 1 to 4 kilometers. Then tell me how many grams are in 7 kilograms." **Answer:** 1,000 m; 2,000 m; 3,000 m; 4,000 m; 7,000 g
+2. **Area and perimeter formulas (4.MD.A.3).** "A rug is 11 feet long and 4 feet wide. What is its area? What is its perimeter? Tell me which formula you used for each." **Answer:** 44 square feet; 30 feet
+3. **Liquid volume problem (4.MD.A.2).** "A jug holds 4 liters of milk. Each glass holds 200 milliliters. How many glasses can you fill? Draw a diagram." **Answer:** 20 glasses
 4. **Make a line plot (4.MD.B.4).** Give the lengths 3 1/2, 3 3/4, 3 1/2, 3 7/8, 4 and 3 1/4 inches. "Make a line plot from 3 to 4 inches in eighths. How many pencils are 3 1/2 inches?" **Answer:** Xs at 3 2/8, 3 4/8 (two), 3 6/8, 3 7/8 and 4; 2 pencils
-5. **Time and weight conversions (4.MD.A.1).** "How many minutes are in 3 hours 20 minutes? How many ounces are in 4 pounds?" **Answer:** 200 minutes; 64 ounces
-6. **Fractions and money (4.MD.A.2).** "A game lasts 3/4 of an hour. A snack costs $1.65 and a drink costs $2.50. How many minutes is the game? How much change do you get from $5 for the snack and the drink?" **Answer:** 45 minutes; $0.85
-7. **Missing sides (4.MD.A.3).** "A rectangle has an area of 54 square centimeters and one side of 6 centimeters. How long is the other side? A different rectangle has a perimeter of 32 meters and a length of 10 meters. How wide is it?" **Answer:** 9 cm; 6 m
+5. **Time and weight conversions (4.MD.A.1).** "How many minutes are in 2 hours 35 minutes? How many ounces are in 7 pounds?" **Answer:** 155 minutes; 112 ounces
+6. **Fractions and money (4.MD.A.2).** "A game lasts 1 1/4 hours. A snack costs $1.65 and a drink costs $2.50. How many minutes is the game? How much change do you get from $5 for the snack and the drink?" **Answer:** 75 minutes; $0.85
+7. **Missing sides (4.MD.A.3).** "A rectangle has an area of 45 square centimeters and one side of 5 centimeters. How long is the other side? A different rectangle has a perimeter of 32 meters and a length of 10 meters. How wide is it?" **Answer:** 9 cm; 6 m
 8. **Add and subtract from a line plot (4.MD.B.4).** Using the plot from item 4: "How much longer is the longest pencil than the shortest? If you put the two 3 1/2 inch pencils end to end, how long is that?" **Answer:** 3/4 inch; 7 inches
 9. **Mixed: convert, then perimeter and area (4.MD.A.1, 4.MD.A.3).** "A table top is 2 meters long and 80 centimeters wide. What is its perimeter in centimeters? What is its area in square centimeters?" **Answer:** 560 cm; 16,000 square cm
 10. **Mixed: a line plot problem with a conversion (4.MD.A.2, 4.MD.B.4).** Show a line plot of water for 6 plants, with Xs at 1/4, 1/4, 1/2, 1/2, 1/2 and 1 liter. "How much more water did the plant that got the most get than a plant that got the least, in milliliters? How many liters did the three 1/2 liter plants get together?" **Answer:** 750 mL; 1 1/2 L
@@ -31,12 +31,12 @@ Date: ____________
 
 | Item | Standard | Answer | Got it, Almost or Not yet | Notes |
 | --- | --- | --- | --- | --- |
-| 1 | 4.MD.A.1 | 1,000 to 4,000 m; 5,000 g | | |
-| 2 | 4.MD.A.3 | 35 square feet; 24 feet | | |
-| 3 | 4.MD.A.2 | 8 glasses | | |
+| 1 | 4.MD.A.1 | 1,000 to 4,000 m; 7,000 g | | |
+| 2 | 4.MD.A.3 | 44 square feet; 30 feet | | |
+| 3 | 4.MD.A.2 | 20 glasses | | |
 | 4 | 4.MD.B.4 | Plot with 6 Xs; 2 pencils | | |
-| 5 | 4.MD.A.1 | 200 minutes; 64 ounces | | |
-| 6 | 4.MD.A.2 | 45 minutes; $0.85 | | |
+| 5 | 4.MD.A.1 | 155 minutes; 112 ounces | | |
+| 6 | 4.MD.A.2 | 75 minutes; $0.85 | | |
 | 7 | 4.MD.A.3 | 9 cm; 6 m | | |
 | 8 | 4.MD.B.4 | 3/4 inch; 7 inches | | |
 | 9 | 4.MD.A.1, 4.MD.A.3 | 560 cm; 16,000 square cm | | |

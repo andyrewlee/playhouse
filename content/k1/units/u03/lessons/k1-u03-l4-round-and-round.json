@@ -64,7 +64,7 @@
       {
         "title": "A Pond for Duck",
         "skill_ids": ["pmp-fine-motor", "wr-grip-posture"],
-        "instruction_for_parent": "Draw one circle in the model box while your child watches. Then they draw a big pond for the duck with a short crayon. No lines to stay inside.",
+        "instruction_for_parent": "Draw one circle on another sheet while your child watches. Then they draw a big pond for the duck with a short crayon. No lines to stay inside.",
         "layout": "free-draw",
         "items": [
           {
@@ -82,18 +82,18 @@
     "screens": [
       {
         "type": "show",
-        "say": "Watch. Start at the dot. Round and home!",
+        "say": "Watch my finger. Start at the top. Round and home!",
         "praise": "You watched the circle close.",
-        "parentCard": "Draw a circle in the air with your child as it plays.",
-        "show": {"picture": "top"}
+        "parentCard": "Draw a circle in the air with your child, starting at the top.",
+        "show": {"shape": "circle"}
       },
       {
         "type": "trace",
-        "say": "Help Ladybug go round to her leaf.",
+        "say": "Draw a round pond for Duck. Start at the dot.",
         "hints": [
           "Hmm, let's listen again.",
-          "Follow the round path. The leaf glows at the start.",
-          "Watch Ladybug go round. Now you do it."
+          "Follow the round path.",
+          "Round and round, back to the dot."
         ],
         "praise": "You went all the way round and back home.",
         "parentCard": "Say: round, round, home.",
@@ -102,13 +102,13 @@
       },
       {
         "type": "trace",
-        "say": "Roll the ball round the pond.",
+        "say": "Now a round nest for Hen. Round and home!",
         "hints": [
           "Hmm, let's listen again.",
-          "Start at the green dot and keep going round.",
-          "Watch the ball go round. Now you roll it."
+          "Start at the dot and keep going round.",
+          "Round and round, back to the dot."
         ],
-        "praise": "You closed the circle round the pond.",
+        "praise": "You closed the circle all the way round.",
         "parentCard": "Point to the start dot first.",
         "glyph": "O",
         "case": "upper"
@@ -122,18 +122,18 @@
           "Watch your grown-up. Round and round, back home!"
         ],
         "praise": "You drew a big circle in the air.",
-        "parentCard": "Do it with your child. Tap thumbs-up when their circle closes."
+        "parentCard": "Do it with your child. Tap Got it when their circle closes."
       },
       {
         "type": "trace",
-        "say": "Fly the bee round the flower and home again.",
+        "say": "One more. Fly round and home, like a bee!",
         "hints": [
-          "Where does the bee start?",
-          "Go round and round. Did the bee get back to the dot?",
-          "Watch: round and home. Now you fly it!"
+          "Where will you start?",
+          "Go round and round. Did you get back to the dot?",
+          "Round and home. Now you fly it!"
         ],
-        "praise": "Round and home! Your bee made a closed circle.",
-        "parentCard": "Ask: Did the bee get back home?",
+        "praise": "Round and home! You made a closed circle.",
+        "parentCard": "Ask: Did your finger get back home?",
         "glyph": "O",
         "case": "upper"
       },

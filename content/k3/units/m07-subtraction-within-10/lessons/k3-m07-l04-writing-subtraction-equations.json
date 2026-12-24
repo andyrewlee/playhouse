@@ -66,7 +66,7 @@
     "worksheets": [
       {
         "title": "Write the Subtraction Equation",
-        "instructions_parent": "Read each line to your child. For the picture items, they count, cross out if asked, and fill the blanks. For the story, they write all three numbers. They can use counters to check.",
+        "instructions_parent": "Read each line to your child. For the short ones, they use counters or fingers and fill the blanks. For the story, they write all three numbers. They can use counters to check.",
         "items": [
           {"type": "equation-blanks", "expression": "6 - 2 = __", "picture": "cookie"},
           {"type": "equation-blanks", "expression": "9 - 4 = __", "picture": "star"},

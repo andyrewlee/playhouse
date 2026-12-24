@@ -69,7 +69,7 @@ Five minutes. Choose a picture book with 2 or 3 lines of large print per page, a
 
 > **Say:** "You're the driver. I can only read where your car is. Go!"
 
-**Your child says or does:** They drive left to right and swooshes. If they start on the right-hand page, read it in a puzzled voice: "Did we skip a page?"
+**Your child says or does:** They drive left to right and swoosh. If they start on the right-hand page, read it in a puzzled voice: "Did we skip a page?"
 
 ### Step 6. Quick check: get the book ready for me (2 min)
 
@@ -85,7 +85,7 @@ On day 2, play Star Road Race, then do the Left to Right page together. In the a
 
 ### Worksheet: Left to Right
 
-**How to run it:** First put a green dot at the left of each row and line. For the matching, your child starts at each picture on the left and draws across to its twin on the right. Read the poem slowly while they drive their finger under each line from the green dot and swooshes back. On the writing lines, they draw small circles from left to right.
+**How to run it:** First put a green dot at the left of each row and line. For the matching, your child starts at each picture on the left and draws across to its twin on the right. Read the poem slowly while they drive their finger under each line from the green dot and swoosh back. On the writing lines, they draw small circles from left to right.
 
 **What is on the page (with answers):**
 
@@ -127,7 +127,7 @@ Line the toys up in two rows of three, with a green dot at the top left. Your ch
 | If your child... | Try this |
 |---|---|
 | Starts on the right-hand page. | Green dot on the left page only, and lay your flat hand over the right one: "This page waits its turn." |
-| Zigzags: reads the next line right to left, back the way your child came. | Back to the tape roads. Every road starts at the green side; lift the car and swoosh, so it can't drive backward. |
+| Zigzags: reads the next line right to left, back the way they came. | Back to the tape roads. Every road starts at the green side; lift the car and swoosh, so it can't drive backward. |
 | Points to the picture when you ask where reading starts. | Cover the picture with a sticky note: "Pictures show the story. We read these black marks." |
 | Turns several pages at once. | Pinch the top corner of one page and walk it across, counting: "Page 1, page 2." |
 
@@ -153,13 +153,13 @@ Line the toys up in two rows of three, with a green dot at the top left. Your ch
 
 **You need:** 12 sticky notes, a crayon, a die, two small toys as racers
 
-Stick the notes in 3 rows of 4, like three lines of print, with a green dot on the top-left note and a red dot on the bottom-right one. Draw stars on 4 notes. On your turn, roll and move your racer that many notes, left to right, swooshing down to the left of the next row at each row's end. You may choose to move one fewer than you rolled. Land on a star and take a sticker. A racer that goes the wrong way is called back by the other player and loses that move. When both racers reach red, the player with more stars wins.
+Stick the notes in 3 rows of 4, like three lines of print, with a green dot on the top-left note and a red dot on the bottom-right one. Draw stars on 4 notes. On your turn, roll and move your racer that many notes, left to right, swooshing down to the left of the next row at each row's end. You may choose to move one fewer than you rolled. Land on a star and score a point. A racer that goes the wrong way is called back by the other player and loses that move. When both racers reach red, the player with more points wins.
 
 ### Staple-a-Story (8 min)
 
 **You need:** 3 sheets of paper folded and stapled, crayons, green and red dots
 
-Your child draws a tiny story, one picture per page: first, next, last, and you write a label under each as they tell it. They dot where each label starts (green) and ends (red), then "reads" the book to a toy, front to back.
+Your child draws a tiny story, one picture per page: first, next, last, and you write a label under each as they tell it. They dot where each label starts (green) and ends (red), then "read" the book to a toy, front to back.
 
 ## Connect to life
 

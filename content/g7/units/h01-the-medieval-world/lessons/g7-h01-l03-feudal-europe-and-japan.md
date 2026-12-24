@@ -80,7 +80,7 @@ About 15 minutes.
 
 **Say:** "Put it down, then tell me what it does to somebody's ordinary Tuesday."
 
-**Your child:** The first four belong in both, the next four in Europe, the last four in Japan. Many put the women card under Japan only or nowhere. Tell them that Japanese women served as stewards, and that European abbesses ruled estates as lords.
+**Your child:** The first four belong in both, the next four in Europe, the last four in Japan. Many put the women card under Japan only or nowhere. Tell them that Japanese women served as stewards, and that European abbesses ruled estates as lords. If your child wants guilds in both, that's a good point: Japan had groups of merchants and craft workers too, called *za*, often under a temple's protection.
 
 ### Step 5. Record: same, different, why (10 min)
 

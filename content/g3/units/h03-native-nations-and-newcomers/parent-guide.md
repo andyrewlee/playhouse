@@ -14,7 +14,7 @@ Most of us were taught this story with paper hats. If it feels as though you're 
 
 **Meeting changed everything, unevenly.** Horses, metal and cloth were welcomed by many. Smallpox and other new sicknesses killed most of the people in many places. Then land was taken, through war, pressure and laws. Many newcomers gained farms and freedom. Both are true, and children can hold both if we can.
 
-**The nations are here.** There are 574 that the United States government recognizes, and others besides. They have councils, courts, schools, websites and soccer teams.
+**The nations are here.** There are 575 that the United States government recognizes, and others besides. They have councils, courts, schools, websites and soccer teams.
 
 ## See it worked
 

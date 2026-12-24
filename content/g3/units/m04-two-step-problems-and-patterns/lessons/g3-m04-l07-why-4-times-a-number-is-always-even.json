@@ -25,9 +25,9 @@
   "checks": [
     {
       "id": "g3-m04-l07-c1",
-      "prompt": "Say: 'Why is 4 times any number always even? Show me with 4 × 7.'",
-      "lookFor": "A reason such as: 4 × 7 is 2 × 7 and 2 × 7 again, two equal halves, so the counters pair up with none left over. Or: 4 groups can be put together two by two, so every counter has a partner. 4 × 7 = 28, even.",
-      "ifNotYet": "Lay out 4 rows of 7 counters. Push row 1 next to row 2 and row 3 next to row 4, and match counters across the rows. Ask 'Is any counter left without a partner?' Try 4 × 3 and 4 × 5 the same way this week.",
+      "prompt": "Say: 'Why is 4 times any number always even? Show me with 4 × 5.'",
+      "lookFor": "A reason such as: 4 × 5 is 2 × 5 and 2 × 5 again, two equal halves, so the counters pair up with none left over. Or: 4 groups can be put together two by two, so every counter has a partner. 4 × 5 = 20, even.",
+      "ifNotYet": "Lay out 4 rows of 5 counters. Push row 1 next to row 2 and row 3 next to row 4, and match counters across the rows. Ask 'Is any counter left without a partner?' Try 4 × 3 and 4 × 7 the same way this week.",
       "standards": ["3.OA.D.9"],
       "milestone": "2 of 2 checks right on one day."
     },
@@ -70,13 +70,10 @@
       },
       {
         "type": "choose",
-        "say": "Is 4 × 7 even or odd?",
+        "say": "Is 4 × 9 even or odd?",
         "options": [{"text": "Odd"}, {"text": "Even"}],
         "answer": 1,
-        "hints": [
-          "4 × 7 is 2 × 7 and 2 × 7 again. Two equal halves: can they pair up?",
-          "4 × 7 is 28. Is 28 even?"
-        ]
+        "hints": ["4 × 9 is 2 × 9 and 2 × 9 again. Two equal halves: can they pair up?", "4 × 9 is 36. Is 36 even?"]
       },
       {
         "type": "choose",

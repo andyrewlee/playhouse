@@ -56,23 +56,23 @@
     "screens": [
       {
         "type": "listen",
-        "say": "Listen. A bell, and a bell.",
+        "say": "Listen. Ding, ding! And again. Ding, ding!",
         "hints": [
-          "Tap the ear to hear it again.",
+          "Listen one more time.",
           "Listen to the first bell, then the second.",
           "Ding, ding. The same sound!"
         ],
         "praise": "You listened to both sounds.",
         "parentCard": "Ask: Did they sound the same? Press palms together.",
-        "word": "bell, bell"
+        "word": "ear"
       },
-      {"type": "listen", "say": "Listen.", "word": "bell, bell"},
+      {"type": "listen", "say": "Listen. Ding, ding! Ding, ding!", "word": "ear"},
       {
         "type": "choose",
         "say": "Tap the picture you heard.",
         "hints": [
-          "Hmm, let's listen again.",
-          "Ding, ding. Was there a drum?",
+          "Ding, ding! Ding, ding! Which picture makes those sounds?",
+          "Was there a drum? Or just bells?",
           "Two bells. The same! Tap the two bells."
         ],
         "praise": "You heard two bells. They were the same!",
@@ -80,13 +80,13 @@
         "options": [{"picture": "two-bells"}, {"picture": "bell-and-drum"}],
         "answer": 0
       },
-      {"type": "listen", "say": "Listen.", "word": "dog, cow"},
+      {"type": "listen", "say": "Listen. Woof, woof! Moo!", "word": "ear"},
       {
         "type": "choose",
         "say": "Tap the picture you heard.",
         "hints": [
-          "Hmm, let's listen again.",
-          "Woof, then moo. Two different animals?",
+          "Woof, woof! Moo! Which picture makes those sounds?",
+          "Who says woof? Who says moo?",
           "A dog and a cow. Different! Tap them."
         ],
         "praise": "You heard a dog and a cow. Different sounds!",
@@ -94,13 +94,13 @@
         "options": [{"picture": "two-dogs"}, {"picture": "dog-and-cow"}],
         "answer": 1
       },
-      {"type": "listen", "say": "Listen.", "word": "duck, duck"},
+      {"type": "listen", "say": "Listen. Quack, quack! Quack, quack!", "word": "ear"},
       {
         "type": "choose",
         "say": "Tap the picture you heard.",
         "hints": [
-          "Hmm, let's listen again.",
-          "Quack, quack. Did you hear a car?",
+          "Quack, quack! Quack, quack! Which picture makes those sounds?",
+          "Did you hear a car? Or just ducks?",
           "Two ducks. The same! Tap the two ducks."
         ],
         "praise": "Quack and quack. You found the same sounds!",

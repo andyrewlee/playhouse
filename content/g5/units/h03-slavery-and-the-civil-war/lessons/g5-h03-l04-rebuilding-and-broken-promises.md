@@ -22,7 +22,7 @@ About 10 minutes.
 
 - Copy the lines of Jourdon Anderson's letter from Step 1.
 - Paper, a pencil and a calculator for checking.
-- The timeline and 8 slips.
+- The timeline and 11 slips.
 - 12 small slips for the sorting in Step 4.
 - Read the last part of the passage first. It says plainly that people were killed for voting.
 
@@ -70,7 +70,7 @@ About 10 minutes.
 
 ### Step 5. Hang: gains and losses (5 min)
 
-**Do:** Add *1868* 14th Amendment; *1870* Revels and the 15th Amendment; *1877* troops leave; *1896* Plessy; *1965* Voting Rights Act. Put gains above the string and losses below.
+**Do:** Add *1868* 14th Amendment; *1870* Revels and the 15th Amendment; *1877* the last soldiers protecting voters leave; *1896* the Supreme Court allows separate railroad cars (*Plessy*); *1965* Voting Rights Act. Put gains above the string and losses below.
 
 **Say:** "What do you notice about the gap before 1965?"
 

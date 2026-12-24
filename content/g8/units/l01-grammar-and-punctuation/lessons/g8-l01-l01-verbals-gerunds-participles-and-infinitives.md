@@ -6,7 +6,7 @@ Your child will learn the three verbals, words made from verbs that do the job o
 
 ## Why it matters
 
-Verbals let writers pack an action into a sentence without a whole new clause: "Exhausted, the hikers rested" says in one word what "The hikers were exhausted, so they rested" says in eight. Strong writers open and vary sentences with verbal phrases, and they need to spot them to place the comma after an opening phrase and to avoid the dangling modifiers your child met in grade 7. It also clears up a common confusion: not every -ing word is a verb.
+Verbals let writers pack an action into a sentence without a whole new clause: "Exhausted, the hikers rested" says in four words what "The hikers were exhausted, so they rested" says in seven. Strong writers open and vary sentences with verbal phrases, and they need to spot them to place the comma after an opening phrase and to avoid the dangling modifiers your child met in grade 7. It also clears up a common confusion: not every -ing word is a verb.
 
 ## Prep
 
@@ -35,7 +35,7 @@ About 10 minutes.
 
 **Say:** "Pick the one that doesn't belong and tell me why. There's more than one good answer."
 
-**Your child:** Often "I want to run faster, because it has no -ing." Accept it and ask for another. You are fishing for: "In Kofi is running late, Kofi is actually running. In the others, nobody is." If your child says all four are verbs, ask "In the second one, what is cold? So what is running doing?" It tells which water.
+**Your child:** Often "I want to run faster, because it has no -ing." Accept it and ask for another. You are fishing for: "In Kofi is running late, is running is the real verb. In the others, it isn't." If your child says all four are verbs, ask "In the second one, what is cold? So what is running doing?" It tells which water.
 
 ### Step 2. Act: fold it, then say it three ways (8 min)
 

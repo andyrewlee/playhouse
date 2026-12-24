@@ -199,7 +199,7 @@ Cards and squares away. Your child can draw as many boxes as they like.
 
 **You need:** about 45 small slips of paper, a coin, a die, pencils
 
-A zib here is a slip with its letters written on it, no drawing needed. Each player starts with one of their own design (choose Hh, Gg, Ll and Ss, or any other pairs). On your turn, choose: **copy** (make 2 exact copies of any zib you have), or **pair** (flip to make 1 young from one of yours and one of the other player's zibs; you keep it). After every two rounds, roll for trouble: 1, horned zibs die; 2, hornless; 3, green; 4, blue; 5, long-tailed; 6, short-tailed. After 10 rounds, whoever has the most living zibs wins. Play twice, and change your plan. "When did copying pay? When did it wreck you?"
+A zib here is a slip with its letters written on it, no drawing needed. Each player starts with one of their own design (choose Hh, Gg, Ll and Ss, or any other pairs). On your turn, choose: **copy** (make 2 exact copies of any zib you have), or **pair** (flip to make 1 young from one of yours and one of the other player's zibs; you keep it). After every two rounds, roll for trouble: 1, horned zibs die; 2, hornless; 3, green; 4, blue; 5, long-tailed; 6, short-tailed. After 10 rounds, whoever has the most living zibs wins. If all of yours die, start again with one new one. Play twice, and change your plan. "When did copying pay? When did it wreck you?"
 
 ## Connect to life
 

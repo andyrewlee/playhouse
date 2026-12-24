@@ -30,8 +30,8 @@
   "checks": [
     {
       "id": "g3-m09-l05-c1",
-      "prompt": "Give your child grid paper. Say: 'Draw a 7 by 8 rectangle. Split it into two smaller rectangles, find their areas and add them. Write what you did as an equation.'",
-      "lookFor": "56 square units, with a split such as 7 × 5 + 7 × 3 = 35 + 21 = 56, and a line drawn across the rectangle between the two parts.",
+      "prompt": "Give your child grid paper. Say: 'Draw a 7 by 9 rectangle. Split it into two smaller rectangles, find their areas and add them. Write what you did as an equation.'",
+      "lookFor": "63 square units, with a split such as 7 × 5 + 7 × 4 = 35 + 28 = 63, and a line drawn across the rectangle between the two parts.",
       "ifNotYet": "Count 5 columns from the left and draw the line together. Color each part a different color. 'What is the area of the first color? The second? Both?' Split one rectangle a day for a week.",
       "standards": ["3.MD.C.7.c"],
       "milestone": "2 of 3 checks right on one day."

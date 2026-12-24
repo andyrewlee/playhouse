@@ -111,7 +111,7 @@ Do these in order with The Snow Fort. Keep the chart from day 1.
 8. Read the last four paragraphs to someone in the family with expression, with no timer.
 9. Look at all your bars. Which reading was the smoothest, and why?
 
-**Answer key:** 1. Read the whole story. 2. Eli and Grace, in the yard after a snowstorm 3. Words such as mittens, whoosh, thicker and solid read smoothly 4 and 6. The bars are usually as tall as or taller than day 1's; any number your child read and counted is right 5. The walls were too thin at the top, and the window made them weaker. 7. They made the bottom of each wall wide and strong, put smaller balls on top and made the window small and low. 8. Smooth, with a sad Eli and a proud Grace 9. Usually one of the later readings: more words right, fewer slips and more expression.
+**Answer key:** 1. Read the whole story. 2. Eli and Grace, in the yard after a snowstorm 3. Words such as mittens, whoosh, thicker and solid read smoothly 4 and 6. The bars are usually as tall as or taller than day 1's; any number your child read and counted is right 5. The walls were too thin at the top, and the window made them weaker. 7. They made the bottom of each wall wide and strong, put smaller balls on top and made the window small and low. 8. Smooth, with a happy Eli and a proud Grace 9. Usually one of the later readings: more words right, fewer slips and more expression.
 
 The app game asks the same tell-back questions as the chart readings, so play it after Reading 5, while the story is fresh. On the reading-aloud screen, tap Got it if every word was right and Eli sounded ready to try again.
 

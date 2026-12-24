@@ -76,10 +76,10 @@ On day 2, your child retells Poppy and the Lost Teddy before you reread it: reme
 
 **What is on the page (with answers):**
 
-1. Who are the characters? Circle them. (pictures: rabbit, grandma, pup, lion)
-2. Where did the story happen? (pictures: beach, park, school)
-3. Cut out the cards. Glue them in order: First, Next, Last. (groups: First / Next / Last; cards: They find Buttons under the bench., Poppy plays at the park with Buttons., Buttons is lost!)
-4. Where did Poppy find Buttons? (pictures: slide, bench, car)
+1. Who are the characters? Circle them. (pictures: rabbit, grandma, pup, lion) Answer: rabbit, grandma and pup.
+2. Where did the story happen? (pictures: beach, park, school) Answer: park.
+3. Cut out the cards. Glue them in order: First, Next, Last. (groups: First / Next / Last; cards: They find Buttons under the bench., Poppy plays at the park with Buttons., Buttons is lost!) Answer: First: Poppy plays. Next: Buttons is lost! Last: They find Buttons.
+4. Where did Poppy find Buttons? (pictures: slide, bench, car) Answer: bench.
 5. Draw the end of the story. Retell the whole story to a grown-up.
 
 ## If your child needs more support

@@ -19,7 +19,8 @@ Step-by-step plans, called algorithms, are the first idea in the CSTA K-2 comput
 - A toy rabbit (or any small toy) and a carrot (real, or a paper one)
 - A 3 by 3 floor grid: masking tape squares, or 9 sheets of paper in 3 rows
 - A cushion or shoe to be a rock
-- **position-cards** (on, under, next to) and **story-cards** (any 3-step story) from the manipulatives folder, for Day 2
+- For Day 2: the 3 sandwich cards cut from this lesson's page, or 3 quick drawings of the steps for washing hands
+- Optional: **position-cards** (on, next to, behind), to go with the warm-up words
 
 ## Before you start (2 minutes)
 
@@ -46,7 +47,7 @@ Step-by-step plans, called algorithms, are the first idea in the CSTA K-2 comput
 
 ### We do: together (4 min)
 **Say:** "Now Rabbit's turn. You give the steps, I'm the robot. One word, one hop."
-**Do:** They say "forward" (or points) and you hop the rabbit exactly one square, then stop dead. Count each hop out loud: "Hop one. Hop two."
+**Do:** They say "forward" (or point) and you hop the rabbit exactly one square, then stop dead. Count each hop out loud: "Hop one. Hop two."
 **Listen for:** "Go to the carrot!" This is the most common first try. **Say (robot voice):** "Beep. Which square first? This one or that one?"
 **Do:** When Rabbit is near the turn, set the cushion rock on the next square. **Say:** "A rock! What will happen if Rabbit hops forward now?"
 **Listen for:** "Bonk!" and a turn: "Go down," "go next to the rock." If they say forward anyway, do it: bump Rabbit softly into the cushion. "Bonk. Beep. Which way goes around?"
@@ -78,7 +79,7 @@ The common slip is reaching in and moving Rabbit by hand. Say: "Hands off! Robot
 **Robot in the hallway.**
 1. **Robot Walk (5 min).** Hide a toy at the end of the hallway. You are the robot. They give you steps to reach it: "Forward 3 steps. Turn. Forward 2." Count each step out loud and follow them exactly, even when they walk you (gently) into a wall with a robot "beep." They fix the plan and run it again.
 2. **Swap (4 min).** They are the robot and you give the steps. Halfway, see if they skip ahead to the toy on their own. Ask: "Did you do my steps or your own idea?" Robots only do the steps.
-3. **Picture steps (3 min).** Lay out 3 story-cards in a mixed order. They put them in order and tell the steps: first, next, last.
+3. **Picture steps (3 min).** Lay out the 3 sandwich cards (or your 3 drawings) in a mixed order. They put them in order and tell the steps: first, next, last.
 
 **Day 3:** play **Robot Chef** from the unit's Activities.
 
@@ -86,7 +87,7 @@ The common slip is reaching in and moving Rabbit by hand. Say: "Hands off! Robot
 
 1. **Two hops only.** Put the carrot one or two squares away in a straight line, no rock.
 2. **Point instead of saying.** They point to the next square and you name it: "This one? Forward."
-3. **Walk it first.** They walk the path themselves on the paper squares, then plans it for Rabbit.
+3. **Walk it first.** They walk the path themselves on the paper squares, then plan it for Rabbit.
 4. **One step together, then pause.** Do the first hop with them, then wait: "What's the next step?"
 
 ## If it's easy (extend)

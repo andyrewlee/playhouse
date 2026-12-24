@@ -83,14 +83,14 @@ Your child works the printed page with the detective card beside it, writing the
 2. Like a hummingbird darting from flower to flower, the toddler flitted from toy to toy. What does flitted mean?
 3. Unlike the flimsy paper plates, the metal camping plates never bent or tore. What does flimsy mean?
 4. The puppy was so mischievous that we had to hide our shoes, our socks and the TV remote. What does mischievous mean?
-5. Grandma Rosa's second batch of empanadas was just as delectable as the first, and both plates were empty in ten minutes. What does delectable mean?
+5. Grandma Rosa's empanadas were as delectable as warm chocolate cake, and the plate was empty in ten minutes. What does delectable mean?
 6. After the six-mile hike, the scouts were famished; as a result, they ate every sandwich in the cooler. What does famished mean?
 7. Most of the class was eager to start the science fair project; however, Kwame was reluctant and kept finding reasons to wait. What does reluctant mean?
 8. The library was so quiet that you could hear a pin drop. What does you could hear a pin drop mean, and what clue helped?
 9. Write your own sentence that gives a contrast clue for the word ancient.
 10. Find a new word in your own book with a cause-and-effect or comparison clue. Copy the sentence, underline the signal word, name the clue and write your guess.
 
-**Answer key:** 1. boring, dull (cause and effect) 2. moved quickly from one place to another (comparison, like a hummingbird) 3. thin and easy to bend or break (contrast, unlike the metal plates) 4. likes to cause small trouble, playfully naughty (cause and effect) 5. very tasty, delicious (comparison, just as good as the first batch) 6. very, very hungry (cause and effect, after as a result) 7. not wanting to do something (contrast, after however, the opposite of eager) 8. completely silent (cause and effect: so quiet that a tiny sound could be heard) 9. Any contrast sentence, such as Unlike our brand-new house, the castle was ancient, built almost a thousand years ago. 10. Any word with a sensible signal word, clue kind and guess.
+**Answer key:** 1. boring, dull (cause and effect) 2. moved quickly from one place to another (comparison, like a hummingbird) 3. thin and easy to bend or break (contrast, unlike the metal plates) 4. likes to cause small trouble, playfully naughty (cause and effect) 5. very tasty, delicious (comparison, as good as warm chocolate cake) 6. very, very hungry (cause and effect, after as a result) 7. not wanting to do something (contrast, after however, the opposite of eager) 8. completely silent (cause and effect: so quiet that a tiny sound could be heard) 9. Any contrast sentence, such as Unlike our brand-new house, the castle was ancient, built almost a thousand years ago. 10. Any word with a sensible signal word, clue kind and guess.
 
 The app's game shows one sentence at a time. Before tapping, your child puts a finger on the signal word and says "cause", "like" or "unlike", the same move as the sorting piles.
 

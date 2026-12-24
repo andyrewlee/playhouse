@@ -64,7 +64,7 @@ Scientists think octopuses are very smart. In aquariums, some octopuses have lea
 
 **Say:** "What do all five notes have in common? That goes on top. Now retell it to me as if I never heard it, using the notes."
 
-**Your child:** A strong answer: "An octopus has a body that helps it hide, escape and find food," then three or more details. A common slip is naming one detail as the big idea ("It has ink!"). Ask "Is the ink part of every note? What do the suckers and the ink and the color all help it do?" Write the big idea and stick it on top. Turn each note over after it's used.
+**Your child:** A strong answer: "An octopus has a body that helps it hide, escape and find food," then three or more details. A common slip is naming one detail as the big idea ("It has ink!"). Ask "Is the ink part of every note? What do the suckers and the ink and the color all help it do?" The three hearts don't fit under that idea, so call that note an extra surprise and set it to one side. Write the big idea and stick it on top. Turn each note over after it's used.
 
 ### Step 4. Listen: the sea otter guide behind the door (4 min)
 

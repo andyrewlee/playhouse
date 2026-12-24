@@ -26,7 +26,7 @@ Deal the cards face down into two piles. Each player turns over three cards, cho
 
 **You need:** index cards, small sticky notes, a pencil, 20 beans for points
 
-One player thinks of a number from 1 to 10 and gives a riddle: "When I multiply my number by 7, I get 56." The other player writes the riddle as an equation with a ? (7 × ? = 56), finds the number and checks it by putting it back in. A correct number with a correct equation wins 2 beans; a correct number alone wins 1. The riddle-giver chooses how hard to make it: a riddle with the unknown as the total ("My number divided by 6 is 4": ? ÷ 6 = 4) or with the equal sign first earns the giver 1 bean if the solver misses it. Take turns. The first to 10 beans wins.
+One player thinks of a number from 1 to 10, or a bigger one for a harder riddle, and gives a riddle: "When I multiply my number by 7, I get 56." The other player writes the riddle as an equation with a ? (7 × ? = 56), finds the number and checks it by putting it back in. A correct number with a correct equation wins 2 beans; a correct number alone wins 1. The riddle-giver chooses how hard to make it: a riddle with the unknown as the total ("My number divided by 6 is 4": ? ÷ 6 = 4) or with the equal sign first earns the giver 1 bean if the solver misses it. Take turns. The first to 10 beans wins.
 
 **Make it easier:** Use only riddles where the unknown is a factor and the other factor is 2, 5 or 10.
 
@@ -40,7 +40,7 @@ One player thinks of a number from 1 to 10 and gives a riddle: "When I multiply 
 
 **You need:** a die, index cards with 10, 20, 30, 40, 50, 60, 70, 80 and 90, the paper tens strips and hundred squares, paper and a pencil
 
-The target is 1,000. On your turn, roll the die and flip two tens cards, such as a 5 with 70 and 40. Choose one card, say the product in tens first ("5 × 7 tens is 35 tens"), then the number (350), and build it with hundred squares and tens strips. Add the pieces to your pile, trading 10 strips for a hundred square, and write your new total. You may pass instead of taking a product. If your total goes over 1,000, you lose that turn's product. After five turns each, the player closer to 1,000 wins. The choice gets real near the end: at 760, a 6 with 40 (240) lands exactly on 1,000, but a 6 with 70 (420) is a bust.
+The target is 1,000. On your turn, roll the die and flip two tens cards, such as a 5 with 70 and 40. Choose one card, say the product in tens first ("5 × 7 tens is 35 tens"), then the number (350), and build it with hundred squares and tens strips to check. Put the pieces back and write your new total. You may pass instead of taking a product. If your total goes over 1,000, you lose that turn's product. After five turns each, the player closer to 1,000 wins. The choice gets real near the end: at 760, a 6 with 40 (240) lands exactly on 1,000, but a 6 with 70 (420) is a bust.
 
 **Make it easier:** Use only the 10, 20 and 30 cards and build every product with tens strips before saying it.
 

@@ -74,7 +74,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 **How to play**
 
-1. Before you go, look at the cards together and name every shape.
+1. Before you go, look at the cards together and name every shape. Hexagons hide in bolt heads, floor tiles and honeycomb.
 2. On the walk, the first player to spot a shape points and says what it is and where: "A circle, above the door!"
 3. To claim it, your child proves it: count the sides and corners out loud, or say "round, no corners" for a circle. Then they color that box on their card.
 4. Each real-world thing can be claimed only once, so a manhole cover can't count for both players.
@@ -84,7 +84,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 **Make it easier:** Put only circle, square, triangle and rectangle on the card.
 
-**Make it harder:** Add a hexagon box (bolt heads, some tiles, a picture of honeycomb) and a "shape inside a shape" box.
+**Make it harder:** Add a "shape inside a shape" box (a round clock on a square tile) and a "solid shape" box.
 
 **Safety:** Hold hands near streets, and stop to look rather than hunting while crossing.
 
@@ -160,8 +160,8 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 **How to play**
 
 1. The clue giver secretly puts two objects in the bag and keeps a third aside.
-2. Your child describes one of the two by its parts only, no names: "The one with no flat faces." "The one with 6 square faces."
-3. The finder reaches in without looking, feels both, and pulls out the one your child thinks matches. A right pick earns a point.
+2. The clue giver describes one of the two by its parts only, no names: "The one with no flat faces." "The one with 6 square faces."
+3. The finder reaches in without looking, feels both, and pulls out the one they think matches. A right pick earns a point.
 4. Then the finder must say one way the two objects are the same and one way they are different, for a bonus point.
 5. Swap jobs each round. First to 5 points wins.
 

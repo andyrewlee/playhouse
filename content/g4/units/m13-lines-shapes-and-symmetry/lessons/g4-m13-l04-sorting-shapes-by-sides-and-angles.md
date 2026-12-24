@@ -12,7 +12,11 @@ Sorting by properties is how mathematicians organize shapes. Instead of "it look
 
 About 10 minutes, or cut the shapes together before you start.
 
-- With a ruler, draw and cut out nine paper shapes about the size of your palm: a square, a long rectangle, a leaning rhombus (4 equal sides, no square corners), a leaning parallelogram, a four-sided shape with exactly one pair of parallel sides and two slanted sides, a triangle with a square corner, a triangle with 3 equal sides, a triangle with one wide angle, and a regular hexagon (6 equal sides, like a honeycomb cell). Trace the hexagon from a nut or a bolt if you have one.
+- With a ruler, draw and cut out nine paper shapes about the size of your palm: a square, a long rectangle, a leaning rhombus (4 equal sides, no square corners), a leaning parallelogram, a four-sided shape with exactly one pair of parallel sides and two slanted sides, a triangle with a square corner, a triangle with 3 equal sides, a triangle with one wide angle, and a regular hexagon (6 equal sides, like a honeycomb cell). Four of them are easier with a trick:
+  - **Leaning rhombus:** draw along both long edges of the ruler, turn the ruler to a slant across those two lines and draw along both edges again. The piece in the middle is the rhombus.
+  - **Leaning parallelogram:** do the same, but move the ruler over before the last line, so two sides come out longer.
+  - **Hexagon:** cut out a circle traced from a cup. Fold it in half, then fold the half into three equal slices. Open it and join the six crease ends with the ruler.
+  - **Triangle with 3 equal sides:** make the same six crease ends on a second circle and join every other one.
 - Put out an index card, a ruler, a pencil and two pieces of yarn about 3 feet long.
 
 ## Questions to ask

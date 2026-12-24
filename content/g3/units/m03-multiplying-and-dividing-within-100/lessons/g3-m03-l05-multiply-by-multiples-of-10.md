@@ -150,4 +150,4 @@ Your child is the bank. You ask for money in stacks: "I need 6 stacks of 4 dimes
 
 ## Connect to life
 
-Prices and packs often come in tens: pens in packs of 20, game tickets at 40 dollars, 60 minutes in an hour. When you see one, ask your child for the product and how many tens it is. At the pool, 6 laps of a 50-meter lane is 300 meters.
+Prices and packs often come in tens: pens in packs of 20, game tickets at 40 dollars, 60 minutes in an hour. When you see one, ask your child for the product and how many tens it is. At the pool, swimming a 50-meter lane 6 times is 300 meters.

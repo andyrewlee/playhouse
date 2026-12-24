@@ -36,11 +36,11 @@
     },
     {
       "id": "g4-m13-l04-c2",
-      "prompt": "Say: 'Draw a shape that has parallel sides but no right angles. Then draw a shape that has a right angle but no parallel sides.'",
-      "lookFor": "For example a slanted parallelogram or a rhombus for the first, and a triangle with one square corner for the second, each checked with the card.",
-      "ifNotYet": "Start from shapes your child knows: push a rectangle drawing over so it leans (parallel sides, no right angles), then cut a rectangle corner to corner (a right angle, no parallel sides). Practice one a day, then ask again.",
+      "prompt": "Say: 'Draw a shape that has an obtuse angle but no parallel sides. Then draw a shape that has perpendicular sides and 2 pairs of parallel sides.'",
+      "lookFor": "For example a triangle with one wide angle for the first, and a rectangle or a square for the second, each checked with the card and the ruler.",
+      "ifNotYet": "Take one property at a time. Draw a wide corner first, then join its two ends: a triangle. For the second, draw along both edges of the ruler (parallel sides), then use the card to add two sides at square corners. Practice one a day, then ask again.",
       "standards": ["4.G.A.2"],
-      "milestone": "Draws both and explains each with the words parallel and right angle."
+      "milestone": "Draws both and explains each with the words parallel, perpendicular and obtuse."
     }
   ],
   "printablePdfs": ["printables/lessons/g4-m13-l04.pdf"],

@@ -136,7 +136,7 @@
       {
         "type": "choose",
         "say": "Which is the best estimate for 58.4 - 19.637?",
-        "options": [{"text": "about 39"}, {"text": "about 3.9"}, {"text": "about 390"}],
+        "options": [{"text": "about 38"}, {"text": "about 3.9"}, {"text": "about 390"}],
         "answer": 0,
         "hints": [
           "Round each number to the nearest whole number. What are they?",

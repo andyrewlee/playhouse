@@ -107,8 +107,24 @@ const CHECK_MINUTES = 30
 /** The year-end check is long, so it takes days: this many for math, then for English, each after its last unit. */
 const READY_DAYS = { k3: { math: 2, english: 2 }, grades: { math: 3, english: 4 } } as const
 const READY_MINUTES = 40
-/** Grades 7 and 8 need about an hour for each of those days. */
-const LONG_READY_MINUTES = 60
+/**
+ * How long each day of the year-end check takes where it isn't about 40 minutes, as the level's guide says. One
+ * number is for every day of it. The guide splits a long day into sittings.
+ */
+const LONG_READY: Partial<
+	Record<LevelId, Partial<Record<"math" | "english", number | readonly number[]>>>
+> = {
+	g2: { english: [80, 40, 80, 80] },
+	g3: { english: [40, 40, 40, 80] },
+	g5: { english: 80 },
+	g6: { math: 80, english: 100 },
+	g7: { math: 60, english: 120 },
+	g8: { math: 60, english: 60 },
+}
+const readyMinutes = (level: LevelId, track: "math" | "english", day: number): number => {
+	const long = LONG_READY[level]?.[track] ?? READY_MINUTES
+	return typeof long === "number" ? long : (long[day - 1] ?? READY_MINUTES)
+}
 /** Grade 7 and 8 unit checks are 40 to 50 minutes of work, so they take two days. */
 const LONG_CHECKS: ReadonlySet<LevelId> = new Set<LevelId>(["g7", "g8"])
 /** Before Kindergarten a check is a few games, and a sitting is short. */
@@ -210,12 +226,7 @@ export function tracksOf(level: CourseLevel, options: TracksOptions = {}): Track
 			const days = READY_DAYS[level.id === "k3" ? "k3" : "grades"][id]
 			for (let day = 1; day <= days; day++)
 				steps.push(
-					ready(
-						`${level.id}-ready-${id}:${day}`,
-						day,
-						days,
-						LONG_CHECKS.has(level.id) ? LONG_READY_MINUTES : READY_MINUTES,
-					),
+					ready(`${level.id}-ready-${id}:${day}`, day, days, readyMinutes(level.id, id, day)),
 				)
 		}
 		return [{ id, name, steps, perWeek: Math.max(1, Math.ceil(steps.length / YEAR_WEEKS)) }]

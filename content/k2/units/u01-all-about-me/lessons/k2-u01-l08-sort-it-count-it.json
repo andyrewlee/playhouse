@@ -46,9 +46,9 @@
     "sections": [
       {
         "type": "compare_groups",
-        "prompt": "Count the socks. Count the mittens. Circle the group that has more.",
-        "left": {"picture": "sock", "count": 4},
-        "right": {"picture": "mitten", "count": 3},
+        "prompt": "Count the shirts. Count the caps. Circle the group that has more.",
+        "left": {"picture": "shirt", "count": 4},
+        "right": {"picture": "cap", "count": 3},
         "ask": "more"
       },
       {

@@ -111,7 +111,7 @@ The app game asks the same kinds of facts. Keep the frames and beans beside the 
 
 **You need:** paper, a pencil, the number cards 1 to 9
 
-Write three rules in order: "1. Same numbers: double. 2. Numbers next to each other: near double. 3. An 8 or a 9: make a ten." You are the robot and follow only the rules. Draw 7 and 8: "Rule 1, no. Rule 2, yes. 7 + 7 is 14, and 1 more, 15." Then draw 4 and 7 and freeze: "No rule fits. Robot stuck." Your child writes a rule 4 that covers every fact left over, such as "Otherwise, start at the bigger number and make a ten."
+Write three rules in order: "1. Same numbers: double. 2. Numbers next to each other: near double. 3. An 8 or a 9: make a ten." You are the robot and follow only the rules. Draw 7 and 8: "Rule 1, no. Rule 2, yes. 7 + 7 is 14, and 1 more, 15." Then draw 4 and 7 and freeze: "No rule fits. Robot stuck." Your child writes a rule 4 that covers every fact left over, such as "Otherwise, start at the bigger number and count on the rest."
 
 > **Say:** "I only do what the paper says. No rule fits 4 + 7. What rule keeps me from ever getting stuck?"
 

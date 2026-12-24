@@ -15,7 +15,7 @@ About 15 minutes, some of it before Day 2.
 - Open a simple writing program on a computer or tablet with a keyboard, set to 12 or 14 point and double spacing. Sign in yourself if it needs an account, and turn off any setting that shares or posts by itself.
 - Write the home row on paper and tape it above the keyboard: A S D F for the left hand, J K L ; for the right, "bumps on F and J."
 - A chapter book from the shelf, a timer and your child's revised and edited unit story from lesson 6.
-- For the game: draw a keyboard on a sheet of paper, three rows of letter keys, about the real size.
+- For the game: draw a keyboard on a sheet of paper, three rows of letter keys, about the real size. Under it, write which finger takes which keys. Left hand: pinky Q A Z, ring finger W S X, middle finger E D C, pointer R F V T G B. Right hand: pointer Y H N U J M, middle finger I K, ring finger O L, pinky P and the semicolon.
 - For Day 2, set up a shared online document through your own account and share it only with one family member you choose. Plan a private way to publish: printing copies, or sending it yourself.
 
 ## Questions to ask
@@ -38,7 +38,7 @@ About 15 minutes, some of it before Day 2.
 
 ### Step 2. Find home: the bumps on F and J (4 min)
 
-**Do:** Your child closes their eyes, finds the bumps on F and J with their pointer fingers, lets the other fingers fall into place and rests thumbs on the space bar. Then they type for 2 minutes without looking at the keys: sad, flask, salad, jade, glass, a lad asks dad.
+**Do:** Your child closes their eyes, finds the bumps on F and J with their pointer fingers, lets the other fingers fall into place and rests thumbs on the space bar. Then they type for 2 minutes without looking at the keys: sad, flask, salad, falls, alfalfa, a lad asks dad.
 
 **Say:** "Feel for the bumps. That's home. Type a word and come back home."
 
@@ -141,7 +141,7 @@ Write a pretend title page for your child to check: "The Lost Map, by Emma Pinec
 
 **You need:** the paper keyboard, the home row sheet, paper and a pencil for keeping score
 
-Two players. On your turn, choose how hard to go: the other player calls a 3-letter word worth 1 point or a 6-letter word worth 3 points, taken from the unit story. You "type" it on the paper keyboard, saying which finger presses each key and returning to the home row at the end. The caller checks each finger against the home row sheet. Every finger right earns the points; one wrong finger and you earn nothing that turn. First to 15 points wins. Grown-ups are often slower than they expect.
+Two players. On your turn, choose how hard to go: the other player calls a 3-letter word worth 1 point or a 6-letter word worth 3 points, taken from the unit story. You "type" it on the paper keyboard, saying which finger presses each key and returning to the home row at the end. The caller checks each finger against the list under the paper keyboard. Every finger right earns the points; one wrong finger and you earn nothing that turn. First to 15 points wins. Grown-ups are often slower than they expect.
 
 ### Round-robin family story (10 min)
 

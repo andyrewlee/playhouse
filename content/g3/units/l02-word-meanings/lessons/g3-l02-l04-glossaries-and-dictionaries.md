@@ -36,7 +36,7 @@ The water cycle is powered by the sun. When sunlight warms the water in oceans, 
 
 Warm air carries the water vapor up into the sky. High above the ground, the air is colder. When water vapor cools, it **condenses**: it changes back from a gas into tiny drops of liquid water. Millions of these tiny drops crowd together to make a cloud. You can see condensation at home, too. On a hot day, drops of water form on the outside of a glass of ice water. The cold glass cools the water vapor in the air, and it condenses on the glass.
 
-Inside a cloud, the tiny drops bump into each other and join to make bigger drops. When the drops get too heavy to float, they fall to the ground as **precipitation**. If the air is warm, the precipitation is rain. If the air is cold enough, it can fall as snow, sleet or hail.
+Inside a cloud, the tiny drops bump into each other and join to make bigger drops. When the drops get too heavy to float, they fall to the ground as **precipitation**. If the air is warm, the precipitation is rain. If the air is cold enough, high up or all the way down, it can fall as snow, sleet or hail.
 
 When the water reaches the ground, it keeps moving. Some of it runs into streams and rivers, which flow to lakes and oceans. Some of it soaks into the soil, where plants drink it up through their roots. Then the sun warms the water again, and the cycle starts over.
 
@@ -92,7 +92,7 @@ Then time the condense search again, using guide words in the real dictionary.
 
 **Say:** "The two words at the top tell you the first and last word on the page. Is condense between cloud and cool?"
 
-**Your child:** A common slip is "No, cloud starts with c-l." Go letter by letter: "Cl, con, coo. Which comes first, l, n or o?" On the timed try, most children cut their time in half.
+**Your child:** A common slip is "No, cloud starts with c-l." Go letter by letter: "Look at the second letters. Cloud has l and condense has o, so condense comes after cloud. Now the third letters of condense and cool: which comes first, n or o?" On the timed try, most children cut their time in half.
 
 ### Step 4. Choose: the meaning that fits (6 min)
 

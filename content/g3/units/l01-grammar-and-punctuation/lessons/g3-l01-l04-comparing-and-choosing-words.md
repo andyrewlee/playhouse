@@ -132,7 +132,7 @@ Write a pretend voice typing message exactly as a machine might type it, with no
 
 1. "Pick one: This box is (heavier or heaviest) than that one." **Answer:** heavier
 2. "Pick one: That was the (better or best) movie I have ever seen." **Answer:** best
-3. "Which verb gives a better picture of a hungry lion: The lion ate, or The lion devoured? Why?" **Answer:** devoured, because it shows eating fast and hungrily
+3. "Which verb gives a better picture of a hungry lion: The lion ate its meal, or The lion devoured its meal? Why?" **Answer:** devoured, because it shows eating fast and hungrily
 4. "Your friend texts: We wanna play outside. Write it in written English." **Answer:** We want to play outside.
 
 **Mastery:** 3 of 4 correct. If not yet, weigh three things a day as in step 2 and say the er and est words aloud, then check again.

@@ -113,7 +113,7 @@ Your child is a machine that writes down what it hears. Say a sentence with a ne
 
 | If your child... | Try this |
 |---|---|
-| Won't write until you spell it for your child ('How do you spell it?'). | Hand your child the rubber band and a coin: 'Let's find out. What sound comes first?' Tell them a sound only if they're truly stuck, and they still write the letter. |
+| Won't write until you spell it for them ('How do you spell it?'). | Hand your child the rubber band and a coin: 'Let's find out. What sound comes first?' Tell them a sound only if they're truly stuck, and they still write the letter. |
 | Writes only the first letter (p for pig). | That's a start. Push the coins together: 'What do you hear next? And at the very end?' One more sound each time. |
 | Runs the words together (Ilikepig). | The popsicle stick goes down after every word. Count the words on your child's fingers before they write. |
 | Mixes capitals into a word (piG, LiKe). | Point to the small letter on the chart: 'Inside a word, small letters.' Show it once and move on. |
@@ -147,7 +147,7 @@ Two players. On your turn, pull two things from the bag and choose one to bank. 
 
 **You need:** a sheet of paper, markers, tape
 
-Your child writes an opinion sign for their bedroom door by sounds ('I like my rum!') and decorates it. Tape it up at their eye level. When someone knocks, they read it to them.
+Your child writes an opinion sign for their bedroom door by sounds ('I like my bed!') and decorates it. Tape it up at their eye level. When someone knocks, they read it to them.
 
 ## Read-aloud
 

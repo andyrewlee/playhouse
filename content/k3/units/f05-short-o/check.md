@@ -12,7 +12,7 @@ This check covers: **RF.K.3b** (Associate the long and short sounds with the com
 ## Unit check: How to run it
 
 - Lay paper 'lily pads' on the floor; your child hops to a new pad for each part. Everything they read uses short a, i and o words and the sight words taught so far.
-- If your child fades, stop after part 4 and finish the next day.
+- If your child fades, stop where you are in the play order and finish the next day.
 - Pick a time when your child is rested and fed, such as mid-morning. Sit side by side, not across a table, so it feels like playing together.
 - Call it a game, never a test. Say: 'I want to see all the things you've learned. Let's play!'
 - Read your lines in the 'Say' parts in your own natural voice. You can repeat any question once.
@@ -34,7 +34,7 @@ Anything your child reads themselves (shown in bold after *They read*) uses only
 - ☐ Sight word cards (printable `k3-pr-sight-word-cards`)
 - ☐ Sound boxes mat and 4 counters (printable `k3-pr-sound-boxes`)
 - ☐ Primary writing paper and a pencil (printable `k3-pr-writing-paper`)
-- ☐ Sentence builder strips with. and ? cards (printable `k3-pr-sentence-builder`)
+- ☐ Sentence builder strips with . and ? cards (printable `k3-pr-sentence-builder`)
 - ☐ Hop, Dog, Hop mini-book (printable `k3-pr-decodable-books`)
 
 ## Unit check: The script
@@ -53,7 +53,6 @@ Tick the score as you go.
 - *Your child reads (show them these words):* **dog top fox**
 - *Your child:* Reads each word by blending its sounds.
 - *Answer:* dog, top, fox.
-- *App option:* a `read-word` activity ('Read the word. Tap its picture.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Reads all 3, blending on their own (saying the sounds first is fine).
   - ☐ **1**: Reads 2 of 3, or needs one 'say the sounds' hint.
@@ -64,7 +63,6 @@ Tick the score as you go.
 - *Your child reads (show them these words):* **pot log mop**
 - *Your child:* Reads each word by blending its sounds.
 - *Answer:* pot, log, mop.
-- *App option:* a `read-word` activity ('Read the word. Tap its picture.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Reads all 3, blending on their own (saying the sounds first is fine).
   - ☐ **1**: Reads 2 of 3, or needs one 'say the sounds' hint.
@@ -107,7 +105,6 @@ Tick the score as you go.
 - *Your child reads (show them these words):* **pin pan pot**
 - *Your child:* Tells similar words apart by the vowel.
 - *Answer:* Points to pot; reads pin, pan, pot.
-- *App option:* a `read-word` activity ('Read the word. Tap its picture.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Points to pot and reads all 3.
   - ☐ **1**: Points to pot but misreads one.
@@ -131,7 +128,6 @@ Tick the score as you go.
 - *You need:* sight word cards
 - *Your child:* Finds the sight word you say.
 - *Answer:* we.
-- *App option:* a `sight-word` activity ('Tap the word we.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **1**: Points to 'we' right away.
   - ☐ **0**: Not yet, or only with your help.
@@ -148,8 +144,8 @@ Tick the score as you go.
   - ☐ **1**: Names one.
   - ☐ **0**: Neither.
 
-**10.** 'Listen: Can a dog hop. Is that a telling sentence or an asking sentence? Which mark goes at the end? Pick the card.'
-- *You need:* sentence builder. and ? cards
+**10.** Say the first words in a flat voice: 'Listen: Can a dog hop. Is that a telling sentence or an asking sentence? Which mark goes at the end? Pick the card.'
+- *You need:* sentence builder . and ? cards
 - *Your child:* Chooses the right end mark.
 - *Answer:* Asking; question mark.
 - *Score (tick one):*
@@ -164,7 +160,6 @@ Tick the score as you go.
 - *You need:* sound boxes, paper and pencil
 - *Your child:* Spells hot by sounds.
 - *Answer:* hot. A sensible sound spelling (such as k for c) earns 1.
-- *App option:* a `build-word` activity ('Build the word hot.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Writes hot correctly.
   - ☐ **1**: Writes 2 of the 3 sounds, or a sensible sound spelling (k for c).
@@ -174,7 +169,6 @@ Tick the score as you go.
 - *You need:* sound boxes, paper and pencil
 - *Your child:* Spells fox by sounds.
 - *Answer:* fox. A sensible sound spelling (such as k for c) earns 1.
-- *App option:* a `build-word` activity ('Build the word fox.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Writes fox correctly.
   - ☐ **1**: Writes 2 of the 3 sounds, or a sensible sound spelling (k for c).
@@ -198,7 +192,6 @@ Tick the score as you go.
 - *Your child reads (show them these words):* **My dog is on the log.**
 - *Your child:* Reads and answers.
 - *Answer:* Reads it; 'on the log'.
-- *App option:* a `read-book` activity ('Read the book.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Reads it and answers.
   - ☐ **1**: Needs hints, or misses the question.
@@ -298,14 +291,14 @@ Tick the score as you go.
 
 **RF.K.2d** (Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%).)
 - Revisit: k3-f05-l01, k3-f02-l05, k3-f02-l06, k3-f03-l01, k3-f04-l01
-- Sound boxes (k3-pr-sound-boxes): push a counter into a box for each sound in cat, sun, pig.
+- Sound boxes (k3-pr-sound-boxes): push a counter into a box for each sound in cat, hop, pig.
 - I-spy by sound: 'I spy something that ends with /p/.'
 - Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.
 
 **RF.K.3d** (Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%).)
 - Revisit: k3-f05-l02, k3-f04-l02
-- Word pairs: build cap, then change one tile to make cup; 'What letter changed? What sound?'
-- Sort word cards (k3-pr-word-cards) that differ by one letter (pin, pan, pen).
+- Word pairs: build cap, then change one tile to make cop; 'What letter changed? What sound?'
+- Sort word cards (k3-pr-word-cards) that differ by one letter (pit, pat, pot).
 - Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.
 
 **RF.K.3c** (Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%).)

@@ -88,7 +88,7 @@ On day 2, try Step 1 again with new things (3 big spoons spread out, 6 small but
 1. Give each cat a bowl. Circle the group that has more. (left: cat (picture), cat (picture), cat (picture), cat (picture), cat (picture); right: bowl (picture), bowl (picture), bowl (picture))
 2. Give each bee a flower. More, fewer, or the same? (left: bee (picture), bee (picture), bee (picture), bee (picture); right: flower (picture), flower (picture), flower (picture), flower (picture))
 3. Count the 3 elephants and circle 3 (choices 3, 4, 5)
-4. Count the 6 mouses and circle 6 (choices 5, 6, 7)
+4. Count the 6 mice and circle 6 (choices 5, 6, 7)
 5. Which had more, the elephants or the mice? Circle it: elephants   mice
 6. Draw 3 cookies on one plate. Draw more cookies on the other plate.
 

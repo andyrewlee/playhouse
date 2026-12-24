@@ -29,11 +29,11 @@
   "checks": [
     {
       "id": "g4-m13-l07-c1",
-      "prompt": "Give your child a paper square and a paper rectangle that is not a square. Say: 'Find every line of symmetry on each shape. Draw them all with a ruler. How do you know you found them all?'",
-      "lookFor": "4 lines on the square (across, down and both corner-to-corner diagonals) and 2 lines on the rectangle (across and down), with the rectangle's diagonal fold tested and rejected.",
+      "prompt": "Cut out a paper plus sign with 4 equal arms (draw it on grid paper) and a paper arrow. Give both to your child. Say: 'Find every line of symmetry on each shape. Draw them all with a ruler. How do you know you found them all?'",
+      "lookFor": "4 lines on the plus sign (across, down and both slanted folds between the arms) and 1 line on the arrow (along its length), with the arrow's other folds tested and rejected.",
       "ifNotYet": "Make a fold checklist: down the middle, across the middle, corner to corner one way, corner to corner the other way. Your child tries all four folds on one shape a day for a week, ticking each that works, then ask again.",
       "standards": ["4.G.A.3"],
-      "milestone": "Finds every line on both shapes and explains the diagonal."
+      "milestone": "Finds every line on both shapes and shows which folds failed."
     },
     {
       "id": "g4-m13-l07-c2",
@@ -122,7 +122,7 @@
         "options": [{"numeral": "1"}, {"numeral": "3"}, {"numeral": "6"}],
         "answer": 1,
         "hints": [
-          "Fold a corner down so it lands on the middle of the side across from it. Do the halves match?",
+          "Make a fold that goes through one corner and the middle of the side across from it. Do the halves match?",
           "Can you make that same fold from each corner?"
         ]
       },

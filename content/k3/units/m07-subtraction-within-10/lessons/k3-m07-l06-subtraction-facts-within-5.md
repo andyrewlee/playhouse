@@ -145,7 +145,7 @@ Each fact gets a tower showing how many are left: 5 over 5 - 0, 4 over 5 - 1, 3 
 
 **You need:** the 12 fact squares
 
-Two players. Shuffle and deal 3 fact squares to each player; put the rest in a pile. Each round, both players pick one square from their hand and lay it down at the same time. Read your fact out loud and say how many are left: "5 - 1 is 4." The bigger leftover wins both squares. If it's a tie, both keep their own. Then each player takes a new square from the pile. When the pile runs out, the player with more won squares wins. The choice: play your big leftover now, or save it?
+Two players. Shuffle and deal 3 fact squares to each player; put the rest in a pile. Each round, both players pick one square from their hand and lay it down at the same time. Read your fact out loud and say how many are left: "5 - 1 is 4." The bigger leftover wins both squares. If it's a tie, each player wins their own square. Then each player takes a new square from the pile. When the pile runs out, the player with more won squares wins. The choice: play your big leftover now, or save it?
 
 ### Birds Back Home (5 min)
 

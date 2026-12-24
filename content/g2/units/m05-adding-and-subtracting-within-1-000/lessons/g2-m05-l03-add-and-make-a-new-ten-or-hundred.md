@@ -144,7 +144,7 @@ Each player starts at 0. On your turn, roll three dice and arrange them into any
 
 **You need:** a grocery receipt, paper, a pencil
 
-Find prices on the receipt between $1.00 and $9.99 and write each one in cents: $2.49 is 249 cents. You pick two items and your child guesses whether together they cost more or less than 500 cents. Then they add in columns, marking each new ten and hundred, and see who guessed right. Then swap roles.
+Find prices on the receipt between $1.00 and $4.99 and write each one in cents: $2.49 is 249 cents. You pick two items and your child guesses whether together they cost more or less than 500 cents. Then they add in columns, marking each new ten and hundred, and see who guessed right. Then swap roles.
 
 ## Connect to life
 

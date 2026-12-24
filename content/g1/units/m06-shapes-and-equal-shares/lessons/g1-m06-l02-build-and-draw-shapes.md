@@ -21,7 +21,7 @@ About 10 minutes, once.
 ## Questions to ask
 
 - **Warm-up:** Hand over 4 same-length sticks and 4 dough balls. "Make a square." Then gently push one corner: "Is it still a square?"
-- **Ask, don't tell:** "How many sticks will you need before you start? How do you know?" "What will you check when you're done?" "Can you make a triangle with one long stick and two short ones? What do you think will happen?"
+- **Ask, don't tell:** "How many sticks will you need before you start? How do you know?" "What will you check when you're done?" "Can you make a triangle with one long stick and two short ones? What do you think will happen?" (Two half sticks are only as long as the long one, so they lie flat on it and never make a triangle.)
 - **If your child is stuck:** Build the corners first: "A triangle has 3 corners. Put down 3 dough balls." Then: "Now join each pair with a stick." Build one beside them, naming each side, and let them build their own.
 - **When they get it right:** "Show me the square corners. Does the card fit every one?" Then try it somewhere new: "Can you draw the same shape on dot paper, but bigger?"
 - **Come back to it:** In two days, put out 6 sticks and ask "What shape needs all of these?" Next week, ask your child to draw a hexagon from memory and count its sides.
@@ -142,7 +142,7 @@ Players share the sheet and take turns rolling: 1 or 2 means a triangle, 3 or 4 
 
 **You need:** sticks of two lengths, play dough, a paper bag
 
-Your child reaches into the bag without looking and pulls out 3, 4 or 6 sticks. Before building, they say what shape they can make. Then they build it and check. Can they make a different shape from the same sticks?
+Your child reaches into the bag without looking and pulls out 3, 4 or 6 sticks. Before building, they say what shape they can make. Then they build it and check. If the 3 sticks are one long and two half sticks, they won't make a triangle: let your child find that out, then swap one stick. Can they make a different shape from the same sticks?
 
 ## Connect to life
 

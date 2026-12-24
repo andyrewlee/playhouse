@@ -2,7 +2,7 @@
 
 ## At a glance
 
-Your child becomes an author and illustrator. Together you make a little 4-page book called "Look How I Grow": your child draws each page and tells you the words, you write them down exactly, and your child writes their name on the cover and some first-sound letters by the pictures. Then your child "reads" it to the family. It's the perfect last book of K2.
+Your child becomes an author and illustrator. Together you make a little 4-page book called "Look How I Grow": your child draws each page and tells you the words, you write them down exactly, and your child writes their name on the cover and some first-sound letters by the pictures. Then your child "reads" it to the family. It's the perfect last book of Pre-K 4.
 
 ## Objective
 
@@ -98,7 +98,7 @@ The Kindergarten writing standards ask children to use "a combination of drawing
 ## If it's easy (extend)
 
 1. **Write a word, not just a letter.** On one page your child writes a short label by sounds while you say them slowly (c-a-t). Accept any spelling: "kt" for cat is a great try.
-2. **Add a page.** "Something I am proud of" or "My favorite thing about K2."
+2. **Add a page.** "Something I am proud of" or "My favorite thing about Pre-K 4."
 
 ## Computer science twist
 
@@ -129,7 +129,7 @@ Look at the finished book and watch the Author's Chair.
 - **Got it:** 4 pages in order, a dictated sentence for each, the name on the cover written correctly or nearly, at least 2 first-sound letters that match, and reads it front to back while turning pages one at a time.
 - **Almost:** 2 to 3 pages, or the name is partly correct, or first-sound letters need help.
 - **Not yet:** draws but does not tell words for the pages, or does not yet write any letters of their name. Keep up name writing (k2-u05-l04) and "draw and tell" (k2-u03-l04), then try another small book.
-Record it on the unit check sheet. Keep the book; it's a lovely record of the end of K2.
+Record it on the unit check sheet. Keep the book; it's a lovely record of the end of Pre-K 4.
 
 ## Words to use
 

@@ -79,9 +79,9 @@ On day 2, reread Puddle Day and let your child stomp and shout the rhyming end w
 
 **What is on the page (with answers):**
 
-1. Draw a line between the rhyming pictures. (left: mop (picture), goat (picture), chair (picture); right: pear (picture), top (picture), boat (picture))
-2. Circle the picture that rhymes with rain. (pictures: sun, train, cup)
-3. Cut out the cards. Glue each one under Poem or Story. (groups: Poem / Story; cards: short lines that rhyme, characters and a problem, a beat you can clap, a beginning, middle and end)
+1. Draw a line between the rhyming pictures. (left: mop (picture), goat (picture), chair (picture); right: pear (picture), top (picture), boat (picture)) Answer: mop and top, goat and boat, chair and pear.
+2. Circle the picture that rhymes with rain. (pictures: sun, train, cup) Answer: train.
+3. Cut out the cards. Glue each one under Poem or Story. (groups: Poem / Story; cards: short lines that rhyme, characters and a problem, a beat you can clap, a beginning, middle and end) Answer: Poem: short lines that rhyme, a beat you can clap. Story: characters and a problem, a beginning, middle and end.
 4. Draw Poppy on Puddle Day. Say a rhyming pair from the poem to a grown-up.
 5. Draw your favorite storybook character.
 

@@ -64,11 +64,11 @@
       },
       {
         "type": "count_and_circle",
-        "prompt": "Count the blocks in each tower. Circle the number.",
+        "prompt": "Count the boxes in each group. Circle the number.",
         "items": [
-          {"picture": "blocks", "count": 4, "choices": [3, 4, 5]},
-          {"picture": "blocks", "count": 5, "choices": [4, 5, 6]},
-          {"picture": "blocks", "count": 6, "choices": [5, 6, 7]}
+          {"picture": "box", "count": 4, "choices": [3, 4, 5]},
+          {"picture": "box", "count": 5, "choices": [4, 5, 6]},
+          {"picture": "box", "count": 6, "choices": [5, 6, 7]}
         ]
       },
       {
@@ -88,8 +88,8 @@
       },
       {
         "type": "count",
-        "say": "Count the blocks in this tower.",
-        "picture": "blocks",
+        "say": "Count the boxes in this row.",
+        "picture": "box",
         "count": 4,
         "arrangement": "line",
         "options": [3, 4, 5],

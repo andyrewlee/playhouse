@@ -40,8 +40,8 @@
     },
     {
       "id": "g4-m03-l05-c3",
-      "prompt": "Say: 'Round 65,000 to the nearest ten thousand. Why?'",
-      "lookFor": "70,000. 65,000 is exactly halfway between 60,000 and 70,000, and a number exactly halfway rounds up.",
+      "prompt": "Say: 'Round 85,000 to the nearest ten thousand. Why?'",
+      "lookFor": "90,000. 85,000 is exactly halfway between 80,000 and 90,000, and a number exactly halfway rounds up.",
       "ifNotYet": "Practice a few exactly-halfway numbers (4,500; 25,000; 7,500) on a number line, saying the rule each time. Then ask again on a new day.",
       "standards": ["4.NBT.A.3"],
       "milestone": "All checks right on one day, each with the two numbers it sits between."

@@ -24,7 +24,7 @@ The unit runs about six weeks at one lesson a week, each over two days (day 1 te
 Everything is household or paper. Keep these in the unit 1 math box:
 
 - 24 counters, such as dried beans or buttons (40 for the Mystery Box game)
-- 20 building bricks or other blocks that stack, and 20 small toys
+- 28 building bricks or other blocks that stack, and 20 small toys
 - An empty egg carton, a muffin tin, a deck of playing cards and two dice
 - Three small bowls or paper plates, and three paper bags
 - A mug or yogurt tub you can't see through, for hiding counters

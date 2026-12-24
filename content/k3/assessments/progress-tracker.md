@@ -1,4 +1,4 @@
-# K3 progress tracker: all 88 Kindergarten standards
+# Kindergarten progress tracker: all 88 Kindergarten standards
 
 Print this and keep it with your records. For each standard you can see where it is taught, then tick the result of each unit check that covers it and the end-of-year readiness check.
 
@@ -150,6 +150,6 @@ Child's name: ____________________   School year: __________
 | **L.K.5d** | Distinguish shades of meaning among verbs describing the same general action (e.g., walk, march, strut, prance) by acting out the meanings. | k3-r08-l04 | R08: ☐S ☐D ☐N | ☐S ☐D ☐N | |
 | **L.K.6** | Use words and phrases acquired through conversations, reading and being read to, and responding to texts. | k3-r08-l03, k3-r08-l05 | R08: ☐S ☐D ☐N | ☐S ☐D ☐N | |
 
-## Beginning of K3 diagnostic
+## Beginning of Kindergarten diagnostic
 
 Placement chosen: Math ☐ skip ahead ☐ as written ☐ extend · Phonics ☐ skip ahead ☐ as written ☐ extend

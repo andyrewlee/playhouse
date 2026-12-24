@@ -192,7 +192,7 @@
         "options": [3, 4, 5],
         "answer": 4,
         "hints": [
-          "Use your fingers. How many are in the first group? Hold up 1 fingers.",
+          "Use your fingers. How many are in the first group? Hold up 1 finger.",
           "Now put up 3 more and count on from 1. How many fingers are up?"
         ]
       },
@@ -230,7 +230,7 @@
           {"text": "3 + 1", "bin": 0},
           {"text": "2 + 2", "bin": 1},
           {"text": "4 + 1", "bin": 0},
-          {"text": "1 + 1", "bin": 1},
+          {"text": "3 + 3", "bin": 1},
           {"text": "2 + 1", "bin": 0}
         ],
         "hints": [
@@ -266,8 +266,8 @@
           {"text": "3 + 2", "bin": 1}
         ],
         "hints": [
-          "Look at the second number. Is it a 0, a 1, or the same as the first number?",
-          "Which trick goes with that? Put the card in that group."
+          "Are both numbers the same? Then it is a double.",
+          "Show both numbers on your fingers. Do they make 5?"
         ]
       },
       {

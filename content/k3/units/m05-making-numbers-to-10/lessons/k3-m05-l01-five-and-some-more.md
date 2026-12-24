@@ -23,7 +23,7 @@ Print the ten frame mat and the ten-frame dot cards for 6 to 10. Fill a bowl wit
 ## Questions to ask
 
 - **Warm-up:** Point to the messy pile of 8: "How many? Quick, no touching!" Notice whether your child gives up, guesses, or starts counting with their eyes.
-- **Ask, don't tell:** "Why was the frame so much faster than the messy pile?" "How do you know it's 9 without counting all of them?" Then a mistake to catch: "Teddy put 3 on top and 4 on the bottom and says the top row comes first. Is Teddy right?"
+- **Ask, don't tell:** "Why was the frame so much faster than the messy pile?" "How do you know it's 9 without counting all of them?" Then a mistake to catch: "Teddy put 3 on top and 4 on the bottom and says the top row is full. Is Teddy right?"
 - **If your child is stuck:** Cover the full top row with your hand: "How many are under my hand? Always 5." Then point to the extras one at a time: "5... 6, 7." Show them, then let them do the next one themselves.
 - **When they get it right:** "Show me the same number on your fingers." Then try it somewhere new: hold up 5 grapes in a line and 3 more below, and ask how many.
 - **Come back to it:** Two days later, while waiting in line, hold up one full hand and 3 fingers and ask how many. Next week, flash a ten-frame card of 9 at breakfast.
@@ -42,7 +42,7 @@ Print the ten frame mat and the ten-frame dot cards for 6 to 10. Fill a bowl wit
 
 ### Step 2. Count out: snacks onto the frame (5 min)
 
-**Do:** Say a number from 6 to 10. Your child counts that many snacks out of the bowl, putting each one straight onto the ten frame, top row first, left to right. Do 7, then 9, then 6, then 10.
+**Do:** Say a number from 6 to 10. Your child counts that many snacks out of the bowl, putting each one straight onto the ten frame, top row first, left to right. Do 7, then 9, then 6, then 10, tipping the snacks back into the bowl each time.
 
 > **Say:** “Count out 7 for me, and stop at 7. Top row first. How many in the top row? How many more? So 7 is 5 and...?”
 

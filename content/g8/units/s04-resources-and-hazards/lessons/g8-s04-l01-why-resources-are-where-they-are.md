@@ -180,9 +180,9 @@ Keep the recipe table out of sight. A world map may be used.
 
 ### Prospector (15 min)
 
-**You need:** two sheets of squared paper, 8 by 8, pencils, 20 coins each
+**You need:** two sheets of squared paper, 8 by 8, pencils, paper for the score
 
-Each player secretly draws a map with one volcano belt (a line of 5 squares), one old sea basin (a 3 by 3 block) and one gravel plain (a 2 by 4 block). In the volcano belt, hide 2 copper squares. In the basin, hide 2 oil and 2 salt. In the plain, hide 3 groundwater. On your turn, you may buy a survey for 1 coin ("What kind of land is at C4?") or drill for 3 coins ("Is there anything at C4?"). A find pays 8 coins. Drill without surveying, and you're gambling. After ten turns each, most coins wins. Which did better, luck or geology?
+Each player secretly draws a map with one volcano belt (a line of 5 squares), one old sea basin (a 3 by 3 block) and one gravel plain (a 2 by 4 block). In the volcano belt, hide 2 copper squares. In the basin, hide 2 oil and 2 salt. In the plain, hide 3 groundwater. Each player starts with 20 coins, kept as a number on paper. On your turn, you may buy a survey for 1 coin ("What kind of land is at C4?") or drill for 3 coins ("Is there anything at C4?"). A find pays 8 coins. Drill without surveying, and you're gambling. After ten turns each, most coins wins. Which did better, luck or geology?
 
 ### Windowsill sea (5 min a day)
 

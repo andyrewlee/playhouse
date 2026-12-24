@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Ten minutes, mostly the balance. Tie a plastic grocery bag to each end of a coat hanger and hang the hanger on a doorknob or cabinet handle so the bags swing free. Blow up one balloon. Set out an apple, a block, a sock, a book, a spoon and a toy car. On a tray or towel put a mug, a tall thin glass, a short wide bowl and a big bowl of dry rice. Have two sticky notes and a crayon.
+Ten minutes, mostly the balance. Tie a plastic grocery bag to each end of a coat hanger and hang the hanger on a doorknob or cabinet handle so the bags swing free. Blow up one balloon. Set out an apple, a block, a sock, a book, a spoon and a toy car. On a tray or towel put a mug, a tall thin glass, a short wide bowl that holds more than the glass, and a big bowl of dry rice. Have two sticky notes and a crayon. Balloons and plastic bags are for you to handle: keep them out of reach when you're done, and throw away the pieces if a balloon pops, because a child can choke on them.
 
 ## Questions to ask
 
@@ -33,7 +33,7 @@ Ten minutes, mostly the balance. Tie a plastic grocery bag to each end of a coat
 
 ### Step 1. Guess: the balloon or the apple? (2 min)
 
-**Do:** Hold up the balloon in one hand and the apple in the other. Your child draws them guess on a sticky note (a circle for the balloon, an apple shape for the apple) and sticks it on the wall.
+**Do:** Hold up the balloon in one hand and the apple in the other. Your child draws their guess on a sticky note (a circle for the balloon, an apple shape for the apple) and sticks it on the wall.
 
 > **Say:** "Which one is heavier? Don't touch yet. Guess, and draw your guess on the note."
 

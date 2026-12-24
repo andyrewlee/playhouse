@@ -97,7 +97,7 @@ Grandma Lou climbed the last step and stood beside her at the great glass lamp. 
 
 **Say:** "Your turn. Why does Grandma Lou tell Nora to go first, and to count?"
 
-**Your child:** "Clue: she counted the steps with her grandpa. Know: people like to pass special things on. Idea: she wants Nora to have the same memory." The usual slip is an idea with no clue ("Because she's old and tired"). Tap the empty first note: "Which words in the story go here?" No clue means it's a guess.
+**Your child:** "Clue: she counted the steps with her dad. Know: people like to pass special things on. Idea: she wants Nora to have the same memory." The usual slip is an idea with no clue ("Because she's old and tired"). Tap the empty first note: "Which words in the story go here?" No clue means it's a guess.
 
 ### Step 5. Prove: one sentence with because (4 min)
 
@@ -174,7 +174,7 @@ Write the robot's steps on the card: 1. Find a clue. 2. Add what you know. 3. Ma
 
 1. "What does the brass key open? Which details tell you?" **Answer:** The lighthouse door; the tag says TOWER and they use it there.
 2. "How does Grandma Lou feel when she sees the key? Prove it." **Answer:** Surprised and moved; she stops pouring, goes quiet, sets the pot down carefully and speaks softly.
-3. "Why does she tell Nora to go first and count?" **Answer:** To pass on her memory of counting the steps with her grandfather.
+3. "Why does she tell Nora to go first and count?" **Answer:** To pass on her memory of counting the steps with her father (Nora's great-grandfather).
 4. "Yasmin's dad set four plates on the table, then a fifth, and kept glancing at the door. What can you infer? What's your clue?" **Answer:** A guest is coming; the extra plate and the glances at the door.
 
 **Mastery:** 3 of 4 correct, including item 2 or item 3. If not yet, play Guess It in Three this week and try again on a new day.

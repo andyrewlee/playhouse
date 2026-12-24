@@ -29,25 +29,25 @@
   "checks": [
     {
       "id": "g4-m07-l06-c1",
-      "prompt": "Say: 'Maya ran 5/6 of a mile. Leo ran 7/12 of a mile. Who ran farther? Write the comparison with a sign.'",
-      "lookFor": "Maya. 5/6 = 10/12, and 10/12 > 7/12, so 5/6 > 7/12. Your child answers the question in words, not only with a sign.",
+      "prompt": "Say: 'Maya ran 3/8 of a mile. Leo ran 1/4 of a mile. Who ran farther? Write the comparison with a sign.'",
+      "lookFor": "Maya. 1/4 = 2/8, and 3/8 > 2/8, so 3/8 > 1/4. Your child answers the question in words, not only with a sign.",
       "ifNotYet": "Draw two same-length strips, one for each runner's mile. Shade each distance. 'Which is longer? How could you show it without drawing?' Do one story a day for a week, then ask again.",
       "standards": ["4.NF.A.2"],
       "milestone": "All checks right on one day, each answered in words with a reason."
     },
     {
       "id": "g4-m07-l06-c2",
-      "prompt": "Cut a full sheet of paper in half and an index card into fourths. Hold up one half of the sheet and one fourth of the card. Say: 'Jo says 1/2 is always more than 1/4. Is Jo right here? Explain.'",
-      "lookFor": "1/2 is more than 1/4 only when they are of the same whole. Here the wholes are different sizes, so you can't tell from the fractions alone; you have to look at the wholes.",
+      "prompt": "Cut a full sheet of paper in half and an index card into fourths. Hold up one half of the sheet and one fourth of the card. Say: 'Jo says the half has to be bigger, because 1/2 is always more than 1/4. Is that a good reason here? Explain.'",
+      "lookFor": "No. The half is bigger here, but not for Jo's reason. 1/2 is sure to be more than 1/4 only when they are of the same whole. These wholes are different sizes, so you have to look at the papers, not only at the fractions.",
       "ifNotYet": "Cut a fourth of the full sheet and lay all three pieces side by side. 'Which fourth is bigger? Why?' Talk about one pair of different wholes a day, such as a slice of a big and a small pie, then ask again.",
       "standards": ["4.NF.A.2"],
       "milestone": "All checks right on one day, each answered in words with a reason."
     },
     {
       "id": "g4-m07-l06-c3",
-      "prompt": "Say: 'A recipe needs 2/3 cup of oats. You have 7/12 cup. Do you have enough? How do you know?'",
-      "lookFor": "No. 2/3 = 8/12, and 7/12 < 8/12, so you are 1/12 cup short.",
-      "ifNotYet": "Rename 2/3 in twelfths together, writing × 4 on the top and the bottom. Then compare. Ask again with 3/4 cup needed and 5/8 cup on hand.",
+      "prompt": "Say: 'A recipe needs 5/6 cup of flour. You have 2/3 cup. Do you have enough? How do you know?'",
+      "lookFor": "No. 2/3 = 4/6, and 4/6 < 5/6, so you are 1/6 cup short.",
+      "ifNotYet": "Rename 2/3 in sixths together, writing × 2 on the top and the bottom. Then compare. Ask again with 3/4 cup needed and 5/8 cup on hand.",
       "standards": ["4.NF.A.2"],
       "milestone": "All checks right on one day, each answered in words with a reason."
     }

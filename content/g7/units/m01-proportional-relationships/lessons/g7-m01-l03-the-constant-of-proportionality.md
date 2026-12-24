@@ -12,7 +12,7 @@ In the last lesson your child saw that a proportional relationship has the same 
 
 About 10 minutes.
 
-- A tape measure and a strip of masking tape (or a sock) to mark a start line, in a hallway, driveway or sidewalk with room for 20 steps.
+- A tape measure that shows centimeters (100 centimeters is 1 meter) and a strip of masking tape (or a sock) to mark a start line, in a hallway, driveway or sidewalk with room for 20 steps.
 - A grocery shelf tag, receipt or package that shows a unit price, such as "$3.59, 16 oz, 22.4¢ per oz". A phone photo of one from the last shopping trip works.
 - On grid paper, number the x-axis "steps" 0 to 20 and the y-axis "meters" 0 to 14.
 - Write on index cards: "y = 2.5x", "c = 0.75n", "A printer prints 90 pages in 6 minutes", "Every 5 minutes, 40 people enter the fair". On one more card, draw a double number line with "cups of flour" 0, 3, 6, 9 on top and "loaves of bread" 0, 2, 4, 6 below.
@@ -38,7 +38,7 @@ About 10 minutes.
 
 ### Step 2. Walk: measure 5, 10 and 20 steps (10 min)
 
-**Do:** Your child stands with toes on the tape and walks 5 normal steps. Measure from the tape to their front toe, in meters. Repeat for 10 steps and 20 steps, starting at the tape each time. They write a table: steps, meters, and a third column "meters ÷ steps".
+**Do:** Your child stands with toes on the tape and walks 5 normal steps. Measure from the tape to their front toe, in meters. Repeat for 10 steps and 20 steps, starting at the tape each time. (Twenty steps is about 12 meters. If your tape measure is shorter, mark where it ends, start it again from that mark and add.) They write a table: steps, meters, and a third column "meters ÷ steps".
 
 **Say:** "Divide each row. What do you notice?"
 

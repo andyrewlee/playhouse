@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 - Interactive book reading, where adults talk with children about words and ideas in the book, builds oral language. *Source: Mol, Bus & de Jong (2009), Review of Educational Research 79(2)*
 
 ## Prep
-Five minutes. Set out a toy duck, a rolled-up sock, a shoe with laces, a cup, a small pitcher of water and a ring if you have one. Pull the letter tiles for u, n, t, i and e. Cut out the multiple-meaning word cards (duck, bat, bark, ring). Write the game slips for Stick-On Parts (below) and grab 10 clothespins or coins. Read 'Dot the Duck Ducks' once to yourself and notice the two meanings of duck, bat, bark and ring.
+Five minutes. Set out a toy duck, a rolled-up sock, a shoe with laces, a cup, a small pitcher of water and a ring if you have one. Pull the letter tiles for u, n, t, i and e. Cut out the two-meaning word cards for bat and ring. (Duck and bark have no cards. The toy duck and a tree or a wooden table do that job.) Write the game slips for Stick-On Parts (below) and grab 10 clothespins or coins. Read 'Dot the Duck Ducks' once to yourself and notice the two meanings of duck, bat, bark and ring.
 
 ## Day 1: Teach, step by step (about 15 minutes)
 *Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. The duck story for Step 2 is the Read-aloud near the end.*
@@ -28,7 +28,7 @@ Five minutes. Set out a toy duck, a rolled-up sock, a shoe with laces, a cup, a 
 
 > **Say:** “What's this? A duck. Now... duck! Wait. I said duck, and you didn't look at the duck. Why not?”
 
-**Your child says or does:** They ducks, or get softly bopped and giggle. "Because you threw it!" Push a little: "So what did duck mean that time?" Help them find "bend down fast". One word, two meanings.
+**Your child says or does:** They duck, or get softly bopped and giggle. "Because you threw it!" Push a little: "So what did duck mean that time?" Help them find "bend down fast". One word, two meanings.
 
 ### Step 2. Story: act out every double word (4 min)
 
@@ -71,9 +71,9 @@ On day 2, reread the story and let your child act every two-meaning word, then p
 
 **What is on the page (with answers):**
 
-1. Match the word to its meaning. (left: unhappy, refill, helpful, shoeless; right: full of help, with no shoes, not happy, fill again)
-2. Ring: circle the two pictures that go with the word ring. (pictures: ring, duck, bell-ring, tree)
-3. Bark: circle the two pictures that go with the word bark. (pictures: cat, dog, fish, tree)
+1. Match the word to its meaning. (left: unhappy, refill, helpful, shoeless; right: full of help, with no shoes, not happy, fill again) Answer: unhappy: not happy. Refill: fill again. Helpful: full of help. Shoeless: with no shoes.
+2. Ring: circle the two pictures that go with the word ring. (pictures: ring, duck, bell-ring, tree) Answer: ring, bell.
+3. Bark: circle the two pictures that go with the word bark. (pictures: cat, dog, fish, tree) Answer: dog, tree.
 4. Draw a duck. Then draw someone who has to duck.
 5. Draw something you can unpack or untie.
 
@@ -85,14 +85,14 @@ On day 2, reread the story and let your child act every two-meaning word, then p
 ## If your child is ready for more
 - Try pre- while baking: preheat the oven (heat it before).
 - Find more two-meaning words: fly (the bug and to fly), trunk (on a tree, on an elephant, in a car), top (a spinning toy and the top of a box).
-- Read Amelia Bedelia together and catch each time your child picks the wrong meaning.
+- Read Amelia Bedelia together and catch each time Amelia picks the wrong meaning.
 
 ## Computer science twist
 *An optional harder version for a day your child figures out un-, re-, -ful and -less words with ease. No screen needed. A rule a machine follows has to know when to use it, or it makes silly mistakes. Here they test a robot's word part rule, find the words where it goes wrong and add a check that fixes it. It builds toward CSTA K-2 standard 1A-AP-14: find and fix mistakes in a set of steps.*
 
 ### Fix the word part robot (5 min)
 
-**You need:** a bag, paper slips
+**You need:** a bag, 6 paper slips (unhappy, uncle, red, unlock, refill, rest)
 
 You are a robot with a rule: "Un means the opposite. Re means again." Pull word slips from the bag and say what the robot thinks. Unhappy: the opposite of happy (it works). Uncle: "the opposite of cle!" Red: "d again!" Your child tells the robot what went wrong and adds a check step: "Is the rest a real word? If not, skip the rule." Run the fixed rule on unlock, refill, uncle and rest.
 
@@ -104,7 +104,7 @@ You are a robot with a rule: "Un means the opposite. Re means again." Pull word 
 | If your child... | Try this |
 |---|---|
 | Thinks every word that starts with 'un' or 're' has the word part (uncle, red). | Cover the part with your thumb and say what is left: "Un... cle. Is cle a word? No, so uncle is just a word." Try it with untie: "Tie is a word, so un is a part." |
-| Knows one meaning of a two-meaning word and insists the other is wrong. | Show the second meaning for real: duck your child under a sock, knock on a tree for bark. "You're right about the bird. And this is duck too." |
+| Knows one meaning of a two-meaning word and insists the other is wrong. | Show the second meaning for real: have your child duck under a tossed sock, knock on a tree for bark. "You're right about the bird. And this is duck too." |
 | Mixes up -ful and -less (says fearless means very scared). | Hold a full cup and an empty cup: "Ful has lots, less has none. Fear-less: how much fear?" |
 
 ## Check for understanding

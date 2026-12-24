@@ -11,7 +11,7 @@ Weather Bear has packed a bag, but his voice comes out in two pieces: "/h/ ... /
 
 ## Why it matters
 
-In Kindergarten, the Common Core asks children to blend and split the first sound and the rest of short spoken words (RF.K.2c); this is the step between syllables and single sounds. Children usually hear bigger chunks of sound before smaller ones, and putting parts together (blending) comes before taking them apart [Anthony et al. 2003], so this unit blends and Unit 6 splits. Your child already claps syllables (Unit 4) and hears first sounds (Unit 3), so this lesson joins the two. Sound skills like this are among the strongest early predictors of later reading [NELP 2008], and onset-rime is exactly what K3 uses for word families (cat, hat, bat). The California foundations describe this skill "with pictures or objects to help," which is why every word here has picture choices [CA PLF 2008].
+In Kindergarten, the Common Core asks children to blend and split the first sound and the rest of short spoken words (RF.K.2c); this is the step between syllables and single sounds. Children usually hear bigger chunks of sound before smaller ones, and putting parts together (blending) comes before taking them apart [Anthony et al. 2003], so this unit blends and Unit 6 splits. Your child already claps syllables (Unit 4) and hears first sounds (Unit 3), so this lesson joins the two. Sound skills like this are among the strongest early predictors of later reading [NELP 2008], and onset-rime is exactly what Kindergarten uses for word families (cat, hat, bat). The California foundations describe this skill "with pictures or objects to help," which is why every word here has picture choices [CA PLF 2008].
 
 ## Materials
 
@@ -102,7 +102,7 @@ Day 3: use "Weather Word Slide" or "Puddle Hop Blending" from the unit's Activit
 
 **You need:** Weather Bear, and no picture cards
 
-Weather Bear turns into a talking robot, played by you in a beepy voice. The robot says a word in two pieces with no pictures to look at, and your child slides the pieces together and decides: is it a real word or a silly robot word? Mix them up: "/h/ ... /at/" (hat, real), "/m/ ... /og/" (mog, silly), "/s/ ... /un/" (sun, real), "/f/ ... /en/" (fen, silly), "/b/ ... /ug/" (bug, real). When it's a silly word, your child changes the first piece to make it real ("/d/ ... /og/, dog!"). Then let your child be the robot and try to trick you.
+Weather Bear turns into a talking robot, played by you in a beepy voice. The robot says a word in two pieces with no pictures to look at, and your child slides the pieces together and decides: is it a real word or a silly robot word? Mix them up: "/h/ ... /at/" (hat, real), "/m/ ... /og/" (mog, silly), "/s/ ... /un/" (sun, real), "/m/ ... /un/" (mun, silly), "/b/ ... /ug/" (bug, real). When it's a silly word, your child changes the first piece to make it real ("/d/ ... /og/, dog!"). Then let your child be the robot and try to trick you.
 
 > **Say:** “Beep. I am a talking robot. I can put sound pieces together, but I don't always know if it's a real word. /m/ ... /og/. Slide it for me. Is that a real word or a silly robot word?”
 

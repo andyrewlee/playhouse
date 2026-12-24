@@ -2489,7 +2489,7 @@ def build_graph_mat(doc):
     for ncol in (3, 4):
         b = doc.new_page(f"Picture graph ({ncol} columns)", "Put one picture or block in each square, starting at the bottom. Then count each column and write how many. Which has the most? The fewest?")
         ltext(c, kid("Our graph: ______________________"), b.x0, b.y1 - 22, "KidB", 18, INK)
-        rows = 8
+        rows = 10
         cell = min(1.75 * IN, (b.w - 1.0 * IN) / ncol)
         rh = (b.h - 0.5 * IN - 1.25 * IN - 1.0 * IN) / rows
         x0 = b.cx - ncol * cell / 2 + 0.3 * IN

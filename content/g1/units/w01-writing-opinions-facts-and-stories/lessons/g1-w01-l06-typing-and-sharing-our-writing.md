@@ -44,6 +44,8 @@ About 8 minutes.
 
 **Your child:** Types the name with a capital and a period. Often finds Caps Lock and types the whole name in capitals. Say "That key keeps every letter big. Tap it again to turn it off. Shift makes just one big letter."
 
+**Tip:** On a tablet, shift is the up arrow, and you tap it instead of holding it. Backspace is the key with an x on it. The tablet may make the first capital by itself, so practice shift on a name in the middle of a sentence.
+
 ### Step 3. Type: trade sentences (6 min)
 
 **Do:** Your child reads the chosen piece aloud. Take turns typing: you type one sentence, your child types the next. Offer one idea as you go.

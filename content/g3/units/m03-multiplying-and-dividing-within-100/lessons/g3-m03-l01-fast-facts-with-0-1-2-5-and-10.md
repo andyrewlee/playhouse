@@ -73,9 +73,9 @@ About 10 minutes, once.
 
 ### Step 6. Fill the chart and check the guess (4 min)
 
-**Do:** Your child colors in every square in the 1s, 2s, 5s and 10s rows and columns, saying the facts as they go. Then count the blank squares and take them from 100.
+**Do:** Your child shades the whole rows and columns for 1, 2, 5 and 10, eight quick strips of color, and says one fact from each. Then count the blank squares and take them from 100. They can write the products into the shaded squares a few at a time over the next days.
 
-**Say:** "How many squares did we fill? How close was your guess?"
+**Say:** "How many squares did we shade? How close was your guess?"
 
 **Your child:** "64! Way more than I thought." Point to the blank squares: "These are the 3s, 4s, 6s, 7s, 8s and 9s. The next lessons build them from the ones you just colored."
 

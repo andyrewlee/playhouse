@@ -24,16 +24,16 @@
   "checks": [
     {
       "id": "g4-m11-l02-c1",
-      "prompt": "Say: 'How many ounces are in 1 pound? In 4 pounds? Make a table for 1 to 4 pounds.'",
-      "lookFor": "16 oz; 64 oz; a table with 16, 32, 48, 64 and the columns labeled lb and oz.",
+      "prompt": "Say: 'How many ounces are in 1 pound? In 8 pounds? Make a table for 5 to 8 pounds.'",
+      "lookFor": "16 oz; 128 oz; a table with 80, 96, 112, 128 and the columns labeled lb and oz.",
       "ifNotYet": "Count by 16s together, writing each number as you go (16, 32, 48, 64). Read the weight on a different package each day for a week and convert it, then ask again.",
       "standards": ["4.MD.A.1", "MP7"],
       "milestone": "All checks right on one day."
     },
     {
       "id": "g4-m11-l02-c2",
-      "prompt": "Say: 'How many minutes are in 3 hours? How many seconds are in 5 minutes?'",
-      "lookFor": "180 minutes and 300 seconds, with 'each hour is 60 minutes, so 3 × 60' and 'each minute is 60 seconds, so 5 × 60'.",
+      "prompt": "Say: 'How many minutes are in 7 hours? How many seconds are in 5 minutes?'",
+      "lookFor": "420 minutes and 300 seconds, with 'each hour is 60 minutes, so 7 × 60' and 'each minute is 60 seconds, so 5 × 60'.",
       "ifNotYet": "Make an hours and minutes table with a clock beside it, moving the hour hand one hour for each row. Practice one row a day for a week.",
       "standards": ["4.MD.A.1"],
       "milestone": "All checks right on one day."

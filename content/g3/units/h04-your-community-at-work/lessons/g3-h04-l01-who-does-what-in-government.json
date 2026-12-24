@@ -54,7 +54,7 @@
         "items": [
           { "type": "problem", "text": "What are the three levels of government that look after your street, your state and your whole country called?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "Match each job with its branch. Jobs: makes laws, carries out laws, decides what a law means. Branches: judicial, legislative, executive.", "answer": "lines", "lines": 3 },
-          { "type": "problem", "text": "Write town, state or country for each: a broken swing in the town park; new coins; a driver's license.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Write town, state or country for each: your street needs plowing after a snowfall; a passport for a trip to another country; a license plate for a car.", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "What is a veto? Who can use one on a law that Congress has passed?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "Why is the power split between branches? What could go wrong if it weren't?", "answer": "lines", "lines": 3 },
           { "type": "problem", "text": "How is a Haudenosaunee chief chosen, and who can take the title away?", "answer": "lines", "lines": 2 },
@@ -72,14 +72,8 @@
         "type": "sort",
         "say": "Who takes care of it?",
         "bins": [{ "text": "Town or county" }, { "text": "State" }, { "text": "Country" }],
-        "items": [
-          { "text": "a driver's license", "bin": 1 },
-          { "text": "making coins", "bin": 2 },
-          { "text": "a broken swing in the town park", "bin": 0 },
-          { "text": "an agreement with Canada", "bin": 2 },
-          { "text": "picking up the trash", "bin": 0 }
-        ],
-        "hints": ["How far does each problem reach?", "Would you want different coins in every town?"]
+        "items": [{"text": "a driver's license", "bin": 1}, {"text": "printing dollar bills", "bin": 2}, {"text": "lending books at the town library", "bin": 0}, {"text": "running the army", "bin": 2}, {"text": "picking up the trash", "bin": 0}],
+        "hints": ["How far does each one reach?", "Would you want different money in every town?"]
       },
       {
         "type": "place",
@@ -112,10 +106,10 @@
       },
       {
         "type": "choose",
-        "say": "There is a pothole on your street in town. Who should you tell first?",
+        "say": "A stop sign on your street in town has fallen over. Who should you tell first?",
         "options": [{ "text": "the Supreme Court" }, { "text": "the town or county" }, { "text": "the army" }],
         "answer": 1,
-        "hints": ["Who is close by and looks after streets?", "How far does a pothole reach?"]
+        "hints": ["Who is close by and looks after streets?", "How far does one stop sign reach?"]
       },
       { "type": "done", "say": "You know whose job it is, and who can say no.", "offscreen": "Look out for something the government takes care of on your next trip out. Which level does it?" }
     ]

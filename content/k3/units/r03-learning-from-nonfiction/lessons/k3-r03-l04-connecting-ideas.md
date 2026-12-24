@@ -84,9 +84,9 @@ On day 2, reread the text while your child tugs the chain at every so or because
 
 **What is on the page (with answers):**
 
-1. Draw a line from what happens first to what happens next. (left: cloud (picture), cold (picture), seed (picture); right: snowflake (picture), plant (picture), umbrella-rain (picture))
-2. The drops get big and heavy. What happens next? Circle it. (pictures: umbrella-rain, sun, star)
-3. The sun warms a puddle. Draw what happens next.
+1. Draw a line from what happens first to what happens next. (left: cloud (picture), cold (picture), seed (picture); right: snowflake (picture), plant (picture), umbrella-rain (picture)) Answer: cloud to rain, cold to snowflake, seed to plant.
+2. The drops get big and heavy. What happens next? Circle it. (pictures: umbrella-rain, sun, star) Answer: rain.
+3. The sun warms a puddle. Draw what happens next. Answer: the puddle gets smaller, or is gone.
 4. Draw a cloud full of drops. Then draw the rain falling.
 5. Draw the water cycle as a circle: sun, cloud, rain. Add arrows. Tell me about it.
 
@@ -143,7 +143,7 @@ You are a robot telling the water cycle; your child tugs a link at each so. Tell
 
 ### So what happens? (10 min)
 
-**You need:** 8 scrap-paper cards, each with a quick drawing of a start (ice cube in the sun, cookie in milk, balloon being blown up, cup tipping over, snowman on a hot day, wet socks on a heater, seed in wet soil, cold window), face down
+**You need:** 8 scrap-paper cards, each with a quick drawing of a start (ice cube in the sun, cookie in milk, balloon being blown up, cup tipping over, snowman on a hot day, wet socks in the sun, seed in wet soil, cold window), face down
 
 Two players. On your turn, flip a card and say what happens with so: "The cookie went in the milk, so it got soft." If the other player agrees it makes sense, keep the card. Then choose: stop, or flip one more card and link it too. If your second link makes sense you keep both cards, but if it doesn't, both go back under the pile. When the pile is gone, most cards wins. Now and then, offer a silly link for your child to catch: "The balloon got air, so it got smaller? Is that right?"
 

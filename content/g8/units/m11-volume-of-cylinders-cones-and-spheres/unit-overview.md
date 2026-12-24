@@ -26,7 +26,7 @@ Everything is household or paper. Keep the paper cone and cylinder and the card 
 - 2 to 4 cans, jars or glasses with straight sides
 - 2 sheets of thin cardboard or card stock
 - Scissors and tape
-- About 2 cups of dry rice, lentils or sand, and a tray
+- About 3 cups of dry rice, lentils or sand, a bowl and a tray
 - A ball or round fruit that fits in a measuring jug
 - A measuring jug marked in milliliters, and water
 - A piece of string about 50 cm long

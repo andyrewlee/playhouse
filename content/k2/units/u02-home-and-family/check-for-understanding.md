@@ -69,7 +69,7 @@ Spread a blanket on the floor with Rhyme Bear, a basket of picture and letter ca
 **Say:** "These letters came with us from Unit 1. What letter? What sound?"
 - **Got it:** names 7 of 8 cards and gives /m/, /s/, /a/, /t/. **Next:** these are now review-only; keep them in the letter bag.
 - **Almost:** names them but misses one sound, often /a/. **Next:** add the missed letter to every warm-up this week, with its picture (apple).
-- **Not yet:** misses 3 or more. **Next:** give these letters their own Letter Bakery and Pantry Hunt days in Unit 3 week 1, before adding new ones. Talk with your child's pediatrician only if you have broader worries (see the K2 developmental notes).
+- **Not yet:** misses 3 or more. **Next:** give these letters their own Letter Bakery and Pantry Hunt days in Unit 3 week 1, before adding new ones. Slow letters alone are not a warning sign. If something else worries you too, see "If something worries you" in the level guide.
 
 ### k2-u02-c13: Finds the picture that shows the words (l09)
 **Lessons:** k2-u02-l09 · **Standards:** RL.K.7, RI.K.7
@@ -153,7 +153,7 @@ These two games put two skills from this unit into one task. Play them last, wit
 - **Got it:** Counts 3 and 4 sides, touching each side once, and picks the 3 and 4 cards.
 - **Almost:** Counts the sides after you run a finger along one side with them, or finds the numeral after you count dots on it.
 - **Not yet:** Counts corners and sides together, or picks numerals at random.
-- **Next step:** Play Shape Walk (trace the sides) and Numeral Match on different days, then join them again next week.
+- **Next step:** Walk the tape shapes and count their sides (k2-u02-l07, Day 2) one day, play the match game from k2-u02-l06 another day, then join them again next week.
 
 ### k2-u02-m2: Points to each word in a short sentence and finds the numeral for how many words
 **Lessons:** k2-u02-l04, k2-u02-l06 **Builds toward:** RF.K.1a, RF.K.1b, RF.K.1c, K.CC.3
@@ -162,7 +162,7 @@ These two games put two skills from this unit into one task. Play them last, wit
 - **Got it:** Points to each word as you read, left to right, says 3 and picks the 3 card.
 - **Almost:** Points along after you read it twice, or counts the words after you frame each one with your fingers.
 - **Not yet:** Sweeps a finger without stopping, or counts letters instead of words, even with help.
-- **Next step:** Play Finger Hop on short family sentences for a week, then count the hops.
+- **Next step:** Write short family notes for a week (k2-u02-l04). Your child's finger hops once for each word; then count the hops.
 
 ## Record table (for you; your child does not see this)
 

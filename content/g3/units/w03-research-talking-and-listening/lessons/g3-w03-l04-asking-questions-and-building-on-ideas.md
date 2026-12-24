@@ -168,7 +168,7 @@ Your child draws a path of 10 squares from Fall to Spring and writes rules in or
 
 ### Talk move bingo (10 min)
 
-**You need:** a 3 by 3 grid on paper for each player with a talk move in each box (in a different order on each grid), dried beans for counters, a topic such as "What's the best rainy-day activity?"
+**You need:** a 3 by 3 grid on paper for each player with a talk move in eight of the boxes (in a different order on each grid) and "Free" in the last one, dried beans for counters, a topic such as "What's the best rainy-day activity?"
 
 During a family discussion, each player covers a box on their own grid when they use that move, and only if it really linked to what was just said; anyone can call "No link!" and the bean comes off. The first player to cover a line of three shouts "Bingo!" and wins the round, but the talk keeps going until every player has used one Check move. The choice: try for the move your line needs, or the one the talk needs right now.
 

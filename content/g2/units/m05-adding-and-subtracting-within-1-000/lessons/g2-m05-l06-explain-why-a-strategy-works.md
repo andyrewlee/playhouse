@@ -137,7 +137,7 @@ Give your child 602 - 395. They solve it two ways, such as columns and counting 
 
 ### Two Ways Race (8 min)
 
-**You need:** index cards with problems such as 398 + 215, 704 - 296, 452 + 349 and 803 - 198, four strategy cards that say Columns, Jumps, Friendly number and Count up, paper, a pencil
+**You need:** index cards with problems such as 398 + 215, 704 - 296, 452 + 349 and 803 - 198, four strategy cards for each player that say Columns, Jumps, Friendly number and Count up, paper, a pencil
 
 Turn over a problem card. Each player secretly picks a strategy card, then both solve. Show your answers and say your reason in one sentence: "I used a friendly number because 398 is almost 400." A right answer scores 1 point, and a reason the other player accepts scores 1 more. If you both picked the same strategy, nobody gets the reason point, so think about which way your partner will pick. If the answers don't match, find the mistake together before scoring. First to 8 points wins.
 

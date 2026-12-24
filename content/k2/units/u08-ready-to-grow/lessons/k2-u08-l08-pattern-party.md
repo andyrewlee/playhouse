@@ -2,7 +2,7 @@
 
 ## At a glance
 
-The last math lesson of K2 is a party. Your child has copied, extended and grown patterns all year (AB, then ABB, AAB, ABC). Today they start by catching a "party crasher" tile that spoils your pattern, then become the pattern designer: they make their own pattern, put a "pattern window" around the part that repeats, and turn it into claps and stomps or a pattern code (A, A, B). Expect giggles.
+The last math lesson of Pre-K 4 is a party. Your child has copied, extended and grown patterns all year (AB, then ABB, AAB, ABC). Today they start by catching a "party crasher" tile that spoils your pattern, then become the pattern designer: they make their own pattern, put a "pattern window" around the part that repeats, and turn it into claps and stomps or a pattern code (A, A, B). Expect giggles.
 
 ## Objective
 
@@ -15,7 +15,7 @@ Patterns are not a separate Kindergarten standard in the Common Core, but they a
 
 ## Materials
 
-- **pattern-tiles**: two or three colors and shapes, about 8 of each (for example red circles, blue squares, yellow stars)
+- **pattern-tiles**: two or three colors and shapes, 6 or 7 of each (for example red circles, blue squares, yellow stars)
 - A paper "pattern window": a strip of cardstock with a rectangle cut out, about the size of 3 tiles (or just frame with two hands)
 - **counters** (red and yellow) as a second material
 - Day 2: two-color cereal loops or dry pasta, a piece of yarn or string with tape wrapped around one end as a "needle", a strip of paper and crayons for a crown
@@ -62,7 +62,7 @@ Patterns are not a separate Kindergarten standard in the Common Core, but they a
 
 ### Wrap-up (1 min)
 **Say:** "Pattern party dance! Let's dance your pattern!" Put on music and dance it together (jump, jump, spin, jump, jump, spin).
-**Do:** Take a photo of your child's tile pattern for the end-of-K2 celebration.
+**Do:** Take a photo of your child's tile pattern for the end-of-Pre-K 4 celebration.
 
 ## Questions to ask
 
@@ -75,7 +75,7 @@ Patterns are not a separate Kindergarten standard in the Common Core, but they a
 ## Day 2: practice in a new format
 
 **Party crafts: pattern necklaces and crowns.**
-1. **Pattern necklace (6 min).** Give your child a bowl of two-color cereal (or pasta) and the yarn. **Say:** "Make a pattern necklace. Choose your pattern first: A B? A A B? Tell me your plan." Your child threads it. Every few pieces, stop and read it together: "orange, orange, purple..." Tie it and wear it.
+1. **Pattern necklace (6 min).** Give your child a bowl of two-color cereal (or pasta) and the yarn. **Say:** "Make a pattern necklace. Choose your pattern first: A B? A A B? Tell me your plan." Your child threads it. Every few pieces, stop and read it together: "orange, orange, purple..." Tie it and wear it at the table (off again for climbing and naps).
 2. **Pattern crown (4 min).** On a strip of paper, your child draws or stamps a pattern (shapes, stickers, fingerprints) all the way along. Tape it into a crown.
 3. **Same pattern, three ways (2 min).** **Say:** "Your necklace is A A B. Can you make A A B with your voice? With your hands? With toys?" Stretch goal: say it in letters, "A, A, B."
 

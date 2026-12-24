@@ -11,7 +11,7 @@ A numeral is the written sign for a number, the way a letter is the written sign
 
 ## Why it matters
 
-The Kindergarten standard K.CC.3 asks children to write numbers and to "represent a number of objects with a written numeral 0-20 (with 0 representing a count of no objects)." K2's job is the second part: reading 0 to 5 and linking each one to an amount. The Head Start framework expects children to match "a number of objects with a written numeral 0-5" by about age 5 [ELOF 2015]. Knowing what numerals mean, and not just their names, is part of the number sense that predicts math growth in school [Jordan et al. 2009]. Matching numerals to quick-look dot patterns joins this lesson to subitizing from Unit 1 [Clements 1999], and the expert math guide recommends teaching number in steps like these, from counting to numerals to comparing [Frye et al. 2013].
+The Kindergarten standard K.CC.3 asks children to write numbers and to "represent a number of objects with a written numeral 0-20 (with 0 representing a count of no objects)." Pre-K 4's job is the second part: reading 0 to 5 and linking each one to an amount. The Head Start framework expects children to match "a number of objects with a written numeral 0-5" by about age 5 [ELOF 2015]. Knowing what numerals mean, and not just their names, is part of the number sense that predicts math growth in school [Jordan et al. 2009]. Matching numerals to quick-look dot patterns joins this lesson to subitizing from Unit 1 [Clements 1999], and the expert math guide recommends teaching number in steps like these, from counting to numerals to comparing [Frye et al. 2013].
 
 ## Materials
 

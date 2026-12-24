@@ -66,7 +66,7 @@ About 10 minutes.
 
 **Say:** "Farid's puppy eats 3/4 cup of food a day. Farid says the puppy eats 5 cups in 2 1/2 days. Is Farid right? Estimate before you calculate."
 
-**Your child:** "No. Every day is less than 1 cup, so 2 1/2 days is less than 2 1/2 cups. 5 is way too much. 5/2 × 3/4 = 15/8 = 1 7/8 cups." Ask "What did Farid probably do?" (Multiplied 2 × 2 1/2, or added.)
+**Your child:** "No. Every day is less than 1 cup, so 2 1/2 days is less than 2 1/2 cups. 5 is way too much. 5/2 × 3/4 = 15/8 = 1 7/8 cups." Ask "What did Farid probably do?" (Perhaps doubled 2 1/2 instead of taking 3/4 of it.)
 
 ### Step 6. Write: a story for 1 1/4 × 2/5 (3 min)
 
@@ -143,7 +143,7 @@ Write a recipe: 2 cups flour, 2/3 cup milk, 1/4 cup butter, 1/2 teaspoon salt. B
 
 **You need:** a long strip of paper with a trail drawn from 0 to 10 miles, marked every 1/4 mile; a small toy for each player; speed cards 2, 3 and 4 miles per hour (three of each); time cards 1/4, 3/4, 1 1/4 and 1 1/2 hours (three of each); paper and a pencil
 
-Each player starts at 0 holding 2 time cards. On your turn, flip a speed card, then choose one of your time cards. Say an estimate, then multiply to find how far you hike (3 miles per hour for 1 1/4 hours is 3 × 5/4 = 15/4 = 3 3/4 miles) and move your toy. Draw a new time card. When a pile runs out, shuffle its used cards. You must land exactly on 10 to reach the summit; a move that would pass 10 means you stay put that turn. If the other player catches a wrong product, you go back to where you started that turn. First to the summit wins. The choice gets sharp near the top: 1 1/4 miles from the summit with a speed of 2, which time card do you play?
+Each player starts at 0 holding 2 time cards. On your turn, flip a speed card, then choose one of your time cards. Say an estimate, then multiply to find how far you hike (3 miles per hour for 1 1/4 hours is 3 × 5/4 = 15/4 = 3 3/4 miles) and move your toy. Draw a new time card. When a pile runs out, shuffle its used cards. The summit is anywhere from 9 1/2 to 10; a move that would pass 10 means you stay put that turn. If the other player catches a wrong product, you go back to where you started that turn. First to the summit wins. The choice gets sharp near the top: at 8 3/4 miles with a speed of 3, do you play 1/4 hour or 3/4 hour?
 
 ### Lemonade Scale-Up (10 min)
 

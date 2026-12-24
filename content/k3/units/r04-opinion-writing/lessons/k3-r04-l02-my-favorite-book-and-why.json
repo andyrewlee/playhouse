@@ -6,7 +6,7 @@
   "domain": "Reading, Writing, Speaking and Language",
   "week": 14,
   "standards": ["W.K.1", "L.K.2.a"],
-  "objective": "Your child names a book they like (the title), state their opinion with a reason ('My favorite book is ___. I like it because ___') through drawing, telling and writing, and they use a capital letter for the first word of their sentence and for the word I.",
+  "objective": "Your child names a book they like (the title), states their opinion with a reason ('My favorite book is ___. I like it because ___') through drawing, telling and writing, and they use a capital letter for the first word of their sentence and for the word I.",
   "objectiveChild": "I can tell my favorite book and why I like it, and start my sentence with a capital letter.",
   "durationMin": 15,
   "sessions": 2,
@@ -14,7 +14,7 @@
     "The read-aloud 'Two Book Reviews' (in this lesson)",
     "4 of your child's books from the shelf",
     "A small bag or backpack",
-    "Opinion writing frame (My favorite book is... I like it because...)",
+    "Primary writing paper with a picture box",
     "An index card or a strip of cereal box for the shelf card",
     "A red crayon",
     "A pencil",
@@ -25,7 +25,7 @@
     "Uppercase and lowercase letter cards (m, i, t, s)",
     "A pretend microphone (a hairbrush or spoon)"
   ],
-  "manipulatives": ["k3-pr-writing-frames", "k3-pr-letter-cards"],
+  "manipulatives": ["k3-pr-writing-paper", "k3-pr-letter-cards"],
   "vocabulary": [
     {"word": "title", "meaning": "The name of a book."},
     {"word": "because", "meaning": "The word that tells why."},
@@ -45,7 +45,7 @@
       "lookFor": "A title and a reason with because, such as 'My favorite book is Corduroy. I like it because he finds his button.'",
       "ifNotYet": "Practice the sentence aloud at bedtime for a few nights ('My favorite book tonight is ___ because ___') and do one more page with the capitals in a different color to trace, before the next lesson.",
       "standards": ["W.K.1", "L.K.2.a"],
-      "milestone": "3 of 4 correct, including telling your child's book and a reason."
+      "milestone": "3 of 4 correct, including telling their favorite book and a reason."
     },
     {
       "id": "k3-r04-l02-c2",
@@ -53,7 +53,7 @@
       "lookFor": "The I should be a capital (and it starts the sentence).",
       "ifNotYet": "Practice the sentence aloud at bedtime for a few nights ('My favorite book tonight is ___ because ___') and do one more page with the capitals in a different color to trace, before the next lesson.",
       "standards": ["W.K.1", "L.K.2.a"],
-      "milestone": "3 of 4 correct, including telling your child's book and a reason."
+      "milestone": "3 of 4 correct, including telling their favorite book and a reason."
     },
     {
       "id": "k3-r04-l02-c3",
@@ -61,7 +61,7 @@
       "lookFor": "At the start of a sentence, and for the word I.",
       "ifNotYet": "Practice the sentence aloud at bedtime for a few nights ('My favorite book tonight is ___ because ___') and do one more page with the capitals in a different color to trace, before the next lesson.",
       "standards": ["W.K.1", "L.K.2.a"],
-      "milestone": "3 of 4 correct, including telling your child's book and a reason."
+      "milestone": "3 of 4 correct, including telling their favorite book and a reason."
     },
     {
       "id": "k3-r04-l02-c4",
@@ -69,7 +69,7 @@
       "lookFor": "A capital I.",
       "ifNotYet": "Practice the sentence aloud at bedtime for a few nights ('My favorite book tonight is ___ because ___') and do one more page with the capitals in a different color to trace, before the next lesson.",
       "standards": ["W.K.1", "L.K.2.a"],
-      "milestone": "3 of 4 correct, including telling your child's book and a reason."
+      "milestone": "3 of 4 correct, including telling their favorite book and a reason."
     }
   ],
   "printablePdfs": ["printables/lessons/k3-r04-l02.pdf"],
@@ -104,7 +104,7 @@
         ]
       }
     ],
-    "manipulatives": ["k3-pr-writing-frames", "k3-pr-letter-cards"]
+    "manipulatives": ["k3-pr-writing-paper", "k3-pr-letter-cards"]
   },
   "interactive": {
     "screens": [

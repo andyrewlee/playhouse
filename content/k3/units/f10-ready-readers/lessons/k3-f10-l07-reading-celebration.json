@@ -9,7 +9,7 @@
     "RF.K.4",
     "RF.K.3.c"
   ],
-  "objective": "Your child celebrates a year of learning to read. On day 1 they review all 34 K3 heart words and choose and practice two or three favorite decodable books from F03 to F10 (The Fat Cat, Big Pig, Hop, Dog, Hop, Bud and the Bug, Meg the Red Hen, The Fox and the Hen, Jake and the Kite, The Ship). On day 2 they read them aloud to a guest audience, smoothly and with expression, and talk about why they picked them. This shows RF.K.4 (reading emergent texts with purpose and understanding) and RF.K.3c (reading high-frequency words by sight).",
+  "objective": "Your child celebrates a year of learning to read. On day 1 they review all 34 Kindergarten heart words and choose and practice two or three favorite decodable books from F03 to F10 (The Fat Cat, Big Pig, Hop, Dog, Hop, Bud and the Bug, Meg the Red Hen, The Fox and the Hen, Jake and the Kite, The Ship). On day 2 they read them aloud to a guest audience, smoothly and with expression, and talk about why they picked them. This shows RF.K.4 (reading emergent texts with purpose and understanding) and RF.K.3c (reading high-frequency words by sight).",
   "objectiveChild": "I can read my favorite books to someone and read all my heart words.",
   "durationMin": 15,
   "sessions": 2,
@@ -51,34 +51,34 @@
       "id": "k3-f10-l07-c1",
       "prompt": "Your child reads one page of a chosen book to the audience.",
       "lookFor": "Page read accurately and smoothly, with few or no errors.",
-      "ifNotYet": "Keep the missed heart words in a small daily pile and keep rereading favorite books together a few times a week. Then use the end-of-K readiness check in assessments/ to see exactly which skills to keep practicing before 1st grade.",
+      "ifNotYet": "Keep the missed heart words in a small daily pile and keep rereading favorite books together a few times a week. Then use the year-end check to see exactly which skills to keep practicing before 1st grade.",
       "standards": [
         "RF.K.4",
         "RF.K.3.c"
       ],
-      "milestone": "All 3 met. If not, note the missed heart words for summer practice and use the end-of-K readiness check in assessments/ to plan next steps."
+      "milestone": "All 3 met. If not, note the missed heart words for summer practice and use the year-end check to plan next steps."
     },
     {
       "id": "k3-f10-l07-c2",
       "prompt": "'What is this book about?'",
       "lookFor": "A sensible retell or main idea of the book.",
-      "ifNotYet": "Keep the missed heart words in a small daily pile and keep rereading favorite books together a few times a week. Then use the end-of-K readiness check in assessments/ to see exactly which skills to keep practicing before 1st grade.",
+      "ifNotYet": "Keep the missed heart words in a small daily pile and keep rereading favorite books together a few times a week. Then use the year-end check to see exactly which skills to keep practicing before 1st grade.",
       "standards": [
         "RF.K.4",
         "RF.K.3.c"
       ],
-      "milestone": "All 3 met. If not, note the missed heart words for summer practice and use the end-of-K readiness check in assessments/ to plan next steps."
+      "milestone": "All 3 met. If not, note the missed heart words for summer practice and use the year-end check to plan next steps."
     },
     {
       "id": "k3-f10-l07-c3",
       "prompt": "Heart word parade: count how many of the 34 cards your child reads quickly.",
       "lookFor": "30 or more of 34.",
-      "ifNotYet": "Keep the missed heart words in a small daily pile and keep rereading favorite books together a few times a week. Then use the end-of-K readiness check in assessments/ to see exactly which skills to keep practicing before 1st grade.",
+      "ifNotYet": "Keep the missed heart words in a small daily pile and keep rereading favorite books together a few times a week. Then use the year-end check to see exactly which skills to keep practicing before 1st grade.",
       "standards": [
         "RF.K.4",
         "RF.K.3.c"
       ],
-      "milestone": "All 3 met. If not, note the missed heart words for summer practice and use the end-of-K readiness check in assessments/ to plan next steps."
+      "milestone": "All 3 met. If not, note the missed heart words for summer practice and use the year-end check to plan next steps."
     }
   ],
   "printablePdfs": [

@@ -79,12 +79,12 @@ On day 2, play Trick Pile (below), where your child builds piles to fool you, th
 
 ### Worksheet: Count and Compare
 
-**How to run it:** The rows come in pairs. Read each one aloud. Your child counts each group, crossing off pictures as they go, and write how many. Then ask which group in the pair has more, and they circle the bigger number. If a big picture tempts them, ask "Did you count, or did you look?"
+**How to run it:** The rows come in pairs. Read each one aloud. Your child counts each group, crossing off pictures as they go, and writes how many. Then ask which group in the pair has more, and they circle the bigger number. If a big picture tempts them, ask "Did you count, or did you look?"
 
 **What is on the page (with answers):**
 
 1. Count the 3 elephants and write 3
-2. Count the 7 mouses and write 7
+2. Count the 7 mice and write 7
 3. Count the 8 trucks and write 8
 4. Count the 5 cars and write 5
 5. Circle the group with more: elephants or mice?   trucks or cars?
@@ -147,7 +147,7 @@ Be a sharing machine with a bad rule: "Same space means same amount." Put the 2 
 
 **You need:** a basket of big things (shoes, stuffed animals, pillows), a bowl of small things (buttons, pasta, toy cars), 10 pennies or snack pieces as points
 
-Two players take turns being the Tricker and the Guesser. The Tricker builds two piles, one of big things and one of small things, and tries to make the pile with fewer things look like more. The Guesser points to the pile they think has more, then count both to check. A right guess wins the Guesser a point; a wrong guess wins the Tricker a point. Swap jobs each round. The first to 5 points wins. The real choice is the Tricker's: how few big things can still fool the Guesser?
+Two players take turns being the Tricker and the Guesser. The Tricker builds two piles, one of big things and one of small things, and tries to make the pile with fewer things look like more. The Guesser points to the pile they think has more, then you both count to check. A right guess wins the Guesser a point; a wrong guess wins the Tricker a point. Swap jobs each round. The first to 5 points wins. The real choice is the Tricker's: how few big things can still fool the Guesser?
 
 ### Laundry Basket Count (4 min)
 

@@ -5,7 +5,7 @@
   "strand": "literacy",
   "domain": "Reading",
   "standards": ["RI.4.4", "RI.4.10"],
-  "objective": "Your child works out the meanings of science words such as evaporation, condensation and precipitation, and of school words used in every subject such as process, release and continuous, in a text about the water cycle. They use the clues authors leave: a meaning given in the sentence, an example, word parts, a heading and a glossary. They also read a grade 4 science text aloud.",
+  "objective": "Your child works out the meanings of science words such as evaporation, condensation and precipitation, and of school words used in every subject such as process, release and continuous, in a text about the water cycle. They use the clues authors leave: a meaning given nearby, an example, word parts, and the sentences before and after. They also read a grade 4 science text aloud.",
   "objectiveChild": "I can work out what science words and school words mean in a text, and tell which clue helped me.",
   "durationMin": 30,
   "sessions": 2,
@@ -70,7 +70,7 @@
           {"type": "problem", "text": "What is groundwater? How do the word parts help?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "After a storm, Arjun sees water rushing along the curb into a drain. What does the text call water like that? Which sentence helps you work it out?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "What does continuous mean in \"moves in a continuous loop\"? Use it in a sentence about something else.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Yuki's coach says, \"Release the ball at the top of your jump.\" The text says, \"Plants release it through tiny openings in their leaves.\" What does release mean in both sentences?", "answer": "box", "box_width": 1.6},
+          {"type": "problem", "text": "Yuki's coach says, \"Release the ball at the top of your jump.\" The text says that plants \"release it through tiny openings in their leaves.\" What does release mean in both sentences?", "answer": "box", "box_width": 1.6},
           {"type": "problem", "text": "Which of these are school words you could use in any subject: process, condensation, form, precipitation, release?", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Explain the whole water cycle in four sentences, using evaporation, condensation, precipitation and collection.", "answer": "lines", "lines": 4}
         ]

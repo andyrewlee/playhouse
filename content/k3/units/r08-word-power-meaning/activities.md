@@ -118,14 +118,14 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 **Materials**
 
-- Word meaning cards (shades of meaning) (printable `k3-pr-word-meaning-cards`: Word meaning cards)
+- The walking-word cards you wrote for lesson 4 (walk, march, tiptoe, stomp, strut, prance, stroll, creep, dash)
 - Paper and a crayon for a parade map
 
 **How to play**
 
-1. Your child is the parade planner. They pick five walking cards and lay them in order.
+1. Your child is the parade planner. They pick five walking cards (you read them aloud) and lay them in order.
 2. Together, draw a parade route through the house on paper: down the hall, past the sleeping cat, into the kitchen, around the table, to the couch.
-3. Your child decides which word goes with each part of the route and why: "Tiptoe past the cat so they stay asleep. Strut into the kitchen because we're the stars."
+3. Your child decides which word goes with each part of the route and why: "Tiptoe past the cat so it stays asleep. Strut into the kitchen because we're the stars."
 4. Your child leads the family parade, calling out each word, and everyone moves that exact way.
 5. At the end, the family says which part was the hardest to move in and why. Then try voice words for the cheers: whisper, say, shout.
 

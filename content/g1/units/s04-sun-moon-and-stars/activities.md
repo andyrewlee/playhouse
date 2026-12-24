@@ -10,7 +10,7 @@ The first game works on any day after lesson 2, rain or shine. The unit project 
 
 **Standards:** 1-ESS1-1, 1-ESS1-2
 
-**You need:** a calendar, two colors of pencil, 10 beans for each player
+**You need:** a calendar, two colors of pencil, 10 beans for each player and a bowl of 20 more for the pot
 
 On Sunday, each player makes three bets about the sky for the week, and writes them on the calendar: one about the sun or a shadow, one about the moon and one about daylight. For example: "On Wednesday at supper, my shadow will be longer than I am." "On Friday the moon will be more than half." "By Saturday the streetlight will come on sooner than it did today."
 

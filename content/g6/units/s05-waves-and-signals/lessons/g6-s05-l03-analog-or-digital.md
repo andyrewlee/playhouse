@@ -67,7 +67,7 @@ About 10 minutes.
 
 ### Step 4. Test: what do the boxes cost? (9 min)
 
-**Do:** Turn the mountain line into digital. Lay an 8 by 8 grid over it, and fill in each box that has mostly mountain below the line. Then try the same with boxes half that size.
+**Do:** Turn the mountain line into digital. On one of the tracings, rule lines 2 centimeters apart both ways to make a grid about 8 boxes wide, and fill in each box that is mostly below the line. Then try the same on another tracing with lines 1 centimeter apart.
 
 **Say:** "What did we lose? What did we gain?"
 

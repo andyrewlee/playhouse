@@ -12,7 +12,7 @@ These use what your child has learned in more than one lesson. Each of the first
 
 **You need:** 40 beans of two kinds (20 fish, 20 fruit), 10 paper tokens, paper, a pencil
 
-Each of you is an island. On each turn, yours has 4 hours to spend. On Reef Island, an hour gets 3 fish or 1 fruit. On Orchard Island, an hour gets 1 fish or 3 fruit. To get through a turn, each island must eat 3 fish and 3 fruit. Anything left over can be saved, up to 4 of each. Play two turns with no trade. (It can be done, but there's nothing to spare.) Then play four turns with trade. An island that has 4 extra beans may turn them in for a *tool*, which makes one good come in at 1 more per hour for the rest of the game. After six turns, count what you both have saved, as a team. How did trade change things? What would happen if the boat between you broke down?
+Each of you is an island. On each turn, yours has 4 hours to spend. On Reef Island, an hour gets 3 fish or 1 fruit. On Orchard Island, an hour gets 1 fish or 3 fruit. To get through a turn, each island must eat 3 fish and 3 fruit. Write down anything left over as savings, and put those beans back in the pile. Play two turns with no trade. (It can be done, but there's nothing to spare.) Then play four turns with trade. An island with 4 in savings may cross them off to buy a *tool*, which makes one good come in at 1 more per hour for the rest of the game. After six turns, count what you both have saved, as a team. How did trade change things? What would happen if the boat between you broke down?
 
 **Make it easier:** Skip the tools.
 

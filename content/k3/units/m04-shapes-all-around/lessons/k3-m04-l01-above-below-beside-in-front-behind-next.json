@@ -16,7 +16,8 @@
     "A kitchen chair",
     "A cracker to hide",
     "Position word cards",
-    "Crayons for the drawing page"
+    "Crayons for the drawing page",
+    "A toy car, paper and a pencil for the quick check"
   ],
   "manipulatives": ["k3-pr-position-cards"],
   "vocabulary": [
@@ -72,8 +73,8 @@
     },
     {
       "id": "k3-m04-l01-c6",
-      "prompt": "Put a teddy 3 squares in front of a toy car. Ask: 'Which arrows get the car to Teddy? How many?' Then ask where the car is now.",
-      "lookFor": "Your child lays 3 arrows the right way and says the car is next to (or in front of) Teddy.",
+      "prompt": "Draw a row of 5 boxes. Put a toy car in the first box and Teddy in the last. Ask: 'How many boxes should the car drive to stop next to Teddy? Draw an arrow for each one.' Drive it, then ask where the car is now.",
+      "lookFor": "Your child draws 3 arrows pointing toward Teddy and says the car is next to (or beside) Teddy.",
       "ifNotYet": "Play Teddy Says and Hide the Teddy for two more days, using in front of and behind most, before moving on to shapes.",
       "standards": ["PK.CS", "K.G.A.1"],
       "milestone": "At least 4 of 5 placements correct, and one correct description with a position word."
@@ -101,7 +102,7 @@
       {
         "type": "choose",
         "say": "Listen to the question and tap the right word. A bird flies high in the sky, over the tree. Is the bird above the tree or below the tree?",
-        "options": [{"picture": "bird", "text": "above"}, {"text": "below"}],
+        "options": [{"text": "above"}, {"text": "below"}],
         "answer": 0,
         "hints": [
           "Picture it in your head. Is it up high or down low? In front where you can see it, or at the back?",
@@ -111,7 +112,7 @@
       {
         "type": "choose",
         "say": "Your shoes are on your feet. Are your shoes above your head or below your head?",
-        "options": [{"text": "above"}, {"picture": "shoe", "text": "below"}],
+        "options": [{"text": "above"}, {"text": "below"}],
         "answer": 1,
         "hints": [
           "Picture it in your head. Is it up high or down low? In front where you can see it, or at the back?",

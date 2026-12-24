@@ -15,7 +15,7 @@ About 8 minutes.
 - Print Dead Air (below) in large type.
 - A ruler and a strip of paper about 30 centimeters long for a pacing line.
 - An index card, lined paper, a pencil, the lesson 1 plan and the writing folder.
-- For the Say it, mean it game, write six ordinary lines on slips ("Nice shoes." "I'm almost ready." "We should do this again sometime.") and six hidden meanings on other slips ("I'm jealous." "I'm stalling." "Never again.").
+- For the Say it, mean it game, write six ordinary lines on slips ("Nice shoes." "I'm almost ready." "We should do this again sometime." "You go first." "That's one way to do it." "Is it late already?") and six hidden meanings on other slips ("I'm jealous." "I'm stalling." "Never again." "I'm scared." "I'm impressed." "I'm bored.").
 
 ## Questions to ask
 

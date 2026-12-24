@@ -19,7 +19,7 @@ Kindergarten asks children to show taking away with objects, fingers and acting 
 - The `five-frame` mat: the fire truck's 5 seats, or the chef's tray with 5 spots.
 - A small cup or bowl: the "gone" cup. Things that leave the story go in here.
 - `numeral-cards` 0 to 5.
-- 5 real crackers or grapes for the warm-up.
+- 5 real crackers for the warm-up.
 - Day 2: 5 play-dough "muffins," or 5 toy foods, and a toy plate or tray.
 
 ## Before you start (2 minutes)
@@ -31,7 +31,7 @@ Kindergarten asks children to show taking away with objects, fingers and acting 
 ## Lesson script
 
 ### Warm-up: quick review (2 min)
-**Do:** Put 5 real crackers (or grapes) in a row on a plate and count them together. Then say "Close your eyes!" and quietly eat 2.
+**Do:** Put 5 real crackers in a row on a plate and count them together. Then say "Close your eyes!" and quietly eat 2.
 **Say:** "Open! Something happened to the chef's plate. What do you notice?"
 **Listen for:** "You ate some!" or "There's less!" **Say:** "I did! How many are left? How many did I eat?" Let them count the 3 left. If they say "5", count the plate again together, slowly.
 **Say:** "Last time, more came. Today some go away. First, an old one: 2 cars in the garage, and then 2 more drove in. How many now?"
@@ -81,7 +81,7 @@ Kindergarten asks children to show taking away with objects, fingers and acting 
 - **Ask, don't tell:** "When some go away, what do you think will happen to the number?" and "How do you know 3 are left?" Then count the muffins in the gone cup yourself and announce "2 left!" Ask "Is that right? Which ones should I count?"
 - **If your child is stuck:** "Put the ones that went away in the cup. Now count only the ones on the tray." Then "Bigger or smaller than before?" Act out one story with their hands in yours, then let them try the next one alone.
 - **When they get it right:** "Can you show the same story on your fingers?" Then try it somewhere new: at bath time, "4 ducks in the tub, 1 swam away. How many now?"
-- **Come back to it:** In a day or two, at snack time, ask "You had 5 grapes and ate 2. How many now?" without counters. Later in the week, ask your child to make up a take-from story for you.
+- **Come back to it:** In a day or two, at snack time, ask "You had 5 crackers and ate 2. How many now?" without counters. Later in the week, ask your child to make up a take-from story for you.
 
 ## Day 2: practice in a new format
 
@@ -146,5 +146,5 @@ at the start, and then, how many now, went away, take away, left, still there, f
 
 ## Off-screen and everyday
 
-- **At snack time:** "You have 4 grapes. And then you eat 1. How many now?" Eating is the best "take away."
+- **At snack time:** "You have 4 crackers. And then you eat 1. How many now?" Eating is the best "take away."
 - **Getting dressed:** "There are 3 socks on the bed. And then you put 2 on your feet. How many now?"

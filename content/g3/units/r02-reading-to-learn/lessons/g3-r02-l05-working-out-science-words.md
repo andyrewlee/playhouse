@@ -167,7 +167,7 @@ Your child writes a first guess for pressure on a sticky note, such as "a squeez
 
 ### Clue sentence swap (10 min)
 
-**You need:** index cards with tricky words on them (dormant, molten, ancient, fragile, enormous, glossary), pencils
+**You need:** index cards with a tricky word and its meaning on each (dormant: asleep, or not active; molten: melted by great heat; ancient: very, very old; fragile: easy to break; enormous: huge; glossary: a list of words and meanings at the back of a book), pencils
 
 Two players. Each turn, both players draw a word card in secret and write one sentence that uses the word with a clue in it. Choose your clue: a meaning after called or or is worth 1 point, a comparison with like is worth 2, and a clue from the sentence around the word ("The vase was so fragile it cracked when I touched it") is worth 3. Swap cards. If your partner works out your word's meaning, you score your clue's points and they score 1. If not, nobody scores. Play to 10. The choice: an easy clue for a sure point, or a harder one for more?
 

@@ -94,7 +94,7 @@ The pitch is a liquid. It is just an absurdly thick one. In a solid, each partic
 
 Here is the maddening part. Nobody saw any of the first eight drops fall. It takes nearly a decade for a drop to get ready and only a moment for it to let go. When the eighth drop was due, in the year 2000, a camera was pointed at it day and night. The power failed. By the time the camera came back on, the drop was gone.
 
-That drop had taken more than 12 years, longer than any before it. One idea is that air conditioning had been put into the building in the 1980s. A cooler room means slower molecules, and slower molecules make thicker pitch. You have probably seen the same thing happen to honey in a cold cupboard.
+That drop had taken more than 12 years, longer than any before it. One idea is that air conditioning had been put into the building after the seventh drop fell. A cooler room means slower molecules, and slower molecules make thicker pitch. You have probably seen the same thing happen to honey in a cold cupboard.
 
 In 2014 the ninth drop had come so far down that it was touching the eighth, which was still sitting in the beaker below. A professor decided to swap the beaker. But when he lifted the glass dome, the rest of the experiment came up with it, then dropped back down, and the ninth drop snapped off. So that one didn't fall by itself either.
 

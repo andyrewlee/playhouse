@@ -29,8 +29,8 @@
   "checks": [
     {
       "id": "g7-m08-l05-c1",
-      "prompt": "Draw two lines that cross. Label one angle (3x + 15)° and the angle next to it 105°. Say: 'Write and solve an equation for x. Then find all four angles.'",
-      "lookFor": "3x + 15 + 105 = 180, so 3x + 120 = 180, 3x = 60 and x = 20. The angle is 3(20) + 15 = 75 degrees, and the four angles are 75, 105, 75 and 105 degrees. Your child names the relationship (a linear pair, supplementary) and checks that 75 + 105 = 180.",
+      "prompt": "Draw two lines that cross. Label one angle (4x + 12)° and the angle next to it 108°. Say: 'Write and solve an equation for x. Then find all four angles.'",
+      "lookFor": "4x + 12 + 108 = 180, so 4x + 120 = 180, 4x = 60 and x = 15. The angle is 4(15) + 12 = 72 degrees, and the four angles are 72, 108, 72 and 108 degrees. Your child names the relationship (a linear pair, supplementary) and checks that 72 + 108 = 180.",
       "ifNotYet": "Before writing anything, have your child point to the angles and say the relationship out loud: 'These make a straight line, so they add to 180.' Then write that sentence as an equation. Do one figure a day for a week, then ask again.",
       "standards": ["7.G.B.5", "MP2"],
       "milestone": "All checks right on one day, with the relationship named and the angles checked."

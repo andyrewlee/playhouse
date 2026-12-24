@@ -135,7 +135,7 @@ Together, write numbered steps that a robot could follow to figure out a compoun
 
 **You need:** the cut puzzle pieces, face down in rows, plus cards for ball, flake, shoe and fish to add trouble
 
-On your turn, flip two pieces. If they make a real compound word, say it, say what it means with the frame, and keep the pair. Then flip again. If they don't make a word, turn them back over and your turn ends. Some pieces fit more than one partner (snow goes with man, ball, flake or shoe), so you have to choose: take snowball now, or remember where man is and hope to come back for it. When the table is empty, the player with the most pairs wins.
+On your turn, flip two pieces. If they make a real compound word, say it, say what it means with the frame, and keep the pair. Then flip again. If they don't make a word, turn them back over and your turn ends. Some pieces fit more than one partner (snow goes with man, ball, flake or shoe), so you have to choose: take snowball now, or remember where man is and hope to come back for it. When no two pieces left can make a word, the player with the most pairs wins.
 
 ### Compound word hunt (10 min)
 

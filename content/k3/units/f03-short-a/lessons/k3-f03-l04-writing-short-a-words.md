@@ -116,7 +116,7 @@ On day 2, warm up with one row each of a, c, t and m on the handwriting page. Th
 
 **You need:** writing paper, a pencil, the sound boxes
 
-Your child says four words, and you are a spelling robot that writes them, with bugs: ct for cat, mpa for map, man for pan, and one right, hat. They test each word by reading back exactly what the robot wrote, sound by sound ("c, t... there's no middle sound!"), then fixes it, using the sound boxes if they need them. Then they say a sentence, "I see a cat.", and the robot writes "I see acat" with no space and no dot. They test it and fix both bugs.
+Your child says four words, and you are a spelling robot that writes them, with bugs: ct for cat, mpa for map, man for pan, and one right, hat. They test each word by reading back exactly what the robot wrote, sound by sound ("c, t... there's no middle sound!"), then fix it, using the sound boxes if they need them. Then they say a sentence, "I see a cat.", and the robot writes "I see acat" with no space and no dot. They test it and fix both bugs.
 
 > **Say:** “Beep. I wrote your words. Test them by reading back exactly what I wrote. Did I get every sound? Which letter is wrong or missing? Fix my bug.”
 

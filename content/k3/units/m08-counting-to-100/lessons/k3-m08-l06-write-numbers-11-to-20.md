@@ -69,7 +69,7 @@ Five minutes. On a scrap of paper write a pretend shopping list: "muffins 41". P
 
 > **Say:** "Count this pile onto the frames. How many? Write it on the note. Which number goes first?"
 
-**Your child says or does:** They count, say "eighteen" and writes 18. Finish by looking at all their notes together: "What's the same about every number you wrote today?" They say: "They all start with 1!"
+**Your child says or does:** They count, say "eighteen" and write 18. Finish by looking at all their notes together: "What's the same about every number you wrote today?" They say: "They all start with 1!"
 
 ## Day 2: Practice
 

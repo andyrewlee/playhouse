@@ -86,7 +86,7 @@ Finally, we sat down to eat. I put extra syrup on my lopsided pancake, and it ta
 
 **Say:** "Slow down in the middle box. That's the exciting part, so it gets the most sentences. Now, does your ending tell how it turned out or how you feel about it now?"
 
-**Your child:** Writes six to ten sentences. If it ends "The end," ask "Why is this shell still on your shelf?" The answer is the ending: "I keep it so I remember the wave that almost won."
+**Your child:** Writes six to ten sentences. If time runs out, stop after a box and finish later in the day. If it ends "The end," ask "Why is this shell still on your shelf?" The answer is the ending: "I keep it so I remember the wave that almost won."
 
 ## Day 2: Practice
 

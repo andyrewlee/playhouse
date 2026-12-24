@@ -119,9 +119,7 @@ Hand your child the flashlight: it doesn't turn on. They call the help desk (you
 |---|---|---|
 | Whines, cries or grabs when stuck | The feeling comes before the words | Name the feeling, then the words: "You're frustrated. You can say, Help me, please." Help as soon as the words come. |
 | Says a statement instead of a question ("I want to know the truck") | Question forms are still growing | Say it back as a question: "What is the truck called? Great question!" |
-
 | Answers a where question with a thing | Question words are easy to mix | "Where means a place. Where does the chef work? In a ..." (bakery). |
-
 | Names the person talked about, not the one talking ("Val!" for "Chef Zane gives Val a muffin") | Both names are in the line | Read just the spoken words in the speaker's voice: "Whose voice was that?" |
 
 ## Check for understanding

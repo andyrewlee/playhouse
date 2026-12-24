@@ -10,7 +10,7 @@ The first game fits any day after lesson 1, and it's a good one for the car. The
 
 **Standards:** 1-LS1-1, 1-LS1-2
 
-**You need:** nothing, or 10 beans to keep score
+**You need:** about 30 beans to keep score, or a pencil and paper in the car
 
 One player thinks of an animal or a plant, and says one thing that a part of it *does*, without naming the part: "I have something that scoops up fish." The other player may ask up to four questions that can be answered with yes or no, and may guess at any time.
 

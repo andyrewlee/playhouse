@@ -75,11 +75,11 @@ About 10 minutes.
 
 **Your child:** "4(x + 3). A square has 4 equal sides, so each side is x + 3 inches." Measure the whole string, then one side of the square. One side is a quarter of the whole, just as 4(x + 3) promised.
 
-**Do:** Then tell a story: "Five friends each pay x dollars for a pizza share and $2 for a drink. The total is 5x + 10." Your child factors it and says what each part means. (5(x + 2): 5 friends, each paying x + 2 dollars.)
+**Do:** Then tell a story: "Six friends each pay x dollars for a pizza share and $3 for a drink. The total is 6x + 18." Your child factors it and says what each part means. (6(x + 3): 6 friends, each paying x + 3 dollars.)
 
-**Say:** "Both forms are equal. When would you want 5x + 10, and when 5(x + 2)?"
+**Say:** "Both forms are equal. When would you want 6x + 18, and when 6(x + 3)?"
 
-**Your child:** "5x + 10 shows the total for pizza and for drinks. 5(x + 2) shows what one person pays."
+**Your child:** "6x + 18 shows the total for pizza and for drinks. 6(x + 3) shows what one person pays."
 
 ## Day 2: Practice
 

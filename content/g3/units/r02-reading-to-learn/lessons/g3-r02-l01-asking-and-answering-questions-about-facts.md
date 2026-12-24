@@ -172,4 +172,4 @@ The bat closes their eyes; the moth holds the toy. Each time the bat says "Squea
 
 ## Connect to life
 
-When a sign at the zoo says a giraffe's tongue is about 20 inches long, ask your child "Which words told you that?" At dinner, when someone announces a "fact" they heard, play a quick round: "Prove it or bluff? Where could we check?" On library day, bring the leftover bat question from Step 5 and hunt for its answer together.
+When a sign at the zoo says a giraffe's tongue is about 20 inches long, ask your child "Which words told you that?" At dinner, when someone announces a "fact" they heard, play a quick round: "Prove it or bluff? Where could we check?" On library day, bring the leftover bat question from Step 5 and hunt for its answer together. One rule to say out loud: if you ever find a real bat, indoors or on the ground, nobody touches it, because a few bats carry a serious sickness called rabies. Your child gets a grown-up, and the grown-up calls animal control.

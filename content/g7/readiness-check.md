@@ -2,13 +2,13 @@
 
 ## What this is for
 
-At the end of Grade 7, this check answers one question: is your child ready for 8th grade, and if a few things are still wobbly, what should you go back to? It looks at all 113 Common Core Grade 7 standards (37 math, 66 English language arts and 10 for reading in science and technical subjects) in 148 short items, done one-on-one over 7 days. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
+At the end of Grade 7, this check answers one question: is your child ready for 8th grade, and if a few things are still wobbly, what should you go back to? It looks at all 113 Common Core Grade 7 standards (37 math, 66 English language arts and 10 for reading in science and technical subjects) in 148 short items, done one-on-one over 7 days. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal. Science and history aren't in it: each of those units ends with its own check.
 
 **When:** after the last units, or whenever your child has finished Grade 7. Spread the 7 days over two weeks or so, one day of the check at a time. If you need another day or two, take it.
 
 ## How to split it
 
-Today gives this check 7 days: 3 for the math, after the last math unit, and 4 for the English, after the last English unit. Most items at this grade take 2 to 4 minutes, because your child shows how they know, so plan on about an hour a day. If that is too long, stop after 40 minutes and finish that day's items the next day.
+Today gives this check 7 days: 3 for the math, after the last math unit, and 4 for the English, after the last English unit. Most items at this grade take 2 to 4 minutes, because your child shows how they know, so plan on about an hour for a math day, and up to two hours for an English day, which has long texts to read as well. Split any day over two or three sittings: stop after 40 minutes and finish that day's items the next day.
 
 - **Math day 1:** items 1 to 20 (unit rates, percents, and positive and negative numbers).
 - **Math day 2:** items 21 to 37 (expressions, equations, inequalities and geometry).

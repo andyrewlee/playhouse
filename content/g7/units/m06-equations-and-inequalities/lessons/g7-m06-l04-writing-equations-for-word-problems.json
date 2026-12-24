@@ -76,8 +76,8 @@
       {"type": "show", "say": "A gym charges a 25 dollar fee plus 12 dollars 50 a month. Pat paid 112 dollars 50. Let m be the number of months.", "show": [{"text": "12.5m + 25 = 112.5"}, {"text": "12.5m = 87.5"}, {"text": "m = 7 months"}]},
       {
         "type": "choose",
-        "say": "A plumber charges a $45 visit fee plus $62.50 an hour. The bill is $232.50. If h is the number of hours, which equation fits?",
-        "options": [{"text": "45h + 62.5 = 232.5"}, {"text": "62.5(h + 45) = 232.5"}, {"text": "62.5h − 45 = 232.5"}, {"text": "62.5h + 45 = 232.5"}],
+        "say": "A plumber charges a $40 visit fee plus $57.50 an hour. The bill is $212.50. If h is the number of hours, which equation fits?",
+        "options": [{"text": "40h + 57.5 = 212.5"}, {"text": "57.5(h + 40) = 212.5"}, {"text": "57.5h − 40 = 212.5"}, {"text": "57.5h + 40 = 212.5"}],
         "answer": 3,
         "hints": [
           "Which amount is charged once, and which is charged for every hour?",
@@ -86,12 +86,12 @@
       },
       {
         "type": "choose",
-        "say": "Solve 62.5h + 45 = 232.5 to find the number of hours.",
-        "options": [{"text": "h = 4.44"}, {"text": "h = 3.72"}, {"text": "h = 3"}, {"text": "h = 187.5"}],
+        "say": "Solve 57.5h + 40 = 212.5 to find the number of hours.",
+        "options": [{"text": "h = 4.39"}, {"text": "h = 3.7"}, {"text": "h = 3"}, {"text": "h = 172.5"}],
         "answer": 2,
         "hints": [
-          "Take away the visit fee first. What is 232.5 minus 45?",
-          "62.5h = 187.5. How many groups of 62.5 make 187.5?"
+          "Take away the visit fee first. What is 212.5 minus 40?",
+          "57.5h = 172.5. How many groups of 57.5 make 172.5?"
         ]
       },
       {

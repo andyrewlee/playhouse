@@ -29,6 +29,7 @@ This check covers: **PK.CS** (Program-level computer science goal (not a Common 
 - ☐ A red and a green paper circle (or crayons)
 - ☐ An apple, a toy car and a red ball
 - ☐ 9 small objects, some red and some not red
+- ☐ 5 blocks, some red, and 5 counters with 2 cups (for the last two items)
 - ☐ 3 kinds of small objects (for example 6 blocks, 3 cars, 8 crayons)
 - ☐ Sorting mats (printable `k3-pr-sorting-mats`)
 
@@ -279,42 +280,42 @@ Tick the score as you go.
 ## Unit check: If not yet
 
 **PK.CS** (Secure (mastered): 9 or more of 11 points, with no item at 0 (about 80%).)
-- Revisit: k3-c01-l01, k3-c01-l02, k3-c01-l03, k3-c01-l07
+- Revisit: k3-c01-l01, k3-c01-l02, k3-c01-l03, k3-c01-l04, k3-c01-l05, k3-c01-l07, k3-c01-l08
 - Robot grown-up: your child lays homemade arrow cards on the floor and you walk them exactly, including any bug.
 - Repeat and fix: clap or hop patterns where your child says the short program ('jump 3 times'), and the red ball robot game for teaching with examples.
 - Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.
 
-**SL.K.6** (Secure (mastered): 4 or more of 4 points, with no item at 0 (about 80%).)
+**SL.K.6** (Secure (mastered): all 4 points.)
 - Revisit: k3-c01-l01
 - Robot sandwich: your child tells you how to make a snack, and you do exactly what they say.
 - Morning algorithm cards: put 4 picture cards (k3-pr-picture-cards) in order and say each step to a stuffed animal.
 - Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.
 
-**K.G.A.1** (Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%).)
+**K.G.A.1** (Secure (mastered): all 3 points.)
 - Revisit: k3-c01-l02, k3-c01-l03
 - Hide and tell: hide a toy and give position clues (behind the couch, under the table); then your child gives the clues.
 - Position cards (k3-pr-position-cards): your child places a toy where each card says.
 - Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.
 
-**K.CC.B.5** (Secure (mastered): 4 or more of 4 points, with no item at 0 (about 80%).)
+**K.CC.B.5** (Secure (mastered): all 4 points.)
 - Revisit: k3-c01-l02, k3-c01-l04
 - Program length: build programs of 5 to 12 arrow cards and count the steps before you run them.
 - Loop band: 'Repeat 5 times: hop!' with counters (k3-pr-counters) to keep track of each hop.
 - Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.
 
-**K.MD.B.3** (Secure (mastered): 4 or more of 4 points, with no item at 0 (about 80%).)
+**K.MD.B.3** (Secure (mastered): all 4 points.)
 - Revisit: k3-c01-l05, k3-c01-l06, k3-c01-l07
 - Sorting machine on sorting mats (k3-pr-sorting-mats): sort by a rule, count each group, say which has more.
 - Picture graph (k3-pr-graph-mat): put objects in columns one per square and ask most and fewest.
 - Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.
 
-**RF.K.2a** (Secure (mastered): 4 or more of 4 points, with no item at 0 (about 80%).)
+**RF.K.2a** (Secure (mastered): all 4 points.)
 - Revisit: k3-c01-l08
 - Finish the line: say familiar rhymes and stop before the last word.
 - Rhyme cards (k3-pr-syllable-rhyme-cards): find the pairs that rhyme.
 - Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.
 
-**SL.K.3** (Secure (mastered): 4 or more of 4 points, with no item at 0 (about 80%).)
+**SL.K.3** (Secure (mastered): all 4 points.)
 - Revisit: k3-c01-l08
 - Catch the guessing machine: say silly 'facts' in a robot voice; your child says 'Let's check!' and asks how.
 - Fuzzy robot: give unclear commands ('Put it there') and praise every clarifying question.

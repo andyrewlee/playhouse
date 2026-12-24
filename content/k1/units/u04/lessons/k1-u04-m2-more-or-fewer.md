@@ -63,7 +63,7 @@ Open the app and sit beside your child. They tap the plate with more, watch the 
 
 *Likely:* your child pushes one plate's snacks into a long line and says that one has more. **Say: "It got longer! Did it get more? Let's give them partners."**
 
-**Printable.** Your child colors the plate with more in each row, then you check together with finger partner lines.
+**Printable.** Your child marks the side with more in each row, then you check together with finger partner lines. The small group is drawn bigger, so ask "how many," not "how big."
 
 **Real things.** End at the table: **Say: "Who has more spoons, you or me?"** Look, then match them up.
 

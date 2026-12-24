@@ -89,8 +89,8 @@ On day 2, warm up with 4 oral swaps. Build a second tile chain: pin, pan, pen, p
 
 **What is on the page (with answers):**
 
-1. Say hat. Change /a/ to /o/. Circle the new word. (pictures: hut, hot, hat)
-2. Say cat. Change /t/ to /p/. Circle the new word. (pictures: cap, cat, cup)
+1. Say hat. Change /a/ to /o/. Circle the new word. (pictures: hut, hot, hat) Answer: hot.
+2. Say cat. Change /t/ to /p/. Circle the new word. (pictures: cap, cat, cup) Answer: cap.
 3. Read the word. Look at every letter. Draw a line to the picture. (left: pan, pen, pin; right: pen (picture), pin (picture), pan (picture))
 4. Read the word. Draw a line to the picture. (left: hop, hot, top; right: top (picture), hop (picture), hot (picture))
 5. Picture: cup, 3 sound boxes (c-u-p)

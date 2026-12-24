@@ -23,11 +23,11 @@ At one lesson a week the unit takes about four weeks, plus the project and the c
 
 ## Materials for the unit
 
-- A string 4 and a half meters long, a meter stick, about 60 small cards, tape
+- A string 4 and a half meters long, a meter stick, about 60 small cards, about 100 paper squares for the fish in lesson 4, tape
 - 2 whole chicken wings, dark paper, pencils in four colors
 - Two busy pieces of cloth or wrapping paper, a hole punch, colored paper
 - Tweezers, a spoon, a clothespin, chopsticks, rice, beans, marbles
-- A die, a calculator, coins, graph paper
+- A die, a calculator, about 40 coins, a timer, a box lid or tray, graph paper
 - A screen for the embryo pictures in lesson 2
 
 ## How you'll know it's working

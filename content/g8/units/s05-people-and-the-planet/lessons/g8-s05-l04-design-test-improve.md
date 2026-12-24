@@ -27,7 +27,7 @@ About 15 minutes. This lesson is wet, so use the kitchen floor, a bathtub or the
 - A roasting pan or a long plastic storage box, propped up on a book at one end. The low end hangs over a tub or the sink, or the water collects there.
 - A 1-quart pitcher, and a way to pour slowly.
 - Trash: 40 small floating pieces, such as 10 beads or bits of straw, 10 scraps of plastic bag, 10 balls of foil and 10 bits of foam or cork.
-- Fish: 10 grains of dry rice or small lentils that must get through.
+- Fish: 10 grains of dry rice or small lentils that must get through. Pour a quart through the empty river first. If the rice settles and stays, prop the pan higher until it washes through.
 - Trap materials: a mesh produce bag, craft sticks, foil, straws, string, modeling clay and tape.
 - A timer, towels, and a strainer so that no trash goes down your own drain.
 

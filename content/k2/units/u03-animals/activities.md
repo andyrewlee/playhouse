@@ -1,6 +1,6 @@
 # Unit 3 activities: Animals
 
-Hands-on games for Day 3 of each lesson, for the review days in week 12, and for any time your child wants more. Each one takes 10 to 15 minutes and uses household things plus the K2 printables. Pick what fits your day; you don't need to do them all. Day 3 is the most playful step of each lesson: your child gets more room to lead while the same skill is practiced in a new way [Zosh et al. 2018; Weisberg et al. 2016].
+Hands-on games for Day 3 of each lesson, for the review days in week 12, and for any time your child wants more. Each one takes 10 to 15 minutes and uses household things plus the Pre-K 4 printables. Pick what fits your day; you don't need to do them all. Day 3 is the most playful step of each lesson: your child gets more room to lead while the same skill is practiced in a new way [Zosh et al. 2018; Weisberg et al. 2016].
 
 Sounds are written between slashes. Say them pure: "mmm," "sss," "hhh," and short, crisp "d," "g," "t," "p" with no "uh."
 
@@ -11,17 +11,17 @@ Sounds are written between slashes. Say them pure: "mmm," "sss," "hhh," and shor
 **Skill:** First sounds and the new letter sounds (k2-u03-l01, k2-u03-l02, k2-u03-l03)
 **Standards:** RF.K.2.d, RF.K.3.a
 **Time:** 10 to 15 minutes
-**You need:** 8 toy animals or picture cards (from `picture-cards`: mouse, seal, tiger, pig, cat, dog, duck, goat, hen, octopus), a basket for each explorer, letter cards m s t d g h laid on a blanket as "base camp"
+**You need:** 8 toy animals or picture cards (from `picture-cards`: mouse, monkey, seal, tiger, pig, cat, dog, duck), a basket for each explorer, letter cards m s t p c d laid on a blanket as "base camp"
 
 **How to play:**
 1. Before the game, hide the animals around one room or the yard, each one partly showing.
 2. **Say:** "We're explorers on a sound safari! Take turns. On your turn, choose a spot to search. If you find an animal, say its name and catch its first sound, and it goes in your basket."
-3. When your child finds one, **Say:** "Who did you find? What's the first sound?" **Listen for:** "Duck, /d/!" On your own turns, find animals too, and once say "Goat, /t/!" so your child can catch the mistake.
+3. When your child finds one, **Say:** "Who did you find? What's the first sound?" **Listen for:** "Duck, /d/!" On your own turns, find animals too, and once say "Cat, /t/!" (its last sound) so your child can catch the mistake.
 4. When every animal is found, walk to base camp. Each explorer unpacks their basket, putting every animal beside the letter for its first sound.
 5. Count the baskets. **Say:** "Who found more?" The explorer with more animals hides them for the next round. **Say:** "Which letter has the most animals?" (A little math sneaks in.)
 
 **Make it easier:** Use only animals and things that start with stretchy sounds (mouse, monkey, seal, and a toy nest or a nose for /n/). Ask "Is it /m/ or /s/?"
-**Make it harder:** No pictures: whisper an animal name and your child names the first sound and runs to the letter. Add o and h animals (octopus, otter, hen, horse, hippo).
+**Make it harder:** No pictures: whisper an animal name and your child names the first sound and runs to the letter. After lesson 3, add o, g and h animals and their letters (octopus, otter, goat, hen, hippo).
 **Why it works:** Finding, saying and sorting in a new place gives the first-sound skill another day and another setting, which helps it stick [Vlach & Sandhofer 2012].
 
 ---
@@ -133,17 +133,17 @@ Sounds are written between slashes. Say them pure: "mmm," "sss," "hhh," and shor
 
 **Skill:** Five frames, 0 to 5; how many filled and empty (k2-u03-l05)
 **Time:** 10 minutes
-**You need:** an egg carton cut into a row of 5 cups (or the `five-frame` mat), 5 small toy animals or pom-poms or animal crackers, `numeral-cards` 0 to 5, a `five-frame` mat or a drawn row of 5 boxes for each player, 10 buttons or coins as "barn tickets"
+**You need:** an egg carton cut into a row of 5 cups (or the `five-frame` mat) and a small towel for a lid, 5 small toy animals or pom-poms or animal crackers, `numeral-cards` 0 to 5, a `five-frame` mat or a drawn row of 5 boxes for each player, 10 buttons or coins as "barn tickets"
 
 **How to play:**
 1. **Say:** "This is the Egg Carton Barn. It has 5 stalls. One animal in each stall, starting at this end."
-2. Take turns being farmer and visitor. The farmer draws a numeral card in secret, fills the barn to match and closes the lid.
-3. The visitor gets one peek: open the lid, look for about 2 seconds, close it. **Say:** "How many animals? How do you know?" **Listen for:** "3, because 2 are empty."
+2. Take turns being farmer and visitor. The farmer draws a numeral card in secret, fills the barn to match and covers it with the towel.
+3. The visitor gets one peek: lift the towel, look for about 2 seconds, cover it again. **Say:** "How many animals? How do you know?" **Listen for:** "3, because 2 are empty."
 4. Open up and check. A right answer earns the visitor one barn ticket, placed on their own five frame, left to right. Before peeking, the visitor may choose a "long look" (5 seconds), but then a right answer earns no ticket.
 5. When you are the visitor, get one wrong ("4!" for 3) and let your child prove it.
 6. The first player to fill their five frame with tickets wins. **Say:** "Full! How many tickets?" **Listen for:** "5" without counting.
 
-**Make it easier:** Leave the lid open; let your child count. Use only 1 to 3 and 5.
+**Make it easier:** Leave the towel off; let your child count. Use only 1 to 3 and 5.
 **Make it harder:** Use two egg-carton barns side by side (a ten frame). "One full barn and 2 more: how many?"
 **Why it works:** The five frame shows each number as part of 5, so your child can see amounts at a glance, a key step on the early math path [Clements & Sarama 2014].
 **Safety:** Pom-poms, buttons and small snacks are choking hazards for younger siblings.

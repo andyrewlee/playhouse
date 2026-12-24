@@ -12,7 +12,7 @@ Last unit your child learned that fractions can only be added when the pieces ar
 
 About 5 minutes.
 
-- A plastic cup for a cash box, 10 dimes and 30 pennies.
+- A plastic cup for a cash box, 10 dimes and 40 pennies.
 - Five index cards, each a "sale" written as coins and as a sum: 3 dimes and 4 pennies (3/10 + 4/100), 2 dimes and 5 pennies (2/10 + 5/100), 1 dime and 9 pennies (1/10 + 9/100), 4 dimes and 3 pennies (4/10 + 3/100), and one with no coins: 6/10 + 25/100.
 - Two hundredths grids (10 by 10 squares), colored pencils in two colors, paper and a pencil.
 - Teddy, a stuffed animal, for Step 5.
@@ -135,7 +135,7 @@ Write Teddy's steps on the card: "1. Add the top numbers. 2. Write 100 on the bo
 
 **You need:** a bag or sock with 9 dimes and 9 pennies, paper and a pencil for each player
 
-Each game is three grabs per player. On your turn, reach into the bag without looking and pull out up to 4 coins. Write the grab as tenths plus hundredths, then the middle step and the total (2/10 + 2/100 = 20/100 + 2/100 = 22/100), Then choose: keep it and add it to your running score, or score nothing this turn. Put the coins back in the bag either way. After everyone has had three turns, the player closest to 100/100 without going over wins. A big grab early feels great, but it can push you over on your last turn.
+Each game is three grabs per player. On your turn, reach into the bag without looking and pull out up to 4 coins. Write the grab as tenths plus hundredths, then the middle step and the total (2/10 + 2/100 = 20/100 + 2/100 = 22/100). Then choose: keep it and add it to your running score, or score nothing this turn. Put the coins back in the bag either way. After everyone has had three turns, the player closest to 100/100 without going over wins. A big grab early feels great, but it can push you over on your last turn.
 
 ### Make the Target (8 min)
 

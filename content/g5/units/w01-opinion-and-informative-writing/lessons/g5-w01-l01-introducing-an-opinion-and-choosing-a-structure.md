@@ -16,7 +16,7 @@ About 10 minutes.
 - Four job cards, one on each index card: "Get the squeaky park swing fixed." "Hamster or fish for our first pet?" "Why the library is the best place in town." "Get a new shed lock, because ours rusted shut."
 - Three structure cards: Reasons (praise one thing), Problem and solution (fix something), Comparing two choices (pick one of two).
 - Three cereal bowls, and eight paper slips with the hamster ideas from Step 3.
-- Six cards with the walking school bus ideas for Day 2, item 6.
+- Six cards with the walking school bus ideas for Day 2, item 6 (the ideas are printed on the Day 2 page). A walking school bus is a group of children who walk to school together with a grown-up.
 - Two highlighters, sticky notes, lined paper, a pencil and a writing folder.
 
 ## Questions to ask

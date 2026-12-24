@@ -27,7 +27,7 @@ Plan on two sessions of about 20 minutes for each lesson: day 1 teaches, day 2 p
 - A crunchy snack such as popcorn, if you like (lesson 4)
 - Two old socks to make puppets (lesson 5)
 - 4 to 6 books from home or the library, some stories and some about real things (lesson 6 and the unit check)
-- An ice cube and a spoonful of sugar or salt, and yarn or string for two overlapping circles (lesson 7)
+- An ice cube and about 3 spoonfuls of sugar or salt, and yarn or string for two overlapping circles (lesson 7)
 - A die, a small cup of dried beans and a handful of buttons for game points
 - A sheet of paper for the unit check picture
 

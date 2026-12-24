@@ -12,7 +12,7 @@ News stories, sports pages and science reports describe change in percents: pric
 
 About 10 minutes.
 
-- Gather about 40 building bricks of one size, such as LEGO (checkers, poker chips or crackers stack just as well).
+- Gather about 50 building bricks of one size, such as LEGO (checkers, poker chips or crackers stack just as well).
 - Write on index cards: "A town of 2,400 grows 15%", "After a 30% increase there are 520 students" and "From 5 to 20".
 - Have graph paper, a pencil, a calculator for checking and a tape measure if you want to check heights.
 
@@ -50,7 +50,7 @@ About 10 minutes.
 
 ### Step 3. Flip: take the same bricks off (8 min)
 
-**Do:** Go back to the 25-brick tower and take the 5 bricks off.
+**Do:** Go back to the 25-brick tower (build it again if you used its bricks) and take the 5 bricks off.
 
 **Say:** "Same 5 bricks. Is it a 25% decrease?"
 

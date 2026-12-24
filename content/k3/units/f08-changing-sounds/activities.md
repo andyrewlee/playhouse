@@ -116,7 +116,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 **Make it easier:** Use only 'at' and 'an', and say the new sound slowly.
 
-**Make it harder:** Add a sound to the end of a word: 'he' to 'hen', 'see' to 'seed', 'bee' to 'beet'.
+**Make it harder:** Add a sound to the end of a word: 'he' to 'heat', 'see' to 'seed', 'bee' to 'beet'.
 
 ## Vowel Bucket Toss
 
@@ -185,7 +185,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 - Paper plates
 - Crayons
-- Yarn or string
+- Craft sticks and tape
 - Decodable mini-books (The Fox and the Hen) (printable `k3-pr-decodable-books`: Decodable mini-books)
 
 **How to play**
@@ -204,7 +204,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 **Make it harder:** Your child reads both parts with different voices.
 
-**Safety:** You cut the eye holes. Do not tie the string around your child's neck.
+**Safety:** You cut the eye holes. Check that your child can see through them before they run about.
 
 ## Paper Word Chain
 
@@ -224,12 +224,12 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 1. Write 'cat' on a strip and loop it into a chain link.
 2. Your child changes the middle or the last sound to make a new word and writes it on a new strip: 'can'.
 3. Your child loops it through the first link and tapes it, then says which spot changed.
-4. Keep going: cat, can, pan, pin, pit, pot, hot. Add a link each day this week.
+4. Keep going: cat, can, cap, cup, cut, cot, cop. Add a link each day this week.
 5. Hang the chain across your child's doorway. Each time they walk under it, they read three links from where they left off.
 
 **What your child learns:** They change the middle or last sound in a word to make a new word. (RF.K.2e, RF.K.3d)
 
-**Words your child reads themselves:** cat, can, pan, pin, pit, pot, hot
+**Words your child reads themselves:** cat, can, cap, cup, cut, cot, cop
 
 **Make it easier:** Change only the first sound.
 

@@ -123,7 +123,7 @@ You play a robot that follows steps exactly. Write the robot's steps for the jui
 ## Quick check
 
 1. "There are 7 packs of yogurt with 4 cups in each pack. The family eats 9 cups. How many cups are left?" **Answer:** 7 × 4 = 28, 28 - 9 = 19 cups
-2. "6 friends share 48 stickers equally. Then each friend gets 3 more. How many stickers does each friend have now?" **Answer:** 48 ÷ 6 = 8, 8 + 3 = 11 stickers
+2. "7 friends share 42 stickers equally. Then each friend gets 5 more. How many stickers does each friend have now?" **Answer:** 42 ÷ 7 = 6, 6 + 5 = 11 stickers
 3. "Tickets cost 6 dollars each. Dad buys 4 tickets and pays with 30 dollars. How much change does he get?" **Answer:** 6 × 4 = 24, 30 - 24 = 6 dollars
 
 **Mastery:** 2 of 3 correct, and your child can name the operation for each step. If not yet, act out one story a day with bowls and an operation card for each step, then check again.

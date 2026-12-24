@@ -13,7 +13,7 @@ With whole numbers, a number with more digits is always bigger, so many children
 About 10 minutes.
 
 - An index card with four decimals written in a square: 0.4, 0.40, 0.45, 0.04.
-- 10 dimes and 20 pennies, two hundredths grids and colored pencils.
+- 10 dimes and 30 pennies, two hundredths grids and colored pencils.
 - Index cards with pairs, one pair per card: 0.6 and 0.58, 0.5 and 0.45, 0.07 and 0.7, 0.3 and 0.30, 0.82 and 0.8, 0.19 and 0.2.
 - Three small cards with the signs >, = and <.
 - The floor tape from last lesson, still marked in tenths, or a paper line from 0 to 1.

@@ -48,7 +48,7 @@
     },
     {
       "id": "g5-m09-check-06",
-      "prompt": "Draw an L-shaped solid made of a box 5 by 4 by 2 units beside a box 3 by 4 by 2 units. Say: 'What is the volume of the whole solid?'",
+      "prompt": "Draw an L-shaped solid made of a box 5 by 4 by 2 units beside a box 3 by 4 by 2 units, with the 3-unit edge of the small box against the 5-unit edge of the big one so they make an L. Say: 'What is the volume of the whole solid?'",
       "lookFor": "5 × 4 × 2 = 40 and 3 × 4 × 2 = 24, so 40 + 24 = 64 cubic units.",
       "ifNotYet": "Revisit g5-m09-l06. Play Box Builders (in lesson 6) for a week with cubes in two colors, then ask again on a new day.",
       "standards": ["5.MD.C.5.c"],

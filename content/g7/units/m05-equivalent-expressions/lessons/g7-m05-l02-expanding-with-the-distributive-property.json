@@ -45,9 +45,9 @@
     },
     {
       "id": "g7-m05-l02-c3",
-      "prompt": "Write 10 − 3(x + 2). Say: 'Write this as simply as you can. Check your answer with x = 1.'",
-      "lookFor": "−3x + 4 (10 − 3x − 6). The check: 10 − 3(3) = 1, and −3 + 4 = 1. Your child does not subtract 10 − 3 first to get 7(x + 2).",
-      "ifNotYet": "Ask 'What is being multiplied by (x + 2)? Is it 3 or −3?' Rewrite as 10 + (−3)(x + 2) before expanding. Do one expression of this kind a day for a week, then ask again.",
+      "prompt": "Write 9 − 2(x + 3). Say: 'Write this as simply as you can. Check your answer with x = 1.'",
+      "lookFor": "−2x + 3 (9 − 2x − 6). The check: 9 − 2(4) = 1, and −2 + 3 = 1. Your child does not subtract 9 − 2 first to get 7(x + 3).",
+      "ifNotYet": "Ask 'What is being multiplied by (x + 3)? Is it 2 or −2?' Rewrite as 9 + (−2)(x + 3) before expanding. Do one expression of this kind a day for a week, then ask again.",
       "standards": ["7.EE.A.1", "MP6"],
       "milestone": "All checks right on one day, with every sign explained."
     }

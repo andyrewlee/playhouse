@@ -75,10 +75,10 @@ On day 2, reread the story (or a suggested book) and let your child draw one mor
 
 **What is on the page (with answers):**
 
-1. Circle the characters in Poppy and the Snowy Hill. (pictures: rabbit, lion, owl, bear)
-2. Circle where the story starts. (pictures: beach, hill, farm)
-3. Circle where the story ends. (pictures: house, school, boat)
-4. Match each friend to what they had. (left: rabbit (picture), bear (picture), owl (picture); right: scarf (picture), sled (picture), snowman (picture))
+1. Circle the characters in Poppy and the Snowy Hill. (pictures: rabbit, lion, owl, bear) Answer: rabbit, owl and bear.
+2. Circle where the story starts. (pictures: beach, hill, farm) Answer: hill.
+3. Circle where the story ends. (pictures: house, school, boat) Answer: house.
+4. Match each friend to what they had. (left: rabbit (picture), bear (picture), owl (picture); right: scarf (picture), sled (picture), snowman (picture)) Answer: rabbit to sled, bear to snowman, owl to scarf.
 5. Draw your favorite character in their setting. Tell a grown-up who and where.
 
 ## If your child needs more support
@@ -95,7 +95,7 @@ On day 2, reread the story (or a suggested book) and let your child draw one mor
 
 ## Computer science twist
 
-*An optional harder version for a day your child names characters and settings with ease. No screen needed. A robot or a computer game keeps a picture of its world, such as where it is and what time it is, and uses that picture to figure out what can happen. Here they change the story's setting on a world card and reasons about what has to change with it. It builds toward the AI4K12 big idea "computers keep a picture of the world and use it to reason."*
+*An optional harder version for a day your child names characters and settings with ease. No screen needed. A robot or a computer game keeps a picture of its world, such as where it is and what time it is, and uses that picture to figure out what can happen. Here they change the story's setting on a world card and reason about what has to change with it. It builds toward the AI4K12 big idea "computers keep a picture of the world and use it to reason."*
 
 ### Change the world card (5 min)
 

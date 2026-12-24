@@ -13,7 +13,7 @@ Until now a letter stood for one unknown number, like x in x + 7 = 12. Here a le
 About 10 minutes.
 
 - A loaf of sliced bread and two big plates. If you'd rather not handle the bread, cut 12 squares of scrap paper to stand in for slices.
-- On index cards, write these pairs, one pair per card with a line between the two quantities. Put the dependent one on the left on purpose, so your child has to fix them: "forks needed / people at dinner"; "minutes of video watched / percent of battery left"; "your cousin's age / your age"; "miles driven / hours of driving"; "height of the bean plant / days since planting".
+- On index cards, write these pairs, one pair per card with a line between the two quantities. Put the dependent one on the left on purpose, so your child has to fix them: "forks needed / people at dinner"; "percent of battery left / minutes of video watched"; "your cousin's age / your age"; "miles driven / hours of driving"; "height of the bean plant / days since planting".
 - On paper, draw an empty two-row table with "sandwiches, s" and "slices, b" on the left and 6 empty boxes in each row.
 - A marker, paper and a pencil.
 
@@ -55,7 +55,7 @@ About 10 minutes.
 
 **Your child:** "Then we'd mix them up." The table: s is 0, 1, 2, 3, 4, 5 and b is 0, 2, 4, 6, 8, 10.
 
-**Say:** "What does the first row mean?"
+**Say:** "What does the first column of numbers mean?"
 
 **Your child:** "No sandwiches, no bread."
 

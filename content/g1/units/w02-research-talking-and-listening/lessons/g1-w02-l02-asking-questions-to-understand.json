@@ -51,9 +51,9 @@
     },
     {
       "id": "g1-w02-l02-c3",
-      "prompt": "Read aloud: 'The kid ran up the hill to find its mother goat.' Ask: 'Is anything confusing? What could you ask?'",
-      "lookFor": "Your child asks about the word, such as 'What is a kid here?', and uses your answer (a baby goat) to say what the sentence means.",
-      "ifNotYet": "Read it again and stop at kid. Ask 'Does that sound like a child to you? What could you ask me?'",
+      "prompt": "Read aloud: 'The fox crept back to its den to feed the kits.' Ask: 'Is anything confusing? What could you ask?'",
+      "lookFor": "Your child asks about a word, such as 'What are kits?' or 'What is a den?', and uses your answer (kits are baby foxes, and a den is a fox's home) to say what the sentence means.",
+      "ifNotYet": "Read it again and stop at kits. Ask 'Do you know what kits are? What could you ask me?'",
       "standards": ["SL.1.1.c"],
       "milestone": "Asks about a confusing word in a text and uses the answer."
     }

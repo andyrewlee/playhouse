@@ -11,7 +11,7 @@ In Unit 6 your child solved "add-to" stories one day and "take-from" stories ano
 
 ## Why it matters
 
-The Kindergarten standards ask children to show adding and taking away with objects, fingers, drawings and acting out (CCSS K.OA.1) and to solve addition and subtraction word problems (K.OA.2). "Add to" and "take from" stories where the result is unknown are the easiest kinds, which is why K2 starts there [CCSS Progressions 2011]. Mixing the two matters: when every story in a row is "add", children can get it right without really listening. Acting out and "counting all" is exactly the step four- and five-year-olds are on [Clements & Sarama 2014], and talking about math in everyday situations is what a national practice guide recommends [Frye et al. 2013]. Strong early number skills like these are among the best predictors of later math [Jordan et al. 2009].
+The Kindergarten standards ask children to show adding and taking away with objects, fingers, drawings and acting out (CCSS K.OA.1) and to solve addition and subtraction word problems (K.OA.2). "Add to" and "take from" stories where the result is unknown are the easiest kinds, which is why Pre-K 4 starts there [CCSS Progressions 2011]. Mixing the two matters: when every story in a row is "add", children can get it right without really listening. Acting out and "counting all" is exactly the step four- and five-year-olds are on [Clements & Sarama 2014], and talking about math in everyday situations is what a national practice guide recommends [Frye et al. 2013]. Strong early number skills like these are among the best predictors of later math [Jordan et al. 2009].
 
 ## Materials
 
@@ -82,7 +82,7 @@ The stories (all within 5):
 
 **Finger stories and drawing stories (no toys).**
 1. **Finger stories (4 min).** **Say:** "Today our fingers are the toys. Show me 3 fingers. 1 more joins. How many now?" Tell Ducks, Apples (5 fingers, put 2 down) and Cookies. Finger stories work anywhere: in the car, in a line at the store.
-2. **Drawing stories (5 min).** Give your child paper and a crayon. **Say:** "4 fish swim. Draw 4 circles for the fish. 1 fish swims away. Cross it out. How many fish are still swimming?" Count the ones not crossed out. Then one with adding: "2 stars. Draw 1 more. How many?" Drawing is a math tool your child will keep using in K3.
+2. **Drawing stories (5 min).** Give your child paper and a crayon. **Say:** "4 fish swim. Draw 4 circles for the fish. 1 fish swims away. Cross it out. How many fish are still swimming?" Count the ones not crossed out. Then one with adding: "2 stars. Draw 1 more. How many?" Drawing is a math tool your child will keep using in Kindergarten.
 3. **Your child's story (2 min).** Your child tells a story and draws it. You write the numbers under the drawing while they watch: "3... 1 more... 4."
 
 **Day 3:** play **Teddy Bear Picnic Stories** or **Number Path Hop** from the unit's Activities.
@@ -98,7 +98,7 @@ The stories (all within 5):
 ## If it's easy (extend)
 
 1. **No toys, just thinking.** "3 cars in the garage. 1 more drives in. How many?" Your child answers, then checks with fingers.
-2. **Start number unknown, the playful way.** "Some ducks were in the pond. 1 more came. Now there are 4. How many were there at first?" Use the cave and let your child find it by trying. This is a K3 problem type, so it's just for fun.
+2. **Start number unknown, the playful way.** "Some ducks were in the pond. 1 more came. Now there are 4. How many were there at first?" Use the cave and let your child find it by trying. This is a Kindergarten problem type, so it's just for fun.
 3. **Story within 10.** "6 apples. 1 falls. How many?" Use the ten frame.
 
 ## Computer science twist
@@ -122,7 +122,7 @@ Tell Apples (5 apples, 2 fall down). Your child solves it, then explains it to T
 | Adds in every story (5 apples, 2 fall, says "7") | Hears two numbers and puts them together | Ask "More or fewer?" before acting it out. Act out falling or leaving with big movements. |
 | Says the last number heard ("2") | Grabs a number from the story | Retell slowly while your child acts it out. "Show me the 5 apples first." |
 | Counts the toys that left, not the ones still there | Unsure which group the question is about | Put the fallen ones in a separate bowl and point: "How many are still on the tree?" |
-| Recounts from 1 every time | This "count all" strategy is normal at 4 to 5 [Clements & Sarama 2014] | Let it be. Counting on is a K3 skill. |
+| Recounts from 1 every time | This "count all" strategy is normal at 4 to 5 [Clements & Sarama 2014] | Let it be. Counting on is a Kindergarten skill. |
 | Makes up a story with no change ("3 cats") | Doesn't yet know a story needs something to happen | "And then what happened? Did more come or did some go away?" |
 
 ## Check for understanding

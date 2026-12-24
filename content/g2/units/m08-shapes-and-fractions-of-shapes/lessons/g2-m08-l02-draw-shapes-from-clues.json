@@ -48,16 +48,16 @@
         "title": "Draw shapes from clues",
         "instructions_parent": "Read each clue aloud. Your child draws on the grid with a pencil and a ruler, then checks the drawing against the clue. Each little square side is a quarter inch, so 4 squares make 1 inch. Where asked, they also write the shape's name on the line.",
         "items": [
-          {"type": "problem", "text": "Tomás wants a flag with 3 angles for his fort. Draw it. Its name: ______", "answer": "none", "visual": {"kind": "grid", "rows": 3, "cols": 26, "cell": 0.25}},
-          {"type": "problem", "text": "Draw a shape with 4 angles. Its name: ______", "answer": "none", "visual": {"kind": "grid", "rows": 3, "cols": 26, "cell": 0.25}},
-          {"type": "problem", "text": "A garden stepping stone has 6 sides. Draw one. Its name: ______", "answer": "none", "visual": {"kind": "grid", "rows": 3, "cols": 26, "cell": 0.25}},
-          {"type": "problem", "text": "Aisha wants a coaster that is a quadrilateral with all 4 sides 1 inch long. Draw it.", "answer": "none", "visual": {"kind": "grid", "rows": 3, "cols": 26, "cell": 0.25}},
-          {"type": "problem", "text": "Draw a pentagon that does not look like a house.", "answer": "none", "visual": {"kind": "grid", "rows": 3, "cols": 26, "cell": 0.25}},
-          {"type": "problem", "text": "Draw a triangle with 2 sides the same length.", "answer": "none", "visual": {"kind": "grid", "rows": 3, "cols": 26, "cell": 0.25}},
+          {"type": "problem", "text": "Tomás wants a flag with 3 angles for his fort. Draw it. Its name: ______", "answer": "none", "visual": {"kind": "grid", "rows": 5, "cols": 26, "cell": 0.25}},
+          {"type": "problem", "text": "Draw a shape with 4 angles. Its name: ______", "answer": "none", "visual": {"kind": "grid", "rows": 5, "cols": 26, "cell": 0.25}},
+          {"type": "problem", "text": "A garden stepping stone has 6 sides. Draw one. Its name: ______", "answer": "none", "visual": {"kind": "grid", "rows": 5, "cols": 26, "cell": 0.25}},
+          {"type": "problem", "text": "Aisha wants a coaster that is a quadrilateral with all 4 sides 1 inch long. Draw it.", "answer": "none", "visual": {"kind": "grid", "rows": 5, "cols": 26, "cell": 0.25}},
+          {"type": "problem", "text": "Draw a pentagon that does not look like a house.", "answer": "none", "visual": {"kind": "grid", "rows": 5, "cols": 26, "cell": 0.25}},
+          {"type": "problem", "text": "Draw a triangle with 2 sides the same length.", "answer": "none", "visual": {"kind": "grid", "rows": 5, "cols": 26, "cell": 0.25}},
           {"type": "problem", "text": "A triangle sticker has sides of 2 inches, 2 inches and 2 inches. How many sides are the same length?", "answer": "box"},
-          {"type": "problem", "text": "Draw a quadrilateral that has only 2 sides the same length.", "answer": "none", "visual": {"kind": "grid", "rows": 3, "cols": 26, "cell": 0.25}},
-          {"type": "problem", "text": "The clue was \"5 angles\", but Rafael drew a hexagon. Draw a shape that fixes Rafael's drawing.", "answer": "none", "visual": {"kind": "grid", "rows": 3, "cols": 26, "cell": 0.25}},
-          {"type": "problem", "text": "Write your own clue with two parts. Draw a shape that fits it.", "answer": "lines", "lines": 1, "visual": {"kind": "grid", "rows": 3, "cols": 26, "cell": 0.25}}
+          {"type": "problem", "text": "Draw a quadrilateral that has only 2 sides the same length.", "answer": "none", "visual": {"kind": "grid", "rows": 5, "cols": 26, "cell": 0.25}},
+          {"type": "problem", "text": "The clue was \"5 angles\", but Rafael drew a hexagon. Draw a shape that fixes Rafael's drawing.", "answer": "none", "visual": {"kind": "grid", "rows": 5, "cols": 26, "cell": 0.25}},
+          {"type": "problem", "text": "Write your own clue with two parts. Draw a shape that fits it.", "answer": "lines", "lines": 1, "visual": {"kind": "grid", "rows": 5, "cols": 26, "cell": 0.25}}
         ]
       }
     ]

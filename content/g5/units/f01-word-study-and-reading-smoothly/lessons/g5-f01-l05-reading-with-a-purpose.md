@@ -100,7 +100,7 @@ Octopuses are excellent problem solvers. In aquariums, they have learned to open
 
 Your child does these tasks with The Octopus: Master of Disguise. Items 1 to 3 practice purpose and skimming, items 4 to 6 summaries, and items 7 to 9 checking and proof.
 
-1. Your purpose: find out what an octopus eats. Skim the headings and first sentences. Which section mentions food? Read it closely and answer.
+1. Your purpose: find out what an octopus eats. Skim the article. Which section names the foods it eats? Read it closely and answer.
 2. Your purpose: find out how many hearts an octopus has. Time yourself skimming for the answer. How many seconds did it take?
 3. Kwame has three things to read: a bus schedule, a joke book and a science article about volcanoes. What is his purpose for each?
 4. Sum up the section Eight Arms and No Bones in one sentence.

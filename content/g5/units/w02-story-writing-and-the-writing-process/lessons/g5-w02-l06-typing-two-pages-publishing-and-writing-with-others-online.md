@@ -41,7 +41,7 @@ About 15 minutes, some of it ahead of time.
 
 **Say:** "Both hands, Shift for capitals, eyes on the paper as much as you can. Now: if one paragraph of 60 words took 4 minutes, how long for 500?"
 
-**Your child:** Works out about 30 to 35 minutes. If they hunted with two fingers, say "Speed comes later. Home row first." If the paragraph took much longer, plan the two-page sitting for later in the week, after a few days of the Paper keyboard practice game.
+**Your child:** Works out about 30 to 35 minutes. If they hunted with two fingers, say "Speed comes later. Home row first." If the finished story is shorter than two typed pages, your child keeps going in the same sitting by typing a favorite quick write. If the paragraph took much longer, plan the two-page sitting for later in the week, after a few days of the Paper keyboard practice game.
 
 ### Step 3. Scan: plan the title page and check for private facts (4 min)
 

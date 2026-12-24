@@ -63,7 +63,7 @@ Tape a straight line on the floor and lay sticky notes or paper squares numbered
 
 > **Say:** "Put the hopper on 4. Draw a rainbow for each hop. Where does it land?"
 
-**Your child says or does:** Two arcs, landing on 6. For 1 + 5 they draw five arcs to 6. If they start the first arc on the 4 itself, point to the gap between 4 and 5: "A hop goes over a space."
+**Your child says or does:** Two arcs, landing on 6. For 1 + 5 they draw five arcs to 6. If they count the 4 as a hop, point to the gap between 4 and 5: "A hop goes over a space, from 4 to 5."
 
 ### Step 5. Story hops: start, hop, land (3 min)
 
@@ -144,13 +144,13 @@ Write a little program: "Start on 5. Repeat 3 times: hop 1." Your child predicts
 
 **You need:** the floor line or the paper number line with a star drawn on 3 and on 7, a toy for each player, three cards for each player numbered 1, 2 and 3
 
-Two players start on 0. On your turn, play one of your cards and hop your toy forward that many, saying each number you land on and then the equation: "3 + 2 = 5." Once you have played all three cards, pick them all up again. Land on a star and you get another turn. You must land exactly on 10 to win; if every card you hold would take you past 10, you skip that turn. Choosing which card to play is the whole game: save the 1 for the end, or use it to reach a star?
+Two players start on 0. On your turn, play one of your cards and hop your toy forward that many, saying each number you land on and then the equation: "3 + 2 = 5." Once you have played all three cards, pick them all up again. Land on a star and you get another turn. You must land exactly on 10 to win; if every card you hold would take you past 10, pick up all three cards again instead of hopping. Choosing which card to play is the whole game: save the 1 for the end, or use it to reach a star?
 
 ### Climb and Call (4 min)
 
 **You need:** a staircase (or the floor line)
 
-One person is the caller: "Start on step 2. Climb 4." The climber stands on the start step, climbs while counting on out loud, and calls out where your child lands before checking the step number. Swap jobs. Grown-ups get it wrong sometimes, and they have to catch it.
+One person is the caller: "Start on step 2. Climb 4." The climber stands on the start step, climbs while counting on out loud, and calls out where they will land before checking the step number. Swap jobs. Grown-ups get it wrong sometimes, and they have to catch it.
 
 ## Connect to life
 

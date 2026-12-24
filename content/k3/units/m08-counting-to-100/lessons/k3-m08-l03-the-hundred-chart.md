@@ -122,7 +122,7 @@ Teach the arrows: right is 1 more, left is 1 less, down is 10 more, up is 10 les
 
 ## Check for understanding
 
-- **How:** At the end of day 2, show the missing-numbers chart. Point to 3 blanks in different rows (such as 24, 58 and 90) and ask your child what goes there.
+- **How:** At the end of day 2, show the missing-numbers chart. Point to 3 blanks in different rows (such as 24, 57 and 92) and ask your child what goes there.
 - **Look for:** Your child names the missing number using the numbers next to it or above it, without counting from 1 every time.
 - **Mastery:** 3 of 3 correct, using a pattern or the neighbors (not counting from 1) on at least one.
 - **If not yet:** Play Bunny Hops each day for a few days. Saying the numbers your child lands on is the practice your child needs.

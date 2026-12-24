@@ -41,13 +41,13 @@
       {
         "title": "Snack Restaurant",
         "skill_ids": ["cc-count-out"],
-        "instruction_for_parent": "Say how many snacks each animal ordered: 3 for Teddy, 2 for the bunny, 3 for the mouse, 4 for the bear. Your child puts that many counters on each plate. Count together to check. No writing needed.",
-        "layout": "board",
+        "instruction_for_parent": "Each box is an animal's plate. Say the order: 3 for Teddy, 2 for the bunny, 3 for the mouse, 4 for the bear. Your child puts that many counters in the box. Count together to check. No writing needed.",
+        "layout": "mat",
         "items": [
-          {"pictures": ["teddy", "plate"], "order": 3, "task": "put 3 counters on the plate"},
-          {"pictures": ["bunny", "plate"], "order": 2, "task": "put 2 counters on the plate"},
-          {"pictures": ["mouse", "plate"], "order": 3, "task": "put 3 counters on the plate"},
-          {"pictures": ["bear", "plate"], "order": 4, "task": "put 4 counters on the plate"}
+          {"pictures": ["teddy"], "task": "put 3 counters here"},
+          {"pictures": ["bunny"], "task": "put 2 counters here"},
+          {"pictures": ["mouse"], "task": "put 3 counters here"},
+          {"pictures": ["bear"], "task": "put 4 counters here"}
         ]
       }
     ]
@@ -66,7 +66,7 @@
         ],
         "praise": "You watched 3 apples go on the plate.",
         "parentCard": "Hold up a hand to say stop with your child.",
-        "show": [{"picture": "apple"}, {"picture": "plate"}]
+        "show": [{"picture": "apple"}, {"picture": "apple"}, {"picture": "apple"}]
       },
       {
         "type": "build",
@@ -91,11 +91,11 @@
           "One, two, three. Teddy got 3. Now you tap 3."
         ],
         "praise": "Three! The last number tells how many.",
-        "parentCard": "Tap thumbs up when your child says 3.",
+        "parentCard": "Your child says 3 first, then taps it.",
         "picture": "apple",
         "count": 3,
         "arrangement": "line",
-        "options": [2, 3, 4],
+        "options": [2, 3],
         "answer": 3
       },
       {

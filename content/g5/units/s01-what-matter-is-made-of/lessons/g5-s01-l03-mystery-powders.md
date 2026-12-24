@@ -60,7 +60,7 @@ About 10 minutes, before your child sees anything.
 
 **Say:** "What do we have to keep the same so that it's fair?"
 
-**Your child:** Finds that three dissolve, while cornstarch makes the water milky and settles to the bottom. Only baking soda fizzes in vinegar.
+**Your child:** Finds that three dissolve, while cornstarch makes the water milky and settles to the bottom. Baking soda is the slowest, so stir it longer if some is left. Only baking soda fizzes in vinegar.
 
 ### Step 4. Measure: how much can water take in? (7 min)
 

@@ -79,7 +79,7 @@ The amount of water on Earth stays about the same. The same water moves through 
 
 ### Step 4. Hunt: find the clue behind each word (9 min)
 
-**Do:** For six cards, your child finds the clue in the text and writes its kind on the back: meaning nearby (evaporation, just before "This process is called"), next sentence (continuous: a cycle has no beginning and no end), examples (precipitation: rain, snow, sleet or hail), word parts (groundwater, plus "soaks into the soil"), the sentence before (release: plants add water vapor to the air), and a phrase, "depending on how cold the air is".
+**Do:** For six cards, your child finds the clue in the text and writes its kind on the back: meaning nearby (evaporation, just before "This process is called"), next sentence (continuous: a cycle has no beginning and no end), examples (precipitation: rain, snow, sleet or hail), word parts (groundwater, plus "soaks into the soil"), the sentence before (release: plants add water vapor to the air), and two clues at once (runoff: run plus off, and "runs over the surface of the land").
 
 **Say:** "What do you think it means? What's your clue? Now put your meaning back in the sentence and read it aloud."
 
@@ -104,7 +104,7 @@ Check the dish on the windowsill first, and your child explains what happened wi
 5. What is groundwater? How do the word parts help?
 6. After a storm, Arjun sees water rushing along the curb into a drain. What does the text call water like that? Which sentence helps you work it out?
 7. What does continuous mean in "moves in a continuous loop"? Use it in a sentence about something else.
-8. Yuki's coach says, "Release the ball at the top of your jump." The text says, "Plants release it through tiny openings in their leaves." What does release mean in both sentences?
+8. Yuki's coach says, "Release the ball at the top of your jump." The text says that plants "release it through tiny openings in their leaves." What does release mean in both sentences?
 9. Which of these are school words you could use in any subject: process, condensation, form, precipitation, release?
 10. Explain the whole water cycle in four sentences, using evaporation, condensation, precipitation and collection.
 

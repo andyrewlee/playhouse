@@ -22,7 +22,7 @@ Five minutes. Walk from your child's bedroom door to the kitchen table in big st
 ## Questions to ask
 
 - **Warm-up:** "Count to 20 with me. What comes after twenty?" If your child rolls on to twenty-one, let them lead the walk in Step 2. If they stop or say "twenty-ten", walk slowly and say the twenties with them.
-- **Ask, don't tell:** "Why do you think our pasta line has two gaps in it?" "You said twenty-eight. How did you know twenty-nine was next?" Then: "Teddy counted the pasta: twenty-eight, twenty-nine, twenty-ten. What should Teddy have said?" Then a mistake to catch: "Teddy says twenty-eight, twenty-nine, twenty-ten. Is Teddy right?"
+- **Ask, don't tell:** "Why do you think our pasta line has two gaps in it?" "You said twenty-eight. How did you know twenty-nine was next?" Then a mistake to catch: "Teddy says twenty-eight, twenty-nine, twenty-ten. Is Teddy right?"
 - **If your child is stuck:** Put their finger on the folded chart: "Read just the end of each number in this row: one, two, three. What comes next?" At 29: "This row is finished. What is at the start of the next row?" Show them, then let them do the next one themselves.
 - **When they get it right:** "How did you know thirty comes next?" Then somewhere new: "Count the cars in this row at the store. Do we get past twenty?"
 - **Come back to it:** Two days later, count to 30 while your child washes their hands. Next week, start them at 18 on the way to the car and let them count the steps up to 30.
@@ -45,7 +45,7 @@ Five minutes. Walk from your child's bedroom door to the kitchen table in big st
 
 > **Say:** "One step, one number. Ready? One... two... three..."
 
-**Your child says or does:** They count happily to 19 or 20, then often stall, say "twenty-ten" or jumps to "thirty". Keep stepping and say: "Twenty, then our old friends come back: twenty-ONE, twenty-TWO." They join in.
+**Your child says or does:** They count happily to 19 or 20, then often stall, say "twenty-ten" or jump to "thirty". Keep stepping and say: "Twenty, then our old friends come back: twenty-ONE, twenty-TWO." They join in.
 
 *Tip:* If you reach the table before 30, step in place to 30. Then: "Your guess was 5. It took 23 steps. Too big or too small?"
 
@@ -121,7 +121,7 @@ Hold up TWENTY and put up one finger at a time for twenty-one to twenty-nine. At
 
 | If your child... | Try this |
 |---|---|
-| Says "twenty-nine, twenty-ten". | Your child is using the 1 to 9 pattern and not knowing when it stops. Show 29 at the end of the row and 30 starting the next, then the three pasta groups: "After nine, the big word changes. Three tens is thirty." |
+| Says "twenty-nine, twenty-ten". | Your child is using the 1 to 9 pattern and doesn't know yet when it stops. Show 29 at the end of the row and 30 starting the next, then the three pasta groups: "After nine, the big word changes. Three tens is thirty." |
 | Skips a number in the twenties (21, 22, 24). | Go back to sliding one pasta piece per word. A skipped word leaves a piece without a number at the end, so your child can see the slip themselves. |
 | Gets lost in the teens on the way up (13, 15, 16). | The teen words are irregular, so they need more repetition. Do a jump for each number from 11 to 20 for a few days before you work on the twenties. |
 

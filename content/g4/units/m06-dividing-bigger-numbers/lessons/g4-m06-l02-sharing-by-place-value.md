@@ -12,7 +12,7 @@ This is what division really is: sharing a number fairly, one place at a time. T
 
 About 5 minutes.
 
-- Count out place-value disks: about 30 each of 1, 10 and 100. Put the spare disks in a bowl: that's the bank.
+- Count out place-value disks: about 40 each of 1 and 10, and 10 of 100. Put the spare disks in a bowl: that's the bank.
 - Line up 4 cups or small plates.
 - Write these on a sheet of paper, spaced out: 72 ÷ 3, 456 ÷ 3, 312 ÷ 4, 525 ÷ 5.
 - For the games: a die, about 150 craft sticks or straws, rubber bands, and 3 small bowls.
@@ -87,12 +87,12 @@ Your child works the printed page. Disks are welcome. For problems 6 to 9, they 
 4. 85 ÷ 5
 5. 96 ÷ 6
 6. 368 ÷ 2 = ___
-7. Tariq shares 525 marbles equally into 5 bags and says each bag gets 15. Is Tariq right? Each bag gets ___ marbles.
+7. Tariq shares 535 marbles equally into 5 bags and says each bag gets 17. Is Tariq right? Each bag gets ___ marbles.
 8. A school splits 744 new pencils equally among 3 grades. Each grade gets ___ pencils.
 9. Amara puts 256 stickers on 4 album pages, the same number on each page. Each page gets ___ stickers.
 10. A library shares 375 books equally among 5 classrooms. How many books does each classroom get?
 
-**Answer key:** 1. 24. 2. 31. 3. 16. 4. 17. 5. 16. 6. 184. 7. No, 105. Each bag gets 1 hundred; the 2 tens won't share into 5, so trade them: 25 ones, 5 each. The 0 shows no tens. 8. 248. 9. 64 (trade the 2 hundreds first: 25 tens). 10. 75 books.
+**Answer key:** 1. 24. 2. 31. 3. 16. 4. 17. 5. 16. 6. 184. 7. No, 107. Each bag gets 1 hundred; the 3 tens won't share into 5, so trade them: 35 ones, 7 each. The 0 shows no tens. 8. 248. 9. 64 (trade the 2 hundreds first: 25 tens). 10. 75 books.
 
 In the app game, the disks on screen share the same way. Keep the real disks out and have your child say "Can every cup get one more?" before each tap.
 
@@ -132,7 +132,7 @@ You play a banker robot that follows written steps exactly and does nothing else
 ## Quick check
 
 1. "Share 52 into 4 groups. How many in each?" **Answer:** 13
-2. "In 72 ÷ 3, what do you do with the ten that's left over?" **Answer:** Trade it for 10 ones and share them with the 2 ones
+2. "In 78 ÷ 3, what do you do with the ten that's left over? Finish it." **Answer:** Trade it for 10 ones and share them with the 8 ones; 26
 3. "What is 474 ÷ 3?" **Answer:** 158
 4. "4 cousins split $348 in hundreds, tens and ones. How did you start, and what does each get?" **Answer:** Trade the 3 hundreds for 30 tens; $87 each
 5. Bonus: "What is 618 ÷ 3?" **Answer:** 206

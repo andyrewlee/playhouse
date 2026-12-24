@@ -53,7 +53,7 @@ About 10 minutes.
 
 ### Step 4. Split: idiom or saying? (6 min)
 
-**Do:** Shuffle both colors together, face down, with the colors hidden in the bag. Your child pulls each card, reads it and puts it on the Idiom side or the Saying side of the table, then checks the color.
+**Do:** Shuffle both colors together, face down, with the colors hidden in the bag. You pull each card and read it aloud without showing its color. Your child puts it on the Idiom side or the Saying side of the table, then checks the color.
 
 **Say:** "Test: can it stand alone as advice? Haste makes waste can. Under the weather can't; it has to sit inside a sentence about someone."
 
@@ -65,7 +65,7 @@ About 10 minutes.
 
 **Say:** "Sayings don't always agree. Which fits this choice best? Why?"
 
-**Your child:** "A penny saved is a penny earned... but also, the early bird catches the worm if it's on sale." Celebrate the argument: choosing a saying means thinking about the situation.
+**Your child:** "Haste makes waste, so wait and think about it... but also, the early bird catches the worm if it's on sale." Celebrate the argument: choosing a saying means thinking about the situation.
 
 ## Day 2: Practice
 

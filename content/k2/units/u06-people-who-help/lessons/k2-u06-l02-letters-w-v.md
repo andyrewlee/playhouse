@@ -26,7 +26,7 @@ Kindergarten asks children to name every upper- and lowercase letter (RF.K.1d) a
 
 ## Before you start (2 minutes)
 
-1. Tape the W and V cards on the two "mailboxes." Shuffle the 10 picture cards into one pile.
+1. Set out the two "mailboxes." You will tape the W and V cards on them after your child has met the letters. Shuffle the 10 picture cards into one pile.
 2. Practice the sounds once with the mirror. /w/: round your lips into a small circle and glide into the next sound, short, with no "uh" (the start of "wet" without the "et"). /v/: top teeth lightly on your bottom lip, and buzz: "vvvv." /f/ (from Unit 4) is the same mouth shape with the buzz turned off.
 3. Put the letter cards in the envelope (see the Warm-up) and set the salt tray aside for the You do.
 
@@ -53,7 +53,7 @@ Kindergarten asks children to name every upper- and lowercase letter (RF.K.1d) a
 
 ### We do: together (4 min)
 **Say:** "Let's be mail carriers! Each picture goes to the W mailbox or the V mailbox. Let's listen to the first sound."
-**Do:** Turn over the first card (web). Say it slowly together.
+**Do:** Tape the W card on one box and the V card on the other. Turn over the first card (web). Say it slowly together.
 **Say:** "Web. /w/, /w/, web. Round lips! Does web start with /w/ like W, or vvv like V?"
 **Listen for:** "/w/" or "W." Your child "delivers" the card to the W mailbox.
 **Do:** Take turns until the pile is gone. Each time, your child says the word, the first sound, and the letter.
@@ -123,7 +123,6 @@ You are the sorting machine, and a machine only follows its rules. Help your chi
 | What you might see | Why it happens | What to do |
 |---|---|---|
 | Says "double-u" or "duh" for the sound of W | The name of W has a /d/ at the start, and no /w/ sound | Show the mirror: "The name is double-u, but the sound is /w/, round lips." Use the web picture as a hook every time. |
-
 | Mixes up /v/ and /f/ | They use the same mouth shape | Hands on throats: V buzzes, F does not. Play "Buzz or quiet?" |
 | Turns M upside down and calls it W | M and W are the same shape flipped | Lay M and W side by side. "M has mountains, peaks up. W has valleys, points down." |
 | Writes V or W with extra strokes or wobbly lines | Diagonal lines are new and hard for young hands | That is normal at 4 to 5. Praise the try, write big in salt or the air, and don't correct neatness. |

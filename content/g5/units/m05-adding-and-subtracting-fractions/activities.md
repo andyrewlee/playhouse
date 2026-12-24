@@ -26,7 +26,7 @@ Make a deck of fraction cards: 1/2, 1/3, 2/3, 1/4, 3/4, 1/5, 2/5, 1/6, 5/6, 3/8,
 
 **You need:** 10 index cards, paper, a pencil
 
-Make cards with mixed numbers: 1 1/2, 1 1/3, 1 2/3, 1 1/4, 1 3/4, 2 1/6, 2 5/6, 1 3/8, 2 1/2 and 2 2/3. Each player starts at 0. On your turn, draw two cards, choose one to use and put the other at the bottom of the pile. Add your card to your running total on paper, with the fraction part less than 1; the other player checks. Then put your card at the bottom too, so the pile never runs out. The first to reach 10 or more wins. Choosing matters: a card with the same denominator as your total is quick to add, but a bigger card gets you there sooner. Then play backward: start at 10 and subtract the card you keep each turn, trading a whole when needed. The first to get below 1 wins.
+Make cards with mixed numbers: 1 1/2, 1 1/3, 1 2/3, 1 1/4, 1 3/4, 2 1/6, 2 5/6, 1 3/8, 2 1/2 and 2 2/3. Each player starts at 0. On your turn, draw two cards, choose one to use and put the other at the bottom of the pile. Add your card to your running total on paper, with the fraction part less than 1; the other player checks. Then put your card at the bottom too, so the pile never runs out. The first to reach 10 or more wins. Choosing matters: a card with the same denominator as your total is quick to add, but a bigger card gets you there sooner. Then play backward: start at 10 and subtract the card you keep each turn, trading a whole when needed. If neither card is small enough to subtract, your turn passes. The first to get below 2 wins.
 
 **Make it easier:** Use only cards with halves and fourths, so the fraction parts are easy to rename.
 

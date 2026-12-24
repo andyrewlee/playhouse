@@ -165,4 +165,4 @@ Make an offer: "Would you rather get $100 a day for 15 days, or 1 penny on day 1
 
 ## Connect to life
 
-A 12 by 12 foot bedroom has 12² = 144 square feet of floor, and an ice cube tray of 4 rows of 4 holds 4² = 16. When a phone or tablet lists its storage as 64 or 128 gigabytes, those are powers of 2: ask your child which ones. On a family drive, try the doubling question out loud: "If a chain message gets passed to 2 new people each hour, how many get it in hour 10?"
+A 12 by 12 foot bedroom has 12² = 144 square feet of floor, and an ice cube tray of 4 rows of 4 holds 4² = 16. When a phone or tablet lists its storage as 64 or 128 gigabytes, those are powers of 2: ask your child which ones. On a family drive, try the doubling question out loud: "Two people get a chain message in the first hour. Everyone who gets it passes it to 2 new people in the next hour. How many new people get it in hour 10?" (2¹⁰ = 1,024.)

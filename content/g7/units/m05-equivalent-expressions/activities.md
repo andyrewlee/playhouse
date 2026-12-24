@@ -24,7 +24,7 @@ Shuffle the cards and deal 4 to each player. On your turn, roll one die: on 1 to
 
 **Standards:** 7.EE.A.1
 
-**You need:** 16 index cards cut in half crosswise and taped back as dominoes, each with a factored form on one half and an expanded form that belongs to a different domino on the other
+**You need:** 16 index cards, each with a line drawn down the middle to make a domino, with a factored form on one half and an expanded form that belongs to a different domino on the other
 
 Write these 16 dominoes. In this list, each right half matches the left half of the next one, and the last matches the first, so the list is your answer key.
 
@@ -45,7 +45,7 @@ Write these 16 dominoes. In this list, each right half matches the left half of 
 - −2(3x + 1) | 7x − 21
 - 7(x − 3) | 3x − 12
 
-Shuffle and deal the dominoes. Players take turns laying a domino so that a factored form touches its matching expanded form. Every time you play, you must prove the match out loud by expanding ("5 times 2x is 10x, 5 times 1 is 5"). A wrong match is picked back up. The first player out of dominoes wins. Make the set together the first time, so that writing the cards is practice too.
+Shuffle and deal the dominoes. Players take turns laying a domino so that a factored form touches its matching expanded form. Every time you play, you must prove the match out loud by expanding ("5 times 2x is 10x, 5 times 1 is 5"). A wrong match is picked back up. If you have nothing that fits either end, pass. The first player out of dominoes wins. Make the set together the first time, so that writing the cards is practice too.
 
 **Make it easier:** Use only positive whole number factors, and allow a test value of x = 1 as proof.
 

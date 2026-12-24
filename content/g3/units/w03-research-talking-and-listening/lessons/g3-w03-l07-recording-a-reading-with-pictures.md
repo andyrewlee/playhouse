@@ -89,7 +89,7 @@ and the sun takes a bow at the end of the day.
 
 ## Day 2: Practice
 
-Reread The Rain Parade together. Your child writes 1 to 4 on the page; 5 to 8 need the recorder, drawing paper and the lesson 6 report cards.
+Reread The Rain Parade together. Your child writes 1 to 4 on the page; 5 to 8 need the recorder, drawing paper and the lesson 6 report cards. Items 7 and 8 can have a day of their own.
 
 1. Aroha wants her recording to be fun to listen to. Name three things that help.
 2. Why should you practice reading aloud before you record?

@@ -31,7 +31,7 @@ About 10 minutes.
 
 ### The Bridge That Danced in the Wind
 
-On the morning of November 7, 1940, a man drove onto the Tacoma Narrows Bridge in Washington State with a dog asleep in the back seat. Halfway across, the road beneath him began to tilt from side to side. He stopped the car, climbed out and crawled back toward shore along the heaving deck, gripping the curb as the pavement rose and fell. Behind him, his car slid. Within the hour, the middle of the bridge was gone.
+On the morning of November 7, 1940, a man drove onto the Tacoma Narrows Bridge in Washington State with a dog in the back seat. Halfway across, the road beneath him began to tilt from side to side. He stopped the car, climbed out and crawled back toward shore along the heaving deck, gripping the curb as the pavement rose and fell. Behind him, his car slid. About an hour later, the middle of the bridge was gone.
 
 The bridge had been open for only four months. When it was completed that summer, it was the third-longest suspension bridge in the world, with a main span of 2,800 feet stretched between two steel towers. It was also unusually slender. Its deck carried only two lanes of traffic, and instead of a deep, open framework of steel trusses underneath, it was stiffened by solid steel girders just eight feet deep. The designers chose this thin, graceful shape partly because it looked elegant and partly because it cost less to build. Many engineers of the day believed that a suspension bridge's heavy cables would hold the deck steady, however thin it was.
 

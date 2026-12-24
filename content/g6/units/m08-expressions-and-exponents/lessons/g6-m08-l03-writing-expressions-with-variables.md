@@ -12,7 +12,7 @@ Until now your child has written expressions with numbers only. A variable lets 
 
 About 10 minutes.
 
-- Three small opaque cups (paper cups or mugs) and about 40 dry beans. Without your child watching, put 9 beans under each cup.
+- Three small opaque cups (paper cups or mugs) and about 40 dry beans. Without your child watching, put 9 beans under each cup. Have 3 small bowls or saucers nearby.
 - Write these phrases on index cards, one per card: "5 more than n", "the product of 4 and m", "subtract y from 5", "5 less than y", "the quotient of 12 and d", "twice the sum of x and 7", "7 more than twice x", "the square of n".
 - Paper and a pencil.
 

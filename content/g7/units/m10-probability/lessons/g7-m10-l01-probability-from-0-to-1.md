@@ -13,7 +13,7 @@ People talk about chance all the time: a 70% chance of rain, a one-in-a-million 
 About 10 minutes.
 
 - Run a strip of masking tape about 3 meters long across the floor (a long piece of string works too). Put a sticky note at the left end that says "0 impossible", one at the right end that says "1 certain" and one in the exact middle that says "1/2 as likely as not".
-- Three paper bags or mugs and 20 small things in two colors, such as red and blue LEGO bricks or buttons. Fill bag A with 9 red and 1 blue, bag B with 5 red and 5 blue, and bag C with 4 blue only. Leave the other pieces in a pile.
+- Three paper bags or mugs and about 40 small things in two colors, 20 of each, such as red and blue LEGO bricks or buttons. Fill bag A with 9 red and 1 blue, bag B with 5 red and 5 blue, and bag C with 4 blue only. Leave the other pieces in a pile.
 - Six sticky notes with these written on them: "0.05", "1/4", "40%", "9/10", "0.3", "1.2".
 - A number cube, a coin, a few cookies or other small treats, paper and a pencil.
 

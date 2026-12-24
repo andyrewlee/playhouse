@@ -1,6 +1,6 @@
 # Unit 9: Thinking Like a Computer
 
-This is an **extension unit**: extra fun for children who are ready, never a requirement for K3. It brings in the first big ideas of computer science and of how computers that "learn" and "talk" work, in a way a 4- or 5-year-old can play. Almost all of it happens off screen: you play a robot, your child gives you the steps, and you follow them exactly, even when the steps are silly.
+This is an **extension unit**: extra fun for children who are ready, never a requirement for Kindergarten. It brings in the first big ideas of computer science and of how computers that "learn" and "talk" work, in a way a 4- or 5-year-old can play. Almost all of it happens off screen: you play a robot, your child gives you the steps, and you follow them exactly, even when the steps are silly.
 
 Your child learns that **a plan is a list of steps in order**, that **plans have bugs we can find and fix**, that **repeats (loops) make plans shorter**, that **some computers learn from examples and guess**, that **talking computers guess the next word**, and that **if-then rules tell a computer what to do.** Along the way, your child learns two safety ideas that matter more every year: **a computer is a machine, not alive**, and **computers can be wrong, so we check with a grown-up.**
 
@@ -25,11 +25,11 @@ Your child learns that **a plan is a list of steps in order**, that **plans have
 **Computing and literacy (lesson l05)**
 - **The guessing computer:** finish familiar rhymes, know that talking computers guess the next word and can be wrong, and check with a grown-up (k2-u09-l05; RF.K.2a).
 
-Every lesson is tagged **PK.CS**, the program's code for computer science and AI ideas from the CSTA K-2 standards and the AI4K12 guidelines, along with the Kindergarten standard it also practices. See `../../standards-map.md`.
+Every lesson is tagged **PK.CS**, the program's code for computer science and AI ideas from the CSTA K-2 standards and the AI4K12 guidelines, along with the Kindergarten standard it also practices.
 
 ## Weekly plan
 
-This unit is 6 lessons, each run over 3 days like the rest of K2. Use the spare weeks at the end of the year (weeks 33 and 34), or spread the lessons through the year as treats: l01 and l02 fit after Unit 3 (position words), l03 after Unit 5 (patterns), l04 and l06 after Unit 8 (sorting and graphs), and l05 after Unit 2 (rhymes). Each lesson's Day 3 uses an activity from activities.md.
+This unit is 6 lessons, each run over 3 days like the rest of Pre-K 4. Use the spare weeks at the end of the year (weeks 33 and 34), or spread the lessons through the year as treats: l01 and l02 fit after Unit 3 (position words), l03 after Unit 5 (patterns), l04 and l06 after Unit 8 (sorting and graphs), and l05 after Unit 2 (rhymes). Each lesson's Day 3 uses an activity from activities.md.
 
 | Week | Day | Computing (10-15 min) |
 |---|---|---|
@@ -74,7 +74,7 @@ Read this story on the first day of the unit and again at the end.
 >
 > So Grandma gave Beep the steps. "Get the bread. Put on the jam. Put on the top bread." Beep did each step, one at a time. Beep made a sandwich!
 >
-> The next day, Grandma said, "Put on the top bread. Put on the jam. Get the bread." Oh no! The jam went on the plate. "That's a bug," said Grandma. "My steps were in the wrong order." Grandma fixed the steps, and Beep made a perfect sandwich.
+> The next day, Grandma said, "Put on the jam. Get the bread. Put on the top bread." Oh no! The jam went on the plate. "That's a bug," said Grandma. "My steps were in the wrong order." Grandma fixed the steps, and Beep made a perfect sandwich.
 >
 > Then Grandma showed Beep some apples and some balls. "Apples go in the basket. Balls go in the box." Beep looked at a red ball. "Red and round, like an apple," said Beep. "Basket!"
 >
@@ -87,7 +87,7 @@ Read this story on the first day of the unit and again at the end.
 ## Materials for the whole unit
 
 Everything is household items or the cards to print on this unit's page.
-- **Printables:** position-cards, story-cards, pattern-tiles, counters, numeral-cards, sort-mats, picture-cards, rhyme-cards
+- **Printables:** position-cards, pattern-tiles, counters, numeral-cards, sort-mats, picture-cards, rhyme-cards
 - **Household:** masking tape or 16 sheets of paper for a floor grid, a toy rabbit (or any small toy), a paper carrot, a cushion for a rock, sticky notes for arrow cards, bread and a spread, two baskets or bowls, fruit and small toys, toy animals, a towel, a drum or a pot and spoon, an umbrella and a mitten, a stuffed animal to be Teddy, a box or paper bag for a robot mask (optional)
 
 ## Spaced review this unit
@@ -109,5 +109,5 @@ Every warm-up brings back an earlier skill, so the computing games also refresh 
 - **Never imply a computer is alive or always right.** Say "the computer guessed," not "the computer thinks" or "the computer wants." When a talking computer or voice helper says something at home, say out loud: "Let's check that."
 - **Bugs are good news.** When a plan goes wrong, cheer: "A bug! Let's find it." Children who learn early that mistakes are normal and fixable keep trying longer.
 - **Keep screen time short.** Each lesson's app part is 5 to 8 minutes, and the off-screen games are at least twice as long. The app's robot and rabbit screens practice what you already played on the floor.
-- **This unit is optional.** If your child isn't ready, or your year is full, skip it. Nothing in K3 depends on it. The computing ideas also show up as small extras in about one lesson in six through the year.
+- **This unit is optional.** If your child isn't ready, or your year is full, skip it. Nothing in Kindergarten depends on it. The computing ideas also show up in the optional "Computer science twist" in every lesson of Units 1 to 8.
 - **Check with a grown-up is the rule to keep.** Of everything in this unit, the habit that matters most is "computers can be wrong, so we check with a grown-up." Repeat it whenever it fits.

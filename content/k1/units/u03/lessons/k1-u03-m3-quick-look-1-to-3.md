@@ -18,13 +18,13 @@ Children typically name 1 and 2 instantly around 2, and up to 4 around 4, so 1 t
 - Dot cards 1, 2 and 3 (to print), dice and line patterns only.
 - Bear counters (to print), or buttons.
 - Printable (to print; Peekaboo Pond and Quick Look Dots).
-- A cup, a dish towel, 3 toy animals; red and green paper circles; 4 feelings faces.
+- A cup you can't see through, a dish towel, 3 toy animals; red and green paper circles; 4 feelings faces.
 
 ## Before you start
 
 - Put scattered patterns away; use only 1 to 3.
 - Practice the flash: show a card, think "one-Mississippi, two-Mississippi", flip it down.
-- Session B: cut out the printable cards.
+- Before you play: cut out the printable cards.
 
 ## Teach it
 
@@ -47,7 +47,7 @@ Hide 2 toy animals under the dish towel before your child sits down.
 
 ### 3. Screen time (3-5 min, never over 7): session A
 
-Sit beside your child. Each picture shows for a quick look, then hides. They tell you how many and you tap thumbs-up.
+Sit beside your child. Each picture shows for a quick look, then hides. They say how many out loud, then you help them tap that number.
 
 After a 3, **Say: How did you see three?** *(a line, or your child points)* **Say: You saw three in a line, all at once!** The tap screen keeps its cards up, so point to each with them.
 
@@ -57,7 +57,7 @@ No screen today? Flash the dot cards the same way.
 
 **Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
 
-- **Peek and Keep (the game).** Put a pile of 12 bear counters between you and a cup on the table. Take turns being the hider and the peeker. The hider chooses 1, 2 or 3 bears and hides them under the cup while the peeker covers your child's eyes. Then the hider lifts the cup for a 2-second peek and covers again. The peeker says how many, and the hider lifts the cup to check. Right? The peeker keeps those bears in their den, their side of the table. Not right? Look together, say the number together, and the bears go back to the pile. When the pile is empty, the bears in both dens have a picnic.
+- **Peek and Keep (the game).** Put a pile of 12 bear counters between you and a cup on the table. Take turns being the hider and the peeker. The hider chooses 1, 2 or 3 bears and hides them under the cup while the peeker covers their own eyes. Then the hider lifts the cup for a 2-second peek and covers again. The peeker says how many, and the hider lifts the cup to check. Right? The peeker keeps those bears in their den, their side of the table. Not right? Look together, say the number together, and the bears go back to the pile. When the pile is empty, the bears in both dens have a picnic.
 - **Peekaboo Pond.** Flip a printable card for a quick look and back. **Say: How many frogs?** Turn it up to check together.
 - **Finger flash.** Flash 1, 2 or 3 fingers, then hide your hand. Your child flashes to you too.
 - End with a real quick look: 1, 2 or 3 crackers on your child's plate.
@@ -126,7 +126,7 @@ During play on a later day, flash the 1, 2 and 3 cards for about 2 seconds each,
 - **Got it:** on their own they name 1, 2 and 3 without counting aloud, on 2 of 2 tries each.
 - **Not yet:** your child counts each dot, or mixes up 2 and 3.
 - **Format:** hands-on (the app counts as app; birds on a fence count as everyday).
-- **Next:** a week of Bears under the cup with 1 and 2, then add 3.
+- **Next:** a week of Peek and Keep with 1 and 2, then add 3.
 
 Record each try: on their own, a little help, or not yet. The skill is secure when 4 of their last 5 tries were on their own, across 3+ days spanning a week or more, in 2+ formats, with one success a week or more after the try before.
 

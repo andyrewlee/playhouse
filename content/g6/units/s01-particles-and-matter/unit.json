@@ -93,7 +93,7 @@
     },
     {
       "id": "g6-s01-check-07",
-      "prompt": "Say: 'Onions are frying. You smell them in the next room before you hear them. Would you smell them sooner or later if the house were very cold? Explain with particles.'",
+      "prompt": "Say: 'Onions are frying. You smell them in the next room. Would you smell them sooner or later if the house were very cold? Explain with particles.'",
       "lookFor": "Later. Particles from the onions spread through the air by moving and bumping, and in cold air they move more slowly.",
       "ifNotYet": "Revisit g6-s01-l02. Race the color drops in hot and cold water again, then open a jar of something smelly and time how long it takes to reach the other side of the room.",
       "standards": [

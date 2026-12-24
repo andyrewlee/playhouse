@@ -160,7 +160,7 @@ Write this rule on a card, made by a pretend friend: "To divide a by b: divide t
 
 **You need:** a deck of playing cards with the face cards and tens removed (red cards are negative, black are positive, aces are 1), paper and a pencil
 
-Each round, every player flips three cards. Use two of them to make a two-digit number to divide, and the third card as the number you divide by. The two-digit number takes the color of its first card, so red 4 then black 2 makes −42. Your goal is a quotient as close to −5 as you can get. With red 3, black 8 and black 7, you could make −38 ÷ 7, about −5.43, or −37 ÷ 8, about −4.63, which is a little closer. Anything starting with a black card is positive and far away. Say your division and check it by multiplying (or with a calculator for decimals). The quotient closest to −5 wins the round; an exact −5 scores 2 points. First to 5 points wins.
+Each round, every player flips three cards. Use two of them to make a two-digit number to divide, and the third card as the number you divide by. The two-digit number takes the color of its first card, so red 4 then black 2 makes −42. Your goal is a quotient as close to −5 as you can get. With red 3, black 8 and black 7, you could make −38 ÷ 7, about −5.43, or −37 ÷ 8, about −4.63, which is a little closer. Starting with a black card gives a positive number, or −26 or −29 if you divide by the red 3: all far away. Say your division and check it by multiplying (or with a calculator for decimals). The quotient closest to −5 wins the round; an exact −5 scores 2 points. First to 5 points wins.
 
 ### Steady Change Detective (10 min)
 

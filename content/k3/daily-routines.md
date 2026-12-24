@@ -1,4 +1,4 @@
-# K3 daily and weekly routines
+# Kindergarten daily and weekly routines
 
 The lessons teach new skills. These short routines wrap around them and do the other half of the work: they bring old skills back on a schedule, give your child handwriting and reading practice every day, and build attention, feelings and play skills. Each one has exact steps and minutes. Together with the lessons they keep the day at about 60 to 75 minutes, in short blocks with movement breaks in between (see the [sample week](#11-sample-week) at the end).
 
@@ -17,7 +17,7 @@ Two rules hold for every routine:
 | 4. Read my book | Every day | 5 | Your child's decodable books (k3-pr-decodable-books) in a basket |
 | 5. Read-aloud | Every day | 15 to 20 | A rich picture book or nonfiction book |
 | 6. Feelings and problem-solving | Twice a week | 3 to 5 | A puppet or stuffed animal, a mirror |
-| 7. Unit EF game | Most days, as a warm-up or movement break | 2 to 3 | Music, cards (varies) |
+| 7. The unit's self-control game ("EF game", short for executive function) | Most days, as a warm-up or movement break | 2 to 3 | Music, cards (varies) |
 | 8. Review-and-game day | Once a week | Replaces that day's lessons | Board game, cards, tiles |
 | 9. Is it secure? | Whenever you decide whether to move on | - | The review box cards |
 | 10. Screens | Whenever the app is used | A few minutes at a time | You, sitting beside your child |
@@ -69,7 +69,7 @@ Two rules hold for every routine:
 
 ## 2. Counting routine: 2 minutes a day
 
-**Why.** Counting to 100 by ones and tens and counting on from any number are Kindergarten standards (K.CC.A.1, K.CC.A.2). A little daily dedicated math time and number talk is what the math practice guide recommends (Frye et al., 2013), and children move along the counting trajectory with steady practice (Clements & Sarama, 2014). Your child starts K3 counting to about 20; this routine grows that steadily to 100 by spring, so M08 (week 25) builds on counting they already do every day.
+**Why.** Counting to 100 by ones and tens and counting on from any number are Kindergarten standards (K.CC.A.1, K.CC.A.2). A little daily dedicated math time and number talk is what the math practice guide recommends (Frye et al., 2013), and children move along the counting trajectory with steady practice (Clements & Sarama, 2014). Your child starts Kindergarten counting to about 20; this routine grows that steadily to 100 by spring, so M08 (week 25) builds on counting they already do every day.
 
 ### Steps (2 minutes)
 
@@ -268,7 +268,7 @@ One day a week (Friday in the sample week) has **no new lessons**. It gives skil
 7. **EF game at its hardest level (3 minutes)** in place of a movement break.
 8. **Feelings and problem-solving (4 minutes):** routine 6.
 9. **Read-aloud (15 minutes):** the anchor book's third read; your child tells or "reads" it to you.
-10. **Your 5 minutes, after your child's gone:** mark in the [progress tracker](the progress tracker in the level guide) which skills look secure (routine 9), and plan next week's new cards.
+10. **Your 5 minutes, after your child's gone:** mark in the [progress tracker](assessments/progress-tracker.md) which skills look secure (routine 9), and plan next week's new cards.
 
 ---
 

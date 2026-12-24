@@ -66,7 +66,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 **Materials**
 
 - A nonfiction book about birds, bugs, trees or flowers (from the library or home)
-- A paper bag for your child finds (leaves, seeds, not bugs)
+- A paper bag for your child's finds (leaves, seeds, not bugs)
 
 **How to play**
 
@@ -74,7 +74,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 2. On the walk, your child hunts for the real thing. When they find one, stop and open the book to its picture.
 3. Ask: "What does the picture show that matches? What does the real one have that the picture didn't show?"
 4. Read one sentence from that page aloud. Your child tells you one key detail it taught.
-5. At home, lay your child finds next to the book pages they match, and they ask one question you can look up together.
+5. At home, lay your child's finds next to the book pages they match, and they ask one question you can look up together.
 
 **What your child learns:** They connect details and pictures in a nonfiction book to the real world. (RI.K.1, RI.K.7)
 

@@ -219,7 +219,7 @@
     },
     {
       "id": "g2-l01-check-24",
-      "prompt": "Say: 'Put these words in ABC order: bus, boy, back, bird.' Then show a dictionary page and ask: 'Would the word you are looking for be on this page? How do the guide words tell you?'",
+      "prompt": "Say: 'Put these words in ABC order: bus, boy, back, bird.' Then open a dictionary to a page in the b words and ask: 'Would the word bird be on this page? How do the guide words tell you?'",
       "lookFor": "back, bird, boy, bus, with a reason about the second letter, and a correct yes or no that uses the guide words.",
       "ifNotYet": "Revisit g2-l01-l06. Sort three words a day by their second letter and find one word a day with guide words for about a week, then redo this standard's items on a new day.",
       "standards": ["L.2.2.e"],

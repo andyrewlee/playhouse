@@ -17,7 +17,7 @@ About 5 minutes.
 - Mark one paper plate with a smiley face (long: the vowel says its name) and one with a dot (short).
 - On scrap paper, draw quick picture cards: a kit (a little box with a bandage on it), a kite, a pin and a pine tree. Stick figures are fine.
 - Put 10 small things with one-syllable names in a basket for the game: a cup, a sock, a lid, a pen, a mug, a bar of soap, a bowl, a plate, a key and a piece of rope.
-- Practice the long vowel sounds yourself: they are just the letter names a, e, i, o and u. The short ones are the first sounds of apple, egg, itch, octopus and up.
+- Practice the long vowel sounds yourself: they are just the letter names a, e, i, o and u. The short ones are the first sounds of apple, egg, itch, octopus and up. One catch: many people say tube with "oo" and no y sound before it. That still counts as long u.
 
 ## Questions to ask
 
@@ -110,7 +110,7 @@ In the app game, your child sorts pictures onto long and short, just like the pl
 
 **You need:** the two plates and the picture cards from this lesson
 
-You play a robot that learns from examples. Your child puts cards on the plates and tells the robot "long" or "short" for each: kite, kit, pine, pin. Then the robot guesses new words, but it has learned a silly rule: "Words that start with k are long." It says kite is long (right), then kit is long (wrong). Your child explains what the robot got wrong and gives it better examples, such as tub and tube, until it learns to listen for the letter's name. Then your child tests the robot with two new words.
+You play a robot that learns from examples. Your child puts just two cards on the plates and tells the robot about them: kite is long, pin is short. Then the robot guesses new words, but it has learned a silly rule: "Words that start with k are long." It says kit is long (wrong) and pine is short (wrong). Your child explains what the robot got wrong and gives it better examples, such as tub and tube, until it learns to listen for the letter's name. Then your child tests the robot with two new words.
 
 > **Say:** "Beep. I learned from your examples. Kit starts with k, so kit is long! Am I right? What should I listen for instead?"
 

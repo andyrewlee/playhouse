@@ -70,6 +70,8 @@ About 5 minutes.
 
 **Your child:** "They cross. I was going to try 8, but 8 is already on the right." A common slip is stopping at 5 for 60 because 5 didn't work for 48. Ask "Did 5 fail for 60, or for 48? Check it."
 
+**Tip:** For numbers up to 100, your child never has to try past 10. If both partners were bigger than 10, they would multiply to more than 100. This helps with numbers such as 46 or 97, where the last partner written is still far away.
+
 ## Day 2: Practice
 
 Your child does the printed page, making a quick T-chart in the work space for each number and crossing out tries that fail.
@@ -123,7 +125,7 @@ Write Method A on one card: "Try every number from 1 up to the number itself." W
 ## Quick check
 
 1. "Find all the factor pairs of 20." **Answer:** 1 × 20, 2 × 10, 4 × 5
-2. "Find all the factor pairs of 48." **Answer:** 1 × 48, 2 × 24, 3 × 16, 4 × 12, 6 × 8
+2. "Find all the factor pairs of 56." **Answer:** 1 × 56, 2 × 28, 4 × 14, 7 × 8
 3. "A baker has 81 cookies to set out in equal rows. Find every factor pair." **Answer:** 1 × 81, 3 × 27, 9 × 9
 4. "When you find the factor pairs of 60, how do you know when to stop?" **Answer:** when the next number to try is as big as the last partner written: after 6 × 10, 7, 8 and 9 don't work, and 10 is the last partner, so stop
 5. Bonus: "Which has more factor pairs, 50 or 54?" **Answer:** 54 (1 × 54, 2 × 27, 3 × 18, 6 × 9) has 4; 50 (1 × 50, 2 × 25, 5 × 10) has 3

@@ -124,11 +124,11 @@ A pretend lock opens when the hand turns to a secret code of three measures, eac
 
 1. "An angle turns through 40 one-degree angles. What does it measure?" **Answer:** 40°
 2. "How many degrees in a half turn?" **Answer:** 180°
-3. "How many degrees from 12 to 5 on a clock face?" **Answer:** 150°
+3. "How many degrees does the minute hand turn from 12 to 10 on a clock face?" **Answer:** 300°
 4. "A dog chases its tail a quarter of the way around. How many degrees did it turn?" **Answer:** 90°
 5. Bonus. "A ceiling fan has 3 blades spaced evenly. How many degrees between neighboring blades?" **Answer:** 120°
 
-**Mastery:** 3 of 4 correct, with a reason such as "5 × 30". If not yet, play Plate Clock Turns for a week and check again.
+**Mastery:** 3 of 4 correct, with a reason such as "10 × 30". If not yet, play Plate Clock Turns for a week and check again.
 
 ## Hands-on activities
 

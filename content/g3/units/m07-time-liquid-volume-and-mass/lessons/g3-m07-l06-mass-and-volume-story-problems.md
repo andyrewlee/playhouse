@@ -32,7 +32,7 @@ About 10 minutes.
 - **Ask, don't tell:** "What is happening in this story: putting together, taking away, equal groups or sharing? How do you know?" "Will the answer be more or less than 40 kilograms? Why?"
 - **If your child is stuck:** Ask "What do we know? What are we finding?" Act it out with the jug or the cans, draw what you did, then write the equation.
 - **When they get it right:** "Does 16 liters make sense for 8 big bottles? Show me with the 1-liter bottle in your hand." Then: "What if each bottle held 3 liters? What would change in your equation?"
-- **Come back to it:** In two days, make a story from a real label: "This bag of rice is 2 kilograms. How much would 3 bags be?" Next week, ask your child to make up one story for each kind of action.
+- **Come back to it:** In two days, make a story from a real label: "This bag of rice is 2 kilograms. How much would 6 bags be?" Next week, ask your child to make up one story for each kind of action.
 
 ## Day 1: Teach
 
@@ -93,7 +93,7 @@ Your child works the printed page. For each story they draw it, write an equatio
 
 **Answer key:** 1. 85 + 70 = 155 grams. 2. 450 - 120 = 330 liters. 3. 7 × 2 = 14 kilograms. 4. 18 ÷ 3 = 6 liters. 5. 24 - 17 = 7 kilograms. 6. 50 - 28 = 22 liters. 7. 16 ÷ 2 = 8 bottles. 8. 750 + 250 = 1,000 grams. 9. 9 - 4 = 5 kilograms. 10. Chidi added, but the story shares 30 kilograms into 6 bags: 30 ÷ 6 = 5 kilograms.
 
-The app game uses the same stories as the cards. Before each answer, ask your child which action card the story belongs under and what unit the answer will have.
+The app game tells new stories of the same four kinds as the cards. Before each answer, ask your child which action card the story belongs under and what unit the answer will have.
 
 ## If your child needs more support
 
@@ -132,7 +132,7 @@ You play a pretend AI helper with one rule: "If you see 'in all' or 'more', add.
 
 1. "A jug has 8 liters of water. You pour in 7 more liters. How many liters are in it now?" **Answer:** 15 liters
 2. "A dog has a mass of 32 kilograms. A puppy has a mass of 9 kilograms. How much heavier is the dog?" **Answer:** 23 kilograms
-3. "Each can of beans has a mass of 400 grams. What is the mass of 2 cans?" **Answer:** 800 grams
+3. "Each bag of pasta has a mass of 300 grams. What is the mass of 3 bags?" **Answer:** 900 grams
 4. "45 kilograms of potatoes are packed equally into 9 sacks. How many kilograms are in each sack?" **Answer:** 5 kilograms
 
 **Mastery:** 3 of 4 correct with the right unit, including item 3 or 4. If not yet, play Double or Keep with only the equal-groups and sharing cards.

@@ -45,9 +45,9 @@
     },
     {
       "id": "g7-m09-l06-c3",
-      "prompt": "Say: 'A random sample of 10 plants given a new fertilizer grew a mean of 25 cm, with a MAD of 3 cm. A random sample of 10 plants without it grew a mean of 24 cm, also with a MAD of 3 cm. The fertilizer company says its product makes plants grow taller. Convince me whether these samples back that up.'",
-      "lookFor": "No. The gap is 1 cm, only a third of a MAD, so the two groups overlap almost completely. A gap that small could easily come from which plants happened to be sampled, so these samples are not evidence that the fertilizer works.",
-      "ifNotYet": "Recall the bean samples from lesson 4: two samples from the same bag differed by more than this. Ask 'Could two random samples of the very same plants be 1 cm apart just by chance?'",
+      "prompt": "Say: 'A random sample of 10 plants given a new fertilizer grew a mean of 42 cm, with a MAD of 8 cm. A random sample of 10 plants without it grew a mean of 40 cm, also with a MAD of 8 cm. The fertilizer company says its product makes plants grow taller. Convince me whether these samples back that up.'",
+      "lookFor": "No. The gap is 2 cm, only a quarter of a MAD, so the two groups overlap almost completely. A gap that small could easily come from which plants happened to be sampled, so these samples are not evidence that the fertilizer works.",
+      "ifNotYet": "Recall the bean samples from lesson 4: two samples from the same bag were often different. Ask 'Could two random samples of the very same kind of plant be 2 cm apart just by chance?'",
       "standards": ["7.SP.B.4", "MP3"],
       "milestone": "Says a gap that small compared with the spread is not evidence."
     }

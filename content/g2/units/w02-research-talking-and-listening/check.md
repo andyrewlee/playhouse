@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, over three short sittings of about 15 minutes each. Most items are spoken, so they fit easily into the day: items 1 and 14 work best at a meal with family, item 13 needs half an hour of waiting in between looks, and the rest work at the table. For example, do items 1 to 5 on one day, items 6 to 10 on the next, and the rest on a third.
+Do the check after lesson 6, over four short sittings of about 15 to 20 minutes each. Most items are spoken, so they fit easily into the day: items 1 and 14 work best at a meal with family, item 13 needs half an hour of waiting in between looks, and the rest work at the table. For example, do items 1 to 5 on one day, items 6, 7, 9 and 10 on the next, item 8 on a third with M2 just before the writing, and items 11, 12 and M1 on a fourth. Fit in items 13 and 14 on any of those days.
 
 - **Before you start:** have a talking object, paper, crayons, a pencil, two plates and two ice cubes, and a phone or tablet for recording ready, and read the items below yourself. Items 3, 4, 8, 9 and 10 have short texts for you to read aloud.
 - **Your child answers out loud.** Only items 8, 11, 13 and M1 to M2 involve drawing, recording or writing, and sound spelling is fine.

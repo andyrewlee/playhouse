@@ -58,7 +58,7 @@ So far, no one has brought back an exact copy of an extinct animal. Some compani
 
 **Your child:** "Everyone talked at once", "Nobody checked what was open", "They had no time limit." Write each on the poster under "What goes wrong". Say: "Good talks don't just happen. People come ready, agree on rules, know what they're aiming for and by when, and each person has a job. Today we set up a real one."
 
-### Step 2. Mark: plus, minus, question, wow (10 min)
+### Step 2. Mark: plus, minus, question, wow (9 min)
 
 **Do:** Your child reads the article and marks the margin as they go: + for an argument for de-extinction, minus for an argument against, ? for something to ask, ! for something surprising.
 
@@ -68,7 +68,7 @@ So far, no one has brought back an exact copy of an extinct animal. Some compani
 
 ### Step 3. Stock: fill the prep sheet (7 min)
 
-**Do:** Your child fills in the five lines, with a paragraph number beside each piece of evidence.
+**Do:** Your child fills in the five lines, with a paragraph number beside each piece of evidence. Then they star the one line they most want to say out loud.
 
 **Say:** "Your position can change during the talk. That's allowed. What question would really make us think?"
 
@@ -87,7 +87,7 @@ So far, no one has brought back an exact copy of an extinct animal. Some compani
 
 **Your child:** Rules like "One speaker at a time" and "Back it up with a paragraph number". Flags like "By minute 5, name the strongest reason on each side" and "By minute 10, each person says their position and which evidence mattered most." Most children pick the spoon and the timer.
 
-### Step 5. Talk: ten minutes with the props (9 min)
+### Step 5. Talk: ten minutes with the props (10 min)
 
 **Do:** Start the timer. Your child opens with the spoon. Make one evidence-based point yourself: "Paragraph 4 says the cloned ibex died within minutes. Doesn't that show the science isn't ready?" Once, without warning, say something vague: "Well, it just seems wrong."
 
@@ -112,7 +112,7 @@ Hold a full discussion of 12 to 15 minutes, with a third person if you can, givi
 3. Did we meet each goal by its deadline? If not, what slowed us down?
 4. Describe exactly what you did in your role. What would a great facilitator (or checker, recorder, timekeeper) do that you didn't?
 5. Your cousin Rafael asks "Is de-extinction good?" Turn Rafael's question into a probing question.
-6. Three families wrote goals for a 15 minute talk. Which is a specific goal with a deadline?
+6. Three families wrote goals for a 15 minute talk. Which is a specific goal with a deadline? (a) "Let's talk about mammoths." (b) "By minute 8, we'll agree on the biggest risk of bringing back an animal." (c) "Let's be respectful."
 7. Mei said "Mammoths would be cool to see." Rewrite Mei's comment so it uses evidence from the text.
 8. Did your position change during the discussion? What evidence or comment changed it, or made it stronger?
 

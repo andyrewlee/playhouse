@@ -176,7 +176,7 @@
       "id": "k2-u06-m2",
       "prompt": "A book and a sock. Say: Hold one in each hand. Which is heavier? What's the last sound in book?\n\nYou need: a book and a sock",
       "lookFor": "Says the book is heavier and says /k/ for book.",
-      "ifNotYet": "Compare weights at the grocery store and play Last Sound I Spy in the car.",
+      "ifNotYet": "Compare weights at the grocery store. In the car, name things you see and ask for the last sound of each.",
       "standards": ["K.MD.A.1", "K.MD.A.2", "RF.K.2.d"],
       "milestone": "says which of two things is heavier and the last sound of its name",
       "skills": ["md-compare-direct", "pa-final-medial-sound"],
@@ -199,6 +199,7 @@
     "manipulatives/numeral-cards.pdf",
     "manipulatives/sort-mats.pdf",
     "manipulatives/measuring-strips.pdf",
-    "manipulatives/story-cards.pdf"
+    "manipulatives/story-cards.pdf",
+    "manipulatives/race-board.pdf"
   ]
 }

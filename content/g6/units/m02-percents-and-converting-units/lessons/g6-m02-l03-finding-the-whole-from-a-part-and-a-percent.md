@@ -49,15 +49,15 @@ About 10 minutes.
 
 **Do:** Write the check: 30% of 40 = 12. "We work forward to check every time."
 
-### Step 3. Sketch: the ten-box tape (9 min)
+### Step 3. Sketch: a tape of equal boxes (9 min)
 
-**Do:** Draw a tape of 10 equal boxes. Show the "9 is 25% of what?" card.
+**Do:** Show the "9 is 25% of what?" card. Draw a tape: one long bar for the whole, 100%. Write 9 in a box at the left end and label it 25%.
 
 **Say:** "Here 25% is the easy piece. How many 25% pieces make the whole?"
 
 **Your child:** "4. So the whole is 4 × 9 = 36." Check: 25% of 36 is 9.
 
-**Do:** Show "$45 is 75% of the price". Your child redraws the tape as 4 boxes, shades 3, and writes $45 across the 3 shaded boxes.
+**Do:** Show "$45 is 75% of the price". Your child draws a new tape of 4 equal boxes, shades 3, and writes $45 across the 3 shaded boxes.
 
 **Your child:** A common slip: "$45 ÷ 4 = $11.25 for each box." Ask "How many boxes is the $45 spread across?" (3.) "$15 in each, 4 boxes is $60." Check: 75% of $60 is $45.
 

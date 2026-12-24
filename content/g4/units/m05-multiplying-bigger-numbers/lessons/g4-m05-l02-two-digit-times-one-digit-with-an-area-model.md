@@ -140,7 +140,7 @@ A pretend robot can only multiply a one-digit number by a single digit or by a m
 
 **You need:** three dice, paper, a pencil for each player
 
-Each round, both players roll three dice. Choose one die for how many things you buy, and make a price in cents from the other two, in either order. A roll of 4, 6 and 3 could be 4 × 63, 6 × 43, 3 × 64 or three more. Find your cost with an area model and say both parts out loud. Pick the one you think lands closest to 300 cents without going over: 6 × 43 = 258 is best here. The closer player wins the round. First to 5 rounds wins. A cost with a part your partner catches as wrong scores nothing.
+Each round, both players roll three dice. Choose one die for how many things you buy, and make a price in cents from the other two, in either order. A roll of 4, 6 and 3 could be 4 × 63, 6 × 43, 3 × 64 or three more. Find your cost with an area model and say both parts out loud. Pick the one you think lands closest to 300 cents without going over: 6 × 43 = 258 is best here. The closer player wins the round. First to 5 rounds wins. A cost with a part your partner catches as wrong scores nothing. If every choice you have goes over 300, roll again.
 
 ### Flyer Multiplier (6 min)
 

@@ -51,7 +51,7 @@ Think out loud: "Read it aloud. *We got to the lake. It was frozen.* That's two 
 ## What children get wrong, and why
 
 - **Using a comma as a period.** "I fell, it hurt." You do pause there, and they've been told that commas are for pauses. Cut the sentence at the comma. If both halves stand alone, it needs more than a comma.
-- **"The dog wagged it's tail."** We write *the dog's tail*, so *it's* looks right. But *it's* always means *it is*. Read it that way and listen.
+- **"The dog wagged it's tail."** We write *the dog's tail*, so *it's* looks right. But *it's* is always short for *it is* or *it has*. Read it that way and listen.
 - **Reaching for the fanciest word.** *The baby galloped to the couch.* They're trying to be vivid, which is good. Ask them to act it out.
 
 ## Try it yourself

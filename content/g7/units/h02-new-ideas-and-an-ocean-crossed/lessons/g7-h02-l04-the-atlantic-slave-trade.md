@@ -68,7 +68,7 @@ About 20 minutes, most of it for you.
 
 **Do:** Take them one at a time. For each, your child notes who made it, what they wanted, one fact or detail, and one thing missing.
 
-- **Robert Norris, trader, 1788:** the lines from Step 1. He also said that people were kept in "fetters", or leg chains, "two and two together".
+- **Robert Norris, trader, 1788:** the lines from Step 1. He also admitted how people were chained: "The right ancle of one, indeed is connected with the left ancle of another by a small iron fetter." (*Ancle* is an old spelling, and a *fetter* is a leg chain.)
 - **Olaudah Equiano, 1789,** who wrote that he was taken as a boy: the ship was "so crowded that each had scarcely room to turn himself".
 - **King Afonso of Kongo, to the king of Portugal, 1526:** merchants "are taking every day our natives, sons of the land and the sons of our noblemen". He asks that "there should not be any trade of slaves".
 - **William Wilberforce, in Parliament, 1789:** surgeons say that people "are stowed so close, that there is not room to tread among them".

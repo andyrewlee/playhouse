@@ -142,7 +142,7 @@ Your child writes the procedure on the card with two parameters, a and b: "multi
 
 **You need:** a deck of cards with the face cards and tens removed (aces are 1), paper, a pencil
 
-Each player draws four cards and arranges them as two factors, _._ × _._, to get a product as close to 20 as possible. For example, 3, 4, 5 and 8 could make 3.8 × 5.4 = 20.52 or 4.3 × 5.8 = 24.94. Each player multiplies on paper, places the point by counting, and the other player checks it with an estimate. The product closer to 20 wins the round, and a product with a misplaced point loses it. First to win three rounds wins. Then play with a target of 2, where factors like 0.8 × 2.4 come in.
+Each player draws four cards and arranges them as two factors, _._ × _._, to get a product as close to 20 as possible. For example, 3, 4, 5 and 8 could make 3.8 × 5.4 = 20.52 or 4.3 × 5.8 = 24.94. Each player multiplies on paper, places the point by counting, and the other player checks it with an estimate. The product closer to 20 wins the round, and a product with a misplaced point loses it. First to win three rounds wins. Then play with a target of 2, where each player may turn one card into a 0, so factors like 0.8 × 2.4 come in.
 
 ### Recipe Stretch (10 min)
 

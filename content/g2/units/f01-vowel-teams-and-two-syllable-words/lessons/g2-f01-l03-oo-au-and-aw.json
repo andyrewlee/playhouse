@@ -31,7 +31,7 @@
       "id": "g2-f01-l03-c1",
       "prompt": "Write in a column: spoon, book, food, foot. 'Read these words to me. Which ones have oo as in moon?'",
       "lookFor": "Reads all four correctly. Spoon and food have oo as in moon; book and foot have oo as in book.",
-      "ifNotYet": "Use the spoon and book keys: your child reads each oo word both ways, then decides which way makes a real word and puts it on the matching plate. Four words a day for about a week.",
+      "ifNotYet": "Use the spoon and book keys: your child reads each oo word both ways, then decides which way makes a real word and puts it by the matching key. Four words a day for about a week.",
       "standards": ["RF.2.3.b"],
       "milestone": "Secure: 4 of 4 read and sorted without a hint."
     },
@@ -134,7 +134,7 @@
         "answer": 0,
         "hints": ["Where do people swim? Read each word.", "The word you need has the oo team, as in moon."]
       },
-      {"type": "done", "say": "You can read oo two ways, and au and aw too! Now let's play away from the screen.", "offscreen": "Spoon or book: read word cards like food, hook, tooth, wood, zoo and cook. Your child reads each word both ways if needed, then puts it on the spoon plate or the book plate."}
+      {"type": "done", "say": "You can read oo two ways, and au and aw too! Now let's play away from the screen.", "offscreen": "Spoon or book: read word cards like food, hook, tooth, wood, zoo and cook. Your child reads each word both ways if needed, then puts it by the spoon or by the book."}
     ]
   }
 }

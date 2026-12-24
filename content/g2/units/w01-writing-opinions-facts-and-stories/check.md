@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, over three short sittings of about 15 to 20 minutes each. Writing a whole piece is tiring, so spread it out: for example, items 1 to 4 on one day, items 5 to 8 on the next, and the rest on a third.
+Do the check after lesson 6, over about seven short sittings of 15 to 20 minutes each. Writing a whole piece is tiring, so ask for only one a day: items 1 and 10, then 2 and 9, then 3 and 4, then 5, then 6 and 7, then 8 and M1, and M2 last.
 
 - **Before you start:** have lined paper, a pencil, a colored pencil, the editing checklist card, a book your child has read, and the computer or tablet with a simple writing program ready. Read the items below yourself.
 - **Your child writes on their own.** Spelling the best they can is fine on items 1, 2, 3, 6, 7 and 8; you are checking the parts of each piece. Spelling counts on item 9, which is an editing item. If you can't read a word, ask your child to read it to you.

@@ -14,7 +14,7 @@ A cell has parts, called **organelles**, and each has a job. Five matter most fo
 - **Chloroplasts** catch sunlight and use it to make sugar. Only plants and algae have them, and only in their green parts.
 - The **cell wall** is a stiff box outside the membrane of plant cells. Animal cells have none.
 
-Plant cells also have a big water bag inside, the **vacuole**. It is the hero of Day 1. When it is full, it presses out against the wall, and the cell is firm, like a tire pumped up inside its rubber. Billions of firm cells make a crisp potato. Put that potato in very salty water, and water leaks out of the cells through the membrane. The bags sag, the walls have nothing pushing on them, and the potato goes limp.
+Plant cells also have a big water bag inside, the **vacuole**. It is the hero of Day 1. When it is full, it presses out against the wall, and the cell is firm, like a tire pumped up inside its rubber. Millions of firm cells make a crisp potato. Put that potato in very salty water, and water leaks out of the cells through the membrane. The bags sag, the walls have nothing pushing on them, and the potato goes limp.
 
 Why does the water leave? Water moves through the membrane both ways all the time. More of it moves toward the side with more dissolved salt or sugar. This is called **osmosis**. The salt itself can't easily follow, because the membrane is choosy.
 
@@ -74,7 +74,7 @@ About 15 minutes, some of it the evening before.
 
 ### Step 5. Record: read the strips (9 min)
 
-**Do:** After at least 30 minutes, dry and measure the strips and test the droop. Then put them back, and check again at bedtime, when the change will be clearer. Your child draws one cell from each cup, with an arrow for where the water went.
+**Do:** The strips need at least 30 minutes, so if you're early, play a round of Pack the Cell first. Then dry and measure the strips and test the droop. Then put them back, and check again at bedtime, when the change will be clearer. Your child draws one cell from each cup, with an arrow for where the water went.
 
 **Say:** "What did the water do? Where's your evidence?"
 

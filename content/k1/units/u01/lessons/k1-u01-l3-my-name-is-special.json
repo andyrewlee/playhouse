@@ -93,7 +93,7 @@
         ],
         "praise": "You found your name again, in a new spot.",
         "parentCard": "Hold your child's real card up next to the screen to compare.",
-        "options": [{"picture": "decoy-letter"}, {"text": "{{child_name}}"}],
+        "options": [{"text": "Bruno"}, {"text": "{{child_name}}"}],
         "answer": 1
       },
       {
@@ -117,7 +117,7 @@
         ],
         "praise": "You found your name by its letters.",
         "parentCard": "Ask: How do you know that one is yours?",
-        "options": [{"picture": "decoy-letter"}, {"text": "{{child_name}}"}],
+        "options": [{"text": "Zelda"}, {"text": "{{child_name}}"}],
         "answer": 1
       },
       {

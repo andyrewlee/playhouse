@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Arrange 16 fish-shaped crackers (or any small crackers) in a circle on a plate. Put about 30 more crackers or small blocks in a bowl. Set out an egg carton or muffin tin, the double ten frame mat, a cup, a paper bag, number cards 11 to 20, sticky notes and a pencil.
+Five minutes. Arrange 16 fish-shaped crackers (or any small crackers) in a circle on a plate. Put about 40 more crackers or small blocks in a bowl. Set out an egg carton or muffin tin, the double ten frame mat, a cup, a paper bag, number cards 11 to 20, sticky notes and a pencil.
 
 ## Questions to ask
 
@@ -83,7 +83,7 @@ On day 2, play Shop Keeper (below), then do the worksheet. The app's counting sc
 
 **What is on the page (with answers):**
 
-1. Count the 16 fishes and write 16
+1. Count the 16 fish and write 16
 2. Count the 20 stars and write 20
 3. Count the 9 bees and write 9
 4. Count the 13 apples and write 13
@@ -109,11 +109,11 @@ On day 2, play Shop Keeper (below), then do the worksheet. The app's counting sc
 
 **You need:** the bowl of small things, the double ten frame, a cup
 
-Scatter 18 things on the table. Your child counts them with any tracking trick. Then they tell you exactly what they did, step by step, and why they chose that trick. Now you are a robot that does only what they said. Scatter a new pile of 14 and follow their steps exactly, out loud. If they left a step out, like when to stop or where the counted ones go, the robot gets stuck or count one twice, and they add the missing step.
+Scatter 18 things on the table. Your child counts them with any tracking trick. Then they tell you exactly what they did, step by step, and why they chose that trick. Now you are a robot that does only what they said. Scatter a new pile of 14 and follow their steps exactly, out loud. If they left a step out, like when to stop or where the counted ones go, the robot gets stuck or counts one twice, and they add the missing step.
 
 > **Say:** "Tell me exactly what you did, step by step, and why you picked that trick. I'm a robot now, and I'll do only what you said. Will your steps work on this new pile?"
 
-**Look for:** Your child tells their steps in order, including how they kept track and when they stopped, give a reason for their choice, and fix their steps when the robot gets stuck.
+**Look for:** Your child tells their steps in order, including how they kept track and when they stopped, gives a reason for their choice, and fixes their steps when the robot gets stuck.
 
 ## Common mistakes and fixes
 

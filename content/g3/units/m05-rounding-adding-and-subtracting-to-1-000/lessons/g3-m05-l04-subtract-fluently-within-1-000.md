@@ -23,7 +23,7 @@ About 15 minutes, most of it cutting.
 - **Warm-up:** Hold up one ten strip. "If I cut this into single squares, how many will I get? And a hundred square into strips?"
 - **Ask, don't tell:** "Teddy says he has 365 stickers left. Is Teddy right?" "Are there enough ones to take away 8? Where could you get more?" "Why does adding the answer back check a subtraction?"
 - **If your child is stuck:** Shrink it to one column. "Just the ones. Do you have 8 ones to take away? No? Which column can you cut a piece from?" Make the cut together, then let your child do the next column.
-- **When they get it right:** "How do you know your answer is right? Show me by adding." Try something new: "A school has 512 children and 278 are at recess. How many are inside?"
+- **When they get it right:** "How do you know your answer is right? Show me by adding." Try something new: "A theater has 534 seats and 276 are taken. How many are empty?" (258.)
 - **Come back to it:** In two days, ask for 702 - 435 with a check. Next week, ask your child to invent a subtraction that needs a break in both the ones and the tens, and solve it.
 
 ## Day 1: Teach
@@ -70,7 +70,7 @@ About 15 minutes, most of it cutting.
 
 **Your child:** "235." A common slip is writing the 0 as 10 and forgetting a ten went to the ones. Count the strips on the table: there are 9, not 10.
 
-**Tip:** Do 800 - 347 the same way: 7 hundreds, 9 tens and 10 ones, so 453.
+**Tip:** Do 800 - 347 the same way on paper: 7 hundreds, 9 tens and 10 ones, so 453.
 
 ### Step 5. Prove it: add back, then fix Teddy (5 min)
 

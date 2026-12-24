@@ -167,7 +167,7 @@ Make eight animal cards with where it was found and its skin: "pond, smooth", "g
 
 **You need:** the signal word cards, the text taped to a wall across the room, a timer
 
-Two or more players. Shuffle the cards face down at the start line. On your turn, flip a card, set the timer for 30 seconds and run to the text. Find the word, read its sentence aloud and say what kind of link it is: "But: frog skin and toad skin are different." Make it in time and you keep the card. Miss, and the next player can steal it with a fresh 30 seconds. Before you run, you may choose to hand a hard card (like "instead") to the other player instead; if they miss it, you keep it. Most cards when the stack is gone wins.
+Two or more players. Take out the because card, which is not in this text. Shuffle the rest face down at the start line. On your turn, flip a card, set the timer for 30 seconds and run to the text. Find the word, read its sentence aloud and say what kind of link it is: "But: toads are different from other frogs." Make it in time and you keep the card. Miss, and the next player can steal it with a fresh 30 seconds. Before you run, you may choose to hand a hard card (like "instead") to the other player instead; if they miss it, you keep it. Most cards when the stack is gone wins.
 
 ### Build a paragraph (8 min)
 

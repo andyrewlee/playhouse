@@ -92,7 +92,7 @@ Your child works the printed page, writing each answer and naming its case. Read
 9. Choose: To (who, whom) should I give the permission slip?
 10. Write one sentence of your own that uses a pair with I and one that uses a pair with me.
 
-**Answer key:** 1. She (subjective; cover "and Kwame": she finished). 2. me (objective; the coach asked me). 3. me (objective after the preposition between). 4. its (possessive, no apostrophe). 5. Whose (possessive; who is idea makes no sense). 6. We (subjective; we sold). 7. I (subjective; nobody swims faster than I do). 8. theirs; ours (possessive pronouns, no apostrophes). 9. whom (objective after the preposition to). 10. Answers vary, such as "Haruto and I fed the fish" and "Dad drove Haruto and me to practice."
+**Answer key:** 1. She (subjective; cover "and Kwame": she finished). 2. me (objective; the coach asked me). 3. me (objective after the preposition between). 4. its (possessive, no apostrophe). 5. Whose (possessive; who is idea makes no sense). 6. We (subjective; we sold). 7. I (subjective; nobody swims faster than I do; he, she, they or we also fits). 8. theirs; ours (possessive pronouns, no apostrophes). 9. whom (objective after the preposition to). 10. Answers vary, such as "Haruto and I fed the fish" and "Dad drove Haruto and me to practice."
 
 The app game for this lesson asks the same choose-the-pronoun question many times. Before each screen, have your child point to the Subject, Object or Owner column on their chart from Step 3.
 

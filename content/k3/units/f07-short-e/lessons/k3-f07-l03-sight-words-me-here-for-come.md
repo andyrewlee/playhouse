@@ -56,17 +56,17 @@ Five minutes. Write me, here, for and come big on four index cards, with room fo
 
 **Do:** Write it, is, cat and red on the back of the envelope. Your child sounds out and slides each one.
 
-> **Say:** "Some words in your note you can already sound out. Slide these."
+> **Say:** "Some words in your notes you can already sound out. Slide these."
 
-**Your child says or does:** "It. Is. Cat. Red." They now know every word in the note except here, for and come.
+**Your child says or does:** "It. Is. Cat. Red." They now know every word in today's notes except here, for and come.
 
 ### Step 4. Build or spell: hearts for here, for and come (4 min)
 
-**Do:** For each card, say the word, touch the letters that say their usual sound, and decide together where the heart goes. Your child draws the heart. Then they build the word with tiles, saying the letter names aloud ("c, o, m, e, come"), and reads it.
+**Do:** For each card, say the word, touch the letters that say their usual sound, and decide together where the heart goes. Your child draws the heart. Then they build the word with tiles, saying the letter names aloud ("c, o, m, e, come"), and read it.
 
 > **Say:** "Come. Does c say /k/ here? Yes! Does m say /m/? Yes! What about the o? It says /u/. Tricky, so it gets a heart. And this e at the end? Silent. Another heart."
 
-**Your child says or does:** They find the regular letters in each word and hearts the rest. A common slip is wanting to heart the whole word: "Is the c tricky? Listen: /k/, come. No heart for the c."
+**Your child says or does:** They find the regular letters in each word and heart the rest. A common slip is wanting to heart the whole word: "Is the c tricky? Listen: /k/, come. No heart for the c."
 
 ### Step 5. Read: open the envelope (3 min)
 
@@ -74,13 +74,13 @@ Five minutes. Write me, here, for and come big on four index cards, with room fo
 
 > **Say:** "Finger under each word. Heart words you know by heart; sound words you slide."
 
-**Your child says or does:** They read the note, often slowly at first. If they say "can" for come, they guessed from the c: point to the hearts and ask, "Which word has two hearts?"
+**Your child says or does:** They read the note, often slowly at first. If they say "can" for come, they guessed from the c: point to the hearts and ask, "Does can have a heart? What do the letters after c say here?"
 
 ### Step 6. Quick check: teach Teddy (2 min)
 
 **Do:** Hand your child Teddy. They show Teddy each of the four cards, read it, and explain one heart.
 
-> **Say:** "Teddy doesn't know these words yet. Can you teach him? Tell him why one word has a heart."
+> **Say:** "Teddy doesn't know these words yet. Can you be the teacher? Say why one word has a heart."
 
 **Your child says or does:** They read all four and explain a heart: "The o in come says /u/, so it gets a heart."
 
@@ -90,7 +90,7 @@ Flash the four new cards mixed with six old ones, then play Heart Word Three in 
 
 ### Worksheet: Heart Words: me, here, for, come
 
-**How to run it:** You read each direction. On every trace row your child says the letter names as they trace, read the word, and can draw a small heart over the tricky part. They read the two sentences themselves, pointing under each word, then draw them.
+**How to run it:** You read each direction. On every trace row your child says the letter names as they trace, reads the word, and can draw a small heart over the tricky part. They read the two sentences themselves, pointing under each word, then draw them.
 
 **What is on the page (with answers):**
 
@@ -165,7 +165,7 @@ Draw a big three-by-three grid with one word in each square: me, here, for, come
 
 **You need:** 4 sticky notes, a pencil, a small treat
 
-Write four notes and hide them so each one leads to the next: "Come here." on your child's door, "Look in the tub." in the bathroom, "Look in the big box." on a toy box, and "It is for me!" on the treat. Hand them the first note. They read each one, go where it says and find the next. Tomorrow they write a trail for you.
+Write four notes so each one leads to the next: "Look in the tub." to hand to your child, "Look in the big box." to leave in the tub, "Come and look in my bed." to leave in a toy box, and "It is for me!" on the treat in your bed. Hand them the first note. They read each one, go where it says and find the next. Tomorrow they write a trail for you.
 
 ## Connect to life
 

@@ -86,7 +86,7 @@ That afternoon, Rosa trudged home from the library, exhausted from a long day. B
 
 ### Step 3. Walk it: four ways across the room (5 min)
 
-**Do:** Call out stroll, march, trudge and sprint. Your child moves across the room each way, then places the four cards on the tape from slowest to fastest.
+**Do:** Call out stroll, march, trudge and sprint. Your child moves across the room each way, then places the four cards on the tape from slowest to fastest. Trudge and stroll can go in either order.
 
 **Say:** "All four mean to move on your feet. So why not just say walk?"
 

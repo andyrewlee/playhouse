@@ -18,7 +18,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Draw a big number bond on paper (one circle on top, two below, joined by lines) with 3 on top and 8 and 5 below: Teddy's homework. Sit Teddy (any stuffed animal) beside it. Print the number bond mat and the equation cards (cut out the +, = and numbers 0 to 10). Put 10 counters and 2 plates on the table, and have paper, a pencil and a crayon.
+Draw a big number bond on paper (one circle on top, two below, joined by lines) with 3 on top and 8 and 5 below: Teddy's homework. Sit Teddy (any stuffed animal) beside it. Print the number bond mat and the equation cards (cut out the +, = and numbers 0 to 10). Put 20 counters and 2 plates on the table, and have paper, a pencil and a crayon.
 
 ## Questions to ask
 
@@ -125,7 +125,7 @@ You are a learning machine that has seen three examples, all with the bigger par
 
 ## Check for understanding
 
-- **How:** At the end of day 2, give your child 9 counters. They split them, draw the number bond with numbers, and write or build one equation. Then show them the bond 6 / 2 and an empty part, and ask them to fill it in and read 6 = 2 + 4.
+- **How:** At the end of day 2, give your child 9 counters. They split them, draw the number bond with numbers, and write or build one equation. Then show them a bond with 6 on top, 2 in one part and the other part empty, and ask them to fill it in and read 6 = 2 + 4.
 - **Look for:** Whole on top and parts below in the bond, an equation that matches your child's split, and the missing part (4) correct. They read the whole-first equation without saying it's wrong.
 - **Mastery:** Bond and equation both correct for your child's split, and the missing part correct.
 - **If not yet:** Spend one more day going from counters to dot drawings to numbers in the bond, using only 5, 6 and 7, before the Make 10 lesson.
@@ -149,7 +149,7 @@ Two players. Deal 4 cards to each. On your turn, take the top card of the pile (
 
 ### True or Trick Plates (5 min)
 
-**You need:** two plates, 10 small snacks, the equation cards
+**You need:** two plates, 20 small snacks, the equation cards
 
 Take turns being the Trickster. The Trickster puts a whole on one plate (like 6 snacks), two parts on the other (like 2 and 4), and builds an equation with the cards in between. Sometimes it's true, sometimes it's a trick (6 = 2 + 3). The other player says "true" or "trick," then counts to check. A right call wins a snack. Swap after each round.
 

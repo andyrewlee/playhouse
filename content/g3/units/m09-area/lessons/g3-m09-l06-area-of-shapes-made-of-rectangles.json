@@ -28,24 +28,24 @@
   "checks": [
     {
       "id": "g3-m09-l06-c1",
-      "prompt": "Draw an L shape on grid paper: a 5 by 2 rectangle along the bottom with a 2 by 2 rectangle on top of its left end. Say: 'What is the area of this shape? Show how you split it.'",
-      "lookFor": "14 square units, with a split line and two equations such as 5 × 2 = 10 and 2 × 2 = 4, then 10 + 4 = 14.",
+      "prompt": "Draw an L shape on grid paper: a 7 by 2 rectangle along the bottom with a 3 by 2 rectangle on top of its left end. Say: 'What is the area of this shape? Show how you split it.'",
+      "lookFor": "20 square units, with a split line and two equations such as 7 × 2 = 14 and 3 × 2 = 6, then 14 + 6 = 20.",
       "ifNotYet": "Color the bottom rectangle one color and the top one another color. 'What are the sides of the first color? Its area? The second?' Then add. Do one L shape a day for a week.",
       "standards": ["3.MD.C.7.d"],
       "milestone": "2 of 3 checks right on one day."
     },
     {
       "id": "g3-m09-l06-c2",
-      "prompt": "Say: 'A patio is shaped like an L. It splits into a rectangle 6 feet by 4 feet and a rectangle 3 feet by 2 feet. How many square feet is the patio?'",
-      "lookFor": "24 + 6 = 30 square feet, with both multiplications and the unit.",
-      "ifNotYet": "Sketch the patio together and label the sides of each part. Write each area inside its part, then add. Solve one floor plan problem a day for a week.",
+      "prompt": "Say: 'A playroom is shaped like an L. It splits into a rectangle 8 feet by 5 feet and a rectangle 4 feet by 2 feet. How many square feet is the playroom floor?'",
+      "lookFor": "40 + 8 = 48 square feet, with both multiplications and the unit.",
+      "ifNotYet": "Sketch the playroom together and label the sides of each part. Write each area inside its part, then add. Solve one floor plan problem a day for a week.",
       "standards": ["3.MD.C.7.d"],
       "milestone": "2 of 3 checks right on one day."
     },
     {
       "id": "g3-m09-l06-c3",
-      "prompt": "Draw the L shape from the first check again. Outline two rectangles on it: the 5 by 2 bottom and the whole 2 by 4 left side, which cover the bottom left corner twice. Say: 'I got 10 + 8 = 18. Is that the area? What went wrong?'",
-      "lookFor": "'No. The two rectangles overlap, so a 2 by 2 part was counted twice. The area is 14 square units.'",
+      "prompt": "Draw the L shape from the first check again. Outline two rectangles on it: the 7 by 2 bottom and the whole 3 by 4 left side, which cover the bottom left corner twice. Say: 'I got 14 + 12 = 26. Is that the area? What went wrong?'",
+      "lookFor": "'No. The two rectangles overlap, so a 3 by 2 part was counted twice. The area is 20 square units.'",
       "ifNotYet": "Color each rectangle you used, one at a time. 'Which squares did we color twice?' Count them. Redo the split so nothing overlaps. Try it again with a new L the next day.",
       "standards": ["3.MD.C.7.d"],
       "milestone": "2 of 3 checks right on one day."
@@ -77,12 +77,12 @@
       {"type": "show", "say": "An L shape can be split into two rectangles that don't overlap. Find each area, then add the areas.", "show": [{"text": "4 × 3 = 12"}, {"text": "2 × 5 = 10"}, {"text": "12 + 10 = 22 square units"}]},
       {
         "type": "equation",
-        "say": "An L-shaped rug splits into a part of 12 square feet and a part of 10 square feet, with no overlap. What is the area of the whole rug in square feet?",
-        "a": 12,
-        "b": 10,
+        "say": "An L-shaped rug splits into a part of 15 square feet and a part of 12 square feet, with no overlap. What is the area of the whole rug in square feet?",
+        "a": 15,
+        "b": 12,
         "op": "+",
-        "options": [20, 22, 120],
-        "answer": 22,
+        "options": [25, 27, 180],
+        "answer": 27,
         "hints": [
           "The two parts don't overlap. Do you add or multiply their areas?",
           "Add the tens first, then add the ones."
@@ -90,13 +90,10 @@
       },
       {
         "type": "choose",
-        "say": "An L shape splits into a 3 by 4 rectangle and a 2 by 2 rectangle. What is the area of the L shape in square units?",
-        "options": [{"numeral": 12}, {"numeral": 16}, {"numeral": 24}],
+        "say": "An L shape splits into a 5 by 3 rectangle and a 2 by 2 rectangle. What is the area of the L shape in square units?",
+        "options": [{"numeral": 15}, {"numeral": 19}, {"numeral": 30}],
         "answer": 1,
-        "hints": [
-          "Find each rectangle's area first. What is 3 × 4? What is 2 × 2?",
-          "Now add the two areas together."
-        ]
+        "hints": ["Find each rectangle's area first. What is 5 × 3? What is 2 × 2?", "Now add the two areas together."]
       },
       {
         "type": "choose",
@@ -123,8 +120,8 @@
       },
       {
         "type": "choose",
-        "say": "A T shape is a 1 by 6 rectangle on top of a 3 by 2 rectangle. What is its area in square units?",
-        "options": [{"numeral": 9}, {"numeral": 18}, {"numeral": 12}],
+        "say": "A T shape is a 1 by 7 rectangle on top of a 4 by 2 rectangle. What is its area in square units?",
+        "options": [{"numeral": 14}, {"numeral": 28}, {"numeral": 15}],
         "answer": 2,
         "hints": [
           "What is the area of the top part? What is the area of the bottom part?",

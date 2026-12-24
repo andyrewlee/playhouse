@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Stick a note on the front door that says "Can we go" with no end mark. Tape a red circle with a big dot to one craft stick (the stop sign) and a big ? to another (the question hook). Cut sentence strips for The, pot, is, hot, Is, the, Can, we, go, my, dog, hop, it, hat, sit, and the. ? ! cards. For the game, label three paper plates. ? and ! and roll up a sock.
+Five minutes. Stick a note on the front door that says "Can we go" with no end mark. Tape a red circle with a big dot to one craft stick (the stop sign) and a big ? to another (the question hook). Cut sentence strips for The, pot, is, hot, Is, the, Can, we, go, my, dog, hop, it, hat, sit, and the . ? ! cards. For the game, label three paper plates . and ? and ! and roll up a sock.
 
 ## Questions to ask
 
@@ -85,14 +85,14 @@ On day 2, warm up with three quick tell-or-ask sentences and the two sticks. The
 
 ### Worksheet: Tell or Ask?
 
-**How to run it:** Read each direction to your child's aloud. For the end-mark lines, they read the sentence themselves and write a period or a question mark in the blank. For the last box, say a telling sentence and its asking twin together; they write both and draw a picture. Accept sound spellings and praise every sound they write.
+**How to run it:** Read each direction to your child aloud. For the end-mark lines, they read the sentence themselves and write a period or a question mark in the blank. For the last box, say a telling sentence and its asking twin together; they write both and draw a picture. Accept sound spellings and praise every sound they write.
 
 **What is on the page (with answers):**
 
 1. Trace and write a period and a question mark. . ? . ?
-2. Write. or ? at the end:   The cat is big \_\_\_     Is the cat big \_\_\_
-3. Write. or ? at the end:   Can we go \_\_\_     We can go \_\_\_
-4. Your child reads “Can the dog hop?” Read it. Draw the answer.
+2. Write . or ? at the end:   The cat is big \_\_\_     Is the cat big \_\_\_ Answer: The cat is big. Is the cat big?
+3. Write . or ? at the end:   Can we go \_\_\_     We can go \_\_\_ Answer: Can we go? We can go.
+4. Your child reads “Can the dog hop?” Read it. Draw the answer. Answer: A drawing of the dog hopping (yes, it can).
 5. Write a telling sentence and an asking sentence. Draw them.
 
 ## If your child needs more support
@@ -113,7 +113,7 @@ On day 2, warm up with three quick tell-or-ask sentences and the two sticks. The
 
 ### The answering machine (5 min)
 
-**You need:** the sentence strips and the. ? ! cards
+**You need:** the sentence strips and the . ? ! cards
 
 You are an answering machine with one rule: a sentence that ends with a question mark gets an answer; one that ends with a period gets "OK." Your child builds sentences with the strips and an end mark and reads each to the machine. "Can we go?" gets "Yes, we can go." "Is the pot hot." gets only "OK.", so they fix the mark. Talk about it: the machine goes only by the mark, but they can also tell by their voice and the first word.
 

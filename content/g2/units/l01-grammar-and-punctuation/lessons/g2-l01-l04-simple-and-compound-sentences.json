@@ -103,7 +103,7 @@
       },
       {
         "type": "order",
-        "say": "Rearrange the parts so the sentence starts with when: After school, we played tag.",
+        "say": "Build the sentence so it starts with the part that tells when.",
         "items": [{"text": "After school,"}, {"text": "we"}, {"text": "played"}, {"text": "tag."}],
         "hints": ["Which part tells when? Put it first.", "Next comes who, then what they did."]
       },

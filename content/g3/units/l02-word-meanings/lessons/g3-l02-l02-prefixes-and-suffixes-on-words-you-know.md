@@ -102,7 +102,7 @@ In the app's game, your child says the green-card word out loud before tapping, 
 
 ## If your child is ready for more
 
-- Stack four parts and work from the middle: unhelpfulness, rearrangement, disagreement.
+- Take longer words apart, starting from the middle: disagreement, rearrangement, unhelpfulness.
 - Add over (too much: overcook, overflow) and sub (under: subway, submarine).
 - Your child invents a sensible new word with real parts, like unspillable or rehatch, and uses it in a sentence.
 

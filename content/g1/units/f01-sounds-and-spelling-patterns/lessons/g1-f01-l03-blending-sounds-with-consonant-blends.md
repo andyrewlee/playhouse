@@ -118,7 +118,7 @@ Write the steps for frog on paper, one sound per line: /f/, /r/, /o/, /g/. Then 
 - **Dropping the second consonant of a start blend (frog becomes fog).** The vowel pulls the ear forward and the /r/ gets swallowed. Blend the first two sounds alone, "fr", and have your child say "fr" three times before adding "og".
 - **Adding a little vowel between the consonants (fuh-rog).** This comes from saying sounds as "fuh" and "ruh". Hold your hand in front of your mouth: /f/ is only air. Model clean sounds and keep the two consonants close together.
 - **Saying the sounds back instead of blending.** Your child thinks the job is to repeat. Ask for the word in a sentence: "Tell Teddy, 'I see a...'"
-- **Losing the last sound of an end blend (nest becomes ness or net).** Bump two fists together for the last two sounds, and ask, "How many fists did you hear after the vowel?"
+- **Losing a sound in an end blend (nest becomes ness or net).** Bump two fists together for the last two sounds, and ask, "How many fists did you hear after the vowel?"
 
 ## Quick check
 
@@ -142,7 +142,7 @@ Take turns being the robot. Before each turn, the listener chooses: easy cup or 
 
 **You need:** a room with things to fetch, a count to 10
 
-Say the sounds of something in the room: "/s/ /p/ /oo/ /n/." Your child blends the word and brings it back before you count to 10. Each thing fetched in time is a point. Then swap: your child says the sounds and you fetch. Good fetch words have blends: plant, spoon, blocks, brush, sock, cup. Most points after 6 fetches each wins.
+Say the sounds of something in the room: "/s/ /p/ /oo/ /n/." Your child blends the word and brings it back before you count to 10. Each thing fetched in time is a point. Then swap: your child says the sounds and you fetch. Good fetch words have blends, such as plant, spoon, blocks and brush. Mix in an easy one now and then, such as sock or cup. Most points after 6 fetches each wins.
 
 ## Connect to life
 

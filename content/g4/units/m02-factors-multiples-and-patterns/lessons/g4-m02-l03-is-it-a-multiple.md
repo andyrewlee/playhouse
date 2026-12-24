@@ -12,7 +12,7 @@ Knowing fast that 72 is a multiple of 8 and 58 isn't one of 6 speeds up division
 
 About 5 minutes.
 
-- Two hundred charts drawn on paper (10 rows of 10, numbers 1 to 100).
+- Three copies of a hundred chart, drawn on paper (10 rows of 10, numbers 1 to 100). One is for the game.
 - Colored pencils in 3 colors.
 - 60 counters, such as dried beans or buttons, and 10 small cups or bowls.
 - On a sheet of paper, write four numbers in a square: 15, 24, 30, 42.

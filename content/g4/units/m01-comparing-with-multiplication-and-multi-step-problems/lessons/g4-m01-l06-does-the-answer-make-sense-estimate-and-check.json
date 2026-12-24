@@ -36,8 +36,8 @@
     },
     {
       "id": "g4-m01-l06-c2",
-      "prompt": "Say: 'A theater has 9 rows of 8 seats. 47 people sit down. How many seats are empty? Solve it, then check your answer a second way.'",
-      "lookFor": "9 × 8 = 72, 72 - 47 = 25 empty seats, then a check such as 25 + 47 = 72.",
+      "prompt": "Say: 'A hall has 7 rows of 9 chairs. 38 people sit down. How many chairs are empty? Solve it, then check your answer a second way.'",
+      "lookFor": "7 × 9 = 63, 63 - 38 = 25 empty chairs, then a check such as 25 + 38 = 63.",
       "ifNotYet": "After each subtraction for a week, have your child add the answer back to the number taken away and see whether it makes the starting number. Then ask again.",
       "standards": ["4.OA.A.3"],
       "milestone": "2 of 2 checks right on one day."
@@ -78,11 +78,11 @@
       },
       {
         "type": "choose",
-        "say": "A farm had 512 eggs. It sold 196 eggs, then 103 more. Which answer is reasonable for the eggs left?",
-        "options": [{"numeral": 213}, {"numeral": 413}, {"numeral": 811}],
+        "say": "A farm had 608 eggs. It sold 187 eggs, then 204 more. Which answer is reasonable for the eggs left?",
+        "options": [{"numeral": 217}, {"numeral": 417}, {"numeral": 999}],
         "answer": 0,
         "hints": [
-          "Round to estimate: about 500 eggs, take away about 200, then about 100 more.",
+          "Round to estimate: about 600 eggs, take away about 200, then about 200 more.",
           "Which answer is close to your estimate?"
         ]
       },

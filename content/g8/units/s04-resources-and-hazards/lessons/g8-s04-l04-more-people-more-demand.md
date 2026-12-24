@@ -183,7 +183,7 @@ A calculator is fine. Keep yesterday's paragraph out of sight.
 
 **You need:** 40 beans, a bowl, 2 to 4 players, paper
 
-The beans are fish. The lake holds at most 10 for each player (20 fish for two of you), and it starts full. In each round, everybody secretly writes how many fish they'll take (0 to 8), and then all show at once and take them. After that, the fish left in the lake double, up to that limit. You need at least 3 fish a round to feed your family. If the lake is ever empty, everybody loses. Play eight rounds, and the player with the most fish wins. Play once without talking. Then play again, and allow five minutes to make rules first. Which game went better, and why?
+The beans are fish. The lake holds at most 10 for each player (20 fish for two of you), and it starts full. In each round, everybody secretly writes how many fish they'll take (0 to 8), and then all show at once and take them. Write down your catch and put those beans in a spare pile, to use when the fish double. After that, the fish left in the lake double, up to that limit. You need at least 3 fish a round to feed your family. If the lake is ever empty, everybody loses. Play eight rounds, and the player with the most fish wins. Play once without talking. Then play again, and allow five minutes to make rules first. Which game went better, and why?
 
 ### One day of water (8 min)
 

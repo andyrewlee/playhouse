@@ -20,7 +20,7 @@ Last, taxes. Nobody could sell a streetlight by the hour. Some things work best 
 
 About 10 minutes.
 
-- 100 dry beans, or 20 coins that count as 5 each, and three cups labeled *Savers, Bank, Borrower.*
+- 110 dry beans and three cups labeled *Savers, Bank, Borrower.*
 - 5 small treats or favors to bid for, such as "choose the movie", and 30 coins or buttons.
 - 6 slips for the sort in Step 4.
 - Paper, a pencil and a calculator.
@@ -172,9 +172,9 @@ Put away the cups and notes. A calculator is fine for checking.
 
 ### The Penny Bank (15 min)
 
-**You need:** 30 coins, a die, paper for the accounts
+**You need:** 100 dry beans, a die, paper for the accounts
 
-One of you is the banker, with 20 coins. The other is a town of savers and builders, with 10. On each turn the town either saves up to 5 coins or borrows up to 5. Every third turn is payday. The banker pays savers 1 coin for every 5 saved, and collects 2 coins for every 5 borrowed. Before each payday, roll the die. On a 1, a builder can't pay, and the bank loses that loan. After nine turns, count up. Did the bank make a profit? Swap jobs, and this time the banker may set the rates.
+One of you is the banker, with 20 beans. The other is a town of savers and builders, with 10. The rest are the pile. On each turn the town either saves 5 beans in the bank or borrows 5. The bank can lend only beans that it has. Every third turn is payday. First roll the die. On a 1, one loan of 5 is lost: that builder earns nothing, and puts the 5 beans in the pile. Then, for each loan still running, the builder takes 3 beans from the pile for work done and pays the bank 2 of them. The bank pays the town 1 bean for every 5 saved. After nine turns, the loans and the savings are all paid back. Count up. Did the bank make a profit? Swap jobs, and this time the banker may set the rates.
 
 ### The Same Basket (10 min)
 

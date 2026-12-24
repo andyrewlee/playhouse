@@ -18,7 +18,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Ten minutes, two sessions: day 1 makes the plan, page 1 and page 2; day 2 finishes. Print 4 all-about pages (one is the cover). Write 'Birds' neatly on an index card for your child to copy. Lay out the research organizers, the sound boxes mat, 4 counters or pennies and the alphabet chart. On four sticky notes, draw four quick "pages" for the hook: (A) a bird and the words 'Birds can fly.' (B) a bird with no words, (C) a cat and 'Cats can nap.' (D) the words 'Birds eat seeds.' with no picture.
+Ten minutes, two sessions: day 1 makes the plan, page 1 and page 2; day 2 finishes. Print the all-about cover from the writing frames and 3 pages of writing paper with a picture box. Write 'Birds' neatly on an index card for your child to copy. Lay out the research organizers, the sound boxes mat, 4 counters or pennies and the alphabet chart. On four sticky notes, draw four quick "pages" for the hook: (A) a bird and the words 'Birds can fly.' (B) a bird with no words, (C) a cat and 'Cats can nap.' (D) the words 'Birds eat seeds.' with no picture.
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
@@ -50,7 +50,7 @@ Ten minutes, two sessions: day 1 makes the plan, page 1 and page 2; day 2 finish
 
 ### Step 4. Stretch: I write page 1 like a snail (2 min)
 
-**Do:** Write 'All About Birds' and 'by' with your child's name on the cover. On page 1, copy 'Birds' from the card, write 'have', then stretch 'feathers' slowly and write only the sounds you hear, the way they will: 'fethrs'. Draw a quick bird.
+**Do:** On the cover, write 'Birds' under 'All About' and your child's name after 'by'. On page 1, copy 'Birds' from the card, write 'have', then stretch 'feathers' slowly and write only the sounds you hear, the way they will: 'fethrs'. Draw a quick bird.
 
 > **Say:** "Feathers. Slow like a snail: fffff-eeee-th-errrr-zzz. I hear /f/, I write f. A dot at the end, because my sentence is done."
 
@@ -58,7 +58,7 @@ Ten minutes, two sessions: day 1 makes the plan, page 1 and page 2; day 2 finish
 
 ### Step 5. Push and write: page 2 with counters (4 min)
 
-**Do:** Your child sketches the page 2 picture first (one minute). Then they copy 'Birds', stretch 'eat', and for 'worms' pushes one counter into a sound box for each sound before they write a letter for each counter.
+**Do:** Your child sketches the page 2 picture first (one minute). Then they copy 'Birds', stretch 'eat', and for 'worms' push one counter into a sound box for each sound before they write a letter for each counter.
 
 > **Say:** "Say your sentence: 'Birds eat worms.' Copy Birds. Now push a counter for each sound in worms: /w/ /er/ /m/ /z/. What letter says /w/? Write it in the first spot."
 
@@ -143,7 +143,7 @@ Write "Birds" in the middle of the big sheet. Ask what smaller parts birds could
 
 ### Stretch It, Catch It (8 min)
 
-**You need:** two piles of word cards you draw (a short pile: bug, egg, nut, hen, web; a long pile: nest, worm, frog, wing, plant), paper and pencils, 20 counters or pennies
+**You need:** two piles of word cards you draw (a short pile: bug, egg, nut, hen, web; a long pile: nest, worms, frog, drum, plant), paper and pencils, 20 counters or pennies
 
 Two players. On your turn, pick a card from either pile and show the picture to the other player, who says the word. Stretch it like a snail, push one counter forward for each sound, then write a letter for each counter. You keep one counter for every sound that got a letter. The short pile is safe; the long pile has more sounds and more counters to win, but a missed sound means you give that counter back. The first to 10 counters wins. On your own turns, now and then leave out a sound on purpose: if your child catches it, they take your counter.
 

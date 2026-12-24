@@ -95,7 +95,7 @@ Two weeks later the astronomers announced the result. Before the crash, NASA had
 
 Why was it so much more? Because the crash had a second push hidden inside it. When the spacecraft hit, it blasted tons of rock and dust off the surface and out into space. The asteroid pushed that rubble one way, so the rubble pushed the asteroid the other way. It is just how a balloon shoots across the room when you let it go: the air goes backward, and the balloon goes forward. One team of scientists worked out that the flying rubble made the total shove about twice as big as the spacecraft could have managed alone.
 
-It was the first time that people had ever changed the motion of an object in space on purpose. No known asteroid of that size is on its way to us. But if one turns up, there's now a plan, and the plan is much older than any rocket. You push it, and it pushes you. The trick is to do it early enough that a snail's pace has years to add up.
+It was the first time that people had ever changed the motion of a natural object in space on purpose. No known asteroid of that size is on its way to us. But if one turns up, there's now a plan, and the plan is much older than any rocket. You push it, and it pushes you. The trick is to do it early enough that a snail's pace has years to add up.
 
 ## Day 2: Read and explain
 

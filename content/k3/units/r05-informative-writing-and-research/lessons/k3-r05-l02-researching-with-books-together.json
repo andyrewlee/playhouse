@@ -185,7 +185,7 @@
       },
       {
         "type": "sort",
-        "say": "Match the bird to the food it eats.",
+        "say": "What does each part of a bird help it do? Sort the words.",
         "bins": [{"text": "keep warm"}, {"text": "pick up food"}, {"text": "fly"}],
         "items": [
           {"text": "feathers", "bin": 0},
@@ -193,13 +193,13 @@
           {"text": "wings", "bin": 2}
         ],
         "hints": [
-          "What kind of beak does that bird have?",
-          "Does it pull worms from the ground, crack seeds or peck bugs from trees?"
+          "Which part does a bird flap?",
+          "Which part is soft like a coat, and which part is a hard mouth?"
         ]
       },
       {
         "type": "sort",
-        "say": "Match the bird to the food it eats.",
+        "say": "Match each bird to what it does or eats.",
         "bins": [{"picture": "swim"}, {"picture": "worm"}, {"picture": "seed"}],
         "items": [
           {"text": "penguin", "bin": 0},
@@ -207,8 +207,8 @@
           {"text": "cardinal", "bin": 2}
         ],
         "hints": [
-          "What kind of beak does that bird have?",
-          "Does it pull worms from the ground, crack seeds or peck bugs from trees?"
+          "Which bird cannot fly, but is good in the water?",
+          "Which bird pulls worms, and which one cracks seeds?"
         ]
       },
       {

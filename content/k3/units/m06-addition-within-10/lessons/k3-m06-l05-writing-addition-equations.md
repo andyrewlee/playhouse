@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Cut out the + and = cards and number cards 0 to 10. On three index cards or paper squares write 3 + 2 = 5, 5 = 3 + 2 and 3 + 2 = 6. Put 3 crackers and 2 grapes on a small plate. Set out 10 counters, a few small toys, two more plates, paper and a pencil.
+Cut out the + and = cards and number cards 0 to 10. On three index cards or paper squares write 3 + 2 = 5, 5 = 3 + 2 and 3 + 2 = 6. Put 3 crackers and 2 grapes on a small plate. Set out 16 counters, a few small toys, two more plates, paper and a pencil.
 
 ## Questions to ask
 
@@ -57,7 +57,7 @@ Cut out the + and = cards and number cards 0 to 10. On three index cards or pape
 
 ### Step 4. Balance: same amount on both plates (3 min)
 
-**Do:** Put 7 counters on one plate. On the other, put a pile of 5 and a pile of 2. Build 7 = 5 + 2 with the cards between them. Now flip the cracker plate's backward card over: 5 = 3 + 2.
+**Do:** Put 7 counters on one plate. On the other, put a pile of 5 and a pile of 2. Build 7 = 5 + 2 with the cards between them. Now pick up the backward card from the cracker plate: 5 = 3 + 2.
 
 > **Say:** "This plate has 7. This one has 5 and 2. Are they the same amount? Then 7 equals 5 plus 2. Is the backward card true too?"
 
@@ -81,7 +81,7 @@ On day 2, play Dots and Digits Memory (below), then do the printable page. In th
 
 **What is on the page (with answers):**
 
-1. \_\_ + \_\_ = 5
+1. \_\_ + \_\_ = 5 (any pair that makes 5)
 2. 4 + 3 = \_\_ (answer 7)
 3. 2 kites fly. 4 more kites go up. Write the equation: \_\_ + \_\_ = \_\_
 4. 8 = 6 + \_\_ (answer 2)
@@ -146,7 +146,7 @@ Two players. Lay the squares face down in rows. On your turn, flip two. If the d
 
 ### Seesaw Plates (5 min)
 
-**You need:** two plates, 10 crackers or counters, paper and a pencil
+**You need:** two plates, 12 crackers or counters, paper and a pencil
 
 The two plates are a seesaw that only balances when both sides hold the same amount. Put 6 crackers on one plate. Your child makes the other plate balance with two little piles, like 4 and 2, and writes it as 6 = 4 + 2. How many different ways can they balance 6? Then they set the first plate and you balance it.
 

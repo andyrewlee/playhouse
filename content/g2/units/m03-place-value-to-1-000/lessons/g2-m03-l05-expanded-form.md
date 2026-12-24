@@ -33,7 +33,7 @@ About 15 minutes, once.
 
 **Say:** "Which one doesn't belong? Why?"
 
-**Your child:** "324, it's a different number." Others: "342, it's the only one without words or plus signs." Both are good. If they think all four are the same, build 342 and 324 with pieces: "Same pile?"
+**Your child:** "324, it's a different number." Others: "300 + 40 + 2, it's the only one with plus signs," or "the one with words in it." Both are good. If they think all four are the same, build 342 and 324 with pieces: "Same pile?"
 
 ### Step 2. Stack: build 342 from three cards (5 min)
 

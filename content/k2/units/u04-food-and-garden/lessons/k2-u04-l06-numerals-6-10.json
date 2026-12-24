@@ -63,7 +63,7 @@
         "items": [
           {"picture": "apple", "count": 6, "choices": [9, 6, 3]},
           {"picture": "pear", "count": 8, "choices": [8, 3, 6]},
-          {"picture": "cherry", "count": 9, "choices": [6, 9, 2]}
+          {"picture": "lemon", "count": 9, "choices": [6, 9, 2]}
         ]
       },
       {
@@ -102,9 +102,9 @@
       {"type": "show", "say": "This is 8. It looks like a snowman.", "show": {"numeral": "8"}},
       {
         "type": "count",
-        "say": "Count the cherries. How many?",
-        "hints": ["Count each cherry once. Which numeral matches the last number?"],
-        "picture": "cherry",
+        "say": "Count the lemons. How many?",
+        "hints": ["Count each lemon once. Which numeral matches the last number?"],
+        "picture": "lemon",
         "count": 8,
         "arrangement": "ten-frame",
         "options": [6, 8],

@@ -30,8 +30,8 @@
   "checks": [
     {
       "id": "g4-m10-l03-c1",
-      "prompt": "Write 62/100, 7/10 and 7/100 on paper. Say: 'Write each one as a decimal, and read it to me.'",
-      "lookFor": "0.62 (sixty-two hundredths), 0.7 (seven tenths) and 0.07 (seven hundredths), with the 7 in the right place each time.",
+      "prompt": "Write 84/100, 2/10 and 2/100 on paper. Say: 'Write each one as a decimal, and read it to me.'",
+      "lookFor": "0.84 (eighty-four hundredths), 0.2 (two tenths) and 0.02 (two hundredths), with the 2 in the right place each time.",
       "ifNotYet": "Write each fraction in the place value chart first: how many tenths, how many hundredths. Then copy the digits across with the decimal point. Do three cards a day for a week, then ask again.",
       "standards": ["4.NF.C.6"],
       "milestone": "All checks right on one day, with the place of each digit explained."

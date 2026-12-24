@@ -29,9 +29,9 @@
   "checks": [
     {
       "id": "g4-m03-l02-c1",
-      "prompt": "Write 3,300. Point to each 3. Say: 'What is each 3 worth? How many times as much is the left 3 worth as the right 3?'",
-      "lookFor": "The left 3 is worth 3,000 and the right 3 is worth 300. The left 3 is worth ten times as much, because ten 300s make 3,000.",
-      "ifNotYet": "Build both values with place-value disks: 3 hundreds disks, then trade 10 hundreds for a thousands disk to see 3,000 as ten groups of 300. Do one pair of digits a day for a week, then ask again.",
+      "prompt": "Write 4,400. Point to each 4. Say: 'What is each 4 worth? How many times as much is the left 4 worth as the right 4?'",
+      "lookFor": "The left 4 is worth 4,000 and the right 4 is worth 400. The left 4 is worth ten times as much, because ten 400s make 4,000.",
+      "ifNotYet": "Build one pair with place-value disks: 1 hundreds disk, then 10 hundreds disks traded for a thousands disk. If ten 100s make 1,000, then ten 400s make 4,000. Do one pair of digits a day for a week, then ask again.",
       "standards": ["4.NBT.A.1"],
       "milestone": "All checks right on one day, each explained with ten times."
     },

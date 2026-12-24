@@ -15,7 +15,7 @@ About 10 minutes.
 - A tape measure or a ruler, a pencil, scissors and a few sheets of scrap paper or newspaper.
 - Masking tape. Stick a piece 56 inches long on the floor somewhere out of the way. This is the giant's toothbrush.
 - A toothbrush to measure.
-- About 50 dried beans.
+- About 60 dried beans.
 - Three index cards for Step 6, one problem on each: "A bean plant is 4 inches tall. A sunflower is 9 times as tall. How tall is the sunflower?" "A bookcase holds 40 books. That is 5 times as many as one shelf holds. How many books fit on a shelf?" "Ayo ran 24 laps. Her dad ran 3. How many times as many laps did Ayo run?"
 - For Giant's Bag: a deck of playing cards with the face cards and tens taken out (aces count as 1), and 12 more index cards with one number each: 12, 18, 24, 28, 30, 36, 40, 42, 45, 48, 56, 63.
 

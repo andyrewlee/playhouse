@@ -39,7 +39,7 @@ Learn the chants: 6 "Curve down the slide and make a loop at the bottom." 7 "Str
 
 > **Say:** "One of these doesn't belong. Which one? Why? Can you find a reason for a different one?"
 
-**Your child says or does:** Usually "10, because it has two numbers in it." Agree, then push: "Could the 8 be the odd one? What does 8 have that no other one has?" (Two loops.) Of the one-digit cards, only the 9 has a straight line, and only the 6 has its loop at the bottom. Any reason they can explain counts.
+**Your child says or does:** Usually "10, because it has two numbers in it." Agree, then push: "Could the 8 be the odd one? What does 8 have that no other one has?" (Two loops.) Of the one-digit cards, only the 9 has a straight line, and only the 6 has just one loop, at the bottom. Any reason they can explain counts.
 
 ### Step 2. Fill: the egg carton ten frame (4 min)
 
@@ -88,7 +88,7 @@ On day 2, play Ten Frame Flip (below), then do the page. In the app's tap-the-nu
 1. Trace, then write. Start at the top. 6 6 6 7 7 7
 2. Trace, then write. 8 8 8 9 9 9
 3. Write a 1, then a 0 beside it. 10 10 10
-4. Count the 7 fishes and write 7
+4. Count the 7 fish and write 7
 5. Count the 9 stars and write 9
 6. Color 6 boxes. Write 6 under the frame. (ten frame, 6)
 
@@ -141,7 +141,7 @@ Your child counts four groups, such as 6 spoons, 7 grapes, 9 pieces of pasta and
 3. "Write the number 10." **Answer:** 1 then 0, side by side
 4. Show 7 counters on a ten frame. "Write how many." **Answer:** 7
 
-**Mastery:** 4 of 4 correct; a reversed numeral counts if your child fixes it when comparing with a number strip.
+**Mastery:** 4 of 4 correct; a reversed numeral counts if your child fixes it when they compare it with the card.
 
 ## Hands-on activities
 
@@ -149,7 +149,7 @@ Your child counts four groups, such as 6 spoons, 7 grapes, 9 pieces of pasta and
 
 **You need:** number cards 0 to 10, the egg carton frame and the paper ten frame mat (one each), 20 grapes or counters
 
-Two players. Shuffle the cards and deal 2 to each player. On each turn, both players choose one card from their hand, lay it down, and build it on their own frame, saying it as "5 and some more" ("5 and 3 more, 8!"). Check each other's frames. The bigger number takes both cards; on a tie, each keeps their own. Draw back up to 2 and go again. When the pile runs out, the player with more cards wins. The choice: play your 10 now, or save it for a turn when you need it.
+Two players. Shuffle the cards and deal 2 to each player. On each turn, both players choose one card from their hand, lay it down, and build it on their own frame, saying 6 and up as "5 and some more" ("5 and 3 more, 8!"). Check each other's frames. The bigger number takes both cards; on a tie, each keeps their own. Draw back up to 2 and go again. When the pile runs out, the player with more cards wins. The choice: play your 10 now, or save it for a turn when you need it.
 
 ### Number line-up (4 min)
 

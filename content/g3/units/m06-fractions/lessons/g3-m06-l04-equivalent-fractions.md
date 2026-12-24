@@ -56,7 +56,7 @@ About 10 minutes.
 
 ### Step 4. Overlay: same point, same number (7 min)
 
-**Do:** Lay the see-through fourths line on top of the eighths line, matching 0 and 1. Your child finds which eighths marks sit under 1/4, 2/4 and 3/4. Then put the thirds line right above the sixths line, matching 0 and 1, and look straight down.
+**Do:** Lay the see-through fourths line on top of the eighths line, matching 0 and 1. Your child finds which eighths marks sit under 2/4 and 3/4. Then put the thirds line right above the sixths line, matching 0 and 1, and look straight down.
 
 **Say:** "On a number line, equivalent fractions are the same point. Which eighth hides under 3/4? Which sixth hides under 2/3?"
 
@@ -64,7 +64,7 @@ About 10 minutes.
 
 ### Step 5. Write: find the missing number (7 min)
 
-**Do:** Write 1/3 = ?/6, 3/4 = ?/8 and 4/6 = ?/3. Your child solves each one with a strip or a line, then writes the whole equation.
+**Do:** Write 1/3 = ?/6 and 4/6 = ?/3. Your child solves each one with a strip or a line, then writes the whole equation.
 
 **Say:** "Find the missing number with a model. Then convince me the two are equal."
 

@@ -30,25 +30,25 @@
   "checks": [
     {
       "id": "g7-m10-l03-c1",
-      "prompt": "Say: 'A fair number cube is rolled 600 times. About how many times do you expect it to show a 3 or a 6? Would you be surprised if the count was exactly that? Would you be surprised by 194? By 350?'",
-      "lookFor": "About 200, because the probability of a 3 or a 6 is 2/6 = 1/3 and 1/3 of 600 is 200. An exact 200 is possible but not likely; 194 is close and not surprising; 350 would be very surprising and would make you suspect the cube is not fair.",
-      "ifNotYet": "Start with 6 rolls, then 60, then 600: 'If 3 or 6 is 1/3 of the outcomes, about what part of the rolls should show one?' Roll 30 times together and compare the count with 10. Do one prediction a day for a week.",
+      "prompt": "Say: 'A fair number cube is rolled 240 times. About how many times do you expect it to show a 4 or a 5? Would you be surprised if the count was exactly that? Would you be surprised by 76? By 150?'",
+      "lookFor": "About 80, because the probability of a 4 or a 5 is 2/6 = 1/3 and 1/3 of 240 is 80. An exact 80 is possible but not likely; 76 is close and not surprising; 150 would be very surprising and would make you suspect the cube is not fair.",
+      "ifNotYet": "Start with 6 rolls, then 60, then 240: 'If 4 or 5 is 1/3 of the outcomes, about what part of the rolls should show one?' Roll 30 times together and compare the count with 10. Do one prediction a day for a week.",
       "standards": ["7.SP.C.6"],
       "milestone": "All checks right on one day, with predictions given as 'about' and explained."
     },
     {
       "id": "g7-m10-l03-c2",
-      "prompt": "Say: 'A paper cup was tossed 50 times and landed on its side 36 times. Estimate the probability that it lands on its side. Then predict how many side landings you'd get in 200 tosses.'",
-      "lookFor": "36/50 = 0.72. In 200 tosses, about 0.72 × 200 = 144 side landings. Your child says 'about' and explains that the estimate comes from the experiment.",
-      "ifNotYet": "Toss a cup 20 times together and tally. Ask 'Out of how many tosses? So what fraction landed on its side?' Then 'If that keeps up, how many in 100 tosses?' Do one estimate and one prediction a day for a week.",
+      "prompt": "Say: 'A bottle cap was tossed 50 times and landed top up 19 times. Estimate the probability that it lands top up. Then predict how many top-up landings you'd get in 300 tosses.'",
+      "lookFor": "19/50 = 0.38. In 300 tosses, about 0.38 × 300 = 114 top-up landings. Your child says 'about' and explains that the estimate comes from the experiment.",
+      "ifNotYet": "Toss a bottle cap 20 times together and tally. Ask 'Out of how many tosses? So what fraction landed top up?' Then 'If that keeps up, how many in 100 tosses?' Do one estimate and one prediction a day for a week.",
       "standards": ["7.SP.C.6"],
       "milestone": "All checks right on one day, with predictions given as 'about' and explained."
     },
     {
       "id": "g7-m10-l03-c3",
-      "prompt": "Say: 'Ava flipped a coin 10 times and got 7 heads. Ava says the coin must be unfair, because a fair coin would give 5 heads. Is Ava right? Convince me.'",
-      "lookFor": "No. 10 flips is too few to tell: a fair coin often gives 7 heads in 10 flips. In the long run, over hundreds of flips, a fair coin's relative frequency of heads should settle near 0.5. To test the coin, flip it many more times.",
-      "ifNotYet": "Flip a coin 10 times, four times over, and write each count of heads. Ask 'Did a fair coin give exactly 5 every time?' Then pool all 40 flips and find the relative frequency. Ask again in a few days.",
+      "prompt": "Say: 'Ava rolled a number cube 12 times and never got a 6. Ava says the cube must be unfair, because a fair cube would give two 6s. Is Ava right? Convince me.'",
+      "lookFor": "No. 12 rolls is too few to tell: a fair cube goes 12 rolls without a 6 about 1 time in 9. In the long run, over hundreds of rolls, a fair cube's relative frequency of 6s should settle near 1/6, about 0.17. To test the cube, roll it many more times.",
+      "ifNotYet": "Roll a number cube 12 times, four times over, and write each count of 6s. Ask 'Did a fair cube give exactly two every time?' Then pool all 48 rolls and find the relative frequency. Ask again in a few days.",
       "standards": ["7.SP.C.6", "MP3"],
       "milestone": "All checks right on one day, with predictions given as 'about' and explained."
     }
@@ -62,7 +62,7 @@
         "items": [
           {"type": "problem", "text": "A coin was flipped 40 times and landed heads up 18 times. What is the relative frequency of heads?", "answer": "box", "work": 0.3, "box_width": 2.0},
           {"type": "problem", "text": "A fair number cube is rolled 120 times. About how many times do you expect a 4?", "answer": "box", "work": 0.3, "box_width": 2.0},
-          {"type": "problem", "text": "A fair number cube is rolled 600 times. About how many times do you expect a 3 or a 6?", "answer": "box", "work": 0.3, "box_width": 2.0},
+          {"type": "problem", "text": "A fair number cube is rolled 450 times. About how many times do you expect a 1 or a 2?", "answer": "box", "work": 0.3, "box_width": 2.0},
           {"type": "problem", "text": "A carnival wheel lands on red with probability 0.25. About how many reds do you expect in 80 spins?", "answer": "box", "work": 0.3, "box_width": 2.0},
           {"type": "problem", "text": "Rahel tossed a paper cup 50 times, and it landed on its side 36 times. Estimate the probability that it lands on its side. Predict the number of side landings in 200 tosses.", "answer": "box", "work": 0.5, "box_width": 2.2},
           {"type": "problem", "text": "Folasade flipped a coin 10 times, got 7 heads and says the coin is unfair. What would you tell Folasade?", "answer": "lines", "lines": 2},

@@ -16,7 +16,8 @@ Children now meet computers that talk, and the AI4K12 guidelines suggest that ev
 ## Materials
 
 - A nursery rhyme book, or the rhymes in this lesson
-- **rhyme-cards** and **picture-cards**: star, sheep, hill, boat (and some silly ones: cake, car, sock)
+- **rhyme-cards**: star, boat (and some silly ones: cake, car, sock)
+- 2 scraps of paper with quick drawings of a sheep and a hill (there are no cards for these)
 - A paper bag to hold the picture cards
 - Optional: a box or a second paper bag as a "computer" mask for you
 
@@ -73,7 +74,7 @@ Children now meet computers that talk, and the AI4K12 guidelines suggest that ev
 **Guess the word, then check.**
 1. **Book guessing (5 min).** Read a rhyming picture book. Stop before each rhyming word and let them guess. Turn the page to check: "Were you right?"
 2. **Silly computer (4 min).** You are the guessing computer. Say rhymes with a silly last word ("Hickory, dickory, dock, the mouse ran up the sock"). They catch each mistake and fix it.
-3. **People or computer (3 min).** Ask: "Who can give you a hug? A person or a computer? Who can feel happy? Who can guess the next word?" (Both can guess; only people feel.)
+3. **People or computer (3 min).** Ask: "Who can give you a hug? A person or a computer? Who can feel happy? Who can guess the next word?" (Both can guess. Only the person can hug and feel.)
 
 **Day 3:** play **Guess and Check** from the unit's Activities.
 
@@ -102,7 +103,7 @@ Children now meet computers that talk, and the AI4K12 guidelines suggest that ev
 ## Check for understanding
 
 During You do or on Day 2:
-- Ask: "Finish the rhyme: Baa, baa, black... Now the computer says 'ship.' Is it right? What do we do when a computer tells us something?"
+- Ask: "Finish the rhyme: Twinkle, twinkle, little... Row, row, row your... Baa, baa, black... Now the computer says 'ship.' Is it right? What do we do when a computer tells us something?"
 - **Got it:** finishes 3 rhymes, says the computer's silly guess is wrong with a reason, and says to check with a grown-up.
 - **Almost:** finishes the rhymes but agrees with a silly guess until you ask "Are you sure?", or doesn't name checking.
 - **Not yet:** can't finish familiar rhymes. Sing and read rhymes daily and go back to Rhyme Time (k2-u01-l01).

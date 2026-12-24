@@ -21,7 +21,7 @@
     },
     {
       "id": "g1-l01-check-02",
-      "prompt": "Write these with no end marks: 'Where is my shoe' 'I like grapes' 'Wow, a rainbow'. Say: 'Add the end marks.'",
+      "prompt": "Write these with no end marks: 'Do you see the moon' 'My socks are blue' 'Yay, we won the game'. Say: 'Add the end marks.'",
       "lookFor": "A question mark, a period and an exclamation mark.",
       "ifNotYet": "Revisit g1-l01-l02. Play Mark Hop for about a week, 5 minutes on most days, then redo this standard's items on a new day.",
       "standards": ["L.1.2.b"],
@@ -30,8 +30,8 @@
     },
     {
       "id": "g1-l01-check-03",
-      "prompt": "Say: 'The bone belongs to Rex. Write that in two words.' Then: 'Tell me a common noun for a place and a proper noun for a place.'",
-      "lookFor": "Rex's bone, with the apostrophe and s; a common noun such as park or city and a name with a capital such as Oak Park.",
+      "prompt": "Say: 'The kite belongs to Nina. Write that in two words.' Then: 'Tell me a common noun for a place and a proper noun for a place.'",
+      "lookFor": "Nina's kite, with the apostrophe and s; a common noun such as park or city and a name with a capital such as Oak Park.",
       "ifNotYet": "Revisit g1-l01-l03. Play Whose Is It? and sort noun cards into common and proper for about a week, then redo this standard's items on a new day.",
       "standards": ["L.1.1.b"],
       "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
@@ -75,8 +75,8 @@
     },
     {
       "id": "g1-l01-check-08",
-      "prompt": "Say: 'Fill in the gaps: Ana and Ben lost ___ ball. Can you help ___ find it?'",
-      "lookFor": "their ball; help them.",
+      "prompt": "Say: 'Fill in the gaps: Sam and Lily can't find ___ dog. Let's help ___ look.'",
+      "lookFor": "their dog; help them.",
       "ifNotYet": "Revisit g1-l01-l04. Play Pronoun cards with they, them and their for about a week, then redo this standard's items on a new day.",
       "standards": ["L.1.1.d"],
       "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
@@ -84,8 +84,8 @@
     },
     {
       "id": "g1-l01-check-09",
-      "prompt": "Say: 'Finish these: I was tired, so... I was tired, but... I was tired because...'",
-      "lookFor": "Three endings that fit their joining words, such as so I took a nap, but I kept playing, because I ran a lot.",
+      "prompt": "Say: 'Finish these: I was cold, so... I was cold, but... I was cold because...'",
+      "lookFor": "Three endings that fit their joining words, such as so I put on a sweater, but I kept sledding, because I forgot my coat.",
       "ifNotYet": "Revisit g1-l01-l06. Play Finish my sentence with one joining word a day for about a week, then redo this standard's items on a new day.",
       "standards": ["L.1.1.g"],
       "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
@@ -156,8 +156,8 @@
     },
     {
       "id": "g1-l01-check-17",
-      "prompt": "Say: 'Write this date: March 2, 2027.' Say it twice.",
-      "lookFor": "March 2, 2027, with a capital M and a comma right after the 2.",
+      "prompt": "Say: 'Write this date: August 9, 2027.' Say it twice.",
+      "lookFor": "August 9, 2027, with a capital A and a comma right after the 9.",
       "ifNotYet": "Revisit g1-l01-l01. Play Calendar copy for about a week, then redo this standard's items on a new day.",
       "standards": ["L.1.2.c", "L.1.2.a"],
       "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
@@ -174,7 +174,7 @@
     },
     {
       "id": "g1-l01-check-19",
-      "prompt": "Say: 'Fix this sentence: we went to pine park with emmas dog.'",
+      "prompt": "Write this just as it is: we went to pine park with emmas dog. Say: 'Read it with me. Now fix it.'",
       "lookFor": "We went to Pine Park with Emma's dog.",
       "ifNotYet": "Revisit g1-l01-l03. Write a short lost and found list each day (Leo's shoe, Mom's key) for about a week, then redo this standard's items on a new day.",
       "standards": ["L.1.1.b"],
@@ -237,8 +237,8 @@
     },
     {
       "id": "g1-l01-check-26",
-      "prompt": "Say: 'Fill in a or the. There is only one moon. I saw ___ moon last night. Any grape is fine. May I have ___ grape?'",
-      "lookFor": "the moon; a grape.",
+      "prompt": "Say: 'Fill in a or the. There is only one sky. Look up at ___ sky. Any pencil is fine. May I have ___ pencil?'",
+      "lookFor": "the sky; a pencil.",
       "ifNotYet": "Revisit g1-l01-l03. At meals, ask for things with a and the on purpose (a napkin, the salt) and let your child do the same, for about a week, then redo this standard's items on a new day.",
       "standards": ["L.1.1.h"],
       "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
@@ -273,8 +273,8 @@
     },
     {
       "id": "g1-l01-check-30",
-      "prompt": "Say: 'Here is another new word: sandwich. Write it by its sounds.'",
-      "lookFor": "A letter or letter team for every sound, in order, such as sanwich or sandwich.",
+      "prompt": "Say: 'Here is another new word: cactus. Write it by its sounds.'",
+      "lookFor": "A letter for every sound, in order, such as cactus or kaktus.",
       "ifNotYet": "Revisit g1-l01-l07. Practice sounding out one new long word a day with buttons and sound boxes for about a week, then redo this standard's items on a new day.",
       "standards": ["L.1.2.e"],
       "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",

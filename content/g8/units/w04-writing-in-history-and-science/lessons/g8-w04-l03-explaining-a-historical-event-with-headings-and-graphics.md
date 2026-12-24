@@ -94,7 +94,7 @@ About 12 minutes.
 
 **Say:** "Developing a topic means choosing, not copying every note. Pick the facts that best show your heading, explain any word the reader won't know, and give a concrete detail they can picture."
 
-**Your child:** Writes, for example, under Mountains, plains and weather: "The Central Pacific faced the hardest ground first. Within months of starting, its crews reached the Sierra Nevada, a range of solid granite. Workers blasted tunnels with blasting powder, sometimes moving forward only a foot or two in a day, and in deep-snow winters they built wooden snow sheds over the track. Where the ground dropped away, they built trestles, tall bridges made of timber frames." If your child pastes in every strip, ask "Which two notes show the danger best? Could you cut the rest?"
+**Your child:** Writes, for example, under Mountains, plains and weather: "The Central Pacific faced the hardest ground first. Early in the work, its crews reached the Sierra Nevada, a range of solid granite. Workers blasted tunnels with blasting powder, sometimes moving forward only a foot or two in a day, and in deep-snow winters they built wooden snow sheds over the track. Where the ground dropped away, they built trestles, tall bridges made of timber frames." If your child pastes in every strip, ask "Which two notes show the danger best? Could you cut the rest?"
 
 ## Day 2: Practice
 

@@ -13,7 +13,7 @@ In grade 6 your child picked the single strongest quote. Grade 7 asks for a patt
 About 15 minutes.
 
 - Read Closing Inventory once and decide what you think the blue ink in the ledgers means.
-- Print the story in large type and number the paragraphs 1 to 23. Every new line counts as one, even a single line of talk or the note in the clipboard.
+- Print the story: it is on the Day 2 worksheet, with the paragraphs numbered 1 to 23. If you copy it out instead, count every new line as one, even a single line of talk or the note in the clipboard.
 - Before your child comes in, leave a grocery receipt, a coffee mug and your keys together on the kitchen table.
 - Label two sticky notes Says outright and Suggests and stick them on the table a foot apart.
 - Write the evidence frame on an index card: My analysis: _____. First, "_____" (paragraph __) shows _____. Also, "_____" (paragraph __) shows _____. Finally, "_____" (paragraph __) shows _____. Together these show _____.
@@ -70,7 +70,7 @@ When she had gone, Uncle Walt picked up his rag and wiped the counter again.
 
 At closing time on Saturday, the shelves were half empty and the clipboard was full. Priya handed it over. Uncle Walt flipped through the pages, nodding, then stopped at the bottom of the last one, where she had added a line of her own.
 
-*Ledgers, green: 6. Value: not countable.*
+*Ledgers, green: 6.* *Value: not countable.*
 
 He looked at that line for a long time. Then he reached up and unhooked the brass bell from over the door. It rang once in his hand, a small, bright sound.
 

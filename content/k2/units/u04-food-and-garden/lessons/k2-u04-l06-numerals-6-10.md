@@ -64,7 +64,7 @@ In Kindergarten your child will write numbers and match a numeral to a set of ob
 - **Warm-up:** Lay out the 6 to 10 cards and ask "Which one is 8? Put 8 beans in a cup." Reads and matches them? Go to the fruit basket game. Mixes up 6 and 9? Start with the staircase.
 - **Ask, don't tell:** Ask "What do you think the next step of the staircase will look like?" and "How do you know this is 9 and not 6?" Then read 10 as "one, zero" yourself, and ask "Is that right?"
 - **If your child is stuck:** Narrow it: "Find the line under the card. Is the round part at the top or the bottom?" Then "Count the blocks in this tower. Which card matches?" Do one together, then hand over the next.
-- **When they get it right:** Ask "Show me another way to make 7" (fingers, blocks). Then try it somewhere new: find 6 to 10 on a clock, an oven or a page number, and count out that many grapes.
+- **When they get it right:** Ask "Show me another way to make 7" (fingers, blocks). Then try it somewhere new: find 6 to 10 on a clock, an oven or a page number, and count out that many crackers.
 - **Come back to it:** In a day or two, stick a numeral note on the fruit bowl and say "Put this many in," with no reminder. Later in the week, ask "Which page number is this?" at bedtime.
 
 ## Day 2: practice in a new format

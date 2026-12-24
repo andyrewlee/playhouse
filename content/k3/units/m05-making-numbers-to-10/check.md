@@ -41,11 +41,10 @@ Tick the score as you go.
 ### Part 1: K.CC.B.5
 *Count to answer how many for up to 20 things in a line, array or circle, or up to 10 scattered; given a number 1-20, count out that many objects.*
 
-**01.** Fill a five frame and put 2 more on the ten frame below it (7 in all). Flash it for 3 seconds. 'How many? How did you see it?'
+**01.** Fill the top row of a ten frame and put 2 more in the bottom row (7 in all). Flash it for 3 seconds. 'How many? How did you see it?'
 - *You need:* ten frame, 7 counters
 - *Your child:* Sees five and some more.
 - *Answer:* 7 ('5 and 2 more').
-- *App option:* a `count-and-choose` activity ('How many? Look for five!'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Says 7 and explains '5 and 2'.
   - ☐ **1**: Says 7 after counting one by one.
@@ -94,7 +93,6 @@ Tick the score as you go.
 - *You need:* paper, counters
 - *Your child:* Records a decomposition as an equation.
 - *Answer:* 3.
-- *App option:* a `equation` activity ('Seven equals four plus what?'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **1**: Says or writes 3.
   - ☐ **0**: Not yet, or only with your help.
@@ -106,7 +104,6 @@ Tick the score as you go.
 - *You need:* ten frame, counters
 - *Your child:* Finds the partner to 10.
 - *Answer:* 4.
-- *App option:* a `build-on-frame` activity ('Make 10! Fill the frame.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Says 4, maybe by looking at the empty spaces.
   - ☐ **1**: Counts the empty spaces one by one after a hint.
@@ -124,7 +121,6 @@ Tick the score as you go.
 - *You need:* paper
 - *Your child:* Records a make-10 equation.
 - *Answer:* 8.
-- *App option:* a `equation` activity ('Two plus what makes ten?'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **1**: Writes or says 8.
   - ☐ **0**: Not yet, or only with your help.

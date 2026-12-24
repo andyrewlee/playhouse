@@ -44,7 +44,7 @@ Hand your child the blocks. Often they stack the right blocks in a new order. **
 
 ### 3. Screen time (3-5 min, never over 7): session A
 
-Sit beside your child and say the position word each time a block moves. They match a model tower, find the bear under the block and add the last puzzle piece.
+Sit beside your child and say the position word each time a block moves. They put the top block on a tower, then find the bear under the block and next to the block.
 
 No screen today? Use real blocks and the position cards.
 
@@ -52,7 +52,7 @@ No screen today? Use real blocks and the position cards.
 
 **Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
 
-- **Tower Twins (the game).** Take turns being the builder and the copier. The copier hides your child's eyes while the builder makes a secret 2- or 3-block tower from one of the Copy My Tower cards. **Say: Ready, open!** The copier builds a twin right beside it, and both players check from the bottom up: "Yellow, yellow. Red, red. Twins!" Twins? The copier chooses a spot for the toy animal (on top, next to or under a block bridge) and says where it is. Not twins yet? Point to the first block that's different and fix it together. On one of your turns as copier, put a block in the wrong place so they can catch it. After three towers each, the big wind blows them all down.
+- **Tower Twins (the game).** Take turns being the builder and the copier. The copier covers their own eyes while the builder makes a secret 2- or 3-block tower from one of the Copy My Tower cards. **Say: Ready, open!** The copier builds a twin right beside it, and both players check from the bottom up: "Yellow, yellow. Red, red. Twins!" Twins? The copier chooses a spot for the toy animal (on top, next to or under a block bridge) and says where it is. Not twins yet? Point to the first block that's different and fix it together. On one of your turns as copier, put a block in the wrong place so they can catch it. After three towers each, the big wind blows them all down.
 - **Turtle puzzle.** Your child fits the 4 pieces onto the faint picture. **Say: Does it fit? Try turning it.**
 - **If a tower falls by accident:** **Say: Oh no! Does that feel mad? Let's be turtles.** Three breaths, then build again.
 - End by counting a real tower: **Say: How many blocks? 1, 2, 3!**
@@ -101,7 +101,7 @@ Past 10 minutes? Play one minute of Red Light, Green Light.
 
 **You need:** 6 to 10 blocks in 3 colors, 2 sticky notes, a crayon
 
-Your child builds a tower of 3 or 4 blocks for you to copy. Copy it next to theirs, saying each block: "Yellow on the bottom, red on top." Once, put two blocks in the wrong order so they can fix your copy. Then put a sticky note by their tower with their mark or the first letter of their name: "This was her idea." Now you build a tower for them to copy, and they put your mark by yours.
+Your child builds a tower of 3 or 4 blocks for you to copy. Copy it next to theirs, saying each block: "Yellow on the bottom, red on top." Once, put two blocks in the wrong order so they can fix your copy. Then put a sticky note by their tower with their mark or the first letter of their name: "This was your idea." Now you build a tower for them to copy, and they put your mark by yours.
 
 > **Say:** “I copied your tower. It was your idea first, so let's put your mark by it. Does my copy match yours? Whose idea was this tower?”
 
@@ -122,7 +122,7 @@ Later, during play, build a 3-block model and hand your child 3 matching blocks.
 - **Got it:** on their own they copy the model, right blocks in the right places, and finish the 4-piece puzzle (help with one turn is fine).
 - **Not yet:** your child's blocks are in the wrong order or places, or you place most pieces.
 - **Format:** hands-on (the app counts as app; a store-bought puzzle counts as everyday).
-- **Next:** a week of 2-block models and 3-placed puzzles.
+- **Next:** a week of 2-block models and puzzles with 3 pieces already placed.
 
 Record each try: on their own, a little help, or not yet. The skill is secure when 4 of their last 5 tries were on their own, across 3+ days spanning a week or more, in 2+ formats, with one success a week or more after the try before.
 

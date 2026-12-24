@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Put 4 crackers on a plate and lean a sticky note against it that says 7 - 3 = 4. Hide 3 more crackers in a napkin nearby. Cut out the -, + and = cards and number cards 0 to 10. Write "start", "went away" and "left" on three sticky notes. Set out 10 counters, a second plate, paper and a pencil.
+Put 4 crackers on a plate and lean a sticky note against it that says 7 - 3 = 4. Hide 3 more crackers in a napkin nearby. Cut out the -, + and = cards and number cards 0 to 10. Write "start", "went away" and "left" on three sticky notes. Set out 13 counters, a second plate, paper and a pencil.
 
 ## Questions to ask
 
@@ -49,7 +49,7 @@ Put 4 crackers on a plate and lean a sticky note against it that says 7 - 3 = 4.
 
 ### Step 3. Card jobs: start, went away, left (4 min)
 
-**Do:** Put the three label notes in a row: start, went away, left. Tell two stories. Your child shows each with counters, then puts the number cards under the labels, with - and = between them. "6 cookies, she ate 2." "9 kids on the bus, 5 got off."
+**Do:** Put the three label notes in a row: start, went away, left. Tell two stories. Your child shows each with counters, then puts the number cards under the labels, with - and = between them. "6 cookies, Mia ate 2." "9 kids on the bus, 5 got off."
 
 > **Say:** "What's the start? Put it first. How many went away? That goes after the minus. How many are left? That goes after the equals."
 
@@ -77,7 +77,7 @@ On day 2, play Robot Bug Hunt (below), then do the printable page. In the app yo
 
 ### Worksheet: Write the Subtraction Equation
 
-**How to run it:** Read your child each item and let them answer before you move on. For the picture items they count, cross out if asked and fill the blanks. For the story they write all three numbers. They can check with counters.
+**How to run it:** Read your child each item and let them answer before you move on. For the short ones they use counters or fingers and fill the blanks. For the story they write all three numbers. They can check with counters.
 
 **What is on the page (with answers):**
 

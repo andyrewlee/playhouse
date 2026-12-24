@@ -27,16 +27,16 @@
   "checks": [
     {
       "id": "g3-m08-l01-c1",
-      "prompt": "Draw a picture graph titled 'Birds at the feeder' with the key 'each circle = 2 birds'. Give sparrows 6 circles, robins 3 and a half circles and cardinals 2 circles. Say: 'How many robins came? How do you know?'",
-      "lookFor": "7 robins: 3 whole circles are 6 birds, and the half circle is 1 more bird. Your child uses the key instead of counting circles.",
+      "prompt": "Draw a picture graph titled 'Bugs in the garden' with the key 'each circle = 2 bugs'. Give beetles 5 circles, ants 4 and a half circles and moths 3 circles. Say: 'How many ants were there? How do you know?'",
+      "lookFor": "9 ants: 4 whole circles are 8 bugs, and the half circle is 1 more. Your child uses the key instead of counting circles.",
       "ifNotYet": "Write '2' inside each whole circle and '1' inside the half circle, then add. Read one new graph a day this way for a few days, then ask again with a different key.",
       "standards": ["3.MD.B.3"],
       "milestone": "Both checks right on one day, using the key each time."
     },
     {
       "id": "g3-m08-l01-c2",
-      "prompt": "Draw a picture graph with the key 'each star = 5 books'. Give Ana 3 stars and Owen 5 stars. Say: 'How many more books did Owen read than Ana?'",
-      "lookFor": "10. Owen read 25 and Ana read 15, so 25 - 15 = 10. Or: Owen has 2 more stars, and 2 stars stand for 10 books.",
+      "prompt": "Draw a picture graph with the key 'each star = 5 books'. Give Ana 2 stars and Leo 6 stars. Say: 'How many more books did Leo read than Ana?'",
+      "lookFor": "20. Leo read 30 and Ana read 10, so 30 - 10 = 20. Or: Leo has 4 more stars, and 4 stars stand for 20 books.",
       "ifNotYet": "Have your child write the number for each row at the end of the row first, then compare the two numbers. Try one new pair of rows a day for a week.",
       "standards": ["3.MD.B.3"],
       "milestone": "Both checks right on one day, using the key each time."

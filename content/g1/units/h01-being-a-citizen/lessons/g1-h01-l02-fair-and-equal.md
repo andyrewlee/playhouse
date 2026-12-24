@@ -84,7 +84,7 @@ About 5 minutes.
 
 ### The Bump at the Corner
 
-Jack Fisher had a hurt back. He got hurt when he was in the army. He had to wear steel braces, and he limped.
+Jack Fisher was in the army. He got badly hurt there when a jeep crashed. He had to wear steel braces, and he limped.
 
 He lived in Kalamazoo. (Say it! *Kal-a-ma-ZOO!*) It is a city in Michigan. In 1945, it had very tall curbs. A curb is the step at the edge of a sidewalk.
 
@@ -94,7 +94,7 @@ So Jack went to the leaders of the city and told them. They said yes. At a few c
 
 Did it help? Jack and his friends went to see. Yes! People in wheelchairs could go to work by themselves. Old people had an easier time. And look who else came rolling up the ramps: moms with baby carriages!
 
-The city made 34 more.
+The city voted to pay for 34 more.
 
 Next time you go up a ramp at a corner, think of Jack.
 

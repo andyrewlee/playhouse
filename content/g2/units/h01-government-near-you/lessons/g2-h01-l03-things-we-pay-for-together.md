@@ -118,7 +118,7 @@ The books don't cost you anything at the desk. That's because your neighbors, an
 
 **Your child:** "Everybody shares theirs!" That's a fine idea too. "Now see what this town did."
 
-### Step 3. Figure: ten families, ten books (6 min)
+### Step 3. Figure: ten families, six books (6 min)
 
 **Do:** Draw 10 little houses. Suppose each family wants to read 3 new books, and a book costs 1 penny.
 

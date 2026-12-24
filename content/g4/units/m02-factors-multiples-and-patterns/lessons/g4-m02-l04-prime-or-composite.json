@@ -25,9 +25,9 @@
   "checks": [
     {
       "id": "g4-m02-l04-c1",
-      "prompt": "Say: 'Is 39 prime or composite? How do you know?'",
-      "lookFor": "Composite, because 3 × 13 = 39, so it has a factor pair besides 1 × 39.",
-      "ifNotYet": "Try factors in order together: 2 (39 is odd, so no), 3 (count by 3s or break it into 30 and 9, both multiples of 3, so yes). Each day for a week, test one prime and one composite number, then ask again.",
+      "prompt": "Say: 'Is 69 prime or composite? How do you know?'",
+      "lookFor": "Composite, because 3 × 23 = 69, so it has a factor pair besides 1 × 69.",
+      "ifNotYet": "Try factors in order together: 2 (69 is odd, so no), 3 (break it into 60 and 9, both multiples of 3, so yes). Each day for a week, test one prime and one composite number, then ask again.",
       "standards": ["4.OA.B.4"],
       "milestone": "2 of 2 checks right on one day."
     },

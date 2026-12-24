@@ -21,7 +21,7 @@ About 10 minutes.
 - **Warm-up:** "Count by tenths from 0 to 1: one tenth, two tenths..." Then: "Is 0.5 closer to 0 or to 1?"
 - **Ask, don't tell:** "How could we split the tape into tenths so every part is the same size?" "Why did 0.08 end up so close to 0?" "0.34 is more than 0.3 and less than 0.4. How could we find its exact spot?" "What if the line went past 1? Where would 1.2 be?"
 - **If your child is stuck:** Rename the ends in hundredths: "0.3 is 30 hundredths and 0.4 is 40 hundredths. What comes between?" Count the small jumps out loud together, touching each one, then let your child mark the next decimal.
-- **When they get it right:** "How do you know your jumps are equal?" "Show me the same spot on the meter stick." Then: "Where would 0.25 go if the whole line were twice as long?"
+- **When they get it right:** "How do you know your jumps are equal?" "Show me the same spot on the meter stick." Then: "Where would 0.25 go if the whole line were twice as long?" (Still a quarter of the way from 0 to 1.)
 - **Come back to it:** In two days, ask your child to show 0.25 meter on a tape measure. Next week, look at a kitchen scale or a thermometer together and ask what each little tick is worth.
 
 ## Day 1: Teach

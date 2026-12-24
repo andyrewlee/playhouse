@@ -95,11 +95,11 @@ A rain gauge measures how much rain falls in one place. You can make one at home
 
 ### Step 3. Read alone: the how-to, then prove it (7 min)
 
-**Do:** Your child reads How to Make a Rain Gauge alone. Ask three questions, and for each they point to the proof: "Where does the 0 go?" "Why not under a tree?" "Why does a vase give a wrong answer?"
+**Do:** Your child reads How to Make a Rain Gauge alone. Ask three questions, and for each they point to the proof: "Where does the 0 go?" "Why not under a tree?" "Why does a jar that is wide at the top and narrow at the bottom give a wrong answer?"
 
 **Say:** "Show me your sticky note. What did you try there, and did it work?"
 
-**Your child:** "I reread 'inside bottom' and looked at a jar. The glass is thick there." If they say the vase "holds more water", ask "Does more rain fall in, or does the same rain just stand taller?"
+**Your child:** "I reread 'inside bottom' and looked at a jar. The glass is thick there." If they say that jar "holds more water", ask "Does more rain fall in, or does the same rain just stand taller?"
 
 ### Step 4. Plan: the reading year map and the log (6 min)
 
@@ -116,6 +116,8 @@ A rain gauge measures how much rain falls in one place. You can make one at home
 **Say:** "Some writing takes one sitting; some takes a week of facts, thinking and fixing. Who is your Rain Report for?"
 
 **Your child:** "For Grandma, so she knows if it rained more here or at her house." If they say "for you", ask who else would want to know.
+
+**Tip:** Make the gauge together one afternoon this week, with the things the how-to lists. If no rain is on the way, your child measures something else that changes each day, such as the temperature at noon, and writes a Weather Report instead.
 
 ## Day 2: Practice
 

@@ -41,7 +41,7 @@ About 12 minutes.
 
 ### Step 1. Hook: a deal for two, a cost for three (6 min)
 
-**Do:** Put 10 coins in front of yourself and 10 in front of your child. Offer them a deal: *you both get 3 extra coins, and 4 come out of the family snack jar.*
+**Do:** Put 5 coins in front of yourself and 5 in front of your child. Put 4 in the middle: they're the family snack jar. Keep the last 6 in your hand. Offer them a deal: *we each get 3 extra coins from my hand, and the 4 in the snack jar are gone.*
 
 **Say:** "Good deal? Who else should have been asked?"
 
@@ -78,7 +78,7 @@ About 12 minutes.
 
 **Say:** "Which cards are measurements, and which are arguments? Who pays, a lot of people a little, or a few people a lot?"
 
-**Your child:** A, C and E lean for, B, D and F against. A loss of about $90 on a machine is easy to miss. A lost factory isn't. "Does that make the $90 unimportant?"
+**Your child:** A, C and E lean for, B, D and F against. If they divide $1.5 billion by 1,800 they get about $833,000, not $815,000. The figures on the cards are rounded, and $815,000 is the one the study gives. A loss of about $90 on a machine is easy to miss. A lost factory isn't. "Does that make the $90 unimportant?"
 
 ### Step 5. Record: the best of both (8 min)
 
@@ -102,7 +102,7 @@ And some of it worked. Two foreign companies made washers in new American plants
 
 Now say that you're a parent in Arizona with four children and a broken washer. Nobody asked you. The new one costs about eighty-six dollars more than it would have. You need a dryer as well, and that's gone up too, by about ninety-two dollars, though there's no tariff on dryers. Shops like to sell the two as a matching pair at a matching price.
 
-Three economists added it all up. They estimated that buyers paid an extra one and a half billion dollars in a year. For that, the country gained around 1,800 jobs. That comes to about $815,000 for each job, many times what any of the workers earned. You could have sent every one of them a very large check and had money left over.
+Three economists added it all up. They estimated that buyers paid an extra one and a half billion dollars in a year. For that, the country gained around 1,800 jobs. They put the cost at about $815,000 for each job, many times what any of the workers earned. You could have sent every one of them a very large check and had money left over.
 
 So that settles it? Not quite. If you think that the point of trade is to get good things cheaply, the numbers are damning. If you think that a country should keep the skills and factories it may need one day, or that a town is worth more than its price tag, you may say that some extra cost is fair. You may also say that this was the wrong tariff, not that all tariffs are wrong. Someone else may say that it would be better to help the workers directly. All of these people can read the same study.
 
@@ -192,9 +192,9 @@ Cards away. For problem 7, either answer can earn full marks.
 
 ### Switch! (15 min)
 
-**You need:** 8 slips, a coin, a timer, 10 counters
+**You need:** 8 slips, a coin, a timer, 10 counters, paper for the score
 
-Write eight questions that people really disagree about, small and large: *Should bedtime be the same all week? Should the town ban leaf blowers? Should cities build homes or parks on empty land?* Draw one and toss the coin: heads argues for, tails against. The first player speaks for one minute, and the second answers. Then somebody calls "Switch!" and you each argue the other side, but you may not repeat a point that's been made. After each half, each player secretly awards the other 0 to 2 counters for the fairest and strongest point. Reveal. After four questions, most counters wins. Do you use your best point early, or leave it for your opponent to find when you switch?
+Write eight questions that people really disagree about, small and large: *Should bedtime be the same all week? Should the town ban leaf blowers? Should cities build homes or parks on empty land?* Draw one and toss the coin: heads argues for, tails against. The first player speaks for one minute, and the second answers. Then somebody calls "Switch!" and you each argue the other side, but you may not repeat a point that's been made. After each half, each player secretly awards the other 0 to 2 counters for the fairest and strongest point. Reveal, write the points down and take the counters back. After four questions, most points wins. Do you use your best point early, or leave it for your opponent to find when you switch?
 
 ### Who isn't in the room? (12 min)
 

@@ -32,6 +32,19 @@ const upTo = (track: Track, n: number, day = "2026-09-01"): LogEntry[] =>
 	track.steps.slice(0, n).map((s) => ({ day, key: s.key, minutes: s.minutes }))
 
 describe("the year's tracks", () => {
+	test("a year-end day the guide splits into sittings is longer than one that fits in one", () => {
+		const minutes = (id: string, track: string) =>
+			tracksOf(level(id))
+				.find((t) => t.id === track)!
+				.steps.filter((s) => s.ready)
+				.map((s) => s.minutes)
+		expect(minutes("g1", "english")).toEqual([40, 40, 40, 40])
+		expect(minutes("g2", "english")).toEqual([80, 40, 80, 80])
+		expect(minutes("g3", "english")).toEqual([40, 40, 40, 80])
+		expect(minutes("g6", "math")).toEqual([80, 80, 80])
+		expect(minutes("g7", "english")).toEqual([120, 120, 120, 120])
+	})
+
 	test("every lesson that isn't skipped is in exactly one track, on every day it takes", () => {
 		for (const l of course.levels) {
 			const steps = tracksOf(l).flatMap((t) => t.steps)

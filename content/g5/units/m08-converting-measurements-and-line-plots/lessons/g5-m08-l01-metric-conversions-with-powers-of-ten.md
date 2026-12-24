@@ -78,7 +78,7 @@ About 10 minutes.
 
 ## Day 2: Practice
 
-Copy these onto paper. For each one, your child first writes "bigger" or "smaller" next to the new unit, then converts.
+Your child works the printed page. For each one, they first write "bigger" or "smaller" next to the new unit, then convert.
 
 1. 7 m = ___ cm
 2. 3 kg = ___ g

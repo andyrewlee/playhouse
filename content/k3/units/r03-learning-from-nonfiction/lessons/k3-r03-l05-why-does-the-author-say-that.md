@@ -76,8 +76,8 @@ On day 2, reread the text while your child holds up a finger for each reason the
 **What is on the page (with answers):**
 
 1. Count the 3 hearts and circle 3 (choices 1, 3, 8)
-2. Point: 'Summer is fun.' Circle a reason. (pictures: beach, snowflake, glove)
-3. Point: 'You need a coat today.' Circle the reason. (pictures: hot-face, sun, cold)
+2. Point: 'Summer is fun.' Circle a reason. (pictures: beach, snowflake, glove) Answer: beach.
+3. Point: 'You need a coat today.' Circle the reason. (pictures: hot-face, sun, cold) Answer: cold.
 4. Draw an octopus doing one amazing thing. Tell me: Octopuses are amazing because...
 5. Your turn to be the author. I think \_\_\_ is amazing because \_\_\_. Draw it and tell me.
 
@@ -143,7 +143,7 @@ Two players. On your turn, flip a picture and choose your point: it's the best, 
 
 **You need:** a few sheets of colored paper or scarves, a small toy for each color
 
-Like an octopus that changes color, the hider puts a toy on the paper that matches it while the seeker looks away. The seeker gets three pointing guesses to find it. If all three miss, the hider scores a point, but only by telling why it was hard to see: "because it matched the paper." Take turns hiding; first to 3 points wins.
+Like an octopus that changes color, the hider puts a toy on the paper that matches it while the seeker stands across the room and looks away. "Go!" The seeker turns around and has a slow count of three to point to it. If they can't, the hider scores a point, but only by telling why it was hard to see: "because it matched the paper." Take turns hiding; first to 3 points wins.
 
 ## Read-aloud
 

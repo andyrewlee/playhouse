@@ -44,7 +44,7 @@ Feelings check-in, 10 seconds, with 4 faces (happy, sad, mad, scared). **Say: Ho
 
 *Often your child points to the back cover, because it has a picture too.* **Say: That's the back door. The front door has the big words, the name of the book.** Run your finger under the title. Open it and pinch one page corner. **Say: I turn one page. Just one. Pinch, turn.**
 
-Then do the screens together. Your child taps the book that is right way up, the front cover and a page corner, then tells you about a picture. Ask each parent card question.
+Then do the screens together. Your child taps the book that is right way up, the front cover and a page corner, then tells you about a picture in your real book. Ask each parent card question.
 
 ### 4. Play it (5-8 min, off screen)
 

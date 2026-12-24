@@ -37,7 +37,7 @@ About 10 minutes, or 5 with grid paper.
 
 ### Step 2. Fill: the table, row by row (7 min)
 
-**Do:** Give your child the empty grid. They fill in the sums: the square in the 3 row and the 5 column holds 3 + 5 = 8. Help with the first row if needed.
+**Do:** Give your child the empty grid. The square in the 3 row and the 5 column holds 3 + 5 = 8. That is a lot of squares, so share the writing: they fill one row, then you write the next while they call out the sums.
 
 **Say:** "Did you have to add every one, or did you find a shortcut?"
 
@@ -61,9 +61,9 @@ About 10 minutes, or 5 with grid paper.
 
 ### Step 5. Pair: the even and odd checkerboard (8 min)
 
-**Do:** Unfold the table. Your child lightly colors every even sum yellow, and a checkerboard appears. Build 3 and 5 with counters in pairs: each has one left over. Push the two leftovers together.
+**Do:** Unfold the table. You and your child put a quick yellow dot on every even sum, and a checkerboard appears. Build 3 and 5 with counters in pairs: each has one left over. Push the two leftovers together.
 
-**Say:** "What pattern do the yellow squares make? Odd plus odd: what happens to the two leftover counters? What about even plus odd?"
+**Say:** "What pattern do the yellow dots make? Odd plus odd: what happens to the two leftover counters? What about even plus odd?"
 
 **Your child:** "It's a checkerboard. Odd plus odd is even, because the two leftovers make a pair. Even plus odd has one left over, so it's odd." A common guess is that odd plus odd is odd, "because odd and odd should stay odd." Build it again and let the counters settle it.
 
@@ -119,7 +119,7 @@ Imagine the table kept going to 50 + 50. Your child predicts, without adding, wh
 
 ## Quick check
 
-1. "7 + 5 is 12. Name two other facts in the table with a sum of 12." **Answer:** any two of 6 + 6, 8 + 4, 9 + 3, 10 + 2, 4 + 8, 3 + 9, 2 + 10, 5 + 7
+1. "6 + 5 is 11. Name two other facts in the table with a sum of 11." **Answer:** any two of 7 + 4, 8 + 3, 9 + 2, 10 + 1, 5 + 6, 4 + 7, 3 + 8, 2 + 9, 1 + 10
 2. "9 + 5 is 14. What is 10 + 4? Why didn't the sum change?" **Answer:** 14; one number went up 1 and the other went down 1
 3. "Without adding, is 15 + 27 even or odd?" **Answer:** even; odd plus odd is even
 4. "Why is the table the same on both sides of the doubles line?" **Answer:** you can add in any order, so 3 + 5 and 5 + 3 have the same sum

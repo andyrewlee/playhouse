@@ -13,7 +13,7 @@ By the end of grade 5, your child is expected to read the hardest texts of the g
 - Read both texts yourself, then print them in large type. (6 min)
 - Write the four hook sentences from Step 1 on an index card. (2 min)
 - Make the fix-up menu on a card: Reread. Read ahead to the end of the paragraph. Use the words around a hard word. Say the sentence in your own words. Picture it. Ask a question, then read on for the answer. (2 min)
-- A reading log sheet with columns for Date, Title, Kind, Minutes, Rating and Summary with a quote. A two-week calendar page. A timer and a pencil. (3 min)
+- A reading log sheet with columns for Date, Title, Kind, Pages, Minutes, Rating and Summary with a quote. A two-week calendar page. A timer and a pencil. (3 min)
 
 ## Questions to ask
 
@@ -59,7 +59,7 @@ On April 3, 1860, a company tried something faster: the Pony Express. One rider 
 
 The secret was the relay. The company built stations along the trail, about 10 to 15 miles apart. At each one, a rider jumped onto a fresh horse, so no horse had to run until it was worn out. After about 75 to 100 miles, the rider handed the mail to a new rider, who carried it on. Riders rode day and night, through heat, snow and storms. Because every ounce slowed a horse down, riders were small and light, and people wrote their letters on very thin paper.
 
-It worked. Mail crossed the West in about ten days, less than half the time it had taken before. In March 1861, riders carried President Abraham Lincoln's first speech as president across the West in less than eight days, a record.
+It worked. Mail crossed the West in about ten days, less than half the time it had taken before. In March 1861, riders carried President Abraham Lincoln's first speech as president across the West in less than eight days.
 
 But the Pony Express never made money. Paying riders, feeding hundreds of horses and running the stations cost a great deal. Then a new invention made the riders unnecessary. On October 24, 1861, workers finished the first telegraph line across the country, and messages that had taken ten days now took minutes. Two days later, the Pony Express announced that it would stop.
 

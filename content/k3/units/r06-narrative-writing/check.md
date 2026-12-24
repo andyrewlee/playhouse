@@ -1,5 +1,5 @@
 # R06 unit check: Story Maker
-*Narrative Writing · Reading, Writing, Speaking and Language · about 15 minutes · one-on-one · after week 24*
+*Narrative Writing · Reading, Writing, Speaking and Language · about 30 minutes, best over two days · one-on-one · after week 24*
 
 Child's name: ______________________   Date: ____________   Done in one sitting? ☐ yes ☐ no, split over ___ days
 
@@ -25,9 +25,9 @@ This check covers: **W.K.3** (Use drawing, dictating and writing to narrate an e
 
 ## Unit check: What you need
 
-- ☐ Narrative writing frame (first, next, last) (printable `k3-pr-writing-frames`)
+- ☐ Plain paper folded into three boxes (the printed frame already has the capitals of First, Next and Last on it)
 - ☐ Primary writing paper and crayons (printable `k3-pr-writing-paper`)
-- ☐ Sentence builder strips with. ? ! cards (printable `k3-pr-sentence-builder`)
+- ☐ Sentence builder strips with . ? ! cards (printable `k3-pr-sentence-builder`)
 - ☐ A picture book
 
 ## Unit check: The script
@@ -50,7 +50,7 @@ Tick the score as you go.
   - ☐ **0**: Not yet.
 
 **02.** 'Now draw and write your story in the three boxes.' (Your child writes a word or sentence per box; they can dictate some.)
-- *You need:* narrative frame
+- *You need:* the folded paper
 - *Your child:* Draws and writes a narrative in order.
 - *Answer:* Three boxes in order, with words or dictation, and a feeling somewhere.
 - *Score (tick one):*
@@ -240,7 +240,7 @@ Tick the score as you go.
 - *Watch for:* Does your child put the period in without a reminder?
 - *Puts together:* W.K.3 and L.K.2b (from k3-r06-l01, k3-r06-l02, k3-r06-l03, k3-r06-l05)
 - *Score (tick one):*
-  - ☐ **2**: Tells two events in order and ends your child's sentence with a period.
+  - ☐ **2**: Tells two events in order and ends the sentence with a period.
   - ☐ **1**: Gets one of the two parts on their own, or both with one hint.
   - ☐ **0**: Not yet, even with a hint.
 
@@ -251,7 +251,7 @@ Tick the score as you go.
 - *Watch for:* Does your child add the detail in the right place?
 - *Puts together:* SL.K.4 and W.K.5 (from k3-r06-l01, k3-r06-l05)
 - *Score (tick one):*
-  - ☐ **2**: Describes with at least two details and adds one to your child's story.
+  - ☐ **2**: Describes with at least two details and adds one to the story.
   - ☐ **1**: Gets one of the two parts on their own, or both with one hint.
   - ☐ **0**: Not yet, even with a hint.
 

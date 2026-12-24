@@ -22,7 +22,7 @@ Most 3-year-olds can draw a circle when shown how. Children who copy basic shape
 
 ## Before you start
 
-- Tape the paper at your child's shoulder height; upright paper helps little wrists.
+- Tape the paper at your child's shoulder height; upright paper helps little wrists. For session A's first round, set out the salt tray.
 - Put a green dot near the top. Every circle starts there and goes round to the left, like C.
 - Circles on paper should be big, at least 5 to 8 cm across, with no lines to stay inside.
 
@@ -118,7 +118,7 @@ You are a robot crayon with one step: "Go round." Start at a green dot and go ro
 - **Your child leaves a gap.** They think "round" is enough. Put a playdough duck inside: "Will the duck stay in? Close the gate!"
 - **Your child scribbles back and forth and calls it a circle.** Draw yours beside theirs, slowly, saying "round, and home," then trace yours together once.
 - **Your child holds the crayon in a fist.** Normal at 3; fingers and thumb come by about 4. Offer a short crayon; don't correct their grip by hand.
-- **You skip to the crayon, or hand your child's page after page to trace.** Keep the big-body and sand steps, and keep paper time short.
+- **You skip to the crayon, or hand your child page after page to trace.** Keep the big-body and sand steps, and keep paper time short.
 
 ## Check for understanding
 

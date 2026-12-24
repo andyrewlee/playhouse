@@ -40,7 +40,7 @@ At last she hopped to a quiet pond with a big, round lily pad. Fern sat down on 
 
 ### Frogs (information)
 
-Frogs are animals that spend part of their lives in water and part on land.
+Most frogs spend part of their lives in water and part on land.
 
 **Eggs**
 Most frogs lay their eggs in water. The eggs are soft and look like little balls of jelly.

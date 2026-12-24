@@ -467,7 +467,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 
 **Materials:** the number-road board and spinner, two small toys as pieces (a toy ladybug and a toy bunny). For the theme, draw a little flower at the 10 end and a sprout on a few squares.
 
-**Setup:** The road goes from your child left to them right. "Let's hop down the garden path to the flower!"
+**Setup:** The road goes from your child's left to their right. "Let's hop down the garden path to the flower!"
 
 **The Number Road rules (the same every time):**
 - The road is a straight line, 1 on the left and 10 on the right.

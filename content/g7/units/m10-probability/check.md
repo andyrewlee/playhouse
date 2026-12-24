@@ -16,7 +16,7 @@ Do the check after lesson 7, on a day when your child is rested. It takes about 
 
 1. **The 0-to-1 scale (7.SP.C.5).** "Mark on a line from 0 to 1 and describe: rolling a number less than 3 on a number cube; green from a bag of only red marbles; a coin landing tails up; a spinner that is 4/5 blue landing on blue." **Answer:** 1/3, unlikely; 0, impossible; 1/2, as likely as not; 4/5, likely
 2. **Letter tiles (7.SP.C.7.a).** "Tiles for STATISTICS in a bag. What is the probability of an S? A T or an I? A vowel?" **Answer:** 3/10; 5/10 = 1/2; 3/10
-3. **Predicting counts (7.SP.C.6).** "About how many 3s or 6s in 600 rolls of a number cube? About how many reds in 200 spins if red has probability 0.35? Exactly?" **Answer:** About 200; about 70; close, but not exactly
+3. **Predicting counts (7.SP.C.6).** "About how many 5s or 6s in 540 rolls of a number cube? About how many reds in 200 spins if red has probability 0.35? Exactly?" **Answer:** About 180; about 70; close, but not exactly
 4. **A model from data (7.SP.C.7.b).** "A bottle cap landed top up 28 times and top down 52 times in 80 tosses. Make a model. Equally likely? Predict top up in 400 tosses." **Answer:** 0.35 and 0.65; not equally likely; about 140
 5. **A tree diagram (7.SP.C.8.b).** "Pick a fruit (apple or pear), then a snack (crackers, cheese or nuts). Draw a tree. Which outcomes are pear with anything but nuts?" **Answer:** 6 outcomes; pear-crackers and pear-cheese
 6. **Two cubes (7.SP.C.8.a).** "Two number cubes. What is the probability of a sum of 9? Of doubles?" **Answer:** 4/36 = 1/9; 6/36 = 1/6
@@ -39,7 +39,7 @@ Date: ____________
 | --- | --- | --- | --- | --- |
 | 1 | g7-m10-l01 | 1/3, 0, 1/2, 4/5 with words | | |
 | 2 | g7-m10-l02 | 3/10; 1/2; 3/10 | | |
-| 3 | g7-m10-l03 | About 200; about 70 | | |
+| 3 | g7-m10-l03 | About 180; about 70 | | |
 | 4 | g7-m10-l04 | 0.35 and 0.65; about 140 | | |
 | 5 | g7-m10-l05 | 6 outcomes; 2 fit | | |
 | 6 | g7-m10-l06 | 1/9; 1/6 | | |

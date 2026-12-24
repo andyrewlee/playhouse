@@ -68,7 +68,7 @@
         "title": "How Many Are Left?",
         "instructions_parent": "Read each story to your child twice. They act it out with counters first. Then they color the start number on the frame, put an X on the ones that went away, and write how many are left.",
         "items": [
-          {"type": "free-text", "text": "1. 7 bees were on a flower. 3 flew away."},
+          {"type": "free-text", "text": "Story 1: 7 bees were on a flower. 3 flew away."},
           {
             "type": "fill-frame",
             "number": 7,
@@ -77,7 +77,7 @@
           },
           {
             "type": "free-text",
-            "text": "2. 5 fish were in the bowl. 1 fish was moved to a new tank."
+            "text": "Story 2: 5 fish were in the bowl. 1 fish was moved to a new tank."
           },
           {
             "type": "fill-frame",
@@ -87,7 +87,7 @@
           },
           {
             "type": "draw-box",
-            "prompt": "3. There were 6 cupcakes. We ate 4. Show it with circles and Xs. How many are left? __",
+            "prompt": "Story 3: There were 6 cupcakes. We ate 4. Show it with circles and Xs. How many are left? __",
             "lines": 1
           }
         ]

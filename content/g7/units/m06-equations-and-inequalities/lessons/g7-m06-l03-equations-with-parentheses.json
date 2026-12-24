@@ -36,9 +36,9 @@
     },
     {
       "id": "g7-m06-l03-c2",
-      "prompt": "Say: 'A rectangle has a perimeter of 54 centimeters and a length of 6 centimeters. Write and solve an equation for its width. Then find the width with arithmetic only, and compare.'",
-      "lookFor": "2(w + 6) = 54, so w + 6 = 27 and w = 21 cm. Arithmetic: half the perimeter is 54 ÷ 2 = 27 for one length and one width, and 27 − 6 = 21. Your child notices the same steps in the same order.",
-      "ifNotYet": "Draw the rectangle and label all four sides (6, w, 6, w). Ask 'How much do one length and one width add to?' before writing the equation. Do one perimeter problem a day for a week.",
+      "prompt": "Say: 'A rectangle has a perimeter of 50 centimeters and a length of 8 centimeters. Write and solve an equation for its width. Then find the width with arithmetic only, and compare.'",
+      "lookFor": "2(w + 8) = 50, so w + 8 = 25 and w = 17 cm. Arithmetic: half the perimeter is 50 ÷ 2 = 25 for one length and one width, and 25 − 8 = 17. Your child notices the same steps in the same order.",
+      "ifNotYet": "Draw the rectangle and label all four sides (8, w, 8, w). Ask 'How much do one length and one width add to?' before writing the equation. Do one perimeter problem a day for a week.",
       "standards": ["7.EE.B.4.a"],
       "milestone": "All checks right on one day, each checked by substitution."
     },

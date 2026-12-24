@@ -109,22 +109,22 @@
       },
       {
         "type": "choose",
-        "say": "A town has 74,350 people. Then 8,975 people move away and 12,640 people move in. How many people live there now?",
-        "options": [{"text": "95,965"}, {"text": "52,735"}, {"text": "78,015"}],
+        "say": "A town has 62,480 people. Then 5,925 people move away and 9,360 people move in. How many people live there now?",
+        "options": [{"text": "77,765"}, {"text": "47,195"}, {"text": "65,915"}],
         "answer": 2,
         "hints": [
           "People moving away make the number smaller. People moving in make it bigger. Which step comes first?",
-          "74,350 - 8,975 is 65,375. Now what do you do with the people who move in?"
+          "62,480 - 5,925 is 56,555. Now what do you do with the people who move in?"
         ]
       },
       {
         "type": "choose",
-        "say": "A reading club wants to read 1,000,000 pages. So far it has read 627,483 pages. How many more pages does it need to read?",
-        "options": [{"text": "472,517"}, {"text": "372,517"}, {"text": "1,627,483"}],
+        "say": "A reading club wants to read 1,000,000 pages. So far it has read 538,264 pages. How many more pages does it need to read?",
+        "options": [{"text": "561,736"}, {"text": "461,736"}, {"text": "1,538,264"}],
         "answer": 1,
         "hints": [
           "The goal is the whole. The pages read are one part. Do you add or subtract to find the missing part?",
-          "Try the shortcut: 999,999 take away 627,483, then add 1."
+          "Try the shortcut: 999,999 take away 538,264, then add 1."
         ]
       },
       {

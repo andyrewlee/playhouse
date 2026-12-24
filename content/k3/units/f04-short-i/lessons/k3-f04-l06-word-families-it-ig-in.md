@@ -67,7 +67,7 @@ Five minutes. Write ig on the side of a paper cup. Write -it, -ig and -in on thr
 
 ### Step 5. Read: move into the family houses (4 min)
 
-**Do:** Mix the word cards. Your child reads each card and drops it into its family cup. When a cup has three cards or more, they tip them out and read the whole family in a row.
+**Do:** Mix the word cards. Your child reads each card and drops it into its family cup. When a cup has three cards or more, they tip them out and read the whole family in a row. Explain three words as they come up: a jig is a quick, hopping dance, a kit is a set of things for one job, and a tin is a small metal box.
 
 > **Say:** “Read it, then move it into its house. Now read the whole family!”
 
@@ -91,8 +91,8 @@ On day 2, play Three Houses Full (below) first, then do the printable page. The 
 
 **What is on the page (with answers):**
 
-1. Cut out the words. Read each one. Glue it in its family house. (groups: -it / -ig / -in; cards: kit, fit, wig, jig, tin, bin)
-2. Circle the pictures in the -ig family. (pictures: pig, fin, wig, sit, dig)
+1. Cut out the words. Read each one. Glue it in its family house. (groups: -it / -ig / -in; cards: kit, fit, wig, jig, tin, bin) Answer: -it: kit, fit. -ig: wig, jig. -in: tin, bin.
+2. Circle the pictures in the -ig family. (pictures: pig, fin, wig, sit, dig) Answer: pig, wig, dig.
 3. Read the word. Draw a line to its picture. (left: pin, sit, pig; right: pig (picture), pin (picture), sit (picture))
 4. Picture: fin, 3 sound boxes (f-i-n)
 5. Write a new word for one family. Draw it.
@@ -154,7 +154,7 @@ You are a sorting machine. Show it two cards for each house: sit and kit for -it
 
 **You need:** for each player, three index cards that say -it, -ig and -in; the tiles b, d, f, h, j, k, p, s, t and w, face down in a pile; paper and a pencil
 
-Each player lays out their own three family cards. On your turn, flip a tile and slide it onto one of your families. Read the word. A real word goes on your list under that family; a silly word sends the tile to the bottom of the pile. The first player with two real words in every family wins. The choice that matters: p makes pit, pig and pin, so put it where you still need a word.
+Each player lays out their own three family cards. On your turn, flip a tile and slide it onto one of your families. Read the word. A real word goes on your list under that family; a silly word scores nothing. Either way, mix the tile back into the pile. The first player with two real words in every family wins. The choice that matters: p makes pit, pig and pin, so put it where you still need a word.
 
 ### Rhyme toss (4 min)
 

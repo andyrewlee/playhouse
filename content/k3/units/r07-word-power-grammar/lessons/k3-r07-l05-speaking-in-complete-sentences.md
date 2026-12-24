@@ -77,7 +77,7 @@ On day 2, reread the story and let your child be Robo, turning each one-word lin
 **What is on the page (with answers):**
 
 1. Your child reads “I can see a big dog.” Read it. Draw it.
-2. Who? Does what? Make a sentence. (left: The fish, The baby, The bird; right: sleeps., flies., swims.)
+2. Who? Does what? Make a sentence. (left: The fish, The baby, The bird; right: sleeps., flies., swims.) Answer: The fish swims. The baby sleeps. The bird flies.
 3. Draw a cat. Tell me a sentence about it. Then stretch it: where is the cat?
 4. Draw something you did today. Tell me a whole sentence about it.
 
@@ -90,7 +90,7 @@ On day 2, reread the story and let your child be Robo, turning each one-word lin
 ## If your child is ready for more
 
 - Join two sentences with "and" or "because": "I wore boots because it rained."
-- Write your child best stretched sentence on a strip, cut the words apart, mix them up and let them put it back in order.
+- Write your child's best stretched sentence on a strip, cut the words apart, mix them up and let them put it back in order.
 
 ## Computer science twist
 

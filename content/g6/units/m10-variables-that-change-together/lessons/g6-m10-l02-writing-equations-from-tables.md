@@ -37,7 +37,7 @@ About 10 minutes.
 
 ### Step 2. Feed: test the box with more numbers (8 min)
 
-**Do:** Your child feeds in 3, 5 and 8, and you answer with the first rule, x + 10: 13, 15, 18. Your child keeps a table, x on top and y below, starting with 2 and 12.
+**Do:** Your child feeds in 3, 5 and 8, and you answer with the first rule, x + 10: 13, 15, 18. Your child keeps a table, x on top and y below, starting with 2 and 12. (On these pages a "row" means one pair, an x with its y, even when the table is written sideways.)
 
 **Say:** "Was it times 6? Put a check or a cross under each row."
 

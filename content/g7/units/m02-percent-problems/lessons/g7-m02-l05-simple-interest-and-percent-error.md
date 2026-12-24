@@ -153,7 +153,7 @@ Set up four stations: how many things are in the jar, how much the book weighs i
 
 **You need:** index cards, paper, a pencil
 
-Write three savings accounts on cards: "2% a year", "3.5% a year" and "5% a year, but you must leave the money 4 years". Your child picks a goal, such as earning $50 in interest, and works out how much they would need to put into each account, or how long they'd need to wait, to reach it. (For $50 in 2 years at 2%: $1,250. At 3.5%: about $714.29.) Then they decide which account they would choose for money they might need next summer, and explain why.
+Write three savings accounts on cards: "2% a year", "3.5% a year" and "5% a year, but you must leave the money 4 years". Your child picks a goal, such as earning $50 in interest, and works out how much they would need to put into each account, or how long they'd need to wait, to reach it. (For $50 in 2 years at 2%: $1,250. At 3.5%: about $714.29. At 5%, left for 4 years: $250.) Then they decide which account they would choose for money they might need next summer, and explain why.
 
 ## Connect to life
 

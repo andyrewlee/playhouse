@@ -14,7 +14,7 @@ About 10 minutes.
 
 - Read Opening Pandora's Box yourself and print a copy your child can mark up. (5 min)
 - Grab one old, well-loved thing from a closet: a sweater, a stuffed animal or a pair of sneakers. (1 min)
-- Cut 12 small sticky notes in half for word swaps. (1 min)
+- Cut two small sticky notes in half for word swaps. (1 min)
 - On a sheet of paper, write three headings: Pandora's box, Trojan horse, The Sorcerer's Apprentice. Under each, leave room for The story and What it adds. (2 min)
 - Highlighters in three colors, index cards, a paper plate and a pencil. (1 min)
 
@@ -84,7 +84,7 @@ The cane toad is now a warning taught around the world. Australia has strict rul
 
 ### Step 4. Swap: plain words over loaded ones (8 min)
 
-**Do:** Your child highlights, in the second color, words that make the toads sound like something else: travelers, recruit, marching, invasion, front, ooze, crashed. Then they write a plain word on a half sticky note for four of them (arrived, animal, spread, release) and stick each over the original. You read the paragraph aloud with the plain words, then peel them off and read it again.
+**Do:** Your child highlights, in the second color, words that make the toads sound like something else: travelers, recruit, marching, invasion, front, ooze, crashed. Then they write a plain word on a half sticky note for four of them (animals for travelers, spreading for marching, spread for invasion, release for ooze) and stick each over the original. You read those sentences aloud with the plain words, then peel them off and read it again.
 
 **Say:** "Toads don't march and aren't recruits. Why write about them like an army? What does 'ooze' make you feel that 'release' doesn't?"
 

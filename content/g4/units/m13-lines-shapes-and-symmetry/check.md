@@ -5,7 +5,7 @@
 Do the check after lesson 7, on a day when your child is rested. It takes about 25 minutes, one-on-one, and can be split over two days.
 
 - Call it a game: "Let's see everything you know about lines and shapes now."
-- Before you start, cut out paper shapes: a heart, a square, a long rectangle, a leaning rhombus, a leaning parallelogram with two longer sides, a triangle with no right angle and a regular hexagon. Have a ruler, an index card, paper, scissors and a pencil on the table. Your child may fold, measure or test with the card on any item.
+- Before you start, cut out paper shapes: a heart, a square, a long rectangle, a leaning rhombus, a leaning parallelogram with two longer sides, a triangle with 3 equal sides and a regular hexagon (the Prep in lesson 4 shows how). Have a ruler, an index card, paper, scissors and a pencil on the table. Your child may fold, measure or test with the card on any item.
 - Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the reason or proof the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down what your child says and how they checked; that tells you more than the score.
@@ -16,12 +16,12 @@ Do the check after lesson 7, on a day when your child is rested. It takes about 
 ## The check
 
 1. **Lines, segments and rays (4.G.A.1).** "Draw and label line AB, line segment CD and ray EF. How many endpoints does each one have?" **Answer:** Line AB with arrows on both ends, 0 endpoints; segment CD, 2 endpoints; ray EF starting at E, 1 endpoint
-2. **Lines of symmetry (4.G.A.3).** Show the paper heart and write the capital letters A, F and E. "Draw a line of symmetry on each figure that has one. Which figure has none?" **Answer:** Heart and A down the middle, E across the middle; F has none
+2. **Lines of symmetry (4.G.A.3).** Show the paper heart and write the capital letters Y, N and C. "Draw a line of symmetry on each figure that has one. Which figure has none?" **Answer:** Heart and Y down the middle, C across the middle; N has none
 3. **Sort by parallel sides (4.G.A.2).** Lay out the square, the triangle, the leaning rhombus and the hexagon. "Sort these into has parallel sides and no parallel sides. How did you check?" **Answer:** Square, rhombus and hexagon have parallel sides; the triangle doesn't
 4. **Kinds of angles (4.G.A.1).** "Draw an acute angle, a right angle and an obtuse angle. Show me how you checked each one." **Answer:** Three correct angles, each tested with the card at the vertex
 5. **Right triangles (4.G.A.2).** Draw a right triangle, a right triangle turned with its square corner at the top, an acute triangle and an obtuse triangle. "Which are right triangles? How do you know?" **Answer:** Both right triangles, including the turned one
 6. **Parallel and perpendicular (4.G.A.1).** Write the capital letters E, L, N and V. "Find a pair of parallel segments and a pair of perpendicular segments. Which letter has neither?" **Answer:** Parallel in E or N, perpendicular in E or L; V has neither
-7. **Every line of symmetry (4.G.A.3).** Show the square and the long rectangle. "Draw every line of symmetry on each shape. How do you know you found them all?" **Answer:** Square 4, rectangle 2 (the corner-to-corner fold doesn't work on the rectangle)
+7. **Every line of symmetry (4.G.A.3).** Show the triangle and the hexagon. "Draw every line of symmetry on each shape. How do you know you found them all?" **Answer:** Triangle 3, hexagon 6 (3 from corner to corner and 3 through the middles of opposite sides)
 8. **Draw a shape for a rule (4.G.A.2).** "Draw a shape that has a right angle but no parallel sides. Then draw a shape that has parallel sides but no right angles." **Answer:** For example, a right triangle; a leaning rhombus or parallelogram
 9. **Mixed: perpendicular sides and right triangles (4.G.A.1, 4.G.A.2).** "Draw a right triangle and mark its right angle. Which two sides are perpendicular? Could this triangle have a second right angle? Why or why not?" **Answer:** The two sides that make the square corner; no, the sides from two square corners would be parallel and never meet
 10. **Mixed: parallel sides and symmetry (4.G.A.2, 4.G.A.3).** Show the square, the rectangle, the leaning rhombus and the leaning parallelogram. "Which of these have 2 pairs of parallel sides? Now find every line of symmetry on each one." **Answer:** All four; square 4, rectangle 2, rhombus 2, parallelogram none
@@ -33,12 +33,12 @@ Date: ____________
 | Item | Standard | Answer | Got it, Almost or Not yet | Notes |
 | --- | --- | --- | --- | --- |
 | 1 | 4.G.A.1 | Line 0, segment 2, ray 1 endpoint | | |
-| 2 | 4.G.A.3 | Heart, A and E have lines; F has none | | |
+| 2 | 4.G.A.3 | Heart, Y and C have lines; N has none | | |
 | 3 | 4.G.A.2 | Square, rhombus, hexagon parallel; triangle not | | |
 | 4 | 4.G.A.1 | Acute, right, obtuse, each tested | | |
 | 5 | 4.G.A.2 | Both right triangles, turned one too | | |
 | 6 | 4.G.A.1 | Parallel E or N, perpendicular E or L, V neither | | |
-| 7 | 4.G.A.3 | Square 4, rectangle 2 | | |
+| 7 | 4.G.A.3 | Triangle 3, hexagon 6 | | |
 | 8 | 4.G.A.2 | Right triangle; leaning rhombus or parallelogram | | |
 | 9 | 4.G.A.1, 4.G.A.2 | Perpendicular legs; no second right angle | | |
 | 10 | 4.G.A.2, 4.G.A.3 | All four; 4, 2, 2, none | | |

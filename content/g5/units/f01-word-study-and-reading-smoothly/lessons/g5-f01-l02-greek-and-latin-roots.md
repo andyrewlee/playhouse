@@ -13,7 +13,7 @@ Fifth grade science and social studies books use the words of experts: hydrogen,
 About 10 minutes.
 
 - Root cards: each root on its own index card, with its meaning on the back. Greek: bio (life), geo (earth), therm (heat), hydr (water), chron (time), log or logy (word, study of), meter (measure), micro (small), scope (look at), photo (light), plus a graph (write) card from last year. Latin: ject (throw), scrib or script (write), duc or duct (lead), mit or miss (send), vert or vers (turn), cred (believe).
-- Three small cards with just the letter o, for joining Greek parts.
+- Three small cards with just the letter o, for joining Greek parts, and one with the letter y, for the end of geography.
 - On a sheet of paper, four words in a row for the hook: microscope, microwave, telescope, thermometer.
 - Word cards for Step 3, one word per card: inject, projector, describe, manuscript, conductor, introduce, submit, mission, reverse, convert, credit, incredible.
 - Three mystery words on a strip of paper for Step 4: geothermal, chronometer, hydrologist.
@@ -36,7 +36,7 @@ About 10 minutes.
 
 **Say:** "Which one doesn't belong? There's more than one right answer, so give me a reason."
 
-**Your child:** Often "Thermometer, because it isn't for looking at things." Push for more: "Find a reason microwave doesn't belong." "It's the only one in the kitchen." Then "telescope, because it doesn't start with micro" or "thermometer, because it doesn't end in scope."
+**Your child:** Often "Thermometer, because it isn't for looking at things." Push for more: "Find a reason microwave doesn't belong." "It's the only one that heats food." Then "telescope, because it's the only one for looking at things far away" or "thermometer, because it has no micro and no scope."
 
 **Say:** "You just found the parts that make these words. Today we'll learn what those parts mean, so you can read words you've never seen."
 
@@ -62,7 +62,7 @@ About 10 minutes.
 
 **Say:** "You've never seen these. Split them, read them, then tell me what they might mean."
 
-**Your child:** "Geo, therm, al. Earth heat. Maybe heat from inside the earth?" For hydrologist they may split it hy, drol, o, gist. Ask, "Is there a root card that matches the start?" They find hydr, then log: "A water studier. Someone who studies water."
+**Your child:** "Geo, therm, al. Earth heat. Maybe heat from inside the earth?" For hydrologist they may split it hy, drol, o, gist. Ask, "Is there a root card that matches the start?" They find hydr, then log: "A water studier. Someone who studies water." A chronometer is a time measure: a very exact clock.
 
 **Tip:** Reading the word right is the main goal. A good guess at the meaning is a bonus, not a must.
 
@@ -123,7 +123,7 @@ Write hydrothermal, chronometer and photomicrograph on cards. Your child cuts ea
 ## Common mistakes and fixes
 
 - **Reading ch as in chin in Greek words (chronicle).** Underline the ch and write a small k above it. Read chorus and character next to it, so your child hears the same /k/.
-- **Reading y as a consonant in the middle of a word (hy-drant with a /y/).** Cover everything but hy and ask, "Is this syllable open? Then the y says its long i sound."
+- **Reading y as a consonant in the middle of a word (hy-drant with a /y/).** Cover everything but hy and ask, "Does this syllable end in its vowel? Then the y says its long i sound."
 - **Missing a root because its spelling changed (no scrib in describe, no miss in transmission).** Write both spellings on one card, scrib or script, and have your child look for either one.
 - **Splitting through a root (the | rmo | meter).** Box the roots first with the highlighter, then split only around the boxes.
 

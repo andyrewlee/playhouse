@@ -29,9 +29,9 @@
   "checks": [
     {
       "id": "g4-m07-l02-c1",
-      "prompt": "Write 3/4 = ?/12 and 2/5 = 6/? on paper. Say: 'Fill in the missing numbers. Tell me what you multiplied by.'",
-      "lookFor": "9 (multiply by 3, because 4 × 3 = 12) and 15 (multiply by 3, because 2 × 3 = 6). Your child names the same factor for the top and the bottom.",
-      "ifNotYet": "Ask first 'What times 4 makes 12?' and write it under the denominator, then 'Do the same to the top.' Do two missing-number problems a day for a week, then ask again.",
+      "prompt": "Write 1/3 = ?/12 and 3/5 = 60/? on paper. Say: 'Fill in the missing numbers. Tell me what you multiplied by.'",
+      "lookFor": "4 (multiply by 4, because 3 × 4 = 12) and 100 (multiply by 20, because 3 × 20 = 60). Your child names the same factor for the top and the bottom.",
+      "ifNotYet": "Ask first 'What times 3 makes 12?' and write it under the denominator, then 'Do the same to the top.' Do two missing-number problems a day for a week, then ask again.",
       "standards": ["4.NF.A.1"],
       "milestone": "All checks right on one day, each with the factor named."
     },
@@ -45,9 +45,9 @@
     },
     {
       "id": "g4-m07-l02-c3",
-      "prompt": "Write 8/12 on paper. Say: 'Is 8/12 equivalent to 2/3? Prove it with multiplication.'",
-      "lookFor": "Yes: 2/3 = (4 × 2)/(4 × 3) = 8/12. Your child may also group the twelfths in 4s on a drawing.",
-      "ifNotYet": "Draw 8/12 on a rectangle with 12 pieces. Circle the pieces in groups of 4. 'How many groups in all? How many shaded groups?' Ask again with 6/8 and 3/4.",
+      "prompt": "Write 10/12 on paper. Say: 'Is 10/12 equivalent to 5/6? Prove it with multiplication.'",
+      "lookFor": "Yes: 5/6 = (2 × 5)/(2 × 6) = 10/12. Your child may also group the twelfths in 2s on a drawing.",
+      "ifNotYet": "Draw 10/12 on a rectangle with 12 pieces. Circle the pieces in groups of 2. 'How many groups in all? How many shaded groups?' Ask again with 6/8 and 3/4.",
       "standards": ["4.NF.A.1"],
       "milestone": "All checks right on one day, each with the factor named."
     }

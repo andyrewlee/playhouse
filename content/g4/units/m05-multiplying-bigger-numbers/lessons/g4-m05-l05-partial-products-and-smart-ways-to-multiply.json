@@ -26,24 +26,24 @@
   "checks": [
     {
       "id": "g4-m05-l05-c1",
-      "prompt": "Say: 'Find 34 × 26 by splitting one factor. Write the equation.'",
-      "lookFor": "34 × 26 = 30 × 26 + 4 × 26 = 780 + 104 = 884, or 34 × 20 + 34 × 6 = 680 + 204 = 884.",
+      "prompt": "Say: 'Find 28 × 45 by splitting one factor. Write the equation.'",
+      "lookFor": "28 × 45 = 20 × 45 + 8 × 45 = 900 + 360 = 1,260, or 28 × 40 + 28 × 5 = 1,120 + 140 = 1,260.",
       "ifNotYet": "Draw the two-box area model beside the equation, so your child sees the two parts. Do one product a day like this for a week, then ask again.",
       "standards": ["4.NBT.B.5"],
       "milestone": "All checks right on one day, each explained."
     },
     {
       "id": "g4-m05-l05-c2",
-      "prompt": "Say: 'Find 25 × 24 in a smart way and explain why it works.'",
-      "lookFor": "600. For example 24 = 4 × 6, so 25 × 4 × 6 = 100 × 6 = 600. Your child says you may multiply in any grouping and get the same product.",
+      "prompt": "Say: 'Find 25 × 36 in a smart way and explain why it works.'",
+      "lookFor": "900. For example 36 = 4 × 9, so 25 × 4 × 9 = 100 × 9 = 900. Your child says you may multiply in any grouping and get the same product.",
       "ifNotYet": "Practice the friendly pair 25 × 4 = 100 with coins (4 quarters make a dollar). Then try 25 × 8 and 25 × 12 as groups of 4 quarters.",
       "standards": ["4.NBT.B.5", "MP7"],
       "milestone": "All checks right on one day, each explained."
     },
     {
       "id": "g4-m05-l05-c3",
-      "prompt": "Say: 'What is 29 × 7? Find it a fast way.'",
-      "lookFor": "203. For example 30 × 7 = 210, and 29 sevens is one 7 less, so 210 - 7 = 203.",
+      "prompt": "Say: 'What is 59 × 6? Find it a fast way.'",
+      "lookFor": "354. For example 60 × 6 = 360, and 59 sixes is one 6 less, so 360 - 6 = 354.",
       "ifNotYet": "Draw 30 rows of 7 as a rectangle and cross out one row. Practice with 19 × 4, 49 × 3 and 99 × 6 for a week.",
       "standards": ["4.NBT.B.5", "MP7"],
       "milestone": "All checks right on one day, each explained."

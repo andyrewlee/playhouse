@@ -50,17 +50,17 @@ About 10 minutes.
 
 ### Step 3. Halve: slice the block into two wedges (9 min)
 
-**Do:** Your child measures the block of cheese (or butter or sponge), say 8 cm long, 5 cm wide and 3 cm tall, and finds its volume. Then you cut it diagonally, corner to corner along its length, into two wedges.
+**Do:** Your child measures the block of cheese (or butter or sponge), say 10 cm long, 6 cm wide and 4 cm tall, and finds its volume. Then you cut it diagonally, corner to corner along its length, into two wedges.
 
 **Say:** "Each wedge is a triangular prism. What's its volume?"
 
-**Your child:** "Half of 120, so 60 cubic cm."
+**Your child:** "Half of 240, so 120 cubic cm."
 
 **Say:** "Stand one wedge on its triangle end. What shape is every slice of it, all the way up?"
 
-**Your child:** "A triangle, the same triangle." Then: "The triangle is 1/2 × 5 × 3 = 7.5. Times 8 long is 60. V = B × h works for this too!"
+**Your child:** "A triangle, the same triangle." Then: "The triangle is 1/2 × 6 × 4 = 12. Times 10 long is 120. V = B × h works for this too!"
 
-**Say:** "Why can't you just multiply 8 × 5 × 3 for the wedge?"
+**Say:** "Why can't you just multiply 10 × 6 × 4 for the wedge?"
 
 **Your child:** "That's the whole block. The triangle is half of the rectangle end, so the wedge is half the block."
 
@@ -86,9 +86,9 @@ About 10 minutes.
 
 **Your child:** Often "24 feet." Ask "Is a planter 24 feet deep?" Then: "V = B × h, so 6 = 4 × h. h = 6 ÷ 4 = 1 1/2 feet."
 
-**Say:** "The planter is 3 ft long, 1 1/2 ft wide and 1 1/3 ft deep. How much does it hold?"
+**Say:** "Check it: the planter is 2 2/3 ft long, 1 1/2 ft wide and 1 1/2 ft deep. How much does it hold?"
 
-**Your child:** "3 × 3/2 × 4/3. The 3s cancel: 6 cubic feet. That matches."
+**Your child:** "8/3 × 3/2 is 4, the base. 4 × 3/2 is 6 cubic feet. That matches."
 
 ## Day 2: Practice
 

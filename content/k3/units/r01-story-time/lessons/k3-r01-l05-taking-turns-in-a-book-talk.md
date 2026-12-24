@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Read The Last Strawberry once to yourself. Put one strawberry (or one cracker or grape) on a plate, with two empty plates and a butter knife next to it. Pick a talking object: a wooden spoon works well. Decide on three talk rules and say them the same way every time: 1) Only the person holding the spoon talks. 2) The other person listens with eyes and ears. 3) On your turn, add on or ask a question. Keep a sticky note and pencil for tally marks.
+Five minutes. Read The Last Strawberry once to yourself. Put one strawberry (or one cracker) on a plate, with two empty plates and a butter knife next to it. Pick a talking object: a wooden spoon works well. Decide on three talk rules and say them the same way every time: 1) Only the person holding the spoon talks. 2) The other person listens with eyes and ears. 3) On your turn, add on or ask a question. Keep a sticky note and pencil for tally marks.
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
@@ -73,8 +73,8 @@ On day 2, reread the story or a suggested book and hold a 5-minute book talk wit
 
 **What is on the page (with answers):**
 
-1. Circle what we use to listen well in a book talk. (pictures: ear, eye, foot, nose)
-2. Circle the fruit Poppy and Ollie picked. (pictures: banana, strawberry, grapes)
+1. Circle what we use to listen well in a book talk. (pictures: ear, eye, foot, nose) Answer: ear and eye.
+2. Circle the fruit Poppy and Ollie picked. (pictures: banana, strawberry, grapes) Answer: strawberry.
 3. Draw what you would do with the last strawberry.
 4. Draw your favorite part of the story. Tell a grown-up why you like it.
 5. Book talk turns: \_\_\_\_  (make a tally mark for each turn, then write the number)
@@ -87,7 +87,7 @@ On day 2, reread the story or a suggested book and hold a 5-minute book talk wit
 
 ## If your child is ready for more
 
-- Disagree politely on purpose: "I don't agree. I think Poppy should get it because she saw it first." Teach her: "I see it differently because..."
+- Disagree politely on purpose: "I don't agree. I think Poppy should get it because she saw it first." Teach them: "I see it differently because..."
 - Ask a what if: "What if there were three friends and one strawberry? What would be fair?"
 - Your child leads the whole book talk with a stuffed animal as the third member and asks it questions.
 
@@ -112,7 +112,7 @@ Sit back to back, like friends sending messages. Only the person holding the spo
 | Answers your question, then jumps to their own topic ("I like dogs!"). | Say "Hold that for later," write "dogs" on the sticky note so your child knows it's saved, and ask one more strawberry question. |
 | Talks over you, then can't wait for the spoon. | Hold the spoon up, smile and wait. When your child stops, finish your one sentence and hand it over at once, so they learn their turn always comes fast. |
 | Answers only "yes", "no" or "I don't know". | Ask "What would you do?" and wait five slow seconds. Then offer the starter "I think..." |
-| Goes quiet when your child is confused instead of asking. | Practice the words outside the book talk: say something silly at lunch and wait for your child "What do you mean?" |
+| Goes quiet when they are confused instead of asking. | Practice the words outside the book talk: say something silly at lunch and wait for their "What do you mean?" |
 
 ## Check for understanding
 
@@ -140,7 +140,7 @@ Pick a topic together: the strawberry story, a favorite animal, what to pack for
 
 ### Share Fair (5 min)
 
-**You need:** 5 berries, crackers or grapes on a plate, the talking spoon
+**You need:** 5 strawberries or crackers on a plate, the talking spoon
 
 Put out 5 berries for 2 people and ask: "How can we share these fairly?" Pass the spoon. Each idea needs a reason ("Take turns, because then it's even"), and the other person must add on or ask a question before giving a new idea. Try each idea for real. Talk about which was fairest, then eat them.
 

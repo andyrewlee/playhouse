@@ -20,8 +20,8 @@
     },
     {
       "id": "g3-s01-check-02",
-      "prompt": "Give your child this table: 20 cm, 17 swings; 40 cm, 12 swings; 60 cm, 10 swings. Say: 'Each count took the same amount of time. What would you predict for 30 cm? For 80 cm? Why?'",
-      "lookFor": "Between 12 and 17 for 30 cm, and fewer than 10 for 80 cm, because longer strings make fewer swings.",
+      "prompt": "Give your child this table: 15 cm, 19 swings; 35 cm, 13 swings; 70 cm, 9 swings. Say: 'Each count took the same amount of time. What would you predict for 50 cm? For 100 cm? Why?'",
+      "lookFor": "Between 9 and 13 for 50 cm, and fewer than 9 for 100 cm, because longer strings make fewer swings.",
       "ifNotYet": "Revisit g3-s01-l02. Play Swing to the Number from that lesson, writing every length and count on one table, then ask again with new lengths.",
       "standards": ["3-PS2-2"],
       "lessons": ["g3-s01-l02"]
@@ -52,8 +52,8 @@
     },
     {
       "id": "g3-s01-check-06",
-      "prompt": "Say: 'A lunch box latch keeps popping open. Tell me two things a new latch must do, and one limit there could be.'",
-      "lookFor": "Two things you could test, such as staying shut when the box is shaken and opening with one hand, and a limit such as cost, size, time or materials.",
+      "prompt": "Say: 'A birdhouse has a little door for cleaning it, and the wind keeps blowing the door open. Tell me two things a new latch must do, and one limit there could be.'",
+      "lookFor": "Two things you could test, such as staying shut in the wind and opening by hand, and a limit such as cost, size, time or materials.",
       "ifNotYet": "Revisit g3-s01-l04. Turn one grumble a day into a problem with one 'must' and one limit, then ask again.",
       "standards": ["3-5-ETS1-1"],
       "lessons": ["g3-s01-l04"]

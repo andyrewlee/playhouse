@@ -34,9 +34,9 @@
     },
     {
       "id": "g3-m04-l02-c2",
-      "prompt": "Say: '48 stickers are shared equally by 6 friends. Then each friend gets 3 more stickers from their teacher. How many stickers does each friend have now?'",
-      "lookFor": "11: 48 ÷ 6 = 8 stickers each, then 8 + 3 = 11.",
-      "ifNotYet": "Share 48 counters into 6 bowls, then add 3 to one bowl and count it. Ask 'Did every friend get 3 more, or only one?' Practice one sharing story a day.",
+      "prompt": "Say: '40 stickers are shared equally by 5 friends. Then each friend gets 4 more stickers from their teacher. How many stickers does each friend have now?'",
+      "lookFor": "12: 40 ÷ 5 = 8 stickers each, then 8 + 4 = 12.",
+      "ifNotYet": "Share 40 counters into 5 bowls, then add 4 to one bowl and count it. Ask 'Did every friend get 4 more, or only one?' Practice one sharing story a day.",
       "standards": ["3.OA.D.8"],
       "milestone": "2 of 2 checks right on one day."
     }
@@ -70,52 +70,40 @@
       },
       {
         "type": "equation",
-        "say": "Tom buys 3 packs of juice boxes with 8 in each pack. How many juice boxes is that?",
-        "a": 3,
-        "b": 8,
-        "op": "×",
-        "options": [11, 24, 32],
-        "answer": 24,
-        "hints": [
-          "There are 3 equal groups of 8. Is that adding 3 and 8, or 3 times 8?",
-          "Count by 8s three times: 8, 16, and what comes next?"
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "Tom has 24 juice boxes. His family drinks 5 of them. How many are left?",
-        "a": 24,
-        "b": 5,
-        "op": "-",
-        "options": [19, 29, 21],
-        "answer": 19,
-        "hints": [
-          "Drinking some makes fewer. Which answers are less than 24?",
-          "24 take away 4 is 20. Take away 1 more. What do you get?"
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "Ella has 30 stickers. She puts them in equal rows of 6 on her chart. How many rows does she make?",
-        "a": 30,
+        "say": "Nia buys 5 packs of markers with 6 in each pack. How many markers is that?",
+        "a": 5,
         "b": 6,
+        "op": "×",
+        "options": [11, 30, 36],
+        "answer": 30,
+        "hints": ["There are 5 equal groups of 6. Is that adding 5 and 6, or 5 times 6?", "Count by 6s five times: 6, 12, 18, 24, and what comes next?"]
+      },
+      {
+        "type": "equation",
+        "say": "Nia has 30 markers. She gives 4 of them to her cousin. How many are left?",
+        "a": 30,
+        "b": 4,
+        "op": "-",
+        "options": [26, 34, 24],
+        "answer": 26,
+        "hints": ["Giving some away makes fewer. Which answers are less than 30?", "30 take away 2 is 28. Take away 2 more. What do you get?"]
+      },
+      {
+        "type": "equation",
+        "say": "Ella has 42 stickers. She puts them in equal rows of 7 on her chart. How many rows does she make?",
+        "a": 42,
+        "b": 7,
         "op": "÷",
-        "options": [5, 6, 24],
-        "answer": 5,
-        "hints": [
-          "Think: 6 times what makes 30?",
-          "Count by 6s: 6, 12, 18, 24, 30. How many 6s did you say?"
-        ]
+        "options": [6, 7, 35],
+        "answer": 6,
+        "hints": ["Think: 7 times what makes 42?", "Count by 7s: 7, 14, 21, 28, 35, 42. How many 7s did you say?"]
       },
       {
         "type": "choose",
-        "say": "28 kids make teams of 4. Each team gets 3 balls. How many balls are needed?",
-        "options": [{"numeral": 7}, {"numeral": 21}, {"numeral": 12}],
+        "say": "32 kids make teams of 8. Each team gets 5 balls. How many balls are needed?",
+        "options": [{"numeral": 4}, {"numeral": 20}, {"numeral": 40}],
         "answer": 1,
-        "hints": [
-          "Hidden question: how many teams are there? Think 4 times what makes 28.",
-          "There are 7 teams, and each team gets 3 balls. What is 7 × 3?"
-        ]
+        "hints": ["Hidden question: how many teams are there? Think 8 times what makes 32.", "There are 4 teams, and each team gets 5 balls. What is 4 × 5?"]
       },
       {
         "type": "choose",
@@ -129,13 +117,10 @@
       },
       {
         "type": "choose",
-        "say": "A ticket costs 9 dollars. Grandpa buys 5 tickets and pays with 50 dollars. How much change does he get?",
-        "options": [{"numeral": 45}, {"numeral": 14}, {"numeral": 5}],
+        "say": "A ticket costs 8 dollars. Grandma buys 6 tickets and pays with 60 dollars. How much change does she get?",
+        "options": [{"numeral": 48}, {"numeral": 14}, {"numeral": 12}],
         "answer": 2,
-        "hints": [
-          "Hidden question: how much do the 5 tickets cost? What is 5 × 9?",
-          "The tickets cost 45 dollars. How much more is 50 than 45?"
-        ]
+        "hints": ["Hidden question: how much do the 6 tickets cost? What is 6 × 8?", "The tickets cost 48 dollars. How much more is 60 than 48?"]
       },
       {
         "type": "equation",

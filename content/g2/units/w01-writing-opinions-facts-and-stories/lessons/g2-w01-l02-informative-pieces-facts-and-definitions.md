@@ -86,7 +86,7 @@ Honeybees make honey, and they help plants grow many of the fruits we eat. The n
 
 **Say:** "Write one box at a time. When you come to a word your reader might not know, stop and tell them what it means."
 
-**Your child:** Writes six to nine sentences. If the definition comes out as "A treat bag is a treat bag," ask "If you'd never seen one, would that help? What does it look like, and what's in it?"
+**Your child:** Writes six to nine sentences. That is a lot of writing for 6 minutes, so it's fine to stop after a box and finish later in the day. If the definition comes out as "A treat bag is a treat bag," ask "If you'd never seen one, would that help? What does it look like, and what's in it?"
 
 ### Step 5. Test: can the reader use it? (2 min)
 

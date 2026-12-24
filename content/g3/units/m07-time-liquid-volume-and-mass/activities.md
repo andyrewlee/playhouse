@@ -26,7 +26,7 @@ Write 12 "case" cards, each a time that is not on a five, such as 2:13, 4:38, 6:
 
 **You need:** painter's tape or chalk, sticky notes, a marker, two small toys, 16 index cards
 
-Tape a long line on the floor or chalk one on the sidewalk, with 3:40 at one end and 6:00 at the other, and 4:00 and 5:00 marked in between. Write minute cards: two each of 5, 10, 15, 20, 25 and 30, and one each of 7, 12, 18 and 35. Both toys start at 3:40. On your turn, draw two cards, pick one and hop your toy that many minutes, stopping at the hour on every hop that crosses one (a 25 from 4:50 is 10 to 5:00, then 15 more). Write your new time on a sticky note at the landing spot. If both cards would take you past 6:00, you pass. The first toy to land exactly on 6:00 wins. Then each player adds up their hops and checks the total is 140 minutes.
+Tape a long line on the floor or chalk one on the sidewalk, with 3:40 at one end and 6:00 at the other, and 4:00 and 5:00 marked in between. Write minute cards: two each of 5, 10, 15, 20, 25 and 30, and one each of 7, 12, 18 and 35. Both toys start at 3:40. On your turn, draw two cards, pick one and hop your toy that many minutes, stopping at the hour on every hop that crosses one (a 25 from 4:50 is 10 to 5:00, then 15 more). Write your new time on a sticky note at the landing spot. If both cards would take you past 6:00, you pass. Shuffle the used cards again when they run out. The first toy to land exactly on 6:00 wins. Then each player adds up their hops and checks the total is 140 minutes.
 
 **Make it easier:** Use only the five-minute cards, so every landing is on a number of the clock.
 

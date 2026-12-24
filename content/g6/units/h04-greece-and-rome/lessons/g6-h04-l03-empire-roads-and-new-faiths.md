@@ -37,7 +37,7 @@ About 10 minutes.
 
 ### Step 1. Hook: an invitation in the mud (6 min)
 
-**Do:** Read this aloud. It was written in ink on a thin piece of wood in about the year 100, and dug up at a Roman fort in the north of England: "On 11 September, sister, for the day of the celebration of my birthday, I give you a warm invitation to make sure that you come to us."
+**Do:** Read this aloud. It was written in ink on a thin piece of wood in about the year 100, and dug up at a Roman fort in the north of England. Claudia Severa, an officer's wife, sent it to her friend Lepidina: "On 11 September, sister, for the day of the celebration of my birthday, I give you a warm invitation to make sure that you come to us."
 
 **Say:** "Where do you suppose Claudia Severa and her friend came from? What had to exist before this could be sent?"
 

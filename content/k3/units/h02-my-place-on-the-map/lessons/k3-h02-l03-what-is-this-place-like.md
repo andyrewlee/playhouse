@@ -131,7 +131,7 @@ Look at yesterday's postcard, then turn it over. Read "Mail by Mule" aloud, and 
 
 ### Place Detective (10 min)
 
-**You need:** 6 paper cards, a crayon, 10 beans
+**You need:** 6 paper cards, a crayon, 20 beans
 
 Draw a place on each card: beach, city, farm, desert, snowy mountain and your own street. Turn them face down and mix them. The clue giver peeks at one, and gives clues one at a time. Take turns between nature clues and people clues, and never say the name of the place. The detective may guess whenever they like, but gets only *one* guess for each card. Guess right after one clue for 3 beans, after two clues for 2, or later for 1. Guess wrong, and the clue giver gets 1 bean. Swap jobs after every card. When all six have been used, the player with the most beans wins. Do you guess early, or wait for one more clue?
 

@@ -131,7 +131,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 4. Read the book together. Ask "Is there a fact we should add? Is every page about the topic?"
 5. Put it on the family bookshelf beside your child's bird book, and let them choose which one to read at bedtime.
 
-**What your child learns:** They write an informative book that names a topic and give facts about it, writing letters for the sounds they hear. (W.K.2, L.K.2c)
+**What your child learns:** They write an informative book that names a topic and gives facts about it, writing letters for the sounds they hear. (W.K.2, L.K.2c)
 
 **Make it easier:** Your child draws each page and dictates the words to you, then writes only the first letter of the key word.
 

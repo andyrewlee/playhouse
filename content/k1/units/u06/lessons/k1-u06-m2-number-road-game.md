@@ -20,7 +20,7 @@ Two details make it work. The road is straight with numbers going left to right;
 
 ## Before you start
 
-- Lay the board flat with 1 on your child left and 10 on their right.
+- Lay the board flat with 1 on your child's left and 10 on their right.
 - Practice the new move: on 4, spin 2. Finger hops "5, 6. I'll land on 6!" Then drive: "5, 6."
 - Your child should win about half the races. If they are losing a lot, quietly move your truck 1 when you spin 2.
 

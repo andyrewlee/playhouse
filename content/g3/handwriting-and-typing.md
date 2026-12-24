@@ -3,7 +3,7 @@ A child whose hand is slow writes less, and thinks about the letters when they c
 ### Every time
 
 - Feet flat, paper tilted a little: left corner up for a left-hander, right corner up for a right-hander.
-- Pencil between the thumb and first finger, resting on the third.
+- Pencil between the thumb and first finger, resting on the middle finger.
 - Show the letter first, saying the strokes out loud. Your child says them too. Then cover it, and they write it from memory.
 - Three good ones beat twenty tired ones. Ask, "Which is your best? Why?"
 

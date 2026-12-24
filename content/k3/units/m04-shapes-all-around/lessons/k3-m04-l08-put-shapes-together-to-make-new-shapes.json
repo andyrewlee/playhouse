@@ -72,7 +72,7 @@
     "worksheets": [
       {
         "title": "Shapes Make Shapes",
-        "instructions_parent": "Read each line to your child. Let them use the paper pattern blocks on top of the page to test their ideas before they draw lines or color.",
+        "instructions_parent": "Read each line to your child. Let them build each idea with the paper pattern blocks first (the blocks are bigger than the drawings), then draw lines or circle.",
         "items": [
           {
             "type": "shapes",
@@ -86,7 +86,7 @@
           },
           {
             "type": "shapes",
-            "prompt": "Cover this hexagon with green triangles. Draw lines to show them. How many did it take?",
+            "prompt": "Cover your yellow paper hexagon with green triangles. How many did it take? Draw lines on this hexagon to show them.",
             "shapes": [{"shape": "hexagon", "rotation": 0, "size": "large"}]
           },
           {

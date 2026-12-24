@@ -14,7 +14,7 @@ About 10 minutes.
 
 - Read Monarchs: The Long Flight yourself once, and print or copy it in large type with wide margins.
 - Grab one cereal box, cracker box or juice carton from the kitchen with a sentence or two printed on the back.
-- 12 index cards, sticky notes in two colors (say yellow for "the text says it" and pink for "I worked it out"), a highlighter, a pencil and a timer.
+- About 20 index cards, sticky notes in two colors (say yellow for "the text says it" and pink for "I worked it out"), a highlighter, a pencil and a timer.
 - Write the frame on one card: The text says, "_____." This shows _____.
 
 ## Questions to ask
@@ -54,11 +54,11 @@ In the mountain forests of Mexico, monarchs cling together on fir trees in clust
 
 ### Step 1. Catch it: the cereal box misquote (3 min)
 
-**Do:** Hold up the box and "read" one sentence from the back, changing one word with full confidence. If it says "Made with whole grain oats," read "Made with whole grain oats and real honey."
+**Do:** Hold up the box and "read" one sentence from the back, changing one word with full confidence. If it says "Made with whole grain oats," read "Made without whole grain oats."
 
-**Say:** "So the box says there's honey in it. Right?"
+**Say:** "So the box says there are no oats in it. Right?"
 
-**Your child:** Often agrees. Hand them the box: "Check me." Once they catch it: "One added word changed what the box promises. Today we prove things with an author's exact words, and we check every one."
+**Your child:** Often agrees. Hand them the box: "Check me." Once they catch it: "One changed word flipped what the box promises. Today we prove things with an author's exact words, and we check every one."
 
 ### Step 2. Read: the monarch article, turn by turn (8 min)
 

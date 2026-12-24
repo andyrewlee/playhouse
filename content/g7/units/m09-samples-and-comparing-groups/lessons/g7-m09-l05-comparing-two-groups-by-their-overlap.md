@@ -91,7 +91,7 @@ About 15 minutes.
 Your child works the printed page, showing the means, the MADs and the gap in MADs for every comparison.
 
 1. Battery brand X lasted 18, 19, 20, 20, 21 and 22 hours. Brand Y lasted 21, 22, 23, 23, 24 and 25 hours. Find each mean and MAD, and the gap in MADs.
-2. Popcorn brand A: 14, 16, 18, 20, 20, 22, 24, 26 unpopped kernels. Brand B: 16, 18, 20, 22, 22, 24, 26, 28. Find the gap in MADs and describe the overlap.
+2. Popcorn brand C: 24, 26, 28, 30, 30, 32, 34, 36 unpopped kernels. Brand D: 25, 27, 29, 31, 31, 33, 35, 37. Find the gap in MADs and describe the overlap.
 3. A basketball team's mean height is 175 cm and a soccer team's is 165 cm. Both MADs are 5 cm. How many MADs apart are the means? What does that tell you?
 4. Two kinds of apples have mean weights of 150 grams and 156 grams, and both MADs are 12 grams. Do the apples differ a lot in weight? Explain.
 5. Two groups have the same MAD of 4, and their means are 3 MADs apart. How far apart are the means?
@@ -99,9 +99,9 @@ Your child works the printed page, showing the means, the MADs and the gap in MA
 7. Group A has mean 50 and MAD 4. Group B has mean 60 and MAD 6. How many of A's MADs is the gap? How many of B's? About how many MADs would you say?
 8. Make two data sets of 4 values each, both with a MAD of 2, whose means are 4 MADs apart.
 9. Ingrid says: "The glider's mean is 6 feet more than the dart's, so every glider flight beats every dart flight." What would you tell Ingrid?
-10. Bean plants in shade grew 10, 11, 12, 13, 13, 14, 15 and 16 cm. In sun they grew 16, 17, 18, 19, 19, 20, 21 and 22 cm. Find the gap in MADs, describe the overlap, and write one sentence comparing the groups.
+10. Tomato seedlings in a cool room grew 20, 21, 23, 24, 24, 25, 27 and 28 cm. In a warm room they grew 26, 27, 29, 30, 30, 31, 33 and 34 cm. Find the gap in MADs, describe the overlap, and write one sentence comparing the groups.
 
-**Answer key:** 1. X: mean 120 ÷ 6 = 20 hours; distances 2, 1, 0, 0, 1, 2; MAD 6 ÷ 6 = 1 hour. Y: mean 138 ÷ 6 = 23 hours; MAD 1 hour. The gap is 3 hours, which is 3 MADs: the brands barely overlap (only at 21 and 22). 2. A: mean 160 ÷ 8 = 20, MAD 24 ÷ 8 = 3. B: mean 176 ÷ 8 = 22, MAD 3. The gap is 2, which is 2 ÷ 3, about two-thirds of a MAD: lots of overlap, so the brands are hard to tell apart. 3. 10 ÷ 5 = 2 MADs: the basketball players are noticeably taller on average, but the teams overlap, so some soccer players are taller than some basketball players. 4. No. The gap is 6 grams, which is 6 ÷ 12 = half a MAD, so the weights overlap a lot. 5. 3 × 4 = 12. 6. (a) half a MAD, (c) 1.5 MADs, (b) 3 MADs, (d) 5 MADs; so a, c, b, d. 7. The gap is 10: that is 10 ÷ 4 = 2.5 of A's MADs and 10 ÷ 6, about 1.7, of B's. Using a MAD in between, about 5, the gap is about 2 MADs: a noticeable difference with some overlap. 8. For example, 8, 8, 12, 12 (mean 10, MAD 2) and 16, 16, 20, 20 (mean 18, MAD 2): the gap is 8, which is 4 MADs. 9. The means are only 2 MADs apart, so the groups overlap from 29 to 36 feet; for example, the dart's 36-foot flight beats the glider's 29, 32, 33 and 35-foot flights. 10. Shade: mean 104 ÷ 8 = 13 cm, MAD 12 ÷ 8 = 1.5 cm. Sun: mean 152 ÷ 8 = 19 cm, MAD 1.5 cm. The gap is 6 cm, which is 4 MADs; the groups only touch at 16 cm. For example: "Plants in the sun grew about 6 cm taller on average, about 4 times the typical variation, so they clearly grew taller than plants in the shade."
+**Answer key:** 1. X: mean 120 ÷ 6 = 20 hours; distances 2, 1, 0, 0, 1, 2; MAD 6 ÷ 6 = 1 hour. Y: mean 138 ÷ 6 = 23 hours; MAD 1 hour. The gap is 3 hours, which is 3 MADs: the brands barely overlap (only at 21 and 22). 2. C: mean 240 ÷ 8 = 30, MAD 24 ÷ 8 = 3. D: mean 248 ÷ 8 = 31, MAD 3. The gap is 1, which is 1 ÷ 3, one-third of a MAD: lots of overlap, so the brands are hard to tell apart. 3. 10 ÷ 5 = 2 MADs: the basketball players are noticeably taller on average, but the teams overlap, so some soccer players are taller than some basketball players. 4. No. The gap is 6 grams, which is 6 ÷ 12 = half a MAD, so the weights overlap a lot. 5. 3 × 4 = 12. 6. (a) half a MAD, (c) 1.5 MADs, (b) 3 MADs, (d) 5 MADs; so a, c, b, d. 7. The gap is 10: that is 10 ÷ 4 = 2.5 of A's MADs and 10 ÷ 6, about 1.7, of B's. Using a MAD in between, about 5, the gap is about 2 MADs: a noticeable difference with some overlap. 8. For example, 8, 8, 12, 12 (mean 10, MAD 2) and 16, 16, 20, 20 (mean 18, MAD 2): the gap is 8, which is 4 MADs. 9. The means are only 2 MADs apart, so the groups overlap from 29 to 36 feet; for example, the dart's 36-foot flight beats the glider's 29, 32, 33 and 35-foot flights. 10. Cool: mean 192 ÷ 8 = 24 cm, MAD 16 ÷ 8 = 2 cm. Warm: mean 240 ÷ 8 = 30 cm, MAD 2 cm. The gap is 6 cm, which is 3 MADs; the groups barely overlap, only from 26 to 28 cm. For example: "Seedlings in the warm room grew about 6 cm taller on average, about 3 times the typical variation, so they clearly grew taller than seedlings in the cool room."
 
 The app game for this lesson uses the same dart and glider numbers as Step 4 and asks your child to sort pairs by overlap; play it after the page (about 8 minutes).
 
@@ -139,9 +139,9 @@ Your child is a computer learning one cutoff from the 20 card flights: shorter o
 
 ## Quick check
 
-1. "Means 30 and 36, both MADs 3. How many MADs apart are the means?" **Answer:** 2
+1. "Means 45 and 60, both MADs 6. How many MADs apart are the means?" **Answer:** 2.5
 2. "Means 50 and 54, both MADs 8. Lots of overlap or little?" **Answer:** Lots; the gap is half a MAD
-3. "Means 13 and 19, both MADs 1.5. How many MADs apart, and how much overlap?" **Answer:** 4 MADs; they barely overlap
+3. "Means 21 and 31, both MADs 2.5. How many MADs apart, and how much overlap?" **Answer:** 4 MADs; they barely overlap
 4. "Why do we measure the gap in MADs instead of just using the gap?" **Answer:** The same gap can be big or small depending on how spread out the data are
 5. Bonus: "Two groups have MADs of 5, and their means are 3 MADs apart. One mean is 40. What could the other be?" **Answer:** 25 or 55
 

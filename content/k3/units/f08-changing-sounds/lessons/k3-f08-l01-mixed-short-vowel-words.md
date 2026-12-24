@@ -45,7 +45,7 @@ Five minutes. Put a cup, a pan, a pen, a lid and a pot in a pillowcase (one for 
 
 > **Say:** "When I read, my eyes jump to the red letter first. Here it is: u. It says /u/. Now I start at the front: /k/ /u/ /p/, cup. Find it, say it, blend it."
 
-**Your child says or does:** They say the chant with you, tap the u and sweeps a finger under cup as they read it.
+**Your child says or does:** They say the chant with you, tap the u and sweep a finger under cup as they read it.
 
 ### Step 3. Blend: a button on every vowel (3 min)
 

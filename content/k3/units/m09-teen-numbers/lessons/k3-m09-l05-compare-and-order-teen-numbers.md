@@ -77,13 +77,13 @@ On day 2, play Teen Battle (below), then do the worksheet. The app asks which te
 
 ### Worksheet: Which Is Greater?
 
-**How to run it:** Read the page aloud a line at a time. For the number pairs, your child circles the greater number (they can build them on ten frames first). For the groups, they count and circle the one that has more.
+**How to run it:** Read the page aloud a line at a time. For the first two number pairs, your child circles the greater number; the third asks for the one that is less. They can build them on ten frames first. At the end they draw two rows and match them to see which has more.
 
 **What is on the page (with answers):**
 
-1. Circle the greater number. (12 and 18)
-2. Circle the greater number. (17 and 14)
-3. Circle the number that is less. (16 and 19)
+1. Circle the greater number. (12 and 18; answer 18)
+2. Circle the greater number. (17 and 14; answer 17)
+3. Circle the number that is less. (16 and 19; answer 16)
 4. Write the missing number. 11, 12, \_\_, 14, 15 (answer 13)
 5. Draw 6 circles in the top row and 4 circles in the bottom row. Draw lines to match them. Which row has more?
 
@@ -117,7 +117,7 @@ Lay the cards in a row: 17, 12, 19, 14. The rule: the robot looks at two cards s
 | If your child... | Try this |
 |---|---|
 | Says the group that looks bigger has more, even when the counters are just spread out. | Your child is judging by length, not number. Line the two groups up one to one, or put both on ten frames: "Spreading out doesn't make more. Let's match them up." |
-| Compares by the first digit and says "they're the same" because both start with 1. | Your child's half right. "Yes! Both have one ten. So now we look at the ones." Point to the second digit. |
+| Compares by the first digit and says "they're the same" because both start with 1. | Your child is half right. "Yes! Both have one ten. So now we look at the ones." Point to the second digit. |
 | Puts 11 or 12 out of place because their names don't sound like teens. | Build 11 and 12 on frames: ten and 1, ten and 2. They are the smallest teens, right after 10. |
 
 ## Check for understanding

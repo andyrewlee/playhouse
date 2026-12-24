@@ -49,8 +49,8 @@
     },
     {
       "id": "g7-m07-l01-c3",
-      "prompt": "Say: 'Someone added 2 cm to every side of a 4 cm by 6 cm rectangle to get a 6 cm by 8 cm rectangle. They call it a scaled copy. What would you tell them?'",
-      "lookFor": "It is not a scaled copy. 6 ÷ 4 = 1.5 but 8 ÷ 6 is about 1.33, so the sides were not multiplied by the same number. Adding the same amount changes the shape.",
+      "prompt": "Say: 'Someone added 3 cm to every side of a 2 cm by 5 cm rectangle to get a 5 cm by 8 cm rectangle. They call it a scaled copy. What would you tell them?'",
+      "lookFor": "It is not a scaled copy. 5 ÷ 2 = 2.5 but 8 ÷ 5 = 1.6, so the sides were not multiplied by the same number. Adding the same amount changes the shape.",
       "ifNotYet": "Draw both rectangles on grid paper and ask 'Does the copy look as long and thin as the original?' Then divide the matching sides. Test one 'add the same amount' copy a day for a week, then ask again.",
       "standards": ["7.G.A.1", "MP2"],
       "milestone": "All checks right on one day, with the scale factor found by dividing and the angles named as unchanged."

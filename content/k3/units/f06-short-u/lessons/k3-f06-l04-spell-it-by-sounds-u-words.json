@@ -217,7 +217,7 @@
       {
         "type": "choose",
         "say": "Which spelling has all the sounds? Which one spells sun?",
-        "options": [{"text": "sn"}, {"text": "sun"}, {"text": "son"}],
+        "options": [{"text": "sn"}, {"text": "sun"}, {"text": "sin"}],
         "answer": 1,
         "hints": [
           "Say the word slowly. How many sounds do you hear?",

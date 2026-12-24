@@ -12,7 +12,7 @@ This check covers: **RF.K.3b** (Associate the long and short sounds with the com
 ## Unit check: How to run it
 
 - Have a pretend picnic with a stuffed animal; each 'basket' of words is a part of the check. Your child reads only short a and short i words and the sight words I, a, the, see, like, is, to, and.
-- If your child fades, stop after part 5 and do the rest the next day.
+- If your child fades, stop where you are in the play order and do the rest the next day.
 - Pick a time when your child is rested and fed, such as mid-morning. Sit side by side, not across a table, so it feels like playing together.
 - Call it a game, never a test. Say: 'I want to see all the things you've learned. Let's play!'
 - Read your lines in the 'Say' parts in your own natural voice. You can repeat any question once.
@@ -52,7 +52,6 @@ Tick the score as you go.
 - *Your child reads (show them these words):* **pig sit fin**
 - *Your child:* Reads each word by blending its sounds.
 - *Answer:* pig, sit, fin.
-- *App option:* a `read-word` activity ('Read the word. Tap its picture.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Reads all 3, blending on their own (saying the sounds first is fine).
   - ☐ **1**: Reads 2 of 3, or needs one 'say the sounds' hint.
@@ -63,7 +62,6 @@ Tick the score as you go.
 - *Your child reads (show them these words):* **dig wig zip**
 - *Your child:* Reads each word by blending its sounds.
 - *Answer:* dig, wig, zip.
-- *App option:* a `read-word` activity ('Read the word. Tap its picture.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Reads all 3, blending on their own (saying the sounds first is fine).
   - ☐ **1**: Reads 2 of 3, or needs one 'say the sounds' hint.
@@ -84,7 +82,6 @@ Tick the score as you go.
 - *You need:* sound boxes
 - *Your child:* Segments a short i word.
 - *Answer:* /l/ /i/ /p/.
-- *App option:* a `blend-word` activity ('Listen to the sounds. Tap the picture.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **1**: All 3 sounds in order.
   - ☐ **0**: Not yet, or only with your help.
@@ -130,7 +127,6 @@ Tick the score as you go.
 - *You need:* sight word cards
 - *Your child:* Finds the sight word you say.
 - *Answer:* and.
-- *App option:* a `sight-word` activity ('Tap the word and.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **1**: Points to 'and' right away.
   - ☐ **0**: Not yet, or only with your help.
@@ -147,12 +143,12 @@ Tick the score as you go.
   - ☐ **1**: Fixes the i to a capital I.
   - ☐ **0**: Not yet, or only with your help.
 
-**10.** 'Write this sentence: I sit.' (Say it twice.)
+**10.** 'Write this sentence: The pig sat.' (Say it twice. Your child may look at the card for the.)
 - *You need:* primary writing paper
 - *Your child:* Writes a sentence starting with a capital.
-- *Answer:* I sit. (Score only the capital I.)
+- *Answer:* The pig sat. (Score only the capital T.)
 - *Score (tick one):*
-  - ☐ **1**: Starts with a capital I.
+  - ☐ **1**: Starts with a capital T.
   - ☐ **0**: Not yet, or only with your help.
 
 ### Part 6: L.K.2c
@@ -183,7 +179,6 @@ Tick the score as you go.
 - *You need:* sound boxes, paper and pencil
 - *Your child:* Spells pig by sounds.
 - *Answer:* pig. A sensible sound spelling (such as k for c) earns 1.
-- *App option:* a `build-word` activity ('Build the word pig.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Writes pig correctly.
   - ☐ **1**: Writes 2 of the 3 sounds, or a sensible sound spelling (k for c).
@@ -193,7 +188,6 @@ Tick the score as you go.
 - *You need:* sound boxes, paper and pencil
 - *Your child:* Spells sit by sounds.
 - *Answer:* sit. A sensible sound spelling (such as k for c) earns 1.
-- *App option:* a `build-word` activity ('Build the word sit.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Writes sit correctly.
   - ☐ **1**: Writes 2 of the 3 sounds, or a sensible sound spelling (k for c).
@@ -217,7 +211,6 @@ Tick the score as you go.
 - *Your child reads (show them these words):* **Tim is in the van.**
 - *Your child:* Reads and answers.
 - *Answer:* Reads it; 'in the van'.
-- *App option:* a `read-book` activity ('Read the book.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Reads it and answers.
   - ☐ **1**: Needs hints, or misses the question.
@@ -245,15 +238,15 @@ Tick the score as you go.
 ### Mixed items: two skills at once
 *These two put skills from this unit together, the way your child will use them in real life. Play them last. They are not added into any standard's points: a standard is secure from its own items. A mixed item shows whether they can use the skills together. If they are secure on both skills alone but score 0 or 1 here, they know the parts and need practice joining them: play the game under If not yet.*
 
-**M1.** Write 'I like the pig. I like the bag.' 'Read both. Which words are different?'
+**M1.** Write 'I like the pin. I like the pan.' 'Read both. Which words are different? Which letter?'
 - *You need:* paper and pencil
-- *Your child reads (show them these words):* **I like the pig. I like the bag.**
+- *Your child reads (show them these words):* **I like the pin. I like the pan.**
 - *Your child:* Reads both sentences, then spots the word that changes.
-- *Answer:* Reads both; pig and bag are different (the middle letter).
+- *Answer:* Reads both; pin and pan are different (the middle letter: i, then a).
 - *Watch for:* Does your child read like and the by sight both times?
 - *Puts together:* RF.K.3d and RF.K.3c (from k3-f04-l02, k3-f04-l03)
 - *Score (tick one):*
-  - ☐ **2**: Reads both sentences and says pig and bag differ because of the vowel.
+  - ☐ **2**: Reads both sentences and says pin and pan differ because of the vowel.
   - ☐ **1**: Gets one of the two parts on their own, or both with one hint.
   - ☐ **0**: Not yet, even with a hint.
 
@@ -325,8 +318,8 @@ Tick the score as you go.
 
 **RF.K.3d** (Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%).)
 - Revisit: k3-f04-l02
-- Word pairs: build cap, then change one tile to make cup; 'What letter changed? What sound?'
-- Sort word cards (k3-pr-word-cards) that differ by one letter (pin, pan, pen).
+- Word pairs: build pan, then change one tile to make pin; 'What letter changed? What sound?'
+- Sort word cards (k3-pr-word-cards) that differ by one letter (pin and pan, bat and bit, hat and hit).
 - Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.
 
 **RF.K.3c** (Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%).)

@@ -30,8 +30,8 @@
   "checks": [
     {
       "id": "g4-m11-l05-c1",
-      "prompt": "Say: 'A rug is 6 feet long and 4 feet wide. What is its area? What is its perimeter? Which one tells how much floor it covers?'",
-      "lookFor": "Area 24 square feet (6 × 4), perimeter 20 feet (6 + 4 + 6 + 4), and area tells how much floor it covers.",
+      "prompt": "Say: 'A rug is 10 feet long and 7 feet wide. What is its area? What is its perimeter? Which one tells how much floor it covers?'",
+      "lookFor": "Area 70 square feet (10 × 7), perimeter 34 feet (2 × 10 + 2 × 7), and area tells how much floor it covers.",
       "ifNotYet": "Draw the rug on grid paper. Color the inside squares in one color and trace the edge in another. 'Which color is the area? Which is the perimeter?' Do one rectangle a day for a week.",
       "standards": ["4.MD.A.3"],
       "milestone": "All checks right on one day."

@@ -14,7 +14,7 @@ About 15 minutes.
 
 - Read Where Did the Stars Go? to yourself once so you can read it aloud in two voices, the host and the guest. Don't show the transcript yet.
 - Copy the table Stars Counted in Orion onto a sheet of paper, and fold it so it stays hidden until Step 4.
-- A flashlight and a paper cup with the bottom cut out (or foil). Test it in a dim room: with the cup over the flashlight's head, the ceiling goes dark while the table stays lit.
+- An LED flashlight that can stand on its end (LEDs stay cool), a white paper or foam cup that fits over its head, and a metal mixing bowl or a bowl lined with foil. Test it in a dark room: stand the flashlight on the table pointing up, with the cup upside down over it, and the ceiling lights up. Hold the bowl upside down just above the cup, and the ceiling goes dark while the table around the light stays lit.
 - Four talk move cards on index cards: "Can you give an example of...?", "What do you mean by...?", "Building on what you said...", "So your point is... Is that right?"
 - Three sticky notes labeled Ears, Numbers and Picture, lined paper, a pencil and a timer.
 - For day 2, find a short news video, a news article with a chart or map, or a museum sign.
@@ -22,7 +22,7 @@ About 15 minutes.
 ## Questions to ask
 
 - **Warm-up:** "How many stars could we count inside Orion from our front step? At a farm 20 miles away? Write both guesses."
-- **Ask, don't tell:** "What did your ears get that the table can't give you?" "Why does the ceiling go dark when the cup goes on? What does that tell Mr. Fisher?" "What do you mean by 'better'? Can you give an example?" "Is your paraphrase of Mr. Fisher fair? Would he say 'Yes, that's what I think'?"
+- **Ask, don't tell:** "What did your ears get that the table can't give you?" "Why does the ceiling go dark when the bowl goes on? What does that tell Mr. Fisher?" "What do you mean by 'better'? Can you give an example?" "Is your paraphrase of Mr. Fisher fair? Would he say 'Yes, that's what I think'?"
 - **If your child is stuck:** Cover all but one format: "Just the table. What do these three numbers say?" For a point of view, ask "What does Mr. Fisher want, and why?"
 - **When they get it right:** "How could you check that your paraphrase is fair?" "Which format would you show a town council first, and why?"
 - **Come back to it:** Two days later, at a weather map: "What does the map show that the forecaster's words don't?" Next week, in a family disagreement, ask your child to say the other view first.
@@ -85,13 +85,13 @@ Draw three streetlights side by side. The first is a glass globe with arrows poi
 
 **Your child:** "Light pollution hides the stars, hurts birds and turtles, and shielded lights help." If they write whole sentences, say "Three words per idea."
 
-### Step 3. Build: a streetlight from a flashlight and a cup (7 min)
+### Step 3. Build: a streetlight from a flashlight, a cup and a bowl (7 min)
 
-**Do:** Dim the room. Your child holds the flashlight pointing down at the table from about a foot up, bare. Look at the ceiling and walls. Then slide the cup over the flashlight's head so it covers the sides, and look again. Then your child sketches the two lights side by side with arrows showing where the light goes.
+**Do:** Make the room as dark as you can. Stand the flashlight on the table, pointing up, with the white cup upside down over it. Look at the ceiling, the walls and the table. Then your child holds the bowl upside down just above the cup, and you both look again. Then your child sketches the two lights side by side with arrows showing where the light goes.
 
 **Say:** "Where does the light go with no cover? With the cover? Is the table any darker?"
 
-**Your child:** "With the cup, the ceiling's dark but the table's just as bright." Some say the table got darker; have them watch one spot on the table while you lift the cup on and off. Say: "That's what Dr. Haddad meant by a shielded light. Your sketch is a diagram."
+**Your child:** "With the bowl, the ceiling's dark but the table's still bright." Some say the table got darker; have them watch one spot near the light while you lift the bowl on and off. The bowl bounces light back down, so the spot may even look brighter. Say: "That's what Dr. Haddad meant by a shielded light. Your sketch is a diagram."
 
 ### Step 4. Compare: what each format adds (6 min)
 
@@ -107,7 +107,7 @@ Draw three streetlights side by side. The first is a glass globe with arrows poi
 
 **Say:** (as Mr. Fisher) "I walk my dog at 11 at night, and I want to see who's coming. Why should I trust a dimmer light?"
 
-**Your child:** Should ask specific questions ("What do you mean by bad? Falling, or crime?"), answer with a reason or example from the podcast, the table or the flashlight (that's elaboration), and add something new: "Building on your safety point, the cup didn't make the table darker." When they answer in one word, ask "Why? Give me an example."
+**Your child:** Should ask specific questions ("What do you mean by bad? Falling, or crime?"), answer with a reason or example from the podcast, the table or the flashlight (that's elaboration), and add something new: "Building on your safety point, the bowl didn't make the table darker." When they answer in one word, ask "Why? Give me an example."
 
 ### Step 6. Sum up: say each view so its owner would nod (7 min)
 

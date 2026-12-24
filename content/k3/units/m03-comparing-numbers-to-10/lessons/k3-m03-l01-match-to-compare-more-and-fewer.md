@@ -22,7 +22,7 @@ Seat 7 stuffed animals or dolls in a row on the couch or floor for a tea party. 
 ## Questions to ask
 
 - **Warm-up:** Before your child hands out a single cup: "Are there enough cups for every guest? Guess." Notice whether they guess from how the tray looks or want to try it.
-- **Ask, don't tell:** "Which guests didn't get a cup? What does that tell you about the cups?" "If I spread the cups far apart on the tray, are there more cups now? How do you know?" Then a mistake to catch: "Teddy says the yellow row has more because it's spread out. Is Teddy right?"
+- **Ask, don't tell:** "Which guests didn't get a cup? What does that tell you about the cups?" "If I spread the cups far apart on the tray, are there more cups now? How do you know?" Then a mistake to catch: "Teddy says the button row has more because it's spread out. Is Teddy right?"
 - **If your child is stuck:** Slide one cup right in front of one animal, touching. "This one has a partner. Who's next?" When the cups run out, point at the animals with empty laps: "Who is still waiting?" Show them, then let them do the next one themselves.
 - **When they get it right:** "How could you check without the cups, just by counting?" Then try it somewhere new: "Does every toothbrush in the bathroom have a person?"
 - **Come back to it:** Two days later, while putting shoes on, ask "Does every sock have a shoe?" Next week, put out the wrong number of spoons for dinner and let your child find out.

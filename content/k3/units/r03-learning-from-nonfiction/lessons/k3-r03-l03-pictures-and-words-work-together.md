@@ -6,7 +6,7 @@ In nonfiction, pictures are not decoration. They teach. This lesson shows your c
 
 ## Why it matters
 
-Reading nonfiction well means reading the pictures, diagrams, photos and labels as carefully as the words. Later your child will learn science from diagrams, maps and captioned photos. Pictures also explain new words: the picture of a root makes the word root clear. Note: this is about understanding the topic. When they read words themselves, they always read the letters, never guesses from a picture.
+Reading nonfiction well means reading the pictures, diagrams, photos and labels as carefully as the words. Later your child will learn science from diagrams, maps and captioned photos. Pictures also explain new words: the picture of a root makes the word root clear. Note: this is about understanding the topic. When they read words themselves, they always read the letters and never guess from a picture.
 
 ## The evidence
 
@@ -25,7 +25,7 @@ The night before, soak two big dry beans in a cup of water; keep two dry. Each o
 
 ### Step 1. Open it up: the soaked bean (3 min)
 
-**Do:** Put a dry and a soaked bean side by side. Your child squeezes both, then rubs the skin off the soaked one with a thumbnail and splits it open.
+**Do:** Put a dry and a soaked bean side by side. (Raw beans are not for eating.) Your child squeezes both, then rubs the skin off the soaked one with a thumbnail and splits it open.
 
 > **Say:** "This bean sat in water all night. What changed? What do you think is inside a seed? Let's look."
 
@@ -73,8 +73,8 @@ On day 2, play Peek Under the Flap (below) with a real book that has photos or l
 
 **What is on the page (with answers):**
 
-1. Words: 'The sun shines on the leaves.' Circle the picture that shows it. (pictures: sun, moon, snowflake)
-2. Words: 'The plant needs a drink.' Circle the picture that shows it. (pictures: pizza, water, ball)
+1. Words: 'The sun shines on the leaves.' Circle the picture that shows it. (pictures: sun, moon, snowflake) Answer: sun.
+2. Words: 'The plant needs a drink.' Circle the picture that shows it. (pictures: pizza, water, ball) Answer: water.
 3. Words: 'A root grows down into the soil.' Draw it. Add a label: root.
 4. Words: 'The plant grows a flower.' Draw it. Add something the words did not say.
 5. Trace the labels. root leaf seed

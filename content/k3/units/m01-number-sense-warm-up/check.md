@@ -5,9 +5,11 @@ Child's name: ______________________   Date: ____________   Done in one sitting?
 
 ## Unit check: What this is for
 
-M01 was a warm-up, so this check tells you how solid your child's counting is before the rest of K3 builds on it: saying numbers to 20 in order, touching each thing once, knowing the last number tells how many, seeing small amounts at a glance, and telling which group has more. If most of it is secure, move on to M02. If a part is not yet, spend a few extra days on that lesson before M02; nothing later works well without one-to-one counting.
+M01 was a warm-up, so this check tells you how solid your child's counting is before the rest of Kindergarten builds on it: saying numbers to 20 in order, touching each thing once, knowing the last number tells how many, seeing small amounts at a glance, and telling which group has more. If most of it is secure, move on to M02. If a part is not yet, spend a few extra days on that lesson before M02; nothing later works well without one-to-one counting.
 
 This check covers: **K.CC.A.1** (Count to 100 by ones and by tens.), **K.CC.B.4a** (When counting objects, say number names in order, pairing each object with one and only one number name.), **K.CC.B.4b** (The last number name said tells the number of objects counted, regardless of arrangement or counting order.), **K.CC.B.5** (Count to answer how many for up to 20 things in a line, array or circle, or up to 10 scattered; given a number 1-20, count out that many objects.), **K.CC.C.6** (Identify whether the number of objects in one group is greater than, less than, or equal to another group (by matching or counting; groups up to 10).).
+
+This early in the year, K.CC.A.1 is checked only as far as 20. Counting to 100, by ones and by tens, is taught and checked in M08, so "secure" here means "on track", not finished.
 
 ## Unit check: How to run it
 
@@ -62,7 +64,7 @@ Tick the score as you go.
 - *You need:* 7 toys in a line
 - *Your child:* Touches each toy once while saying one number for each.
 - *Answer:* 7, with one number per toy.
-- *Watch for:* Does your child touch each toy exactly once? do they slow their words to match their finger?
+- *Watch for:* Does your child touch each toy exactly once? Do they slow their words to match their finger?
 - *Score (tick one):*
   - ☐ **2**: One touch and one number for every toy, no skips or doubles.
   - ☐ **1**: One skip or double that your child fixes themselves or after 'Try again, slowly'.
@@ -106,7 +108,6 @@ Tick the score as you go.
 - *You need:* 8 toys
 - *Your child:* Counts to answer how many.
 - *Answer:* 8.
-- *App option:* a `count-and-choose` activity ('How many stars?'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Counts and says 8.
   - ☐ **1**: Gets 8 after one restart.
@@ -116,7 +117,6 @@ Tick the score as you go.
 - *You need:* dot card 5
 - *Your child:* Says how many after a quick look.
 - *Answer:* 5.
-- *App option:* a `count-and-choose` activity ('How many dots? Look fast!'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Says 5 after one quick look.
   - ☐ **1**: Needs a second quick look.
@@ -138,7 +138,6 @@ Tick the score as you go.
 - *You need:* 5 red and 3 yellow counters
 - *Your child:* Compares two groups.
 - *Answer:* Red (5 is more than 3).
-- *App option:* a `compare-groups` activity ('Which side has more?'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **1**: Picks red and can show or say why (count or match).
   - ☐ **0**: Not yet, or only with your help.
@@ -241,7 +240,7 @@ Tick the score as you go.
 - Snack counting: 'Count out 8 crackers for your plate.' Then line them up, make a circle, and count again.
 - Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.
 
-**K.CC.C.6** (Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%).)
+**K.CC.C.6** (Secure (mastered): all 3 points.)
 - Revisit: k3-m01-l05
 - Match-up: line two groups up one-to-one (forks and spoons, cars and people) and look for leftovers.
 - Snack share: 'Who has more grapes?' Count and check by matching.

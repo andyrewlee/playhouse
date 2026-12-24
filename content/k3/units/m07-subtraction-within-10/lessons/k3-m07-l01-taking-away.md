@@ -37,7 +37,7 @@ Leave a carton with 6 real eggs in the fridge for the hook. Cut 2 cups off an em
 
 > **Say:** "We had 6 eggs. I need 2 for pancakes. How many eggs are left in the carton? Guess first, then we'll look."
 
-**Your child says or does:** A guess. Some children say "2", the eggs you took. Others say "8", because more numbers usually means adding. Don't correct yet. Open the carton and count the 4 together: "6 take away 2 is 4." Put the real eggs back in the fridge.
+**Your child says or does:** A guess. Some children say "2", the eggs you took. Others say "8", because more numbers usually means adding. Don't correct yet. Open the carton and count the 4 together: "6 take away 2 is 4." Put the real eggs back in the fridge and wash your hands.
 
 ### Step 2. Take out: the pretend-egg carton (4 min)
 

@@ -22,7 +22,7 @@ About 10 minutes.
 - **Warm-up:** "Round 486 to the nearest hundred. Now 327. What's 500 + 300?" These are the pieces of today's first estimate.
 - **Ask, don't tell:** "Before you add, about how much should it be?" "Is 7113 a sensible total? How do you know without adding?" "Which do you think will land closer to the exact answer, rounding to tens or to hundreds? Why?"
 - **If your child is stuck:** Do one number at a time. "Which two hundreds is 486 between? Which is closer?" Write the rounded number right under it, then do the next number, then add the rounded numbers.
-- **When they get it right:** "Your exact answer and your estimate aren't the same. Is that a problem?" Try something new: "A family drives 389 miles on Saturday and 412 on Sunday. About how far is that?"
+- **When they get it right:** "Your exact answer and your estimate aren't the same. Is that a problem?" Try something new: "A family drives 417 miles on Saturday and 285 on Sunday. About how far is that?" (About 700.)
 - **Come back to it:** In two days, before your child solves any sum, ask "About how much will it be?" Next week, give a wrong answer on purpose and see if your child catches it with an estimate.
 
 ## Day 1: Teach

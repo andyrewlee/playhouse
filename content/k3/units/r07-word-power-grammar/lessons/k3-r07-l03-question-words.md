@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Put one mystery object in a paper bag where your child can't see it: a whisk, a toothbrush or a toy car works well. Print and cut the question word cards and put them in a hat or bowl. Pull out the who, where and when cards and set them face up on the table. Choose a small thing to put on a high shelf for Step 4, like a cup. For the game, find two socks and two small things to hide in them.
+Five minutes. Put one mystery object in a paper bag where your child can't see it: a whisk, a toothbrush or a toy car works well. Print and cut the question word cards and put them in a hat or bowl. Pull out the who, where and when cards and set them face up on the table. Put a red cup, or something else small, on a shelf your child can reach, for Step 4. For the game, find two socks and two small things to hide in them.
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
@@ -53,7 +53,7 @@ Five minutes. Put one mystery object in a paper bag where your child can't see i
 
 > **Say:** "Can you get me the thing from up there?"
 
-**Your child says or does:** They may stand still or grab the wrong thing. Say "Hmm, you weren't sure. What could you ask me?" and help them try "What thing?" and "Where?" Then give a clear answer: "The red cup, on the top shelf." Try one more: "Put this over there."
+**Your child says or does:** They may stand still or grab the wrong thing. Say "Hmm, you weren't sure. What could you ask me?" and help them try "What thing?" and "Where?" Then give a clear answer: "The red cup, on the shelf by the door." Try one more: "Put this over there."
 
 ### Step 5. Question Hat: your child's turn to ask (2 min)
 
@@ -65,7 +65,7 @@ Five minutes. Put one mystery object in a paper bag where your child can't see i
 
 ## Day 2: Practice
 
-On day 2, reread the story and stop after each page so your child can ask you one question about it. Then play Sock Secrets (below), do the printable page, then the app, where they sort who, where and when pictures and then ask their own questions out loud, just like Question Hat.
+On day 2, reread the story and stop three or four times so your child can ask you one question about it. Then play Sock Secrets (below), do the printable page, then the app, where they sort who, where and when pictures and then ask their own questions out loud, just like Question Hat.
 
 ### Worksheet: Question Detective
 
@@ -73,9 +73,9 @@ On day 2, reread the story and stop after each page so your child can ask you on
 
 **What is on the page (with answers):**
 
-1. Match each question word to the answer it wants. (left: Who?, Where?, When?, What?; right: house (picture), ball (picture), teacher (picture), clock (picture))
-2. Who? Circle the pictures that could answer a who question. (pictures: doctor, school, grandma, moon, baby)
-3. Where? Circle the pictures that are places. (pictures: park, apple, beach, home, shoe)
+1. Match each question word to the answer it wants. (left: Who?, Where?, When?, What?; right: house (picture), ball (picture), teacher (picture), clock (picture)) Answer: Who? teacher. Where? house. When? clock. What? ball.
+2. Who? Circle the pictures that could answer a who question. (pictures: doctor, school, grandma, moon, baby) Answer: doctor, grandma, baby.
+3. Where? Circle the pictures that are places. (pictures: park, apple, beach, home, shoe) Answer: park, beach, home.
 4. Draw something you wonder about. Tell me your question and I will write it.
 
 ## If your child needs more support
@@ -95,7 +95,7 @@ On day 2, reread the story and stop after each page so your child can ask you on
 
 ### The help desk (5 min)
 
-**You need:** a flashlight or a toy that takes batteries, the question word cards
+**You need:** a flashlight or a toy that takes AA or bigger batteries (never small button ones, which are dangerous if swallowed), the question word cards
 
 Before you start, turn one battery around in the flashlight. You are the customer: "It's broken!" Your child is the helper, and the question word cards are their tools: "What happens when you push the button?" (Nothing.) "When did it stop?" (After I put in new batteries.) "How did you put them in?" Open it together and fix it. Then switch: they have a toy that "won't work", and instead of "It's broken!" they tell you what happens and when.
 

@@ -32,7 +32,7 @@ Here is a tiny story.
 
 **What's the lesson?** "*They tied on a ribbon* is what happened. What could I use tomorrow? When something won't work, find out why before you give up."
 
-**Who's telling it?** "Nobody says *I* outside the speech marks. A narrator."
+**Who's telling it?** "Nobody says *I* outside the quotation marks. A narrator."
 
 ## Words you'll hear
 

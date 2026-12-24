@@ -123,7 +123,7 @@ You'll often hear that one woman sat down and started a movement. She did a brav
 
 ### Step 3. Compare: then and later (13 min)
 
-**Do:** Read this. *In 1973 a law known as Section 504 banned discrimination against disabled people in programs with federal money. But the rules that would put it into force weren't signed. In April 1977 more than 100 disabled people occupied a government office in San Francisco. They stayed for 26 days. When the phone lines were cut, they used sign language through the windows. The rules were signed.* Your child compares it with Montgomery: tools, risks, who was pushed, how word spread. Then add a third column for a cause today that you both know of.
+**Do:** Read this. *In 1973 a law known as Section 504 banned discrimination against disabled people in programs with federal money. But the rules that would put it into force weren't signed. In April 1977 about 100 disabled people occupied a government office in San Francisco. They stayed for 26 days. When the phone lines were cut, they used sign language through the windows. The rules were signed.* Your child compares it with Montgomery: tools, risks, who was pushed, how word spread. Then add a third column for a cause today that you both know of.
 
 **Say:** "What stayed the same? What has the internet changed? Does a click cost what a year of walking cost?"
 

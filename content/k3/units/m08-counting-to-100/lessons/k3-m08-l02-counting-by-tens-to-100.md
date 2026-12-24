@@ -135,7 +135,7 @@ Tell your child the code: one long line means one full cup of 10. Draw 4 lines, 
 2. Lay down 3 ten sticks. 'How many squares?' **Answer:** 30 (counted by tens)
 3. 'What comes after 60 when we count by tens?' **Answer:** 70
 4. 'What do ten tens make?' **Answer:** 100
-5. Clap and say 'ten, twenty, thirty' for three claps. Ask: 'If I repeat that clap 5 times, what number do I stop on?' **Answer:** Your child counts by tens to 50, one ten for each clap.
+5. Clap once for each ten: 'ten, twenty, thirty' is three claps. Ask: 'If I clap 5 times, what number do I stop on?' **Answer:** Your child counts by tens to 50, one ten for each clap.
 
 **Mastery:** 5 of 5 correct, or 4 of 5 with a quick self-correction.
 

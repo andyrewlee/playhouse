@@ -59,7 +59,7 @@ About 5 minutes.
 
 **Say:** "No coins this time, just your drawing. How much is it? Write it with the cent sign."
 
-**Your child:** "60¢." If they write ¢60 or $60, write 60¢ big: "Cents, the sign goes after. Dollars, the sign goes in front."
+**Your child:** "55¢." If they write ¢55 or $55, write 55¢ big: "Cents, the sign goes after. Dollars, the sign goes in front."
 
 ### Step 5. Make it: 25¢ three ways (3 min)
 

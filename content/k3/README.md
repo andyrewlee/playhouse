@@ -1,6 +1,6 @@
-# K3: ages 5 to 6 (Common Core Kindergarten)
+# Kindergarten (ages 5 to 6)
 
-K3 is the last level of the program. By the end of it your child meets every Common Core Kindergarten ELA and Math standard (all 88) and is ready for 1st grade. It runs about 34 weeks, in short 15-minute blocks.
+By the end of this year, your child meets every Common Core Kindergarten ELA and Math standard (all 88) and is ready for 1st grade. It runs about 34 weeks, in short 15-minute blocks.
 
 ## Start here (parents)
 1. Read `entry-skills.md` and give the one-page beginning diagnostic in `assessments/diagnostic/k3-beginning-diagnostic.md`. It tells you where to start.
@@ -13,19 +13,19 @@ K3 is the last level of the program. By the end of it your child meets every Com
 
 ## What is here
 
-K3 is written in the shared format ([docs/content-format.md](../../docs/content-format.md)); [FORMAT.md](FORMAT.md) has what is particular to K3 and the guide for writing lessons.
+Kindergarten is written in the shared format ([docs/content-format.md](../../docs/content-format.md)); [FORMAT.md](FORMAT.md) has what is particular to Kindergarten and the guide for writing lessons.
 
 | Folder or file | What it holds |
 |---|---|
 | `level.json` | The level, its guide files and the end-of-K readiness check items (4 days, all 88 standards) |
-| `scope-and-sequence.md`, `entry-skills.md` | The year at a glance and a typical day; what your child can do when K3 starts |
+| `scope-and-sequence.md`, `entry-skills.md` | The year at a glance and a typical day; what your child can do when Kindergarten starts |
 | `units/<code>-<slug>/` | 28 core units plus 1 optional extra unit (29 units, 172 lessons). Each has `unit.json` (weeks, lessons in order, unit check items), `unit-overview.md`, `check.md` (the printable unit check), `activities.md` and `lessons/`: each lesson's JSON (objectives, materials, vocabulary with meanings, app screens, quick checks, worksheet spec) and its teacher's edition in Markdown (purpose, why it matters with evidence, script with what to say, scaffold, extend, common mistakes, check for understanding, Questions to ask). Reading-writing lessons include an original read-aloud. |
 | `books/` | 8 decodable books (F03 to F10), JSON, and the story world |
 | `printables/pdf/` | 42 manipulatives (ten frames, number lines, hundred chart, counters, dot cards, shape nets, pattern blocks, letter tiles, sound boxes, picture and word cards, sight words, handwriting, writing paper, frames) plus the decodable mini-books |
 | `printables/lessons/` | 172 child worksheets |
 | `activities/` | Everyday learning and play ideas by week |
 | `assessments/` | Beginning diagnostic, readiness check pages, progress tracker |
-| `research/` | K3 research guide, why this sequence, verified source list |
+| `research/` | Kindergarten research guide, why this sequence, verified source list |
 | `assets/` | Picture keys (`picture-words.json`, emoji) and cached picture PNGs |
 | `tools/` | `render.py` (worksheets), `make_printables.py` (manipulatives and books), `test_render.py` |
 

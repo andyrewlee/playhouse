@@ -27,17 +27,17 @@
   "checks": [
     {
       "id": "g3-m06-l06-c1",
-      "prompt": "Write 2/6 __ 5/6. Say: 'Which sign goes in the blank: >, = or <? How do you know without drawing?'",
-      "lookFor": "<, because sixths are the same size, and 2 sixths is fewer parts than 5 sixths.",
-      "ifNotYet": "Shade 2 sixths and 5 sixths on two copies of the sixths strip. 'The parts are the same size. Which has more parts?' Compare one same-denominator pair a day for a week, then ask again.",
+      "prompt": "Write 3/8 __ 7/8. Say: 'Which sign goes in the blank: >, = or <? How do you know without drawing?'",
+      "lookFor": "<, because eighths are the same size, and 3 eighths is fewer parts than 7 eighths.",
+      "ifNotYet": "Shade 3 eighths and 7 eighths on two copies of the eighths strip. 'The parts are the same size. Which has more parts?' Compare one same-denominator pair a day for a week, then ask again.",
       "standards": ["3.NF.A.3.d"],
       "milestone": "All checks right on one day, with a reason about the size or number of parts."
     },
     {
       "id": "g3-m06-l06-c2",
-      "prompt": "Write 3/4 __ 3/8. Say: 'Which sign goes in the blank? Explain your thinking.'",
-      "lookFor": ">, because both have 3 parts, but fourths are bigger parts than eighths.",
-      "ifNotYet": "Lay the fourths strip over the eighths strip. 'Show me 3 parts of each. Which is longer? Why?' Compare one same-numerator pair a day for a week, then ask again.",
+      "prompt": "Write 2/4 __ 2/6. Say: 'Which sign goes in the blank? Explain your thinking.'",
+      "lookFor": ">, because both have 2 parts, but fourths are bigger parts than sixths.",
+      "ifNotYet": "Lay the fourths strip over the sixths strip. 'Show me 2 parts of each. Which is longer? Why?' Compare one same-numerator pair a day for a week, then ask again.",
       "standards": ["3.NF.A.3.d"],
       "milestone": "All checks right on one day, with a reason about the size or number of parts."
     },
@@ -77,43 +77,31 @@
       {"type": "show", "say": "To compare fractions, the wholes must be the same size. Then 3/8 < 5/8, because 3 eighths are fewer than 5 eighths.", "show": [{"text": "3/8 < 5/8"}, {"text": "same whole"}]},
       {
         "type": "choose",
-        "say": "Which sign makes it true? 2/6 ? 5/6",
+        "say": "Which sign makes it true? 1/8 ? 6/8",
         "options": [{"text": "<"}, {"text": ">"}, {"text": "="}],
         "answer": 0,
-        "hints": [
-          "Both fractions are sixths, so the parts are the same size. Which fraction has more parts?",
-          "The sign opens toward the greater amount. Which side is greater?"
-        ]
+        "hints": ["Both fractions are eighths, so the parts are the same size. Which fraction has more parts?", "The sign opens toward the greater amount. Which side is greater?"]
       },
       {
         "type": "choose",
-        "say": "Which sign makes it true? 1/3 ? 1/8",
+        "say": "Which sign makes it true? 1/2 ? 1/6",
         "options": [{"text": "<"}, {"text": "="}, {"text": ">"}],
         "answer": 2,
-        "hints": [
-          "Both fractions are just one part. Which part is bigger, a third or an eighth of the same strip?",
-          "When a whole is cut into more parts, is each part bigger or smaller?"
-        ]
+        "hints": ["Both fractions are just one part. Which part is bigger, a half or a sixth of the same strip?", "When a whole is cut into more parts, is each part bigger or smaller?"]
       },
       {
         "type": "choose",
-        "say": "The wholes are the same size. Which is greater, 3/4 or 3/6?",
-        "options": [{"text": "3/6"}, {"text": "3/4"}, {"text": "They are equal"}],
+        "say": "The wholes are the same size. Which is greater, 5/6 or 5/8?",
+        "options": [{"text": "5/8"}, {"text": "5/6"}, {"text": "They are equal"}],
         "answer": 1,
-        "hints": [
-          "Both fractions have 3 parts. Are the parts the same size?",
-          "Which is the bigger part: a fourth or a sixth?"
-        ]
+        "hints": ["Both fractions have 5 parts. Are the parts the same size?", "Which is the bigger part: a sixth or an eighth?"]
       },
       {
         "type": "choose",
-        "say": "Which sign makes it true? 7/8 ? 4/8",
+        "say": "Which sign makes it true? 3/4 ? 1/4",
         "options": [{"text": ">"}, {"text": "<"}, {"text": "="}],
         "answer": 0,
-        "hints": [
-          "Both fractions are eighths. Which has more parts?",
-          "Does 7 eighths reach farther from 0 on the number line than 4 eighths?"
-        ]
+        "hints": ["Both fractions are fourths. Which has more parts?", "Does 3 fourths reach farther from 0 on the number line than 1 fourth?"]
       },
       {
         "type": "choose",

@@ -87,23 +87,17 @@
       },
       {
         "type": "choose",
-        "say": "Round to the nearest hundred. About how much is 486 + 327?",
-        "options": [{"text": "700"}, {"text": "800"}, {"text": "900"}],
+        "say": "Round to the nearest hundred. About how much is 367 + 218?",
+        "options": [{"text": "500"}, {"text": "600"}, {"text": "700"}],
         "answer": 1,
-        "hints": [
-          "Round 486 to the nearest hundred. Is it closer to 400 or 500?",
-          "Round 327 to the nearest hundred. Then add the two hundreds numbers."
-        ]
+        "hints": ["Round 367 to the nearest hundred. Is it closer to 300 or 400?", "Round 218 to the nearest hundred. Then add the two hundreds numbers."]
       },
       {
         "type": "choose",
-        "say": "Teddy says 486 + 327 = 7113. Is that a sensible answer?",
-        "options": [{"text": "No, it should be about 800"}, {"text": "Yes, it looks right"}],
+        "say": "Teddy says 367 + 218 = 5715. Is that a sensible answer?",
+        "options": [{"text": "No, it should be about 600"}, {"text": "Yes, it looks right"}],
         "answer": 0,
-        "hints": [
-          "Both numbers are less than 500. Can they add up to thousands?",
-          "Round each number to the nearest hundred and add. Is 7113 near that?"
-        ]
+        "hints": ["Both numbers are less than 400. Can they add up to thousands?", "Round each number to the nearest hundred and add. Is 5715 near that?"]
       },
       {
         "type": "choose",

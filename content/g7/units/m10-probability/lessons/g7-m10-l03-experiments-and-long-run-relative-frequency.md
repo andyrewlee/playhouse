@@ -22,7 +22,7 @@ About 5 minutes.
 - **Ask, don't tell:** "After 10 flips, what fraction stood? After 50? Is the fraction still jumping, or settling?" "How could we make our estimate more trustworthy?" "If the chance of a 3 or a 6 is 1/3, about how many do you expect in 600 rolls? Why say 'about'?" Then play the skeptic: "What would you say to someone who flipped a coin 10 times, got 7 heads and says the coin is rigged?"
 - **If your child is stuck:** Point at the tally. "How many flips so far? How many stood? So the fraction is stood over all the flips." For predictions, start small: "1 out of every 3 rolls, in 30 rolls, is how many? Now in 300?"
 - **When they get it right:** "Would you bet that 600 rolls give exactly 200? What range would you be fine with?" "What will happen to our estimate if Grandma does the flipping? Why might it change?" "How could you check a prediction for real?"
-- **Come back to it:** Two days later, ask "A carnival wheel lands on red with probability 0.3. About how many reds in 50 spins?" (15.) Next week, ask "A player made 45 of 60 free throws. Estimate the chance they make the next one, and predict their makes in 20 tries." (0.75; about 15.)
+- **Come back to it:** Two days later, ask "A carnival wheel lands on red with probability 0.3. About how many reds in 50 spins?" (15.) Next week, ask "A player made 24 of 40 free throws. Estimate the chance they make the next one, and predict their makes in 15 tries." (0.6; about 9.)
 
 ## Day 1: Teach
 
@@ -82,7 +82,7 @@ Your child works the printed page, writing each relative frequency as a fraction
 
 1. A coin was flipped 40 times and landed heads up 18 times. What is the relative frequency of heads?
 2. A fair number cube is rolled 120 times. About how many times do you expect a 4?
-3. A fair number cube is rolled 600 times. About how many times do you expect a 3 or a 6?
+3. A fair number cube is rolled 450 times. About how many times do you expect a 1 or a 2?
 4. A carnival wheel lands on red with probability 0.25. About how many reds do you expect in 80 spins?
 5. Rahel tossed a paper cup 50 times, and it landed on its side 36 times. Estimate the probability that it lands on its side. Predict the number of side landings in 200 tosses.
 6. Folasade flipped a coin 10 times, got 7 heads and says the coin is unfair. What would you tell Folasade?
@@ -91,7 +91,7 @@ Your child works the printed page, writing each relative frequency as a fraction
 9. A number cube was rolled 60 times with these results: 1 came up 8 times, 2 came up 12 times, 3 came up 9 times, 4 came up 11 times, 5 came up 10 times and 6 came up 10 times. What is the relative frequency of rolling a 2? How does it compare with the theoretical probability?
 10. A fair coin is flipped 1,000 times. Do you expect exactly 500 heads? What do you expect?
 
-**Answer key:** 1. 18/40 = 0.45. 2. About 20 (1/6 of 120). 3. About 200 (1/3 of 600). 4. About 20 (0.25 × 80). 5. 36/50 = 0.72; about 144 (0.72 × 200). 6. 10 flips is too few to tell. A fair coin often gives 7 heads in 10 flips. Flip it hundreds of times and see whether the relative frequency stays far from 0.5. 7. 55 out of 100, because it comes from many more trials, and relative frequencies settle down as trials pile up. 8. 45/60 = 0.75; about 15 makes (0.75 × 20). 9. 12/60 = 0.2. The theoretical probability is 1/6, about 0.17, so it is a bit high but close, which is normal for 60 rolls. 10. Probably not exactly 500, but close to it, such as somewhere around 470 to 530, with a relative frequency close to 0.5.
+**Answer key:** 1. 18/40 = 0.45. 2. About 20 (1/6 of 120). 3. About 150 (1/3 of 450). 4. About 20 (0.25 × 80). 5. 36/50 = 0.72; about 144 (0.72 × 200). 6. 10 flips is too few to tell. A fair coin often gives 7 heads in 10 flips. Flip it hundreds of times and see whether the relative frequency stays far from 0.5. 7. 55 out of 100, because it comes from many more trials, and relative frequencies settle down as trials pile up. 8. 45/60 = 0.75; about 15 makes (0.75 × 20). 9. 12/60 = 0.2. The theoretical probability is 1/6, about 0.17, so it is a bit high but close, which is normal for 60 rolls. 10. Probably not exactly 500, but close to it, such as somewhere around 470 to 530, with a relative frequency close to 0.5.
 
 The app game for this lesson (about 8 minutes) runs quick virtual experiments; ask your child to predict each count before it runs, the way they guessed before flipping the bottle.
 

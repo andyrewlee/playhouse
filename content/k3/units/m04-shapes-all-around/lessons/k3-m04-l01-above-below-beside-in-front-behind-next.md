@@ -62,9 +62,9 @@ Five minutes. Before your child comes in, hide one cracker under a kitchen chair
 
 **Do:** Your child flips a position card. You read its word together and look at the picture. They move Teddy to match, then lay the card down beside the box.
 
-> **Say:** "Look at the picture. Where is the little bear? Make Teddy do the same."
+> **Say:** "Look at the picture. Where is the animal? Make Teddy do the same."
 
-**Your child says or does:** They copy the picture. If they mix beside and next to, flip those two cards side by side: "Same picture, two words."
+**Your child says or does:** They copy the picture. If they mix beside and next to, put those two cards side by side: "Two words, same spot: right at the side."
 
 ### Step 5. Boss: your child gives the orders (2 min)
 
@@ -139,7 +139,7 @@ You each have the same three things, with the book between you. Your child arran
 3. 'Put the toy behind the box.' **Answer:** Toy at the far side of the box from your child, partly hidden.
 4. 'Put the toy in front of the box.' **Answer:** Toy on your child's side of the box.
 5. 'Tell me where the lamp (or any object) is.' **Answer:** A position word in a phrase, such as 'next to the bed' or 'above the table'.
-6. Put a teddy 3 squares in front of a toy car. Ask: 'Which arrows get the car to Teddy? How many?' Then ask where the car is now. **Answer:** Your child lays 3 arrows the right way and says the car is next to (or in front of) Teddy.
+6. Draw a row of 5 boxes. Put a toy car in the first box and Teddy in the last. Ask: 'How many boxes should the car drive to stop next to Teddy? Draw an arrow for each one.' Drive it, then ask where the car is now. **Answer:** Your child draws 3 arrows pointing toward Teddy and says the car is next to (or beside) Teddy.
 
 **Mastery:** 5 of 6 correct, including item 5 (telling where something is).
 
@@ -149,7 +149,7 @@ You each have the same three things, with the book between you. Your child arran
 
 **You need:** the teddy, a room with a few hiding spots
 
-Two or more players. The hider tucks the teddy somewhere while the seeker covers your child's eyes. Then the hider gives one clue at a time, and every clue must use a position word: "He's below something soft." After each clue the seeker may make one guess, or wait for another clue. Found after 1 clue scores 3 points, after 2 clues 2 points, after 3 clues 1 point. A wrong guess uses up a clue, so guessing early is a gamble. Swap hider and seeker each round. First to 6 points wins.
+Two or more players. The hider tucks the teddy somewhere while the seeker covers their eyes. Then the hider gives one clue at a time, and every clue must use a position word: "He's below something soft." After each clue the seeker may make one guess, or wait for another clue. Found after 1 clue scores 3 points, after 2 clues 2 points, after 3 clues 1 point. A wrong guess uses up a clue, so guessing early is a gamble. Swap hider and seeker each round. First to 6 points wins.
 
 ### Spy It Exactly (5 min)
 

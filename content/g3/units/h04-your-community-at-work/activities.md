@@ -12,7 +12,7 @@ The first is a game in which everybody can win and usually somebody doesn't. The
 
 **You need:** 30 dry beans or crackers, a bowl, slips of paper, 2 to 5 players
 
-The bowl is a pond, and the beans are fish. Start with 12 fish. In each round, every player secretly writes how many fish they'll take, from 0 to 4. Show the slips and take the fish. Then the fish left in the pond double, up to 20. If the pond is ever empty, the game is over. Play up to six rounds. If the pond still has fish at the end, the player with the most fish wins. If it has run dry, everybody loses. Play once with no talking. Then hold a meeting with the five steps, make a rule together and play again. Do you keep to the rule when nobody can see your slip?
+The bowl is a pond, and the beans are fish. Start with 12 fish. In each round, every player secretly writes how many fish they'll take, from 0 to 4. Show the slips and take the fish. If the slips ask for more fish than there are, the pond is empty. Then the fish left in the pond double, up to 20. If the pond is ever empty, the game is over. Play up to six rounds. If the pond still has fish at the end, the player with the most fish wins. If it has run dry, everybody loses. Play once with no talking. Then hold a meeting with the five steps, make a rule together and play again. Do you keep to the rule when nobody can see your slip?
 
 **Make it easier:** Show your numbers openly from the start.
 

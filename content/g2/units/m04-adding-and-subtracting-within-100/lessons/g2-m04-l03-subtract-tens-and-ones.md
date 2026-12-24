@@ -141,7 +141,7 @@ Each player starts with 99 cents. Shuffle the price cards face down. On your tur
 
 **You need:** a hundred chart drawn on paper, a small toy for each player, two dice
 
-Both toys start on 99. On your turn, roll both dice and choose which die is the tens. Jump back that many tens (up the chart) and that many ones (to the left), saying the subtraction: "99 take away 35 is 64." You may only make a move where your ones digit is big enough to take the ones away, so choose your tens die with care. If neither order works, or a move would go below 1, skip your turn. The first toy to land below 20 wins.
+Both toys start on 99. On your turn, roll both dice and choose which die is the tens. Jump back that many tens (up the chart) and that many ones (to the left), saying the subtraction: "99 take away 35 is 64." You may only make a move where your ones digit is big enough to take the ones away, so choose your tens die with care. If neither order works, jump back just one ten. The first toy to land below 20 wins.
 
 ## Connect to life
 

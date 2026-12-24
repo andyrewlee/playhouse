@@ -235,9 +235,9 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 **What your child learns:** They read a decodable book with understanding and expression. (RF.K.4)
 
-**Words your child reads themselves:** big, pig, is, the, a, sit, dig, and, like, to
+**Words your child reads themselves:** I, see, a, the, is, it, to, and, like, big, pig, can, dig, did, pit, sat, in, Pat, cat, ran, fit, nap, Nat
 
-**Make it easier:** Read each page to your child's first, then they read it.
+**Make it easier:** Read each page to your child first, then they read it.
 
 **Make it harder:** Your child reads with expression, using a pig voice for the pig's parts.
 

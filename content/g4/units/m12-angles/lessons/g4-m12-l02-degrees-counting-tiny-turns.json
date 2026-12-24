@@ -36,9 +36,9 @@
     },
     {
       "id": "g4-m12-l02-c2",
-      "prompt": "Show a clock at 4:00. Say: 'How many degrees is the angle between the hands? How do you know?'",
-      "lookFor": "120°, because the hour hand is 4 hour marks from 12 and each mark is 30°, so 4 × 30 = 120.",
-      "ifNotYet": "Move the minute hand from 12 to 1 and say '30°'. Then 1 to 2: '60°'. Keep counting by 30s to 4. Practice one hour a day for a week, then ask again on a new day.",
+      "prompt": "Show a clock at 5:00. Say: 'How many degrees is the angle between the hands? How do you know?'",
+      "lookFor": "150°, because the hour hand is 5 hour marks from 12 and each mark is 30°, so 5 × 30 = 150.",
+      "ifNotYet": "Move the minute hand from 12 to 1 and say '30°'. Then 1 to 2: '60°'. Keep counting by 30s to 5. Practice one hour a day for a week, then ask again on a new day.",
       "standards": ["4.MD.C.5.b", "4.MD.C.5.a"],
       "milestone": "2 of 2 checks right on one day."
     }

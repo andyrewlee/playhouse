@@ -25,7 +25,10 @@ Everything is household or paper. Keep the tiles, number lines and cards in a fo
 
 - 30 small paper squares, 15 marked + and 15 marked − (two colors of paper if you have them)
 - A strip of paper about 1 meter long for a number line from −10 to 10
-- A second paper strip about 60 cm long, marked from −3 to 3 in tenths
+- A balloon (lesson 1)
+- Sticky notes, about 25, for a number line on the floor and on a tape measure
+- A clear 2-cup liquid measuring cup with 1/4 cup marks, a 1/4 cup scoop and masking tape (lesson 3)
+- A tape measure or yardstick marked in inches (lesson 5)
 - A piece of string about 30 cm long
 - 2 small coins or game tokens
 - A thermometer, or a picture of one with a Celsius scale

@@ -114,7 +114,7 @@ Put a small toy in a box. You are the lock, a machine that checks letters exactl
 |---|---|---|
 | Your child writes the whole name in capital letters | Capitals are easier to form and are often learned first | Praise it: "You wrote all the letters!" Then show the name card: "In books, only the first one is big. Let's try one little letter." Change one letter at a time over weeks. |
 | A letter is backwards or upside down | Very common at 4 to 5 | Don't erase. Next time, point to the name card: "Let's check the card. Which way does it face?" |
-| Letters are huge or different sizes | Size control comes later | Fine. Big is good at this age. Handwriting lines come into play in K3. |
+| Letters are huge or different sizes | Size control comes later | Fine. Big is good at this age. Handwriting lines come into play in Kindergarten. |
 | Your child matches b to d, or p to q | These pairs are mirror images | Note it quietly and move on. Unit 7 teaches these "tricky twins." |
 | Your child starts letters at the bottom | Starting habits are still forming | Put green dots at each starting place on the name card. "Start at the top, like rain falling down." |
 | Your child gets upset that it's "not right" | They care, which is great | "Your hand is learning. Every time you write it, it learns more." |

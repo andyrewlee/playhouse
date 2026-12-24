@@ -6,7 +6,7 @@ Your child has been solving stories with toys. Today they learn to solve them wi
 
 ## Why it matters
 
-Drawings are a tool your child will use all through elementary school. The key habit is drawing fast and simply: a circle for each duck, not a beautiful duck. Two colors (or a gap between groups) keep the two parts visible, so the drawing becomes a picture of the number bond they already know and get them ready to write equations in the next lesson.
+Drawings are a tool your child will use all through elementary school. The key habit is drawing fast and simply: a circle for each duck, not a beautiful duck. Two colors (or a gap between groups) keep the two parts visible, so the drawing becomes a picture of the number bond they already know and gets them ready to write equations in the next lesson.
 
 ## The evidence
 
@@ -41,7 +41,7 @@ Put paper, a pencil and two crayons of very different colors (blue and red) at y
 
 ### Step 2. Swap: counters become circles (3 min)
 
-**Do:** Put out 4 blue counters in a row, a little gap, then 3 red counters. Under each counter, draw a quick circle in the same color. Then slide the counters away and look at the drawing alone.
+**Do:** Put out 4 counters yellow side up in a row, a little gap, then 3 counters red side up. Under each counter, draw a quick circle: blue crayon for the first group, red for the second. Then slide the counters away and look at the drawing alone.
 
 > **Say:** "One circle for each bee. Blue for the bees on the flower, red for the bees that came. Now the counters are gone. Can the drawing still tell the story? How many bees in all?"
 

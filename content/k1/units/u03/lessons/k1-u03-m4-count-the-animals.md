@@ -44,7 +44,7 @@ Bring out the fourth. **Say: Oh! Elephant wants to march too. Your turn: touch e
 
 ### 3. Screen time (3-5 min, never over 7): session A
 
-Sit beside your child and count aloud together. On the drag screens, they put one duck on the boat at a time and give each pig one apple. **Say each number with them as each one lands.** When the app asks how many, tap thumbs-up for "four," even if they count again first.
+Sit beside your child and count aloud together. On two screens they put ducks, then apples, on a plate, one at a time. **Say each number with them as each one lands.** When the app asks how many, they say it out loud and you help them tap 4, even if they count again first.
 
 No screen today? Do the same with toy animals and the box.
 

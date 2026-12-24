@@ -135,7 +135,7 @@ Your child secretly colors a rectangle on a grid, such as 3 rows of 4 squares, a
 
 **You need:** a 5 by 5 grid for each player, two dice, a crayon for each player, paper for scores
 
-On your turn, roll both dice. The first die is the number of rows and the second is how many squares in each row. Re-roll any 6. Color that array anywhere on your grid where it fits without touching squares you've already colored, and keep it in the same direction: rows go across. Write its sum of rows next to the grid (2 rows of 4: 4 + 4 = 8) and score the total. If it won't fit anywhere, you score nothing that turn. When neither player can fit an array for two turns in a row, add up your scores. Most points wins. Where you put the first big array decides what fits later, so plan.
+On your turn, roll both dice. The first die is the number of rows and the second is how many squares in each row. Re-roll any 6. Color that array anywhere on your grid where it fits without covering squares you've already colored, and keep it in the same direction: rows go across. Write its sum of rows next to the grid (2 rows of 4: 4 + 4 = 8) and score the total. If it won't fit anywhere, you score nothing that turn. When neither player can fit an array for two turns in a row, add up your scores. Most points wins. Where you put the first big array decides what fits later, so plan.
 
 ### Rows in the Kitchen (8 min)
 

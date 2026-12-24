@@ -193,7 +193,7 @@ Cover the boxes and the table. Coins are fine for problem 4.
 
 ### Unintended (15 min)
 
-**You need:** 12 slips, a pencil, a die, counters
+**You need:** 12 slips, a pencil, counters
 
 On six slips write problems: *litter at the park, noisy evenings, slow lunch line, dogs off the leash, empty library, dark street.* On the other six write policies: *a fine, a reward, a new sign, a ban, a time limit, volunteers.* On your turn draw a problem, choose one of the three policies turned face up, and say who will do it and how. The other player then has 30 seconds to name an unintended consequence. If they find a believable one, you may repair the policy in one sentence. Repaired well, you both score 1. If you can't repair it, they score 2. If they can't find one, you score 2. Refill the policies and go on until all the problems are used. Do you pick the strongest policy, or the one that's easiest to repair?
 

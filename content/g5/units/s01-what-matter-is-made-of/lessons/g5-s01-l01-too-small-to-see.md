@@ -158,7 +158,7 @@ Put away the passage and the drawings, and let your child work alone before you 
 
 ## If your child is ready for more
 
-- If each cup is ten times weaker, how many times weaker is cup 5 than cup 1? How many cups would you need to make it a million times weaker?
+- If each cup is ten times weaker, how many times weaker is cup 5 than cup 1? How many cups would you need to make it a million times weaker? (10,000 times; 7 cups.)
 - Fill a plastic bottle with water and another with air. Screw on both lids and squeeze. Draw the particles that explain the difference.
 - "Suppose somebody said that matter is smooth, with no particles at all. What would they have to explain?"
 

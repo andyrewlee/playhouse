@@ -21,7 +21,7 @@ About 5 minutes.
 
 ## Questions to ask
 
-- **Warm-up:** Shake the sock. "There's a mug in here. What's the very first sound you hear when I say mug?" If your child answers in a second, go straight to middle sounds.
+- **Warm-up:** Point to your nose. "What's the very first sound you hear when I say nose?" (Keep what's in the sock a secret until Step 1.) If your child answers in a second, go straight to middle sounds.
 - **Ask, don't tell:** "How do you know the middle of lid is /i/ and not /e/?" "What if I change the last sound of mug to /d/? What do I have now?" "Why do we need only three boxes for ship when it feels like a long word?"
 - **If your child is stuck:** Stretch the word like a rubber band, "mmmuuug", and slide the coin into a box on each sound. Then shrink the question: "Just the end. What does my mouth do last?"
 - **When they get it right:** "Show me with the coin which box that sound lives in." Then go somewhere new: "Find something in the bathroom that ends with /p/." (soap, cup)

@@ -23,7 +23,7 @@ Each lesson takes two days (day 1 teaches, day 2 practices), and the unit check 
 
 Everything is household or paper. Keep the fraction strips in an envelope for the whole unit:
 
-- Strips of paper, each 24 centimeters long and about 3 centimeters wide (about 15 for the unit)
+- Strips of paper, each 24 centimeters long and about 3 centimeters wide (about 25 for the unit)
 - Longer strips of paper for number lines, some taped end to end to reach from 0 to 3
 - A ruler with centimeters
 - Crayons or colored pencils, scissors and tape

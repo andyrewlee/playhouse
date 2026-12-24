@@ -71,7 +71,7 @@
       "id": "g6-m07-l05-c3",
       "prompt": "Say: 'The top side of a rectangle goes from (−2, 3) to (6, 3). The rectangle's perimeter is 28 units, and it hangs down below its top side. Where are its two bottom corners?'",
       "lookFor": "(−2, −3) and (6, −3). The top is 8 long, so two widths make 16 and the two heights make 28 − 16 = 12, so each height is 6. Down 6 from y = 3 is y = −3.",
-      "ifNotYet": "Plot the top side and find its length first. Ask 'If the perimeter is 24 and the top and bottom together are 14, how much is left for the two sides?' Try a few heights on the graph until the perimeter is 24. Do one a day for a week.",
+      "ifNotYet": "Plot the top side and find its length first. Ask 'If the perimeter is 28 and the top and bottom together are 16, how much is left for the two sides?' Try a few heights on the graph until the perimeter is 28. Do one a day for a week.",
       "standards": [
         "6.NS.C.8"
       ],

@@ -23,7 +23,7 @@ About 10 minutes.
 - **Ask, don't tell:** "How do we turn these counts into a probability model?" "What must the probabilities in a model add to? Why?" "If the four colors were equally likely, about how many spins would each get? How close are the real counts?" "What will happen to your model if we spin 400 more times?" Then play the skeptic: "What would you say to someone who spun a spinner 12 times, got red 7 times and blue 5 times, and says red is more likely?"
 - **If your child is stuck:** Point at the tally. "How many spins in all? So each count goes over that number." For "equally likely" questions, write the count each color would get if it were fair right under the real counts, and compare them one by one.
 - **When they get it right:** "How do you know your model is a real model?" "Would your answer change if we had only 10 spins?" "Use your model to predict the number of reds in 500 spins."
-- **Come back to it:** Two days later, ask "A water bottle was flipped 100 times and stood upright 18 times. Make a model. Are the two outcomes equally likely?" (Upright 0.18, not upright 0.82; no.) Next week, ask "A model has A at 0.25 and B at 0.5. There is one more outcome, C. What is its probability?" (0.25.)
+- **Come back to it:** Two days later, ask "A water bottle was flipped 50 times and stood upright 12 times. Make a model. Are the two outcomes equally likely?" (Upright 0.24, not upright 0.76; no.) Next week, ask "A model has A at 0.25 and B at 0.5. There is one more outcome, C. What is its probability?" (0.25.)
 
 ## Day 1: Teach
 

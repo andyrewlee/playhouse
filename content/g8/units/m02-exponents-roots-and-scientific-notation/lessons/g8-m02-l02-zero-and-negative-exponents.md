@@ -37,7 +37,7 @@ About 10 minutes.
 
 ### Step 2. Cut: the shrinking strip (9 min)
 
-**Do:** Your child writes "16 cm = 2⁴" on the 16-centimeter strip. They cut it in half, keep one half, measure it and label it "8 cm = 2³". They keep going: 4 cm (2²), 2 cm (2¹), 1 cm (2⁰). Then one more cut, and one more, and they line the pieces up in a row like steps.
+**Do:** Your child writes "16 cm = 2⁴" on the 16-centimeter strip. They cut it in half, measure one half, label it "8 cm = 2³" and set it aside. Then they cut the other half in two and do the same: 4 cm (2²), 2 cm (2¹), 1 cm (2⁰), always setting one piece aside and cutting the other. Then one more cut, and one more, and they line the pieces up in a row like steps.
 
 **Say:** "Each cut, the length halves and the exponent goes down by 1. The 1-centimeter piece is 2 to what? What about the next two pieces?"
 

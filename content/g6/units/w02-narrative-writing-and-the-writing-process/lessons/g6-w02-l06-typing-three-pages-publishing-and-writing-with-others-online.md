@@ -94,7 +94,7 @@ Day 2 is the three-page sitting and publishing. Your child answers items 1 to 5 
 3. Any three of: last name, home address, school name, phone number, birthday, passwords, photos that show where you live.
 4. Answers vary. For example: "I loved the chase on the bridge, Leilani! The chapter ends right when the boat arrives, though. Could you add a few sentences about what happens when they climb on?"
 5. Reject the suggestion, and if it helps, reply with a kind comment explaining why. The writer decides, but it's worth thinking about why the reader suggested it.
-6. Answers vary. Look for at least three full pages (about 750 words) in one sitting, home row habits, Shift for capitals, Enter for new paragraphs and the file saved.
+6. Answers vary. Look for a file of at least three full pages (about 750 words), with everything after the day 1 start typed in one sitting, home row habits, Shift for capitals, Enter for new paragraphs and the file saved.
 7. Answers vary. Look for typos, capitals and punctuation fixed, and no private information in the story.
 8. Answers vary. Look for a cover with the title and your child's first name only, a finished copy shared with a real reader through you, and a question for the reader.
 

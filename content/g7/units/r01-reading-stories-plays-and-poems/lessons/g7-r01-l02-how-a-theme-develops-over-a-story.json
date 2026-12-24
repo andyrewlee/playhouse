@@ -33,7 +33,7 @@
       "id": "g7-r01-l02-c1",
       "prompt": "Ask: 'What is a theme of The Starter? Say it as a full sentence. Then show how it develops: what the beginning sets up, what the middle tests and what the ending shows, with a detail from each.'",
       "lookFor": "A full-sentence theme, such as \"Something you love survives by being shared, not by being guarded.\" A detail from each part: the beginning (DO NOT TOUCH, \"scooping some out meant there would be less\"), the middle (jars that \"crept over the rim,\" the moldy third jar) and the end (the list of thirty-one names, the labels that say Share, Dolores saying \"There's plenty\"). Your child explains how each part moves the theme forward.",
-      "ifNotYet": "Fill the theme tracker together, one column at a time. For each column ask 'What does Lena believe here? What happens to that belief?' Then read the columns from left to right and ask 'How did the idea grow?'",
+      "ifNotYet": "Fold a sheet of paper into three columns, Beginning, Middle and End, and fill it in together, one column at a time. For each column ask 'What does Lena believe here? What happens to that belief?' Then read the columns from left to right and ask 'How did the idea grow?'",
       "standards": ["RL.7.2"],
       "milestone": "Determines a theme and analyzes how it develops over the course of a text."
     },
@@ -70,7 +70,7 @@
   },
   "interactive": {
     "screenMin": 8,
-    "parentIntro": "Read The Starter together and fill the theme tracker before this game.",
+    "parentIntro": "Read The Starter together and play the tug line before this game.",
     "screens": [
       {
         "type": "show",

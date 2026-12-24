@@ -51,7 +51,7 @@ About 10 minutes.
 
 **Your child:** Many snip hospital as ho | spi | tal. Ask "Does ho-spi-tal sound like a word you know?" Let them snip again. Hos-pi-tal.
 
-**Tip:** Don't make your child use the plan on words they already know. It's for the words that stop them.
+**Tip:** Sometimes three consonants sit together, as in umbrella. Keep the two that blend together (br) for the next piece: um | brel | la. Don't make your child use the plan on words they already know. It's for the words that stop them.
 
 ### Step 4. Flex: when the parts don't make a word (5 min)
 

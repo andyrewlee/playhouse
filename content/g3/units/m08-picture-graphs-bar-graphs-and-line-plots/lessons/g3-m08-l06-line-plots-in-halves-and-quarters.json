@@ -27,8 +27,8 @@
   "checks": [
     {
       "id": "g3-m08-l06-c1",
-      "prompt": "Give your child these leaf lengths, measured to the nearest half inch: 2, 2 1/2, 2 1/2, 3, 3, 3, 3 1/2, 4. Say: 'Make a line plot of these lengths. Mark the line in half inches.'",
-      "lookFor": "A line from 2 to 4 with equal spaces marked 2, 2 1/2, 3, 3 1/2, 4, a title or label in inches, and Xs: 1, 2, 3, 1 and 1. 8 Xs in all.",
+      "prompt": "Give your child these pencil lengths, measured to the nearest half inch: 4, 4 1/2, 4 1/2, 5, 5 1/2, 5 1/2, 5 1/2, 6 1/2. Say: 'Make a line plot of these lengths. Mark the line in half inches.'",
+      "lookFor": "A line from 4 to 6 1/2 with equal spaces marked 4, 4 1/2, 5, 5 1/2, 6, 6 1/2 (6 has no X but still gets its mark), a title or label in inches, and Xs: 1, 2, 1, 3, 0 and 1. 8 Xs in all.",
       "ifNotYet": "Draw the scale first by laying the paper ruler beside the line and copying its half inch marks. Then cross off each length on the list as its X goes on. Make one small line plot a day for a week.",
       "standards": ["3.MD.B.4"],
       "milestone": "Both checks right on one day, with equal spaces on the scale."

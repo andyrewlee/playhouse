@@ -21,7 +21,7 @@ About 10 minutes.
 
 ## Questions to ask
 
-- **Warm-up:** Before flipping the hook cards: "How many syllables do you think each one has? Why do you think the longest word has the most?"
+- **Warm-up:** Before flipping the hook cards: "How many syllables do you think each one has? Will the word with the most letters have the most syllables?"
 - **Ask, don't tell:** "Which parts of this word do you already know? Fold those back first." "You read electrician as e-lec-tri-kan. Does that sound like a word? What do you know about cian?" "Does uncle start with the prefix un? How could you check?" "Did every word in that sentence make sense? How do you know?"
 - **If your child is stuck:** Fold the strip so only one part shows. "Read just this." Unfold one part at a time, then read the parts faster and faster. In a sentence, ask, "What word would make sense here? Does it match the letters?"
 - **When they get it right:** "Show me which part you found first." Then try somewhere new: "Read the longest word on the cereal box, then read its whole sentence. Does it fit?"
@@ -31,7 +31,7 @@ About 10 minutes.
 
 ### Step 1. Guess: how many syllables? (3 min)
 
-**Do:** Put the three hook cards face down. Tell your child they are long words.
+**Do:** Put the three hook cards face down in this order: unbelievable, transportation, possibility. Tell your child how many letters each one has: 12, 14 and 11.
 
 **Say:** "Guess before we look: how many syllables in each one? Write your guesses." Then flip all three. Your child reads them and claps each one.
 
@@ -90,7 +90,7 @@ Part A: words alone. Your child reads each word and draws lines between the part
 9. "Kwame's weather app says there's a strong possibility of snow tomorrow."
 10. "The engineers were surprised by the bridge's irregular shape."
 
-**Answer key:** 1. im | pos | si | ble 2. il | le | gal 3. su | per | mar | ket 4. mu | si | cian 5. sem | i | cir | cle 6. interactive read correctly (in | ter | ac | tive) 7. magician and disappear read correctly 8. celebrated and hundredth read correctly 9. possibility read correctly (pos | si | bil | i | ty) 10. engineers and irregular read correctly
+**Answer key:** 1. im | pos | si | ble 2. il | le | gal 3. su | per | mar | ket 4. mu | si | cian 5. sem | i | cir | cle 6. interactive read correctly (in | ter | ac | tive) 7. magician and disappear read correctly; disappear is the longest 8. celebrated and hundredth read correctly; celebrated is the longest 9. possibility read correctly (pos | si | bil | i | ty) 10. engineers, surprised and irregular read correctly; all three have nine letters, so any of them counts as the longest
 
 Count a sentence right if every word is read correctly, or if your child misreads a word and fixes it without help. In the app, the long words come one at a time; your child folds them in their head, reading each part aloud before tapping.
 

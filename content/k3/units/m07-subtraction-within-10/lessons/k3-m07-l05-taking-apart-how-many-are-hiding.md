@@ -73,7 +73,7 @@ Put 7 pennies (or buttons) in your pocket. Set out 10 small toys, a bowl to hide
 
 ## Day 2: Practice
 
-On day 2, play Cave Keeper (below), then do the printable page. The app shows a bowl with some counters hiding under it, one screen after another, just like Step 2.
+On day 2, play Cave Keeper (below), then do the printable page. The app tells the whole and one part, then asks how many are under the bowl, just like Step 2.
 
 ### Worksheet: How Many Are Hiding?
 
@@ -144,7 +144,7 @@ Your child is the robot. Count 9 toys and write 9 on a sticky note: the robot's 
 
 **You need:** 8 small toys, a bowl as the cave, paper squares as points
 
-Two players take turns as hider and finder. Both count the 8 toys. The finder closes your child's eyes while the hider chooses how many go in the cave: any number from 0 to 8. The finder opens their eyes, counts the toys outside and says how many are in the cave, with a sentence: "8 in all, 5 out, so 3 in the cave." Lift the bowl. A right answer wins the finder a point; a wrong one gives the hider a point. First to 5 points wins. Hiders, choose cleverly: is it harder to find 0 hiding, or 7?
+Two players take turns as hider and finder. Both count the 8 toys. The finder closes their eyes while the hider chooses how many go in the cave: any number from 0 to 8. The finder opens their eyes, counts the toys outside and says how many are in the cave, with a sentence: "8 in all, 5 out, so 3 in the cave." Lift the bowl. A right answer wins the finder a point; a wrong one gives the hider a point. First to 5 points wins. Hiders, choose cleverly: is it harder to find 0 hiding, or 7?
 
 ### Spill and Record (5 min)
 

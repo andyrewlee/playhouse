@@ -126,7 +126,7 @@ Algorithm A: "Add -ed." Algorithm B: "If the verb is on a card, use its third fo
 ## Quick check
 
 1. "Say it in the present perfect: Kim visits Ohio." **Answer:** Kim has visited Ohio.
-2. "Say it in the past perfect, so the snow melted first: The snow melted. We went sledding." **Answer:** The snow had melted by the time we went sledding.
+2. "Say it in the past perfect, so the snow melted first: The snow melted. We got to the hill." **Answer:** The snow had melted by the time we got to the hill.
 3. "Say it in the future perfect: By dinner, I finish my book." **Answer:** By dinner, I will have finished my book.
 4. "Fix it: We have took the bus every day this week." **Answer:** We have taken the bus every day this week.
 5. "Fix it: The baby bird has flew out of the nest." **Answer:** The baby bird has flown out of the nest.

@@ -57,7 +57,7 @@ About 7 minutes.
 
 ### Step 3. Act it out: baby does, parent does (6 min)
 
-**Do:** You play the baby and your child plays the parent, one card at a time. A chick opens its mouth and cheeps. Ducklings walk in a line. A kitten mews because it is cold. A fawn lies flat and still. Your child shows what the parent does. Then swap parts.
+**Do:** You play the baby and your child plays the parent, one animal at a time. A chick opens its mouth and cheeps. Ducklings walk in a line. A kitten mews because it is cold. A fawn lies flat and still. Your child shows what the parent does. Then swap parts.
 
 **Say:** "Don't tell me. Show me what the mother or father does."
 
@@ -169,7 +169,7 @@ Put the two-sided list away first. Read the questions aloud and let your child a
 
 ### Hide or Call? (10 min)
 
-**You need:** two cards marked *parent* and *fox*, a blanket, 10 beans for points
+**You need:** two cards marked *parent* and *fox*, a blanket, 20 beans for points
 
 One player is the baby, under the blanket. The other holds the cards, secretly chooses one and lays it face down. Now the baby has to choose, too: hide without a sound, or give its call. Then turn the card over. Call, and it's the parent: lunch! The baby wins 2 beans. Call, and it's the fox: the fox wins 2 beans. Hide from the fox, and the baby wins 1 bean. Hide from the parent, and nobody wins, because the parent walks right by. Swap after each turn. Most beans after ten turns wins. Is it safer to hide every time? Who gets hungry?
 

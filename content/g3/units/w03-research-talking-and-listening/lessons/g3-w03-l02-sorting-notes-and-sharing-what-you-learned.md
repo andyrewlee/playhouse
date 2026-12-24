@@ -104,7 +104,7 @@ Here are some of my notes:
 
 ## Day 2: Practice
 
-Your child finishes their own research project. Give categories that fit the topic: for an animal, Body, Home, Food and Babies; for a place, Where it is, What you see there and What people do there; for how something works, Parts, Steps and Why it matters. Items 1 to 4 warm up; 5 to 8 finish the project.
+Your child finishes their own research project. Give categories that fit the topic: for an animal, Body, Home, Food and Babies; for a place, Where it is, What you see there and What people do there; for how something works, Parts, Steps and Why it matters. Items 1 to 4 warm up; 5 to 8 finish the project. The report in item 8 can have a day of its own.
 
 1. Tariq took these notes about frogs. Sort them into Body or Home: "has smooth, wet skin", "lives in ponds", "four legs", "rests under rocks".
 2. Which category, Food or Babies, fits "eats insects and worms"?

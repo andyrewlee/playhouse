@@ -63,7 +63,7 @@ A single bee is small. But a colony of bees, each doing its job, can build a hom
 
 **Say:** "Your cousin is coming over, and your cousin can't have milk. Can we serve this? You have 30 seconds."
 
-**Your child:** Many start at the top of the front and read everything, including the slogan. At 15 seconds, ask, "Where on a box would the answer live?" Most then flip it and find the Contains line. Then ask: "Did you read every word? Why not?"
+**Your child:** Many start at the top of the front and read everything, including the slogan. At 15 seconds, ask, "Where on a box would the answer live?" Most then flip it and find the Contains line, or look for milk in the ingredients. Then ask: "Did you read every word? Why not?" (With a real allergy, a grown-up always makes the final check.)
 
 **Say:** "You had a question, so you knew what to hunt for. Reading an article works the same way."
 

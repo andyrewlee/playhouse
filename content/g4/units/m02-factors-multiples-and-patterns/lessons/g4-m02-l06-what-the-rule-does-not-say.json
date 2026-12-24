@@ -39,9 +39,9 @@
     },
     {
       "id": "g4-m02-l06-c2",
-      "prompt": "Write 1, 4, 7, 10, 13. Say: 'The rule is start at 1, add 3. Why do the numbers go odd, even, odd, even?'",
-      "lookFor": "Adding 3, an odd number, changes an odd number to even and an even number to odd, so the terms keep switching. Your child may show it with counters in pairs.",
-      "ifNotYet": "Build 1 with counters, then add 3, putting counters in pairs each time. Ask 'Is there one left over without a partner?' Do this for the first four terms, then for a rule that adds 2. Practice for a week, then ask again.",
+      "prompt": "Write 4, 11, 18, 25, 32. Say: 'The rule is start at 4, add 7. Why do the numbers go even, odd, even, odd?'",
+      "lookFor": "Adding 7, an odd number, changes an odd number to even and an even number to odd, so the terms keep switching. Your child may show it with counters in pairs.",
+      "ifNotYet": "Go back to start at 1, add 3. Build 1 with counters, then add 3, putting counters in pairs each time. Ask 'Is there one left over without a partner?' Do this for the first four terms, then for a rule that adds 2. Practice for a week, then ask again.",
       "standards": ["4.OA.C.5"],
       "milestone": "2 of 2 checks right on one day."
     }

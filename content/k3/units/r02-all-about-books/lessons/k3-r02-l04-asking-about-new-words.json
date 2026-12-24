@@ -147,8 +147,8 @@
       {
         "type": "choose",
         "say": "Poppy rubbed the rough, bumpy bark. Where is this bark?",
-        "options": [{"picture": "dog"}, {"picture": "tree"}, {"picture": "fish"}],
-        "answer": 1,
+        "options": [{"picture": "tree"}, {"picture": "dog"}, {"picture": "fish"}],
+        "answer": 0,
         "hints": [
           "Listen to the sentence again. What is happening?",
           "Which picture fits what the sentence is about?"
@@ -211,10 +211,10 @@
         "say": "You hear a word you don't know. What can you say?",
         "options": [
           {"picture": "sleepy", "text": "Nothing"},
-          {"picture": "ear", "text": "What does that word mean?"},
-          {"picture": "run", "text": "I'm done"}
+          {"picture": "run", "text": "I'm done"},
+          {"picture": "ear", "text": "What does that word mean?"}
         ],
-        "answer": 1,
+        "answer": 2,
         "hints": [
           "What was happening in the story right then?",
           "Which meaning makes sense in that sentence?"

@@ -13,7 +13,7 @@ An expression with a variable is a recipe waiting for a number. Evaluating it is
 About 10 minutes.
 
 - 27 small cubes of the same size (sugar cubes, LEGO bricks of one size or dice). 8 is enough if that's what you have.
-- A pad of sticky notes (any size; they just count faces).
+- A few sticky notes torn into small scraps, for marking faces.
 - Write on index cards: 3x + 4, a² − 2b, 2(n + 3)², 4n + 1.
 - Paper, a pencil and a calculator for checking.
 
@@ -33,7 +33,7 @@ About 10 minutes.
 
 **Say:** "Say we wanted to wrap this cube with paper squares, one square for each little face showing on the outside. How many squares?"
 
-**Your child:** Guesses like 8 ("8 cubes") or 12 are common. Say "Let's check." Your child sticks a note on each little square face showing on the outside and counts the notes (4 on each big face, 24 in all).
+**Your child:** Guesses like 8 ("8 cubes") or 12 are common. Say "Let's check." Your child touches and counts every little square face showing on the outside, sticking a scrap of sticky note on each big face when it is done (4 on each big face, 24 in all). Don't forget the bottom.
 
 ### Step 2. Count: build three cubes and fill a table (9 min)
 

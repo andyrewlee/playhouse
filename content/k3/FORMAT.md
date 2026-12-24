@@ -4,7 +4,7 @@ K3 is written in the shared format in [docs/content-format.md](../../docs/conten
 
 ## Who the lessons are for
 
-A parent teaching their own daughter at home. She is 5 to 6 years old. K3 is the last level of the program: by the end she meets every Common Core Kindergarten ELA and Math standard and is ready for 1st grade. The parent is not a trained teacher, so the teacher's edition must tell them exactly what to do and say, why, and what to do when it goes wrong. Write warmly, plainly and concretely. Refer to the child as "she" / "her" (the user's daughter).
+A parent teaching their own daughter at home. She is 5 to 6 years old. K3 is the Kindergarten year: by the end she meets every Common Core Kindergarten ELA and Math standard and is ready for 1st grade. The parent is not a trained teacher, so the teacher's edition must tell them exactly what to do and say, why, and what to do when it goes wrong. Write warmly, plainly and concretely. Refer to the child as "she" / "her" (the user's daughter).
 
 ## Layout
 

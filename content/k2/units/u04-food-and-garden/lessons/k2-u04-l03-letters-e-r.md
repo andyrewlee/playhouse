@@ -97,7 +97,7 @@ Day 3: choose **Feed the Garden Rabbit** or **Flour Tray Letters** from the unit
 
 ## If it's easy (extend)
 
-- **Sound in the middle:** "Listen: *hen*. Hhh-eh-nnn. Where is the /e/?" Try *red*, *ten*, *bed*, *net*. (Middle sounds are a listening peek in K2, not a goal.)
+- **Sound in the middle:** "Listen: *hen*. Hhh-eh-nnn. Where is the /e/?" Try *red*, *ten*, *bed*, *net*. (Middle sounds are a listening peek in Pre-K 4, not a goal.)
 - **Swap the first sound:** "*Red*. Change the first sound to /b/." (*bed*) "To /f/." (*fed*) Say it; no letters needed.
 
 ## Computer science twist

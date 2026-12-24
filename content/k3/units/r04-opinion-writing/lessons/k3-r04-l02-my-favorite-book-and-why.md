@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Read 'Two Book Reviews' once. Pull 4 of your child's books and a small bag. Print the opinion writing frame. Cut an index card or a strip of cereal box as tall as a book: this is the 'shelf card' that will stick out of their book, like the cards in a bookshop. Put out a red crayon, a pencil, a highlighter and sticky notes. For Sentence Sheriff, cut 6 paper strips. The twist uses the letter cards for m, i, t and s.
+Five minutes. Read 'Two Book Reviews' once. Pull 4 of your child's books and a small bag. Print a page of writing paper with a picture box. Cut an index card or a strip of cereal box as tall as a book: this is the 'shelf card' that will stick out of their book, like the cards in a bookshop. Put out a red crayon, a pencil, a highlighter and sticky notes. For Sentence Sheriff, cut 6 paper strips. The twist uses the letter cards for m, i, t and s.
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
@@ -43,7 +43,7 @@ Five minutes. Read 'Two Book Reviews' once. Pull 4 of your child's books and a s
 
 ### Step 3. Flag it: find the page that proves it (2 min)
 
-**Do:** Your child opens the book they chose for the bag and put a sticky note on the page that shows why they like it.
+**Do:** Your child opens the book they chose for the bag and puts a sticky note on the page that shows why they like it.
 
 > **Say:** “Show me the page that makes it your favorite. That page is your reason.”
 
@@ -51,7 +51,7 @@ Five minutes. Read 'Two Book Reviews' once. Pull 4 of your child's books and a s
 
 ### Step 4. Write: the shelf card, capitals in red (5 min)
 
-**Do:** Your child tells you their two sentences. Write them on the opinion writing frame in highlighter, leaving gaps for the capital M at the start and every word I. They write those in red, trace the rest and draw their flagged page in the box.
+**Do:** Your child tells you their two sentences. Write them on the writing paper in highlighter, leaving gaps for the capital M at the start and every word I. They write those in red, trace the rest and draw their flagged page in the box.
 
 > **Say:** “The sentence starts here, so it gets a capital M. And the word I is always a capital. Red means capital. Where do the red letters go?”
 
@@ -81,7 +81,7 @@ On day 2, play Sentence Sheriff (below). Then your child writes a shelf card for
 2. Draw your favorite part. I like it because \_\_\_.
 3. The word I is always a capital. Trace it. I I I I
 4. A sentence starts with a capital letter. Trace My. My My
-5. Match each small letter to its capital. (left: m, i, t, s; right: S, M, T, I)
+5. Match each small letter to its capital. (left: m, i, t, s; right: S, M, T, I) Answer: m to M, i to I, t to T, s to S.
 
 ## If your child needs more support
 
@@ -119,7 +119,7 @@ Your child builds a secret password for the box (or their bedroom door) from the
 
 ## Check for understanding
 
-- **How:** On day 2, your child tells you their favorite book and why without the frame in front of them. Then look at their written page and ask: 'Where does a capital letter go?'
+- **How:** On day 2, your child tells you their favorite book and why without their page in front of them. Then look at their written page and ask: 'Where does a capital letter go?'
 - **Look for:** Your child names a book and gives a reason with because, and their page starts with a capital letter and uses a capital I.
 - **Mastery:** Opinion and reason said aloud, and both capitals correct on your child's page.
 - **If not yet:** Practice the sentence aloud at bedtime for a few nights ('My favorite book tonight is \_\_\_ because \_\_\_') and do one more page with the capitals in a different color to trace, before the next lesson.
@@ -131,7 +131,7 @@ Your child builds a secret password for the box (or their bedroom door) from the
 3. 'When do we use a capital letter?' **Answer:** At the start of a sentence, and for the word I.
 4. 'Write the word I for me.' **Answer:** A capital I.
 
-**Mastery:** 3 of 4 correct, including telling your child's book and a reason.
+**Mastery:** 3 of 4 correct, including telling their favorite book and a reason.
 
 ## Hands-on activities
 

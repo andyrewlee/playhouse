@@ -29,8 +29,8 @@
   "checks": [
     {
       "id": "g3-h04-l02-c1",
-      "prompt": "Say: 'Think of a family making dinner and a town council planning a park. What does each gain by working together? What makes it hard for each?'",
-      "lookFor": "A gain and a difficulty for each, such as many hands but arguing over whose turn it is, and a park for everyone but a long time to agree.",
+      "prompt": "Say: 'Think of a family packing up to move to a new home, and a city council planning a new bus line. What does each gain by working together? What makes it hard for each?'",
+      "lookFor": "A gain and a difficulty for each, such as many hands but arguing over what to keep, and a bus for everyone but a long time to agree on where it stops.",
       "ifNotYet": "After a shared chore, fill in 'The group gave us ____. It cost us ____.' Do it for a few days, then ask about a store or a council.",
       "standards": ["D2.Civ.6.3-5"],
       "milestone": "Explains how working together helps people and what makes it difficult."

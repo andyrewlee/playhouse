@@ -37,8 +37,8 @@
       {
         "title": "Word Train",
         "skill_ids": ["pa-word-awareness"],
-        "instruction_for_parent": "Say a short sentence slowly. Push one counter into a train car for each word, starting at the green dot. Then clap it together.",
-        "layout": "mat",
+        "instruction_for_parent": "Say a short sentence slowly. Push one counter into a train car for each word, starting at the car next to the engine. Then clap it together.",
+        "layout": "pairs",
         "items": [
           {"pictures": ["train"], "boxes": 3, "task": "push one counter in a car for each word"}
         ]
@@ -71,14 +71,14 @@
         "type": "show",
         "say": "Clap with me. I love you.",
         "praise": "You clapped along. I love you!",
-        "parentCard": "Clap together slowly. Tap thumbs up when done.",
+        "parentCard": "Clap together slowly, one clap for each word.",
         "show": {"shape": "heart"}
       },
       {
         "type": "show",
         "say": "Clap with me. Cow says moo.",
         "praise": "You clapped with the cow. Moo!",
-        "parentCard": "Clap together slowly. Tap thumbs up when done.",
+        "parentCard": "Clap together slowly, one clap for each word.",
         "show": {"picture": "cow"}
       },
       {
@@ -98,7 +98,7 @@
         "type": "choose",
         "say": "Hi, Mom. How many claps?",
         "hints": [
-          "Say it slowly. Hi... Mom. How many words?",
+          "Say it slowly. Hi... Mom. Clap with me!",
           "Clap once for hi. Clap once for Mom. How many claps?",
           "Hi, Mom. Two claps! Tap two dots."
         ],

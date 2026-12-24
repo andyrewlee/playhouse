@@ -96,7 +96,7 @@ The app game shows only the numbers. Before each tap, your child looks at the on
 ## If your child is ready for more
 
 - Add a one-digit number to a number in the 90s: 96 + 7. "What happens after 100?"
-- Add three numbers: 37 + 5 + 4. "Which order makes the fewest new tens?"
+- Add three numbers: 37 + 5 + 3. "Which two would you add first? Why?" (37 and 3 make 40, then 5 more is 45.)
 - Ask "Write me three problems that make a new ten and one that doesn't. Can I sort them?"
 
 ## Computer science twist

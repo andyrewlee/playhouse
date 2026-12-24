@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Put a cracker, a grape and a banana slice on a plate. Take out the 21 consonant cards and set aside 4 or 5 your child missed in lesson 1. Pull the sun, moon, ball and dog picture cards and one tissue. Practice in a mirror: hold /mmm/ and /sss/; keep /b/, /k/, /p/, /t/ tiny, like a hiccup. For Day 2, bag 8 small things that start with b, c, m or s (ball, cup, spoon, sock, mitten, book, comb, marble).
+Five minutes. Put a cracker, a grape cut in quarters lengthwise and a banana slice on a plate. Take out the 21 consonant cards and set aside 4 or 5 your child missed in lesson 1. Pull the sun, moon, ball and dog picture cards and one tissue. Practice in a mirror: hold /mmm/ and /sss/; keep /b/, /k/, /p/, /t/ tiny, like a hiccup. For Day 2, bag 8 small things that start with b, c, m or s (ball, cup, spoon, sock, mitten, book, comb, marble).
 
 ## Questions to ask
 
@@ -69,11 +69,11 @@ Five minutes. Put a cracker, a grape and a banana slice on a plate. Take out the
 
 > **Say:** “What sound does this letter make? Right ones go in your pile. Let's see whose pile wins.”
 
-**Your child says or does:** "/fff/, /b/, aitch." If they say a letter name ("aitch" for h), smile: "That's its name. What does it say?" Keywords for tricky ones: /h/ hat, /w/ web, /y/ yarn, /j/ jam. For c and g, the hard sounds first: cat, goat.
+**Your child says or does:** "/fff/, /b/, aitch." If they say a letter name ("aitch" for h), smile: "That's its name. What does it say?" Keywords for tricky ones: /h/ hat, /w/ web, /y/ yarn, /j/ jam. For c and g, the hard sounds first: cat, goat. Two letters make two sounds at once: q says /kw/ as in queen, and x says /ks/, as at the end of fox.
 
 ### Step 6. Quick check: brave letter (2 min)
 
-**Do:** Flash 5 cards, 2 of them from your child "not yet" pile, with no help. Then tape one "not yet" card to the fridge as their brave letter for the week.
+**Do:** Flash 5 cards, 2 of them from your child's "not yet" pile, with no help. Then tape one "not yet" card to the fridge as their brave letter for the week.
 
 > **Say:** “Last five, all by yourself. ... This one is your brave letter: /h/, like hat. Say it three times, then whisper it, then shout it!”
 
@@ -89,11 +89,11 @@ Play What's in the bag? (below), then the worksheet. In the app your child teach
 
 **What is on the page (with answers):**
 
-1. Circle the pictures that start with /b/. (pictures: ball, sun, bat, bus, fish)
-2. Circle the pictures that start with /m/. (pictures: moon, monkey, dog, mouse, kite)
-3. Draw a line from each letter to a picture that starts with its sound. (left: s, t, d, h; right: dog (picture), hat (picture), sun (picture), tiger (picture))
-4. Draw a line from each letter to a picture that starts with its sound. (left: f, l, v, w; right: van (picture), web (picture), fish (picture), lion (picture))
-5. Cut out the pictures. Glue each one under the letter for its first sound. (groups: p / n / r; cards: pig picture, nose picture, rabbit picture, pan picture, net picture, rocket picture)
+1. Circle the pictures that start with /b/. (pictures: ball, sun, bat, bus, fish) Answer: ball, bat, bus.
+2. Circle the pictures that start with /m/. (pictures: moon, monkey, dog, mouse, kite) Answer: moon, monkey, mouse.
+3. Draw a line from each letter to a picture that starts with its sound. (left: s, t, d, h; right: dog (picture), hat (picture), sun (picture), tiger (picture)) Answer: s sun, t tiger, d dog, h hat.
+4. Draw a line from each letter to a picture that starts with its sound. (left: f, l, v, w; right: van (picture), web (picture), fish (picture), lion (picture)) Answer: f fish, l lion, v van, w web.
+5. Cut out the pictures. Glue each one under the letter for its first sound. (groups: p / n / r; cards: pig picture, nose picture, rabbit picture, pan picture, net picture, rocket picture) Answer: p: pig, pan. n: nose, net. r: rabbit, rocket.
 
 ## If your child needs more support
 
@@ -132,7 +132,7 @@ Lay a three-card message in a row, such as d, c, l. Your child reads it left to 
 
 - **How:** At the end of day 2, flash all 21 consonant cards in a shuffled order and have your child say each sound.
 - **Look for:** A clean sound within about 3 seconds, with no extra 'uh', and the sound, not the letter name.
-- **Mastery:** Already has it (move faster): 19 or more of 21 sounds correct on day 1 means your child can skip day 2 and go on to lesson 3; keep them 1 or 2 misses in 'I spy' games. On track: 15 or more of 21 by the end of day 2.
+- **Mastery:** Already has it (move faster): 19 or more of 21 sounds correct on day 1 means your child can skip day 2 and go on to lesson 3; keep their 1 or 2 misses in 'I spy' games. On track: 15 or more of 21 by the end of day 2.
 - **If not yet:** Needs more time: if your child knows fewer than 15 consonant sounds, add a third day, and then keep 5 minutes of sound flash plus 'I spy' every day through F01 and F02, 3 to 5 new sounds at a time. They need about 8 to 10 solid sounds, including m, s, t, p, n and c, before blending in F03 feels good. Recheck at the end of F01.
 
 ## Quick check

@@ -8,7 +8,7 @@ Each skill is an early step toward a Common Core Kindergarten standard, which yo
 
 ## How a week runs
 
-One short sitting a day, 10 to 15 minutes. The app's Today page gives you one part of a lesson from Monday to Thursday and a game to play again on Friday. Each lesson takes two days: **session A** (warm-up, hook, screen time, talk about it) and then **session B** (warm-up, play it, talk about it).
+One short sitting a day, 10 to 15 minutes. The app's Today page gives you one part of a lesson from Monday to Thursday and a game to play again on Friday. Each lesson takes two days: **session A** (warm-up, hook, screen time, a 3-minute first round of the game, talk about it) and then **session B** (warm-up, play it, talk about it).
 
 | When | What you do |
 |---|---|
@@ -36,7 +36,7 @@ About three-quarters of every session is review. Items come back on a growing sc
 | 16 | [Give Me 3](lessons/k1-u04-m4-give-me-3.md) | Your child counts out exactly 3, then 4, from a pile for a hungry teddy. |
 | 16 | [Picture Recipe](lessons/k1-u04-c1-picture-recipe.md) | Extension (computing): your child follows a 3-step picture recipe, puts it in order and finds a silly step, while you play a robot cook. |
 
-After week 16, use the unit check (the unit check) as games spread over normal play.
+After week 16, use the unit check on the unit's page as games spread over normal play.
 
 ## Movement game: Red Light, Green Light, slow and fast
 
@@ -120,7 +120,7 @@ Several lessons use real snacks. They are always optional. Counters and pictures
 
 - **Check for allergies first,** including wheat, dairy, egg and nuts, before any food activity.
 - **Your child sits down to eat,** and you stay right beside them the whole time.
-- **No whole grapes, nuts, popcorn or hard candy.** These are choking risks for young children. Cut round foods like grapes and cherry tomatoes into small pieces, and skip anything hard and round.
+- **No whole grapes, nuts, popcorn or hard candy.** These are choking risks for young children. Cut grapes and cherry tomatoes lengthwise into quarters, and skip anything hard and round.
 - **Spread fillings thinly.** Thick globs of nut butter can be hard for a small child to swallow.
 - **Wash hands** before and after.
 - **Soft, small pieces** like O-shaped cereal, puffs, small cracker pieces or toast fingers work well.

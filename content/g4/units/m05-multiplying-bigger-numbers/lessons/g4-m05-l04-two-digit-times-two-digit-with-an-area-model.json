@@ -43,8 +43,8 @@
     },
     {
       "id": "g4-m05-l04-c3",
-      "prompt": "Say: 'Lee says 23 × 45 = 800 + 15 = 815. What did Lee forget?'",
-      "lookFor": "The two middle boxes, 20 × 5 = 100 and 3 × 40 = 120. The product is 1,035. Your child points to the missing boxes on a model.",
+      "prompt": "Say: 'Lee says 42 × 36 = 1,200 + 12 = 1,212. What did Lee forget?'",
+      "lookFor": "The two middle boxes, 40 × 6 = 240 and 2 × 30 = 60. The product is 1,512. Your child points to the missing boxes on a model.",
       "ifNotYet": "Build 12 × 14 on grid paper, cut it into four parts and count each part. Ask which parts Lee's way would leave out.",
       "standards": ["4.NBT.B.5", "MP4"],
       "milestone": "All checks right on one day, each with a labeled model."

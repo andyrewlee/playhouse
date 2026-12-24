@@ -69,7 +69,7 @@ On day 2, reread Poppy Makes a Book and play Book Part Hunt (below). Then your c
 
 ### Worksheet: Make My Own Book
 
-**How to run it:** This page is the plan for their own mini-book. Read each box to them. They draw a front cover, a title page and a back cover. Write the title they tell you lightly so they can trace it, or let them write the first letters themselves. Then copy them three parts onto your stapled mini-book (or cut the boxes out and glue them in).
+**How to run it:** This page is the plan for their own mini-book. Read each box to them. They draw a front cover, a title page and a back cover. Write the title they tell you lightly so they can trace it, or let them write the first letters themselves. Then copy the three parts onto your stapled mini-book (or cut the boxes out and glue them in).
 
 **What is on the page (with answers):**
 
@@ -97,7 +97,7 @@ On day 2, reread Poppy Makes a Book and play Book Part Hunt (below). Then your c
 
 **You need:** the book from step 1, a cereal box side for a pretend tablet, 4 paper squares, crayons
 
-On the paper squares your child draws the book's front cover, title page (you write the title lightly for them to trace), one story page and back cover. They stack them on the cardboard tablet and "swipes" to read, sliding the top square off and naming each part. Then talk: a tablet holds lots of books and needs charging; a paper book needs no battery and can be lent.
+On the paper squares your child draws the book's front cover, title page (you write the title lightly for them to trace), one story page and back cover. They stack them on the cardboard tablet and "swipe" to read, sliding the top square off and naming each part. Then talk: a tablet holds lots of books and needs charging; a paper book needs no battery and can be lent.
 
 > **Say:** “Before tablets, every book was paper. Does the tablet book still have a front cover? Where is the title page? What is different, and which way do you like better?”
 

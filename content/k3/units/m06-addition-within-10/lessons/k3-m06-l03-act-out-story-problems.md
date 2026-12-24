@@ -81,11 +81,11 @@ On day 2, play Six Duck Claim (below), then do the printable page. The app tells
 
 **What is on the page (with answers):**
 
-1. 1. 4 kids are on the bus. 3 more get on. How many kids now?
+1. Story 1: 4 kids are on the bus. 3 more get on. How many kids now?
 2. Show the bus story. Answer: \_\_ kids
-3. 2. There are 2 cats and 4 dogs. How many pets in all?
+3. Story 2: There are 2 cats and 4 dogs. How many pets in all?
 4. Show the pet story. Answer: \_\_ pets
-5. 3. 5 frogs. Some are in the water and some are on a log. Show one way. 5 = \_\_ + \_\_. Another way? 5 = \_\_ + \_\_
+5. Story 3: 5 frogs. Some are in the water and some are on a log. Show one way. 5 = \_\_ + \_\_. Another way? 5 = \_\_ + \_\_
 6. Color the frogs in the water red and the frogs on the log yellow. (five frame, 5)
 
 ## If your child needs more support

@@ -33,7 +33,7 @@ About 8 minutes.
 
 **Say:** "One of these doesn't belong. Which one, and why? There's more than one right answer."
 
-**Your child:** Often "40 + 43, because it has a zero" or "26 + 13, it's the smallest." Write their reason next to it and ask "Can you find a reason for a different one?" (Other good reasons: 29 + 54 is the only one with a 9; 38 + 45 is the only one where both ones are 5 or more; 26 + 13 is the only one whose ones make less than 10.)
+**Your child:** Often "40 + 43, because it has a zero" or "26 + 13, it's the smallest." Write their reason next to it and ask "Can you find a reason for a different one?" (Other good reasons: 29 + 54 is the only one with a 9; 38 + 45 is the only one where both ones are 5 or more; 26 + 13 is the only one with both numbers under 30.)
 
 ### Step 2. Fill: pour the ones into the ten-cup carton (6 min)
 

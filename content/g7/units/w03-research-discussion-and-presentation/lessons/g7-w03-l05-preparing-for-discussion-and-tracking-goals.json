@@ -27,7 +27,7 @@
     {"word": "probe", "meaning": "To ask or say something that digs deeper into an idea or pushes at a weak spot."},
     {"word": "reflect", "meaning": "To think out loud about what an idea means or how it changes your thinking."},
     {"word": "collegial", "meaning": "Respectful and cooperative, the way good teammates or coworkers talk to each other."},
-    {"word": "goal tracker", "meaning": "A sheet that lists the group's goals, their deadlines and whether each one is done."},
+    {"word": "goal tracker", "meaning": "Whatever shows the group's goals, their deadlines and whether each one is done, such as goal cards in three cups."},
     {"word": "progress tracker", "meaning": "The role that watches the clock and the goal tracker, and tells the group how it is doing."}
   ],
   "prerequisites": ["g7-w03-l04", "g6-w03-l05"],
@@ -43,8 +43,8 @@
     {
       "id": "g7-w03-l05-c2",
       "prompt": "Before a family discussion of 12 to 15 minutes, say: 'You're in charge of setting us up. Help us agree on rules, set three goals with deadlines, decide which roles we need, and track our progress.' Partway through, slow the group down on purpose by telling a long story that is off the question.",
-      "lookFor": "Three or more rules for collegial talk agreed together; three goals that each say what to get done and by what minute, written on a goal tracker; roles chosen to fit the group's size and task, each with a clear job; and your child tracking progress during the talk: calling each deadline, marking each goal Done, Partly or Not yet, noticing the group has fallen behind and proposing a fix (such as bringing the talk back to the question, taking 2 more minutes or cutting a goal), and following the rules throughout.",
-      "ifNotYet": "Use the goal tracker and role cards from day 1, step 4, and hold a Dinner table seminar this week where your child is the progress tracker and says the status of each goal out loud at its deadline.",
+      "lookFor": "Three or more rules for collegial talk agreed together; three goals that each say what to get done and by what minute, written on goal cards; roles chosen to fit the group's size and task, each with a clear job; and your child tracking progress during the talk: calling each deadline, marking each goal Done, Partly or Not yet, noticing the group has fallen behind and proposing a fix (such as bringing the talk back to the question, taking 2 more minutes or cutting a goal), and following the rules throughout.",
+      "ifNotYet": "Use the goal cards, cups and role cards from day 1, step 4, and hold a Dinner table seminar this week where your child is the progress tracker and says the status of each goal out loud at its deadline.",
       "standards": ["SL.7.1.b"],
       "milestone": "Follows rules for collegial discussion, tracks progress toward specific goals and deadlines, and defines individual roles as needed."
     }

@@ -47,7 +47,7 @@ About 10 minutes.
 
 ### Step 3. Unfold: count the whole (6 min)
 
-**Do:** Your child marks the unshaded half the same way, every 4 centimeters, and counts all the parts from end to end. Then lay the 3 tortilla pieces on the half you set aside: they cover half of it.
+**Do:** Your child marks the unshaded half the same way, every 4 centimeters, and counts all the parts from end to end. Then lay the 3 tortilla pieces on the half you set aside: they cover it exactly, so 3 more shares would come from that half.
 
 **Say:** "How many shares this size would fill the whole strip? So what fraction of the whole is one share? Look at your guess."
 

@@ -109,7 +109,7 @@ In Kindergarten, children describe where objects are using words like above, bel
 - **More words:** inside, outside, above, below, over, around. Use the inside and above position cards.
 - **Two-step directions:** "Put Bear on the box, then put the car next to Bear." Two- and three-step directions are good memory practice too [Diamond & Lee 2011].
 - **Be a robot.** Your child gives you step-by-step directions to reach a toy across the room ("Go forward 3 steps. Go under the table."). Follow them exactly, even when they are wrong, and let your child fix the steps. The app has a rabbit path screen like this too (PK.CS).
-- **Left and right are not a K2 goal.** Play with them if your child is curious, but don't expect them yet.
+- **Left and right are not a Pre-K 4 goal.** Play with them if your child is curious, but don't expect them yet.
 
 ## Computer science twist
 
@@ -137,7 +137,7 @@ Your child secretly picks a position card and keeps it hidden from you. You are 
 
 ## Check for understanding
 
-**What to do:** In play, ask your child to put Bear (or any toy) **under**, **next to**, **behind**, **in front of** and **between** (2 cups). Then put Bear somewhere yourself and **Say:** "Where is Bear?" Do this for on and behind.
+**What to do:** In play, ask your child to put Bear (or any toy) **on**, **under**, **next to**, **behind** and **in front of** a box, and **between** 2 cups. Then put Bear somewhere yourself and **Say:** "Where is Bear?" Do this for on, behind and next to.
 - **Got it:** Places the toy correctly for at least 5 of 6 words, and says at least 3 different where words to describe placements.
 - **Almost:** Places the toy correctly but describes by pointing or "there," or mixes up in front of and behind.
 - **Not yet:** Gets on and under but not the others, even with a choice of two.

@@ -122,7 +122,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 **How to play**
 
 1. Two players take turns being the placer and the teller. The teller turns around.
-2. The placer puts Bear somewhere tricky: in a shoe, on a lamp, under a chair, by the door, between two pillows.
+2. The placer puts Bear somewhere tricky: in a shoe, on a book, under a chair, by the door, between two pillows.
 3. The teller turns back and says where Bear is in a whole sentence: "Bear is under the chair."
 4. The teller scores 1 point for a sentence with in, on, off or by, and 2 points for a harder word (under, behind, between). If the teller can't find the right word, the placer scores the point instead.
 5. Swap. The first to 6 points wins. The placer's choice: a place that's easy to see but hard to say, or one that's hard to find.
@@ -169,21 +169,22 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 **Materials**
 
-- Sentence builder strips (printable `k3-pr-sentence-builder`: Sentence builder strips)
+- Sentence strip mat (printable `k3-pr-sentence-builder`: Sentence builder strips, page 3)
+- 16 slips of paper: 8 "who" slips (the dog, my mom, a pig, the baby...) and 8 "does what" slips (jumps, eats a cake, sits on a hat...). Your child helps think them up and you write them.
 
 **How to play**
 
-1. Sort the word cards into two face-down piles: "who" cards (the dog, my mom) and "does what" cards (jumps, eats a cake).
-2. On your turn, draw one card from each pile and lay them on a strip. You may swap one of the two cards for a new one, once.
+1. Lay the slips in two face-down piles: "who" and "does what". Read each slip aloud when it is turned over.
+2. On your turn, draw one slip from each pile and lay them on the mat. You may swap one of the two for a new one, once.
 3. Say the whole sentence aloud in your clear voice: "My mom eats a cake."
-4. The other player repeats it back word for word. If they can, you keep both cards. If a word got lost, say it again more slowly; it counts if it comes through the second time.
-5. The first to collect 4 sentences wins. The silliest sentence of the game gets drawn on paper and stuck on the fridge.
+4. The other player repeats it back word for word. If they can, you score a point. If a word got lost, say it again more slowly; it counts if it comes through the second time.
+5. Put the slips back under their piles. The first to 4 points wins. The silliest sentence of the game gets drawn on paper and stuck on the fridge.
 
 **What your child learns:** They build complete sentences with a subject and a verb. (L.K.1f)
 
-**Make it easier:** You read the cards aloud to your child before they say the sentence.
+**Make it easier:** Say the sentence together first, then your child says it alone.
 
-**Make it harder:** Add a "where" card: "The dog eats a cake in the bath."
+**Make it harder:** Add a pile of "where" slips: "The dog eats a cake in the bath."
 
 ## Dinner News Report
 

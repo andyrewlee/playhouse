@@ -45,9 +45,9 @@
     },
     {
       "id": "g4-m09-l06-c3",
-      "prompt": "Say: 'Leo makes 3 batches of pancakes. Each batch uses 2/3 cup of milk. Leo says that is 6/9 cup of milk in all. Does that make sense? What is the real amount?'",
-      "lookFor": "No. One batch alone is 2/3 cup, so 3 batches must be more, but 6/9 is the same amount as 2/3. 3 × 2/3 = 6/3 = 2 cups.",
-      "ifNotYet": "Ask 'Is 3 batches more or less milk than 1 batch?' Then draw 3 cups split into thirds with 2 thirds shaded in each. Ask again with 4 batches of 3/4 cup.",
+      "prompt": "Say: 'Leo makes 4 pots of soup. Each pot uses 3/5 of a liter of broth. Leo says that is 12/20 of a liter of broth in all. Does that make sense? What is the real amount?'",
+      "lookFor": "No. One pot alone is 3/5 of a liter, so 4 pots must be more, but 12/20 is the same amount as 3/5. 4 × 3/5 = 12/5 liters, between 2 and 3.",
+      "ifNotYet": "Ask 'Do 4 pots take more or less broth than 1 pot?' Then draw 4 bars split into fifths with 3 fifths shaded in each. Ask again with 4 batches of 3/4 cup.",
       "standards": ["4.NF.B.4.c"],
       "milestone": "All checks right on one day, each with an equation and the unit."
     }

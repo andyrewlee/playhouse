@@ -15,7 +15,7 @@ In Kindergarten your child describes what can be measured about an object, such 
 
 ## Materials
 
-- **A kitchen and garden basket:** a carrot, a banana, a celery stick or green bean, a wooden spoon, a fork, a crayon, two pencils of the **same** length, and two ribbons or pieces of yarn of different lengths.
+- **A kitchen and garden basket:** a carrot, a banana, a celery stick (cut a little shorter than the carrot) or a green bean, a wooden spoon, a fork, a crayon, two pencils of the **same** length, and two ribbons or pieces of yarn of different lengths.
 - **The garden worm:** a piece of yarn or string cut about as long as the carrot.
 - 3 stuffed animals of different heights.
 - A few blocks (for Day 2 towers).
@@ -43,7 +43,7 @@ In Kindergarten your child describes what can be measured about an object, such 
 
 ### We do: together (4 min)
 **Say:** "Let's be measuring detectives. Pick two things from the basket." For each pair, your child lines up the ends and you say the sentence together.
-1. Banana and fork. "Which is longer?" ("The banana is longer than the fork.")
+1. Fork and green bean, or fork and crayon. "Which is longer?" ("The fork is longer than the crayon.")
 2. Crayon and pencil. "Which is shorter?"
 3. Two ribbons. "Which is longer?"
 **Watch for:** comparing a ribbon while it is still curled. A curvy ribbon looks shorter than it is. Straighten both together: "Make it lie flat first, then line it up."

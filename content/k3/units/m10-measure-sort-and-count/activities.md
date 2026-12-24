@@ -46,7 +46,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 **How to play**
 
-1. Your child lies on the floor and you cut a string exactly as long as they are tall: them "me string". They cut yours the same way.
+1. Your child lies on the floor and you cut a string exactly as long as they are tall: this is their "me string". They cut yours the same way.
 2. On your turn, roll the die. An even number means "find something longer than your string". An odd number means "find something shorter".
 3. Go get one thing and bring it back, or point to it if it can't move (the couch, the door).
 4. Prove it the fair way: line up one end of the string with one end of the thing, then look at the other end. The other player checks.
@@ -241,7 +241,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 - Sock balls
 - Hundred chart (printable `k3-pr-hundred-chart`: Hundred chart)
 - Number cards 0 to 20 (printable `k3-pr-number-cards-0-20`: Number cards 0 to 20)
-- 20 paper tickets and tape for medals
+- About 30 paper tickets and tape for medals
 
 **How to play**
 

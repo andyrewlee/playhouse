@@ -44,9 +44,9 @@ My father built my brother's arm the way some fathers build birdhouses: carefull
 
 He had been a pitcher himself, a good one, until his elbow gave out at nineteen. So he knew. Every evening he stood behind Kai and fixed his motion, the step, the hips, the follow-through, until the ball came out of his hand like it had been fired.
 
-And he had rules. No more than seventy-five pitches in a game. Two days of rest after. No curveballs until sixteen. "Speed is the easy part," he told Kai. "Knowing when to stop is the hard part."
+And he had rules. No more than seventy-five pitches in a game. Three days of rest after. No curveballs until sixteen. "Speed is the easy part," he told Kai. "Knowing when to stop is the hard part."
 
-My job was the clicker. Every pitch, I clicked. Seventy-five meant Dad stood up, and Kai came out of the game, no matter what.
+I was the little sister, and my job was the clicker. Every pitch, I clicked. Seventy-five meant Dad stood up, and Kai came out of the game, no matter what.
 
 The summer Kai turned fifteen, he made the travel team, and the travel team went to the Showcase. Behind home plate sat a row of men in polo shirts with radar guns pointed at the mound like they were taking his picture.
 

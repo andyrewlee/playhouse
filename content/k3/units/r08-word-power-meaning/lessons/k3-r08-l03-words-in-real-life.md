@@ -65,8 +65,8 @@ On day 2, take the walk for Sidewalk Word Bingo (below). Before you go, add 2 or
 
 **What is on the page (with answers):**
 
-1. Circle the things that are colorful. (pictures: rainbow, crayon, rock, balloon, milk)
-2. Circle the things that are noisy. (pictures: drum, feather, firetruck, book, bell-ring)
+1. Circle the things that are colorful. (pictures: rainbow, paint, rock, kite, milk) Answer: rainbow, paint, kite.
+2. Circle the things that are noisy. (pictures: drum, feather, firetruck, book, bell-ring) Answer: drum, firetruck, bell.
 3. Draw a cozy place in our home. Tell me why it is cozy.
 4. Draw a helpful person you know. What do they do to help?
 
@@ -126,7 +126,7 @@ Two players. On your turn, pull a slip and read it (you read it for your child).
 
 **You need:** two sheets of paper folded into four boxes, two crayons
 
-Before the walk, each player writes or draws four jar words in their boxes, one per box (you write your child's: for example colorful, noisy, quiet, gentle). On the walk, when you spot something that fits one of your words, shout it, say a "because" sentence, and draw a tiny picture in that box. You can't use the same find as the other player, so a noisy truck is gone once someone claims it. Choose carefully: a barking dog could fill noisy, or wait, because a sleeping dog might fill quiet. The first player with all four boxes filled wins.
+Before the walk, each player writes or draws four words in their boxes, one per box: words from the jar, and quiet if you like (you write your child's: for example colorful, noisy, quiet, gentle). On the walk, when you spot something that fits one of your words, shout it, say a "because" sentence, and draw a tiny picture in that box. You can't use the same find as the other player, so a noisy truck is gone once someone claims it. Choose carefully: a barking dog could fill noisy, or wait, because a sleeping dog might fill quiet. The first player with all four boxes filled wins.
 
 ## Read-aloud
 

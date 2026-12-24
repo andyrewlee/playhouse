@@ -101,7 +101,7 @@ Rosa laughed. "Because of the turtles!"
 
 **Say:** "Read the sentence with each card. Which one sounds right? How do you know?"
 
-**Your child:** "I thought it was Monday. Through doesn't make sense there." If they choose though for the tunnel, read it back flatly: "We walked though the tunnel. Did that make sense?"
+**Your child:** "I thought it was Monday. Through doesn't make sense there." In the last strip, although and though both fit, because they mean the same thing. Take either one. If they choose though for the tunnel, read it back flatly: "We walked though the tunnel. Did that make sense?"
 
 ### Step 5. Read: The Island Picnic with a tally (8 min)
 

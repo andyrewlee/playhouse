@@ -143,7 +143,7 @@ The app game has your child sort honeybee facts into sections and spot a sentenc
 
 **You need:** 6 index cards, a marker
 
-Write one choice per card: "A drawing you made." "A photo your uncle took, and he said yes." "A picture copied from a website without asking." "A friend's drawing, used without asking." "A photo you took at the park." "A library book's map, copied for your class." Your child sorts them into Can use and Can't use and writes a credit line for one: "Photo by Uncle Ray, used with permission."
+Write one choice per card: "A drawing you made." "A photo your uncle took, and he said yes." "A picture copied from a website without asking." "A friend's drawing, used without asking." "A photo you took at the park." "A library book's map, copied without asking." Your child sorts them into Can use and Can't use and writes a credit line for one: "Photo by Uncle Ray, used with permission."
 
 > **Say:** "Your piece needs a picture of a bee. Which of these can you use, and how will you say whose it is?"
 

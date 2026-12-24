@@ -6,7 +6,7 @@
 
 **Standards:** RF.5.3.a
 
-**You need:** three piles of cards: prefixes (in, ex, pro, con, trans, sub, re), roots (ject, script, duct, miss, vers, cred, therm, chron, photo, bio) and suffixes (tion, sion, ic, ity, al, ible, or, logy, graph, meter), paper and a pencil for each player, a timer
+**You need:** three piles of cards: prefixes (in, ex, pro, con, trans, sub, re), roots (ject, script, duct, miss, vers, cred, therm, chron, photo, bio) and suffixes (ion, ic, ity, al, ible, or, logy, graph, meter), a few cards with the letter o for joining Greek parts, paper and a pencil for each player, a timer
 
 Lay all the cards face up. Each round, one player is the builder and the other is the judge. The builder has 3 minutes to make as many real words as possible from two or three cards each (projection, inscription, conductor, incredible, thermometer, chronology), writing each one down. When time is up, the builder reads every word aloud with the right stress and names its root. The judge crosses out any word that isn't real or is read wrong. Score 1 point per card in each word that stands, so a three-card word like conductor is worth 3. Swap roles. The builder may also slip in one made-up word on purpose (transcredity): if the judge accepts it, the builder scores 5, but if the judge catches it, the judge scores 5. Highest total after two rounds each wins.
 
@@ -16,7 +16,7 @@ Lay all the cards face up. Each round, one player is the builder and the other i
 
 **Standards:** RF.5.4.c, RF.5.3.a
 
-**You need:** two-way word cards (record, present, project, object, desert, produce, conduct, content, refuse, contract), a coin, a pencil and paper for keeping score
+**You need:** two-way word cards (record, present, project, object, desert, produce, conduct, refuse, contract), a coin, a pencil and paper for keeping score
 
 Shuffle the cards into a pile. On your turn, flip a card and flip the coin: heads means the thing (REC-ord), tails means the action (re-CORD). Say a sentence out loud that uses the word that way, with the right stress, in ten seconds or less. Make it about something real in your house this week: "We will record the soccer game on Saturday." The other player scores your sentence: 1 point if the stress is right and the sentence shows thing or action, 2 if the sentence would make sense with only that one stress. If you're stuck, you may pass the card to the other player, who scores double if they make a good sentence with it. When the pile is gone, the most points wins.
 

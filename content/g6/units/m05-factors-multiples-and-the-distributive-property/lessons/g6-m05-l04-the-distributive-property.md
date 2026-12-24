@@ -20,7 +20,7 @@ About 10 minutes.
 
 - **Warm-up:** "What is 7 × 20? What is 7 × 3?" (140 and 21.) "What is 4 × 9 + 4 × 2? What is 4 × 11?" (Both 44.)
 - **Ask, don't tell:** "Why could you gather all the dimes first and all the pennies second?" "Is 3 × (4 + 5) the same as 3 × 4 + 5? Show me with a drawing." "What if a pack of gum cost 98¢ instead of 99¢? How would 8 packs change?" "Which split of 47 makes 6 × 47 easiest? Why?"
-- **If your child is stuck:** Go back to the coins. "Make 6 piles of 47 cents. How many dimes is that in all? How many pennies?" Then draw the same thing as a rectangle and label the two parts before adding.
+- **If your child is stuck:** Go back to the coins. "Make 3 piles of 34 cents. How many dimes is that in all? How many pennies?" Then draw the same thing as a rectangle and label the two parts before adding.
 - **When they get it right:** "Convince me with a picture." "Check it with the standard algorithm. Do you get the same answer?" "Make up a store problem I can do in my head with this trick."
 - **Come back to it:** Two days later, ask "What is 8 × 43 in your head?" (344.) Next week, ask "Write 30 + 12 as 6 times something." (6 × (5 + 2).)
 
@@ -93,7 +93,7 @@ Your child works the printed page, writing the two parts for every product.
 9. Write 42 + 18 as 6 × (___ + ___).
 10. 45 stickers and 20 pencils are shared equally by 5 kids. Write 45 + 20 as 5 × (___ + ___).
 
-**Answer key:** 1. 5 × 13 = 65 and 50 + 15 = 65, so $65. 2. 200 + 32 = 232. 3. 270 + 36 = 306. 4. 280 + 42 = 322. 5. 120 + 60 = 180. 6. 600 − 6 = 594, so $594. 7. A rectangle 8 tall split into 20 and 6: 160 + 48 = 208 square feet. 8. 8; both sides are 100. 9. 6 × (7 + 3), which is 60. 10. 5 × (9 + 4), which is 65: each kid gets 9 stickers and 4 pencils.
+**Answer key:** 1. 5 × 13 = 65 and 50 + 15 = 65, so $65. 2. 200 + 32 = 232. 3. 270 + 36 = 306. 4. 280 + 42 = 322. 5. 120 + 60 = 180 (or 150 + 30, splitting the 12). 6. 600 − 6 = 594, so $594. 7. A rectangle 8 tall split into 20 and 6: 160 + 48 = 208 square feet. 8. 8; both sides are 100. 9. 6 × (7 + 3), which is 60. 10. 5 × (9 + 4), which is 65: each kid gets 9 stickers and 4 pencils.
 
 The app game (about 9 minutes) asks for the two parts of products like these. Grid paper beside your child helps with the first few.
 

@@ -92,13 +92,13 @@
       },
       {
         "type": "build",
-        "say": "Put four ducks on the boat, one at a time.",
+        "say": "Duck party! Put four ducks on the plate, one at a time.",
         "hints": [
           "Hmm, let's listen again.",
-          "Pick up one duck. The boat glows.",
-          "Watch one duck slide on. Now you do one."
+          "Pick up one duck. Put it on the plate.",
+          "Watch one duck go on. Now you do one."
         ],
-        "praise": "One, two, three, four ducks on the boat!",
+        "praise": "One, two, three, four ducks on the plate!",
         "parentCard": "Say each number with your child as a duck lands.",
         "target": 4,
         "container": "plate",
@@ -106,30 +106,30 @@
       },
       {
         "type": "count",
-        "say": "How many ducks are on the boat?",
+        "say": "How many ducks are here?",
         "hints": [
           "Did you touch each duck once?",
           "Let's count together. One, two... what comes next?",
           "One, two, three, four. Four ducks! Now you tap 4."
         ],
         "praise": "You said four. The last number tells how many.",
-        "parentCard": "Tap thumbs-up when your child says four, even after counting.",
+        "parentCard": "Your child says four first, then taps it. Counting again is fine.",
         "picture": "duck",
         "count": 4,
         "arrangement": "line",
-        "options": [3, 4, 5],
+        "options": [4, 5],
         "answer": 4
       },
       {
         "type": "build",
-        "say": "Five hungry pigs! Give each pig one apple.",
+        "say": "Five hungry pigs want apples. Put five apples on the plate.",
         "hints": [
           "Hmm, let's listen again.",
-          "This pig has none. It glows.",
-          "Watch the apple go to this pig. Now you do it."
+          "One apple at a time. Say each number.",
+          "One, two, three, four, five. Stop! Now you do it."
         ],
-        "praise": "Every pig got one apple. Five pigs!",
-        "parentCard": "Count the pigs with your child when all have apples.",
+        "praise": "Five apples for five pigs!",
+        "parentCard": "Count the apples together: one touch, one number.",
         "target": 5,
         "container": "plate",
         "item": "apple"

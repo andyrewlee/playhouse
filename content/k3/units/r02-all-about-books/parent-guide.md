@@ -18,7 +18,7 @@ Somebody chose that word. Somebody decided the wolf should be blue. A child who 
 
 **Two tiny stories to compare**, made up for this page:
 
-*Fern the fox was scared of the dark. Your child took a jar of fireflies to bed and slept.*
+*Fern the fox was scared of the dark. She took a jar of fireflies to bed and slept.*
 
 *Otto the owl was scared of the bright sun. His sister lent him a floppy hat, and he flew out to play.*
 

@@ -154,7 +154,7 @@ Flashlights and passage go away. A curtain can stay open, but remind your child 
 
 ## If your child is ready for more
 
-- Predict the number of squares at 40 centimeters before you test it. What's the pattern? (4, 16, 36, and then?)
+- Predict the number of squares at 40 centimeters before you test it. What's the pattern? (4, 16, 36, and then 64: 2 × 2, 4 × 4, 6 × 6, 8 × 8.)
 - Voyager 1 is racing out of the solar system. Even at its speed, NASA says, the trip to Proxima would take more than 73,000 years. Write the message they'd put on board.
 - How do astronomers find out how far away a star is, if they can't tell from its brightness? Hold up a thumb, close one eye and then the other, and find out about parallax.
 

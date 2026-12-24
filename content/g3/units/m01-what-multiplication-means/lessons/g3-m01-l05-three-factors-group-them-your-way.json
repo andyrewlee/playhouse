@@ -27,8 +27,8 @@
   "checks": [
     {
       "id": "g3-m01-l05-c1",
-      "prompt": "Say: 'What is 2 × 9 × 5? Which two would you multiply first, and why?'",
-      "lookFor": "90, by multiplying 2 × 5 = 10 first and then 9 × 10 = 90. Any order that gives 90 with a reason is right.",
+      "prompt": "Say: 'What is 2 × 8 × 5? Which two would you multiply first, and why?'",
+      "lookFor": "80, by multiplying 2 × 5 = 10 first and then 8 × 10 = 80. Any order that gives 80 with a reason is right.",
       "ifNotYet": "Build a smaller one first: 2 × 3 × 5 as 2 plates, each with 3 rows of 5 beans. 'Find the 2 and the 5. What do they make?' Do one three-factor fact with a 2 and a 5 each day for a week, then ask again.",
       "standards": ["3.OA.B.5"],
       "milestone": "2 of 2 checks right on one day."

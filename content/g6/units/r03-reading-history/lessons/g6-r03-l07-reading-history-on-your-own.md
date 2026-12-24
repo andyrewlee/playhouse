@@ -31,7 +31,7 @@ About 10 minutes.
 
 *An article written for this lesson. It is a secondary source. The two primary sources below it are real and are quoted word for word.*
 
-In 1848, about 300 people gathered in a chapel in Seneca Falls, New York, for the first women's rights convention in the United States. Its organizers, among them Elizabeth Cady Stanton and Lucretia Mott, wrote a Declaration of Sentiments modeled on the Declaration of Independence. It began with a bold change to that famous document's words "all men are created equal." The convention voted for a list of demands, and the most daring was that women should have the right to vote.
+In 1848, about 300 people gathered in a chapel in Seneca Falls, New York, for the first women's rights convention in the United States. Its organizers, among them Elizabeth Cady Stanton and Lucretia Mott, wrote a Declaration of Sentiments modeled on the Declaration of Independence. It made a bold change to that famous document's words "all men are created equal." The convention voted for a list of demands, and the most daring was that women should have the right to vote.
 
 #### A long fight
 

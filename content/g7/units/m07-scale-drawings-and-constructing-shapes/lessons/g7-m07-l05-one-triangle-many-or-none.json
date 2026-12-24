@@ -40,16 +40,16 @@
     },
     {
       "id": "g7-m07-l05-c2",
-      "prompt": "Say: 'Draw a triangle with sides of 5 cm and 7 cm and an angle of 40° between them. Measure the third side. Could someone else's triangle look different?'",
-      "lookFor": "Your child draws the 40° angle, measures 5 cm along one side and 7 cm along the other, and joins the ends. The third side is about 4.5 cm. Everyone who follows these conditions gets the same triangle, so it is exactly one triangle.",
-      "ifNotYet": "Practice drawing a 40° angle with the protractor first, then mark the two lengths along its sides. Draw the same triangle yourself and lay one on the other. Draw one triangle from two sides and the angle between them a day for a week, then ask again.",
+      "prompt": "Say: 'Draw a triangle with sides of 6 cm and 8 cm and an angle of 50° between them. Measure the third side. Could someone else's triangle look different?'",
+      "lookFor": "Your child draws the 50° angle, measures 6 cm along one side and 8 cm along the other, and joins the ends. The third side is about 6.2 cm. Everyone who follows these conditions gets the same triangle, so it is exactly one triangle.",
+      "ifNotYet": "Practice drawing a 50° angle with the protractor first, then mark the two lengths along its sides. Draw the same triangle yourself and lay one on the other. Draw one triangle from two sides and the angle between them a day for a week, then ask again.",
       "standards": ["7.G.A.2"],
       "milestone": "All checks right on one day, with each triangle drawn and the count (one, many or none) explained."
     },
     {
       "id": "g7-m07-l05-c3",
-      "prompt": "Say: 'Draw a 6 cm side with an angle of 50° at one end and 60° at the other. How many triangles fit these conditions? What is the third angle?'",
-      "lookFor": "Exactly one triangle: the two angle sides cross at only one point. The third angle is 70°, because 180 − 50 − 60 = 70. Your child checks it with the protractor.",
+      "prompt": "Say: 'Draw a 7 cm side with an angle of 40° at one end and 75° at the other. How many triangles fit these conditions? What is the third angle?'",
+      "lookFor": "Exactly one triangle: the two angle sides cross at only one point. The third angle is 65°, because 180 − 40 − 75 = 65. Your child checks it with the protractor.",
       "ifNotYet": "Draw the base and the two angles together, using a long ray from each end so the rays clearly cross. Then subtract from 180 to predict the third angle before measuring. Draw one triangle like this a day for a week, then ask again.",
       "standards": ["7.G.A.2", "MP3"],
       "milestone": "All checks right on one day, with each triangle drawn and the count (one, many or none) explained."
@@ -70,7 +70,7 @@
           {"type": "problem", "text": "A 5 cm side with angles of 100° and 90° at its ends.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Angles of 60°, 60° and 60°.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Can a triangle have two right angles? Explain.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "A 30° angle, an 8 cm side along one ray, and a 5 cm side opposite the 30° angle. Draw every triangle that fits.", "answer": "lines", "lines": 1, "work": 2.4},
+          {"type": "problem", "text": "A 40° angle, a 9 cm side along one ray, and a 7 cm side opposite the 40° angle. Draw every triangle that fits.", "answer": "lines", "lines": 1, "work": 2.4},
           {"type": "problem", "text": "Siobhan says \"If I know all three angles, I know the triangle exactly.\" What would you tell Siobhan?", "answer": "lines", "lines": 2}
         ]
       }

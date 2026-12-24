@@ -68,7 +68,7 @@ About 10 minutes.
 
 **Your child:** "More, because it's more than the whole. 100% is 40, and I need 5 more piles of 4, so 60." They take the extra beans from the cup. If they say "That's impossible, you can't have more than all of it", ask "If a recipe makes 40 cookies and we make one and a half batches, how many cookies?"
 
-**Do:** Extend the paper strip past 100% and mark 150% over 60. Try 120% of 45 on paper: 100% is 45, 20% is 9, so 54.
+**Do:** Turn the paper strip over and draw a new pair of lines for 40 beans: 0% over 0 and 100% over 40, about two thirds of the way along. Go on past 100% and mark 150% over 60. Try 120% of 45 on paper: 100% is 45, 20% is 9, so 54.
 
 ### Step 5. Shop: a real price, a real tip (10 min)
 

@@ -2,7 +2,7 @@
 
 ## At a glance
 
-In Unit 7 your child pushed 3 sounds together into a word (sss... uuu... nnn, sun). Now we run it backwards: Robot Bug can only build words from pieces, so your child takes a whole word apart into its 3 sounds, pushing one token into a box for each. This is the hardest sound game of K2, so you model a lot and cheer every try.
+In Unit 7 your child pushed 3 sounds together into a word (sss... uuu... nnn, sun). Now we run it backwards: Robot Bug can only build words from pieces, so your child takes a whole word apart into its 3 sounds, pushing one token into a box for each. This is the hardest sound game of Pre-K 4, so you model a lot and cheer every try.
 
 ## Objective
 
@@ -11,7 +11,7 @@ In Unit 7 your child pushed 3 sounds together into a word (sss... uuu... nnn, su
 
 ## Why it matters
 
-Splitting a spoken word into its sounds (segmenting) is the listening half of spelling: to write "sun" next year, your child must hear /s/, /u/ and /n/ and pick a letter for each. The Kindergarten standard asks children to say the first, middle and last sounds in three-sound words (CCSS RF.K.2d); K2 starts this and K3 finishes it. Children put sounds together before they take them apart [Anthony et al. 2003], so splitting comes right after Unit 7's blending. Hearing single sounds strongly predicts later reading [NELP 2008], and it works best when soon linked to letters [Foorman et al. 2016], which lesson k2-u08-l03 does next.
+Splitting a spoken word into its sounds (segmenting) is the listening half of spelling: to write "sun" next year, your child must hear /s/, /u/ and /n/ and pick a letter for each. The Kindergarten standard asks children to say the first, middle and last sounds in three-sound words (CCSS RF.K.2d); Pre-K 4 starts this and Kindergarten finishes it. Children put sounds together before they take them apart [Anthony et al. 2003], so splitting comes right after Unit 7's blending. Hearing single sounds strongly predicts later reading [NELP 2008], and it works best when soon linked to letters [Foorman et al. 2016], which lesson k2-u08-l03 does next.
 
 ## Materials
 
@@ -25,7 +25,7 @@ Splitting a spoken word into its sounds (segmenting) is the listening half of sp
 
 1. Practice pure sounds. Stretchy sounds (s, f, m, n, v, h) you can hold: "sss", "fff". Stop sounds (t, p, k, b, d, g) are short and crisp with no "uh": /t/ is a quick tap of the tongue, not "tuh". Short vowels: "aaa" (apple), "ehh" (egg), "iii" (itch), "ooo" (octopus), "uuu" (umbrella).
 2. Try the arm tap on yourself: shoulder for the first sound, elbow for the middle, wrist for the last, then slide down your arm for the whole word.
-3. Put the 3-box mat on the table with the 3 tokens lined up below it. Put 6 cards in the word bag: sun, fan, map, net, cat, dog.
+3. Put the 3-box mat on the table with the 3 tokens lined up below it. Put 10 cards in the word bag: sun, fan, map, net, van, cat, dog, nut, pig, bus.
 4. Sit side by side so the boxes run left to right for both of you.
 
 ## Lesson script
@@ -88,11 +88,11 @@ Splitting a spoken word into its sounds (segmenting) is the listening half of sp
 1. **Stretch first, every time.** Say the word like a rubber band ("sssuuunnn") before splitting.
 2. **Stretchy words only for a few days:** sun, fan, van, moon, man, run. Save cat, dog, pig and bus for later.
 3. **Split in two first.** Go back to "/s/... un", then split "un" into "uuu... nnn". This is the step from k2-u06-l01.
-4. **Use the 2-box mat** with 2-sound words (up, egg, bee, key, pie, ax) until those feel easy.
+4. **Use the 2-box mat** with 2-sound words (up, egg, bee, key, pie) until those feel easy.
 
 ## If it's easy (extend)
 
-1. **Middle sound detective:** "What sound is in the middle of cat? Of pig?" Middle sounds are a K3 skill, so this is a stretch.
+1. **Middle sound detective:** "What sound is in the middle of cat? Of pig?" Middle sounds are a Kindergarten skill, so this is a stretch.
 2. **A letter on the first token:** after your child splits "sun", put the letter card s on the first token: "That first sound, /s/, has a letter: s." First sound only; lesson k2-u08-l03 builds whole words.
 3. **Family names:** split short names (Tom, Dan, Meg) and pet names your child picks.
 
@@ -124,7 +124,7 @@ Robot Bug runs a shop and builds exactly the pieces it hears. Your child orders 
 
 During the You do round or on Day 2, give 5 picture words: sun, map, net, dog, bus. Your child splits each with tokens or taps.
 - **Got it:** 3 separate sounds, one token or tap for each, for 4 of 5 words, with little help.
-- **Almost:** first and last sounds are right but the middle needs your help, or 3 of 5 words. This is a typical end-of-K2 picture.
+- **Almost:** first and last sounds are right but the middle needs your help, or 3 of 5 words. This is a typical end-of-Pre-K 4 picture.
 - **Not yet:** says the word whole, or only the first sound. Go back to two-part splitting (k2-u06-l01) for a week, then try again.
 Record what you saw on the unit check sheet. Do this during the game; never as a test.
 

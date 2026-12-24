@@ -24,7 +24,8 @@ Plan on two sessions of about 40 minutes for each lesson: day 1 teaches, day 2 p
 
 - The stories, play and poems written into each lesson, copied or printed in large type
 - Index cards, sticky notes, paper strips, a pencil, highlighters in two colors and colored pencils
-- A large sheet of paper for the plot mountain (lesson 3) and the Venn diagram (lesson 7)
+- Eight to ten books to stack into a plot mountain (lesson 3)
+- A ball of string or yarn and tape (lessons 2 and 7), and a sheet of paper for the Venn diagram (lesson 7)
 - Scissors to cut the play into scenes, a flashlight and a deck of playing cards for performing it (lesson 5)
 - A can or pot, soil and a few seeds for the planting activity (lesson 7)
 - A phone or other recorder for the radio play activity (optional)

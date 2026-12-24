@@ -34,9 +34,9 @@
     },
     {
       "id": "g4-m03-l06-c2",
-      "prompt": "Say: 'Round 39,960 to the nearest hundred. Round 996,500 to the nearest ten thousand.'",
-      "lookFor": "40,000, because 39,960 is between 39,900 and 40,000 and past 39,950. 1,000,000, because 996,500 is between 990,000 and 1,000,000 and past 995,000.",
-      "ifNotYet": "Count on by the rounding place from just below the number (39,800, 39,900, 40,000) to find the next number before rounding. Practice two numbers with 9s a day for a week, then ask again.",
+      "prompt": "Say: 'Round 79,980 to the nearest hundred. Round 997,200 to the nearest ten thousand.'",
+      "lookFor": "80,000, because 79,980 is between 79,900 and 80,000 and past 79,950. 1,000,000, because 997,200 is between 990,000 and 1,000,000 and past 995,000.",
+      "ifNotYet": "Count on by the rounding place from just below the number (79,800, 79,900, 80,000) to find the next number before rounding. Practice two numbers with 9s a day for a week, then ask again.",
       "standards": ["4.NBT.A.3"],
       "milestone": "All checks right on one day, each with the two numbers it sits between."
     }

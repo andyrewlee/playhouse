@@ -14,7 +14,7 @@ About 10 minutes.
 
 - At least 20 coins with the year stamped on them, from a jar or a wallet.
 - No coins handy? Write these 20 years on 20 small sticky notes and use them as "coins": 1985, 1994, 1998, 2000, 2003, 2006, 2008, 2010, 2012, 2013, 2015, 2016, 2017, 2019, 2019, 2020, 2021, 2022, 2023, 2024. The Say lines below use these years as the example.
-- A long paper strip marked as a timeline from 1980 to 2030, with a mark every year and a label every 10 years.
+- A long paper strip marked as a timeline from 1980 to 2030, with a mark every year and a label every 10 years. Leave about 2 centimeters between marks so the coins fit side by side; the strip comes out about a meter long, so tape sheets end to end.
 - Five index cards in a row, labeled "1980 to 1989", "1990 to 1999", "2000 to 2009", "2010 to 2019" and "2020 to 2029" (add cards for older decades if needed).
 - Grid paper, a ruler, colored pencils, a pencil and a magnifying glass for worn dates.
 

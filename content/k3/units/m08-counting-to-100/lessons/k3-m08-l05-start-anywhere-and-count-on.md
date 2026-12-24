@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Put 7 crackers in a paper bag, fold the top over and write a big 7 on it. Put 20 more crackers in a bowl. Shuffle number cards 5 to 20. Set out the number line, the hundred chart, the number path board, two dice, two pawns and some beans.
+Five minutes. Put 7 crackers in a paper bag, fold the top over and write a big 7 on it. Put 20 more crackers in a bowl. Shuffle number cards 5 to 16. Set out the number line, the hundred chart, the number path board, two dice, two pawns and some beans.
 
 ## Questions to ask
 
@@ -49,7 +49,7 @@ Five minutes. Put 7 crackers in a paper bag, fold the top over and write a big 7
 
 ### Step 3. Slide: start anywhere on the number line (3 min)
 
-**Do:** Your child draws a number card from 5 to 20, puts their finger on that number on the number line and slides forward 4 hops, saying each number.
+**Do:** Your child draws a number card from 5 to 16, puts their finger on that number on the number line and slides forward 4 hops, saying each number.
 
 > **Say:** "Your card is your start. Put your finger right on it. Don't count to get there. Now hop forward four and say each number you land on."
 
@@ -65,7 +65,7 @@ Five minutes. Put 7 crackers in a paper bag, fold the top over and write a big 7
 
 ### Step 5. Swap: your child hides a number for you (2 min)
 
-**Do:** Your child fills the bag with as many crackers as they like, write or tell you the number for the bag and put a few extras beside it. You count on out loud, and once you start from 1 on purpose.
+**Do:** Your child fills the bag with as many crackers as they like, writes or tells you the number for the bag and puts a few extras beside it. You count on out loud, and once you start from 1 on purpose.
 
 > **Say:** "Your turn to make the puzzle. Tell me how many are in the bag. Watch me count on."
 

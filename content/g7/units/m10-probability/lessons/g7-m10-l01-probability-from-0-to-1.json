@@ -14,7 +14,7 @@
     "Sticky notes",
     "A marker",
     "Three paper bags or mugs",
-    "20 small objects in two colors, such as red and blue LEGO bricks or buttons",
+    "About 40 small objects in two colors, 20 of each, such as red and blue LEGO bricks or buttons",
     "A number cube",
     "A coin",
     "A few cookies or other small treats",
@@ -41,9 +41,9 @@
     },
     {
       "id": "g7-m10-l01-c2",
-      "prompt": "Say: 'A weather app says there is a 30% chance of rain tomorrow. Is rain likely or unlikely? What is the probability that it does not rain? Write it as a decimal.'",
-      "lookFor": "Rain is unlikely, but it could still happen. The chance of no rain is 70%, or 0.7, because the two chances add to 100%, which is 1.",
-      "ifNotYet": "Draw a 10-square strip, shade 3 squares for rain and count the unshaded squares for no rain. Ask 'What part of the strip is left?' Do one 'chance it doesn't happen' question a day for a week.",
+      "prompt": "Say: 'A weather app says there is a 10% chance of rain tomorrow. Is rain likely or unlikely? What is the probability that it does not rain? Write it as a decimal.'",
+      "lookFor": "Rain is unlikely, but it could still happen. The chance of no rain is 90%, or 0.9, because the two chances add to 100%, which is 1.",
+      "ifNotYet": "Draw a 10-square strip, shade 1 square for rain and count the unshaded squares for no rain. Ask 'What part of the strip is left?' Do one 'chance it doesn't happen' question a day for a week.",
       "standards": ["7.SP.C.5"],
       "milestone": "All checks right on one day, with each placement explained in words."
     },

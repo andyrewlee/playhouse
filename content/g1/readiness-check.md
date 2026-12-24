@@ -2,7 +2,7 @@
 
 ## What this is for
 
-At the end of Grade 1, this check answers one question: is your child ready for 2nd grade, and if a few things are still wobbly, what should you go back to? It looks at all 95 Common Core Grade 1 standards (23 math and 72 English language arts) in 99 short items, played one-on-one over 7 days. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
+At the end of Grade 1, this check answers one question: is your child ready for 2nd grade, and if a few things are still wobbly, what should you go back to? It looks at all 95 Common Core Grade 1 standards (23 math and 72 English language arts) in 99 short items, played one-on-one over 7 days. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal. Science and history aren't in it: each of those units ends with its own check.
 
 **When:** after the last units, or whenever your child has finished Grade 1. Spread the 7 days over two weeks or so, one day of the check at a time.
 
@@ -26,7 +26,7 @@ Some items are mixed (25 to 28, 61 to 65 and 94 to 99). They put skills from dif
 
 ## What you need
 
-- **Math days:** paper and a pencil, about 20 counters (beans, buttons or coins), 30 craft sticks or straws, a clock with hands (a real one or a paper plate clock), a box of paper clips that are all the same size, a book, a spoon, a fork, a pencil and a crayon, a paper square and 2 paper rectangles of the same size, scissors, and 2 dice or blocks.
+- **Math days:** paper and a pencil, about 20 counters (beans, buttons or coins), 30 craft sticks or straws and 3 rubber bands, a clock with hands (a real one or a paper plate clock), a box of paper clips that are all the same size, a book, a spoon, a fork, a pencil and a crayon, a paper square and 2 paper rectangles of the same size, scissors, and 2 dice or blocks.
 - **English, reading:** the texts at the end of this page, copied out or printed; one picture storybook and one nonfiction book with photos or drawings, both ones your child knows; paper and a pencil for writing words.
 - **English, writing, speaking and language:** paper, a pencil and crayons; a computer or tablet with a writing app that doesn't need the internet; the clock with hands; a spoon and a cup.
 

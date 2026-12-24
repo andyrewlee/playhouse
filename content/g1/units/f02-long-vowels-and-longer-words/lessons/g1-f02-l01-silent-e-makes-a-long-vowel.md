@@ -19,7 +19,7 @@ About 5 minutes.
 - One more card with a big e on it. This is the silent e card.
 - A tube of toothpaste and a tub of butter or yogurt, if you have them.
 - Paper, a pencil and a crayon.
-- Say the five long vowels to yourself first: they are just the letter names, a, e, i, o, u.
+- Say the five long vowels to yourself first: they are just the letter names, a, e, i, o, u. (Many people say tube with "oo" and no y sound before it. That still counts as long u.)
 
 ## Questions to ask
 

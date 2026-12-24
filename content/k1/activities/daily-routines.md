@@ -33,7 +33,7 @@ Each lesson runs as session A on day 1 and session B on day 2. Friday is for gam
 
 ## 1. The book of the week, and read-aloud every day
 
-**What:** 10 to 15 minutes of reading together every day. One book each week is the **book of the week**: you read it **at least 3 times** that week, and at least 3 of the week's reads are **dialogic**, which means your child talks as much as you do. Other books are their pick. The book for each week, and its target words, are in your the unit guide; they are well-known classic picture books or traditional tales.
+**What:** 10 to 15 minutes of reading together every day. One book each week is the **book of the week**: you read it **at least 3 times** that week, and at least 3 of the week's reads are **dialogic**, which means your child talks as much as you do. Other books are their pick. The book for each week, and its target words, are in the unit guide; they are well-known classic picture books or traditional tales.
 
 **Why:** Dialogic reading grows children's spoken vocabulary more than plain reading aloud, and the gain is largest at ages 2 to 4. Back-and-forth conversation turns, not just the number of words your child hears, are linked to language growth. Reading the same book several times in a week helped 3-year-olds keep new words a week later. Teaching a few words on purpose, and then meeting them again in real life, works better than either alone.
 

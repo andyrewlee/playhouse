@@ -14,7 +14,7 @@ About 10 minutes, most of it counting beans.
 
 - Count dried beans (or dry pasta) into three cups: 26 in one, 35 in another, 14 in the third. Write each number on a sticky note on its cup. Set out an empty bowl.
 - Keep about 150 more beans in a bag for the game, and three more cups.
-- Put out 9 tens strips, about 20 ones squares and the place-value mat.
+- Put out 9 tens strips, about 25 ones squares and the place-value mat.
 - For the game, write these 24 numbers on index cards: 14, 26, 33, 17, 45, 25, 18, 32, 21, 39, 36, 24, 11, 49, 27, 13, 42, 28, 15, 35, 31, 19, 22, 38.
 
 ## Questions to ask
@@ -37,7 +37,7 @@ About 10 minutes, most of it counting beans.
 
 ### Step 2. Pour: does the order change the beans? (4 min)
 
-**Do:** Your child pours 26 and 14 into the bowl and counts them in groups of ten. Exactly 4 tens, no leftovers: 40. Then pour in the 35 and count on: 75. Put the beans back and pour 35 and 26 first this time (61, with loose beans left over), then 14: 75 again.
+**Do:** Your child pours 26 and 14 into the bowl and counts them in groups of ten. Exactly 4 tens, no leftovers: 40. Then pour in the 35 and count on: 75. Put the beans back and pour 35 and 26 first this time. You count this round, to save time: 61, with a loose bean left over, then 14 more, 75 again.
 
 **Say:** "Which order was easier to count? Did any beans disappear when we changed the order?"
 

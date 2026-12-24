@@ -36,7 +36,7 @@ About 10 minutes.
 
 **Say:** "What do you notice? What do you wonder?"
 
-**Your child:** Usually "ship has an h!" Read cop and chop, tin and thin, and ask, "What happened every time an h joined in?" Some children say "the h says /h/." Say, "Listen: ch-op. Do you hear /h/ anywhere? The h teamed up with the letter before it to make a brand new sound." Write down one thing your child wonders, such as "Does w do it too?", and answer it in Step 4.
+**Your child:** Usually "ship has an h!" Read cop and chop, tin and thin, and ask, "What happened every time an h joined in?" Some children say "the h says /h/." Say, "Listen: ch-op. Do you hear /h/ anywhere? The h teamed up with the letter before it to make a brand new sound." Write down one thing your child wonders, such as "Does w do it too?" That one gets its answer in Step 3.
 
 ### Step 2. Act: a move for each team (3 min)
 

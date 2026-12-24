@@ -157,7 +157,7 @@ Reread the story and the poem; your child reads the poem aloud alone. They answe
 
 **You need:** The Corner Garden, a pencil, the summary below written on paper
 
-Play an AI helper in a flat voice and read: "The Corner Garden is the best story ever written. Mrs. Kim starts a garden in an empty lot. Priya and Dev help water it every day. The garden wins a prize, and everyone is happy. Theme: gardens are pretty." Your child checks each sentence against the story and fixes it.
+Play an AI helper in a flat voice and read: "The Corner Garden is the best story ever written. Mrs. Kim starts a garden in an empty lot. Priya and Dev help. The garden wins a prize, and everyone is happy. Theme: gardens are pretty." Your child checks each sentence against the story and fixes it.
 
 > **Say:** "Beep. I made this summary very fast, and I sound very sure. Is every sentence true to the story? What would you fix?"
 

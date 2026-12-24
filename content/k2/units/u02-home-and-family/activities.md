@@ -1,6 +1,6 @@
 # Unit 2 activities: Home & Family
 
-Hands-on games for Day 3 of each lesson, for week 8's review-and-play days, and for any time your child asks to play. Each one takes 10 to 15 minutes and uses things you already have at home plus our printables. Most are real games: you take turns, there is a choice to make, and there is a way to finish or win. Your job is to set it up, play as a real player, and ask a question or two [Weisberg et al. 2016]. Nobody is ever "out," and a 3 year old can win by finishing.
+Hands-on games for Day 3 of each lesson, for week 8's review-and-play days, and for any time your child asks to play. Each one takes 10 to 15 minutes and uses things you already have at home plus our printables. Most are real games: you take turns, there is a choice to make, and there is a way to finish or win. Your job is to set it up, play as a real player, and ask a question or two [Weisberg et al. 2016]. Nobody is ever "out."
 
 Small cut pieces (tiles, counters, cards) are a choking hazard for younger siblings; keep them in a lidded box out of reach.
 

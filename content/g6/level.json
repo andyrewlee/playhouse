@@ -452,7 +452,7 @@
     {
       "id": "g6-ready-49",
       "prompt": "'Describe the homework data as if you were reporting it: how many observations are there, what was measured, how do you think it was measured, and in what units?'",
-      "lookFor": "12 observations. The time each student spent on homework on one night, in minutes, probably reported or timed by each student. May notice that how it was measured matters: times that people report are often rounded, so most of these end in 0 or 5.",
+      "lookFor": "12 observations. The time each student spent on homework on one night, in minutes, probably reported or timed by each student. May notice that how it was measured matters: times that people report are often rounded, so all of these end in 0 or 5.",
       "ifNotYet": "Go back to unit M13, lesson 5 (Summarizing a data set). Before working with any data set, fill in a card together: how many, what was measured, how, and in what units.",
       "standards": [
         "6.SP.B.5.a",
@@ -841,7 +841,7 @@
     },
     {
       "id": "g6-ready-90",
-      "prompt": "'Write an informative piece that explains how a honeybee colony works as a team, using the texts from English days 1 and 2. Introduce the topic, organize your ideas (for example by kinds of bees, by jobs, or by cause and effect), and use headings. Add a chart, table or diagram where it helps.'",
+      "prompt": "'Write an informative piece that explains how a honeybee colony works as a team, using the texts from English days 1 and 2. Introduce the topic, organize your ideas (for example by kinds of bees, by jobs, or by cause and effect), and use headings. Add a chart, table or diagram where it helps. Aim for about 750 words, enough to fill three typed pages later.'",
       "lookFor": "An introduction that names the topic and previews the main ideas; sections organized by a clear strategy, such as classification (queen, workers and drones) or cause and effect (why bees swarm, shiver or fan), with headings; a chart, table or labeled diagram that adds information.",
       "ifNotYet": "Go back to unit W01, lesson 4 (Introducing and organizing an informative topic). Sort fact cards into piles, give each pile a heading, then decide the order of the piles before writing.",
       "standards": [
@@ -1026,8 +1026,8 @@
     },
     {
       "id": "g6-ready-110",
-      "prompt": "Give this short speech while your child listens: 'Cedar Bend should keep the town pool open until 8 every evening in summer. Last summer, the lifeguards counted more than 100 swimmers after 5 o'clock on 40 of the 70 days the pool was open. Staying open three more hours would cost about $90 a night for two lifeguards, which is less than those swimmers pay to get in. And everybody knows our pool is the best place in the whole county.' Then: 'What is my claim? Which of my claims did I back up with evidence, and which didn't I?'",
-      "lookFor": "The claim: keep the pool open until 8 every evening in summer. Supported: the pool is busy in the evening (the lifeguards' count) and what it would cost ($90 a night). Not supported: that the cost is less than what swimmers pay (no ticket price is given) and that everybody knows it is the best place in the county (an opinion with no evidence).",
+      "prompt": "Give this short speech while your child listens: 'Cedar Bend should keep the town pool open until 8 every evening in summer. Last summer the pool closed at 5 o'clock, and on 40 of the 70 days it was open, the lifeguards counted more than 100 swimmers still there at closing time. Staying open three more hours would cost about $90 a night for two lifeguards, which is less than those swimmers pay to get in. And everybody knows our pool is the best place in the whole county.' Then: 'What is my claim? Which of my claims did I back up with evidence, and which didn't I?'",
+      "lookFor": "The claim: keep the pool open until 8 every evening in summer. Supported: the pool is still busy at closing time (the lifeguards' count) and what it would cost ($90 a night). Not supported: that the cost is less than what swimmers pay (no ticket price is given) and that everybody knows it is the best place in the county (an opinion with no evidence).",
       "ifNotYet": "Go back to unit W03, lesson 4 (Tracing and evaluating an argument). Listen to a short ad or speech together, and hold up a finger for each claim and a thumb for each piece of evidence.",
       "standards": [
         "SL.6.3"
@@ -1307,7 +1307,7 @@
     {
       "id": "g6-ready-140",
       "prompt": "Read the walker's diary together. 'Is the diary a primary or a secondary source? Quote two clues from it. Then quote the sentence of the article that tells why the buses were nearly empty.'",
-      "lookFor": "Primary (written as if by someone who was there, at the time): clues such as \"Walked to the Hendersons' kitchen again this morning\" or \"The buses roll by with hardly a soul in them.\" Article: \"Because so many riders stayed away, the bus company lost most of its passengers.\" Quotes word for word.",
+      "lookFor": "Primary (written as if by someone who was there, at the time): clues such as \"Walked to the Hendersons' kitchen again this morning\" or \"The buses roll by with hardly a soul in them.\" Article: \"Because so many riders stayed away, the bus company lost most of its passengers.\" The sentence about the leaflets that asked Black riders to stay off the buses also fits. Quotes word for word.",
       "ifNotYet": "Go back to unit R03, lesson 1 (Primary and secondary sources) and lesson 6 (Reading a map with a history text). Play Then or Later with sentences from your child's history book, and ask for the exact words that prove each answer.",
       "standards": [
         "RH.6-8.1"

@@ -70,7 +70,7 @@ About 12 minutes.
 
 **Say:** "The thesaurus gives choices, but it can't see your sentence. Pick, then check before you use it. Online, is this a real dictionary, with a publisher's name and example sentences, or mostly ads?"
 
-**Your child:** "Indignant for the unfair call. Exasperated for Mom, bothered again and again. Livid for the coach." A common pick is livid for all three. Ask, "Was Mom extremely angry, or worn down? Which word says worn down?"
+**Your child:** "Indignant for the unfair call. Exasperated for Mom, bothered again and again. Livid for the coach." (Irate or incensed fits the coach too.) A common pick is livid for all three. Ask, "Was Mom extremely angry, or worn down? Which word says worn down?"
 
 ## Day 2: Practice
 
@@ -139,7 +139,7 @@ Encode refuse the verb as 01 (ri-FYOOZ) and the noun as 10 (REF-yoos). Your chil
 
 **You need:** a student dictionary, index cards, a marker and a timer
 
-Write sentences on cards with one tricky word underlined: "The judge will sentence him tomorrow." "Our class will record the concert." "Gold is an element." "The patient's pupils were wide." Players take turns drawing a card. Before the timer starts, the reader announces a bet: 1 minute or 2 minutes. In that time, find the word, say its part of speech and pronunciation, and read the meaning number that fits. Each correct part scores a point, and beating the 1-minute bet doubles the score; missing any part on a 1-minute bet scores nothing. Most points after six cards wins.
+Write a sentence on each of six cards with one tricky word underlined, such as "The judge will sentence him tomorrow." "Our class will record the concert." "Gold is an element." "The patient's pupils were wide." Players take turns drawing a card. Before the timer starts, the reader announces a bet: 1 minute or 2 minutes. In that time, find the word, say its part of speech and pronunciation, and read the meaning number that fits. Each correct part scores a point, and beating the 1-minute bet doubles the score; missing any part on a 1-minute bet scores nothing. Most points after six cards wins.
 
 ### Make a mini glossary (12 min)
 

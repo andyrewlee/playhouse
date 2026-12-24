@@ -11,7 +11,7 @@
   "sessions": 3,
   "materials": [
     "12 dominoes or small boxes that stand on end",
-    "About 22 slips of paper",
+    "About 24 slips of paper",
     "About 1 meter of string, and tape",
     "A map of North America",
     "A die",
@@ -50,12 +50,12 @@
         "instructions_parent": "Put the slips and the passage away first. Take a break after 4 if it feels heavy. In 6, each step should follow from the one before.",
         "items": [
           { "type": "problem", "text": "What is a cause? What is an effect?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "How did horses first come back to America, and how did they spread across the plains?", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "How did horses get to America from Europe, and how did they spread across the plains?", "answer": "lines", "lines": 3 },
           { "type": "problem", "text": "Name two effects that horses had on life on the plains.", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "What did smallpox do to the Mandan towns, and where had it come from?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "What two kinds of evidence showed that Native nations had horses before 1680?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "Finish the chain with two more steps: A town's only bridge washes away. So...", "answer": "lines", "lines": 3 },
-          { "type": "problem", "text": "A big lake is made by a dam. Name one person who might be glad and one who might not, and say why.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "A town closes its main street to cars, so that people can walk and sit there. Name one person who might be glad and one who might not, and say why.", "answer": "lines", "lines": 3 },
           { "type": "problem", "text": "Someone says, \"When the newcomers came, life got better.\" What question would you ask? What would you tell them?", "answer": "lines", "lines": 4 }
         ]
       }
@@ -84,7 +84,7 @@
         "bins": [{ "text": "Cause" }, { "text": "Effect" }],
         "items": [
           { "text": "a boat carried smallpox up the river", "bin": 0 },
-          { "text": "the sickness was new to them", "bin": 0 },
+          { "text": "few people there had ever had the sickness", "bin": 0 },
           { "text": "three nations joined together", "bin": 1 },
           { "text": "some towns stood empty", "bin": 1 }
         ],

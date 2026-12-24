@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Put a real apple, an egg in its carton, an umbrella and a banana on the table. Pull the five vowel cards, 6 consonant cards (2 from your child "not yet" pile) and the vowel picture cards (apple, ant, egg, elephant, octopus, umbrella). Prop up a hand mirror and practice the five motions once yourself.
+Five minutes. Put a real apple, an egg in its carton, an umbrella and a banana on the table. Pull the five vowel cards, 6 consonant cards (2 from your child's "not yet" pile) and the vowel picture cards (apple, ant, egg, elephant, octopus, umbrella). Prop up a hand mirror and practice the five motions once yourself.
 
 ## Questions to ask
 
@@ -90,9 +90,9 @@ Do the vowel dance, then play Vowel freeze (below), then the worksheet. The app 
 **What is on the page (with answers):**
 
 1. Trace each vowel and say its short sound. a e i o u
-2. Circle the pictures that start with /a/, like apple. (pictures: ant, egg, alligator, octopus, apple)
-3. Circle the pictures that start with /e/, like egg. (pictures: elephant, umbrella, egg, ant, elf)
-4. Draw a line from each vowel to a picture that starts with its short sound. (left: a, e, o, u; right: umbrella (picture), octopus (picture), apple (picture), egg (picture))
+2. Circle the pictures that start with /a/, like apple. (pictures: ant, egg, alligator, octopus, apple) Answer: ant, alligator, apple.
+3. Circle the pictures that start with /e/, like egg. (pictures: elephant, umbrella, egg, ant, elf) Answer: elephant, egg, elf.
+4. Draw a line from each vowel to a picture that starts with its short sound. (left: a, e, o, u; right: umbrella (picture), octopus (picture), apple (picture), egg (picture)) Answer: a apple, e egg, o octopus, u umbrella.
 5. Draw something that starts with /a/. Write the letter a.
 
 ## If your child needs more support

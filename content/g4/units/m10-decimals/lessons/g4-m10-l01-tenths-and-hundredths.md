@@ -75,7 +75,7 @@ About 10 minutes.
 
 ## Day 2: Practice
 
-Your child works the printed page with the coins and a small grid beside it. Problems 1 to 5 can be checked on the penny grid: build the tenths, count the pennies.
+Your child works the printed page with the coins and a small grid beside it. Problems 1 to 5 can be checked on the penny grid: put a dime at the top of each column you need, then count the squares under the dimes by 10s.
 
 1. 1/10 = ?/100
 2. 4/10 = ?/100
@@ -123,7 +123,7 @@ Label one card "tenths" and stand it by the cup: the cup is the variable. Your c
 - **Changing only the bottom number (5/10 = 5/100).** Put 5 dimes beside 5 pennies and ask "Same money?" Every tenth splits into 10, so the shaded pieces become 10 times as many too.
 - **Thinking 30/100 is more than 3/10 because 30 is bigger.** Fill 3 columns of the big grid with pennies and lay 3 dimes on top of them: they cover the same columns. Bigger count, smaller pieces.
 - **Losing track of the whole.** Ask "Out of what?" before every fraction. On this grid the whole is always the dollar.
-- **Dropping the leftovers when renaming 45/100 as tenths (45/100 = 4/10).** Trade 45 pennies at the table: 4 dimes, and 5 pennies stay behind. Not every number of hundredths is a whole number of tenths.
+- **Dropping the leftovers when renaming 25/100 as tenths (25/100 = 2/10).** Trade 25 pennies at the table: 2 dimes, and 5 pennies stay behind. Not every number of hundredths is a whole number of tenths.
 
 ## Quick check
 
@@ -133,7 +133,7 @@ Label one card "tenths" and stand it by the cup: the cup is the variable. Your c
 4. "A chocolate bar is 10 rows of 10 tiny squares. Is 2 rows the same as 2 tiny squares? Why?" **Answer:** No: 2 rows are 2/10 of the bar, which is 20 tiny squares or 20/100, and 2 tiny squares are only 2/100
 5. Bonus: "What is 3/4 of a dollar in hundredths?" **Answer:** 75/100
 
-**Mastery:** 3 of 4 correct, each with a grid, coins or the multiplying as the reason. If not yet, fill the penny grid again with 4 and then 6 columns, writing both fractions each time.
+**Mastery:** 3 of 4 correct, each with a grid, coins or the multiplying as the reason. If not yet, fill the penny grid again with 2 and then 3 columns, writing both fractions each time.
 
 ## Hands-on activities
 

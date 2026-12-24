@@ -12,8 +12,8 @@ Your child will name the four sentence types by counting clauses: simple (one in
 
 About 10 minutes.
 
-- LEGO or other building bricks in two sizes: four long bricks and three short ones. A long brick is an independent clause; a short brick is a dependent clause. No bricks? Cut long and short rectangles from cereal-box cardboard.
-- Masking tape and a marker. Put a strip of tape on each brick and write on it. Long bricks: "we swam", "we ate lunch", "the fog rolled in", "the keeper lit the lamp". Short bricks: "after we swam", "when the fog rolled in", "because the fog was thick".
+- LEGO or other building bricks in two sizes: five long bricks and three short ones. A long brick is an independent clause; a short brick is a dependent clause. No bricks? Cut long and short rectangles from cereal-box cardboard.
+- Masking tape and a marker. Put a strip of tape on each brick and write on it. Long bricks: "we swam", "we ate lunch", "the fog rolled in", "the keeper lit the lamp", "we watched from the beach". Short bricks: "after we swam", "when the fog rolled in", "because the fog was thick".
 - Twelve joiner cards (index cards): and, but, or, so, yet, because, although, when, if, until, since, after. On the back of each, write what it shows: adds, contrast, choice, result, cause, in spite of, time, condition.
 - On lined paper, write the four hook sentences from Step 1 and the snow-day facts from Step 5.
 - A pencil and two highlighters.
@@ -46,7 +46,7 @@ About 10 minutes.
 
 ### Step 3. Name: four builds, four names (7 min)
 
-**Do:** Your child sketches each build on paper as boxes, long boxes and short boxes, and writes the name under it: one long box is simple; two or more long boxes are compound; one long box with a short one is complex; two long boxes with a short one is compound-complex. Then they build and name two more from the lighthouse bricks: "When the fog rolled in, the keeper lit the lamp." and "Because the fog was thick, the keeper lit the lamp, and we watched from the beach." (Write "we watched from the beach" on a spare long brick.)
+**Do:** Your child sketches each build on paper as boxes, long boxes and short boxes, and writes the name under it: one long box is simple; two or more long boxes are compound; one long box with a short one is complex; two long boxes with a short one is compound-complex. Then they build and name two more from the lighthouse bricks: "When the fog rolled in, the keeper lit the lamp." and "Because the fog was thick, the keeper lit the lamp, and we watched from the beach."
 
 **Say:** "Name it from the bricks, not from how long it sounds. Count long, count short, then name."
 
@@ -73,7 +73,7 @@ Then write two versions with although: "Although we won the game, we were exhaus
 
 **Say:** "Your cousin has never had a snow day. Which fact should be the main idea in each sentence?"
 
-**Your child:** Answers vary, such as "Snow fell all night. Because the buses couldn't run, school closed, and Dmitri built a snow fort. Dmitri's little sister knocked it down." If every sentence starts with because, have them read it aloud and hear the sameness, then try one short simple sentence for punch.
+**Your child:** Answers vary, such as "Snow fell all night, and the buses couldn't run (compound). School closed (simple). Because there was no school, Dmitri built a snow fort (complex). It was the best fort on the street, but when Dmitri's little sister ran outside, she knocked it down (compound-complex)." If every sentence starts with because, have them read it aloud and hear the sameness, then try one short simple sentence for punch.
 
 ## Day 2: Practice
 

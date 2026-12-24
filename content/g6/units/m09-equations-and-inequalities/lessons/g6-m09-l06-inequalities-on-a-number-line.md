@@ -13,7 +13,7 @@ An equation like x + 3 = 10 usually has one solution. Many real rules don't work
 About 10 minutes.
 
 - A tape measure and masking tape. Stick a strip of tape across a doorframe exactly 48 inches from the floor and write "48 in" on it.
-- A masking tape number line on the floor from -5 to 10, one big step between whole numbers (or a long paper strip on the table).
+- A masking tape number line on the floor from -5 to 10, about 30 cm (a foot) between whole numbers (or a long paper strip on the table).
 - A coin and a bottle cap. The bottle cap, open side up, is an open circle; the coin is a filled circle.
 - Four cards: "Riders must be taller than 48 inches"; "Below -2 degrees, the pipes can freeze"; "At least 12 points wins a prize"; "At most 12 people in the elevator".
 - Paper, a ruler and a pencil.
@@ -72,7 +72,7 @@ About 10 minutes.
 
 ### Step 5. Fill: at least and at most (8 min)
 
-**Do:** Show the prize card, then the elevator card.
+**Do:** On paper, your child draws a number line from 0 to 20. Show the prize card, then the elevator card.
 
 **Say:** "Is 12 points enough for a prize? So is 12 a solution? How should the picture show that?"
 

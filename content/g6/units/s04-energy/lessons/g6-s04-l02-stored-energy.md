@@ -180,7 +180,7 @@ Pictures from the first two days go in the folder. In each answer, look for wher
 
 ### Energy Bank (15 min)
 
-**You need:** 20 beans, a die, three bowls marked *Stored*, *Moving* and *Lost to warmth*
+**You need:** 20 beans, a die, and for each player a sheet of paper with three circles marked *Stored*, *Moving* and *Lost to warmth*
 
 You're each running a roller coaster on 10 beans, which all begin in Stored. On your turn, choose *drop* or *climb*, and how many beans to move (up to 4): a drop moves them from Stored to Moving, and a climb moves them back. You score a point for every bean that you moved. Then roll the die. If it shows the number that you moved or less, friction takes half of those beans (rounded up) to Lost. The ride ends when one player has 3 beans or fewer outside Lost. Each bean that you still have there scores 3 more. So is it better to go big or to go gently? The most points wins, and each player's beans must always add up to 10.
 

@@ -15,7 +15,7 @@ About 10 minutes.
 - Cut three small cards from an index card, each exactly 1 inch wide and about 3 inches tall. Check the width with the ruler. These are the inch cards.
 - Make a paper ruler: on a strip of thin card about 7 inches long, use a real ruler to draw long lines at 0 to 6 inches and number them, medium lines at every half inch and short lines at every quarter inch. Leave the lines uncolored.
 - Colored pencils in 3 colors.
-- On paper, draw four lines with the real ruler and label them only with letters: A 2 1/2 inches, B 4 1/4 inches, C 3 3/4 inches, D 1 3/4 inches.
+- On paper, draw four lines with the real ruler and label them only with letters: A 1 1/2 inches, B 3 1/4 inches, C 2 3/4 inches, D 5 3/4 inches.
 - One crayon or pencil that is not a whole number of inches long (most crayons are about 3 1/2 inches), plus 2 or 3 other small things: a spoon, a toy car, a leaf.
 
 ## Questions to ask
@@ -58,9 +58,9 @@ About 10 minutes.
 
 **Do:** Your child measures line A to the nearest half inch, then lines B, C and D to the nearest quarter inch, with the paper ruler. They put the 0 mark exactly at one end, hold the ruler still and look straight down at the other end. They write each length with the word inches.
 
-**Say:** "Start at 0, not at the edge of the ruler. Line B goes past 4. How many quarter hops past 4?"
+**Say:** "Start at 0, not at the edge of the ruler. Line B goes past 3. How many quarter hops past 3?"
 
-**Your child:** "A is 2 1/2 inches. B is 4 1/4. C is 3 3/4. D is 1 3/4." A common slip is reading C as 4 3/4, naming the next whole inch. Ask "Which whole inch did the line pass last?" and have them say that first.
+**Your child:** "A is 1 1/2 inches. B is 3 1/4. C is 2 3/4. D is 5 3/4." A common slip is reading C as 3 3/4, naming the next whole inch. Ask "Which whole inch did the line pass last?" and have them say that first.
 
 ### Step 5. Settle it: back to the crayon (6 min)
 

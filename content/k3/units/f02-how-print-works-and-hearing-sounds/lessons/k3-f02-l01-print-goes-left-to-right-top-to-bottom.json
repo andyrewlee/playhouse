@@ -73,7 +73,7 @@
     "worksheets": [
       {
         "title": "Left to Right",
-        "instructions_parent": "Before your child starts, put a green dot at the left of each row and line. For the matching row, they start at each picture on the left and draw a line across to the same picture on the right. For the short poem, read it aloud slowly while they sweep their finger under each line, starting at the green dot, and swooshes back at the end. On the writing lines, they draw a row of small circles from left to right, like reading.",
+        "instructions_parent": "Before your child starts, put a green dot at the left of each row and line. For the matching row, they start at each picture on the left and draw a line across to the same picture on the right. For the short poem, read it aloud slowly while they sweep their finger under each line, starting at the green dot, and swoosh back at the end. On the writing lines, they draw a row of small circles from left to right, like reading.",
         "items": [
           {
             "type": "match-lines",
@@ -212,7 +212,7 @@
       {
         "type": "done",
         "say": "You did it! Now let's play away from the screen.",
-        "offscreen": "Be the pointer: Your child uses the 'magic wand' to point under the words while you read, showing where to start, which way to go and when to swoosh back."
+        "offscreen": "Be the pointer: Your child uses a 'magic wand' (a pencil or a wooden spoon) to point under the words while you read, showing where to start, which way to go and when to swoosh back."
       }
     ]
   }

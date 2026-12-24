@@ -65,7 +65,7 @@ Kindergarten asks children to tell whether one group is greater than, less than 
 - **Ask, don't tell:** "What do you think will happen when every dog gets a bone?" and "How do you know there are fewer bones?" Then spread 3 bones far apart beside 5 bunched dogs and say "More bones! Their line is longer." Ask "Is that right?"
 - **If your child is stuck:** "Give each dog one bone. Is any dog left over?" Then "Who has a partner and who doesn't?" Match one round hand over hand, then let your child serve the next.
 - **When they get it right:** "You matched. Can you count them to check?" Then at dinner: "Are there more forks or more plates? How do you know?"
-- **Come back to it:** In a day or two, at snack time, give your child 3 grapes and yourself 5: "Who has more?" Later, compare two towers of blocks without any lesson around it.
+- **Come back to it:** In a day or two, at snack time, give your child 3 crackers and yourself 5: "Who has more?" Later, compare two towers of blocks without any lesson around it.
 
 ## Day 2: practice in a new format
 
@@ -74,7 +74,7 @@ Kindergarten asks children to tell whether one group is greater than, less than 
 **Part 1: Tall Towers (4 minutes).** Use blocks that are all the same size.
 1. You build a tower of 5. Your child builds a tower of 3.
 2. **Say:** "Stand them side by side. Which tower has more blocks? How do you know?" **Listen for:** "It's taller" or "we can count." **Say:** "When the blocks are the same size, the taller tower has more. Count to check."
-3. **Say:** "Make your tower the same as mine." **Watch for:** adding 2. **Say:** "How many did you add?" Do 3 more rounds with towers up to 8.
+3. **Say:** "Make your tower the same as mine." **Watch for:** adding 2. **Say:** "How many did you add?" Do 3 more rounds with towers up to 7.
 
 **Part 2: Top Dog card game (5 minutes).**
 1. Mix dice dot cards 1 to 6 (two sets if you have them, or add numeral cards 1 to 6) and split them into two face-down piles.

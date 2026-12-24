@@ -95,7 +95,7 @@ On day 2, play Vowel Twins Memory (below) first, then do the printable page. The
 2. Picture: pin, 3 sound boxes (p-i-n)
 3. Picture: fin, 3 sound boxes (f-i-n)
 4. Read each word. Draw a line to its picture. (left: fan, fin, bat, pig; right: pig (picture), fan (picture), bat (picture), fin (picture))
-5. Cut out the words. Read each one. Glue it under a or i. (groups: a / i; cards: sat, sit, tap, tip, ham, him)
+5. Cut out the words. Read each one. Glue it under a or i. (groups: a / i; cards: sat, sit, tap, tip, ham, him) Answer: a: sat, tap, ham. i: sit, tip, him.
 
 ## If your child needs more support
 
@@ -121,7 +121,7 @@ Your child tells the helper (you) what to put on the shopping list, one word at 
 
 > **Say:** “Beep. I'm a shopping helper. I wrote down what I heard. Read my list. Is that what you asked for? Which letter did I get wrong? What could happen if nobody checked?”
 
-**Look for:** Your child reads what the helper wrote, not what they asked for, find the wrong middle letter in pan, him and bit, and say fan is right.
+**Look for:** Your child reads what the helper wrote, not what they asked for, finds the wrong middle letter in pan, him and bit, and says fan is right.
 
 ## Common mistakes and fixes
 
@@ -133,7 +133,7 @@ Your child tells the helper (you) what to put on the shopping list, one word at 
 
 ## Check for understanding
 
-- **How:** On day 2, show your child's 3 twin pairs they haven't seen today (ham/him, tap/tip, bag/big). They read both words and point to the different letter.
+- **How:** On day 2, show your child 3 twin pairs in a new order (ham/him, tap/tip, bag/big). They read both words and point to the different letter.
 - **Look for:** Your child reads both words correctly and names or points to the vowel as the difference.
 - **Mastery:** 3 of 3 pairs read correctly, with the difference identified.
 - **If not yet:** Repeat the chin/nose game and twin cards with pictures for another day, then try again.

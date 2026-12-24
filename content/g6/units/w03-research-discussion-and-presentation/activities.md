@@ -52,7 +52,7 @@ Pick a friendly family question, such as "Should we have a family game night eve
 
 **Standards:** SL.6.2, SL.6.5, SL.6.4
 
-**You need:** paper, colored pencils, a pencil, a family question to count, such as "How many minutes does each of us spend outside each day?" or "How many stars can we see in Orion from our yard each night?"
+**You need:** paper, colored pencils, a pencil, a family question to count, such as "How many minutes does each of us spend outside each day?" or "How many stars can we see in one patch of sky from our yard each night?"
 
 Your child collects data for a week, then makes it into three formats: a table, a picture or graph, and a short report written out to read aloud, each on its own sheet. The game: shuffle the three sheets face down. On each turn, a family member draws one, studies it for 30 seconds and says the finding in one sentence. Before each turn, your child bets 1, 2 or 3 points that this format will get the main idea across. A right bet wins the points and a wrong bet loses them. After three turns, your child wins with 4 points or more; otherwise the family wins. Your child then explains which format worked best and why. Then your child gives a 2 minute presentation of the findings, showing each format at the moment it helps most, and the family decides what to change based on the data.
 

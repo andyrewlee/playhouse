@@ -28,17 +28,17 @@
   "checks": [
     {
       "id": "g3-m07-l02-c1",
-      "prompt": "Say: 'A soccer game started at 2:45 and ended at 3:20. Draw a number line and show how many minutes the game lasted.'",
-      "lookFor": "A hop of 15 minutes from 2:45 to 3:00 and a hop of 20 minutes from 3:00 to 3:20, added to 35 minutes.",
-      "ifNotYet": "Move the long hand on the paper clock from 2:45 to 3:00, counting by 5s, then on to 3:20. Draw the hops after each move. Do one interval a day this way for a week, then ask again.",
+      "prompt": "Say: 'A soccer game started at 5:35 and ended at 6:15. Draw a number line and show how many minutes the game lasted.'",
+      "lookFor": "A hop of 25 minutes from 5:35 to 6:00 and a hop of 15 minutes from 6:00 to 6:15, added to 40 minutes.",
+      "ifNotYet": "Move the long hand on the paper clock from 5:35 to 6:00, counting by 5s, then on to 6:15. Draw the hops after each move. Do one interval a day this way for a week, then ask again.",
       "standards": ["3.MD.A.1"],
       "milestone": "All checks right on one day, each with a number line."
     },
     {
       "id": "g3-m07-l02-c2",
-      "prompt": "Say: 'Bath time went from 7:12 to 7:41. How many minutes was that?'",
-      "lookFor": "29 minutes, by hops such as 7:12 to 7:40 (28) and 7:40 to 7:41 (1), or 7:12 to 7:15 (3), to 7:40 (25), to 7:41 (1).",
-      "ifNotYet": "Practice hopping to the next five-minute time first (7:12 to 7:15 is 3 minutes) with the paper clock beside the number line, then ask with a new pair of times.",
+      "prompt": "Say: 'A drive to the store went from 6:13 to 6:52. How many minutes was that?'",
+      "lookFor": "39 minutes, by hops such as 6:13 to 6:50 (37) and 6:50 to 6:52 (2), or 6:13 to 6:15 (2), to 6:50 (35), to 6:52 (2).",
+      "ifNotYet": "Practice hopping to the next five-minute time first (6:13 to 6:15 is 2 minutes) with the paper clock beside the number line, then ask with a new pair of times.",
       "standards": ["3.MD.A.1"],
       "milestone": "All checks right on one day, each with a number line."
     },
@@ -112,13 +112,10 @@
       },
       {
         "type": "choose",
-        "say": "Lunch began at 11:52 and ended at 12:21. How many minutes was lunch?",
+        "say": "Lunch began at 11:48 and ended at 12:17. How many minutes was lunch?",
         "options": [{"numeral": 31}, {"numeral": 29}, {"numeral": 69}],
         "answer": 1,
-        "hints": [
-          "Hop from 11:52 to 12:00. How many minutes is that?",
-          "That hop is 8 minutes. From 12:00 to 12:21 is 21 more. Add the hops."
-        ]
+        "hints": ["Hop from 11:48 to 12:00. How many minutes is that?", "That hop is 12 minutes. From 12:00 to 12:17 is 17 more. Add the hops."]
       },
       {
         "type": "choose",

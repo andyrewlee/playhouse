@@ -11,7 +11,7 @@ This check covers: **RF.K.1d** (Recognize and name all upper- and lowercase lett
 
 ## Unit check: How to run it
 
-- Hide the letter cards around the room before you start. Your child finds a card, brings it back, and that's their next question.
+- Before you start, hide the letter cards you need for one item at a time (item 01 first). Your child finds a card, brings it back and answers it, until that item is done. The items without letter cards are the rests in between.
 - You do not need to test all 26 letters today. Write any letters your child misses on the record sheet; the readiness check covers them all at the end of the year.
 - Pick a time when your child is rested and fed, such as mid-morning. Sit side by side, not across a table, so it feels like playing together.
 - Call it a game, never a test. Say: 'I want to see all the things you've learned. Let's play!'
@@ -54,7 +54,6 @@ Tick the score as you go.
 - *You need:* 10 lowercase cards
 - *Your child:* Names lowercase letters, including the look-alikes.
 - *Answer:* b, d, p, q, g, a, e, l, n, y.
-- *App option:* a `match` activity ('Match the big letter to its little letter.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Names 9 or 10.
   - ☐ **1**: Names 7 or 8 (b/d mix-ups are common).
@@ -98,7 +97,6 @@ Tick the score as you go.
 - *You need:* picture cards
 - *Your child:* Matches a short vowel sound to a picture.
 - *Answer:* Octopus; apple.
-- *App option:* a `listen-and-choose` activity ('Which one starts with this sound?'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Both right.
   - ☐ **1**: One right.
@@ -213,8 +211,8 @@ Tick the score as you go.
 
 **RF.K.3b** (Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%).)
 - Revisit: k3-f01-l03
-- Build and read words with letter tiles (k3-pr-letter-tiles), vowels in red; change only the vowel.
-- Read word cards (k3-pr-word-cards) for the vowel that's wobbly, then match them to picture cards.
+- Vowel dance and Vowel freeze (lesson 3): say a short vowel sound, your child does its motion and points to its card.
+- Picture sort: put the apple, ant, egg, elephant, octopus and umbrella cards by the vowel each one starts with.
 - Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.
 
 **RF.K.2a** (Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%).)

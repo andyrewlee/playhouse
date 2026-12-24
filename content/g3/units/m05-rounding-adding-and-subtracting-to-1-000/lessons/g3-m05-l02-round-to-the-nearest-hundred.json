@@ -34,9 +34,9 @@
   "checks": [
     {
       "id": "g3-m05-l02-c1",
-      "prompt": "Say: 'Round 563 to the nearest hundred. Now round it to the nearest ten. Why are the two answers different?'",
-      "lookFor": "600 and 560. Your child explains that to the nearest hundred, 563 sits between 500 and 600 and is past 550, and to the nearest ten it sits between 560 and 570 and is before 565.",
-      "ifNotYet": "Draw two lines for the same number, one from 500 to 600 by tens and one from 560 to 570 by ones. Place 563 on both. Do one number a day this way for a week.",
+      "prompt": "Say: 'Round 437 to the nearest hundred. Now round it to the nearest ten. Why are the two answers different?'",
+      "lookFor": "400 and 440. Your child explains that to the nearest hundred, 437 sits between 400 and 500 and is before 450, and to the nearest ten it sits between 430 and 440 and is past 435.",
+      "ifNotYet": "Draw two lines for the same number, one from 400 to 500 by tens and one from 430 to 440 by ones. Place 437 on both. Do one number a day this way for a week.",
       "standards": ["3.NBT.A.1"],
       "milestone": "All checks right on one day, with a reason for each."
     },
@@ -88,67 +88,49 @@
       },
       {
         "type": "choose",
-        "say": "682 sits between which two hundreds?",
-        "options": [{"text": "600 and 700"}, {"text": "680 and 690"}, {"text": "700 and 800"}],
+        "say": "276 sits between which two hundreds?",
+        "options": [{"text": "200 and 300"}, {"text": "270 and 280"}, {"text": "300 and 400"}],
         "answer": 0,
-        "hints": [
-          "Hundreds end in 00. Look at the hundreds digit of 682. What hundred does it start at?",
-          "682 is 6 hundreds and some more. What is 6 hundreds? What is one more hundred?"
-        ]
+        "hints": ["Hundreds end in 00. Look at the hundreds digit of 276. What hundred does it start at?", "276 is 2 hundreds and some more. What is 2 hundreds? What is one more hundred?"]
       },
       {
         "type": "number-line",
-        "say": "Which number is halfway between 600 and 700?",
-        "from": 600,
-        "to": 700,
+        "say": "Which number is halfway between 200 and 300?",
+        "from": 200,
+        "to": 300,
         "step": 10,
-        "missing": [650],
-        "options": [640, 650, 660],
-        "hints": [
-          "Count the jumps of 10 from 600 to 700. How many jumps?",
-          "Halfway is the same number of jumps from each end. Take 5 jumps of 10 from 600."
-        ]
+        "missing": [250],
+        "options": [240, 250, 260],
+        "hints": ["Count the jumps of 10 from 200 to 300. How many jumps?", "Halfway is the same number of jumps from each end. Take 5 jumps of 10 from 200."]
       },
       {
         "type": "choose",
-        "say": "Round 682 to the nearest hundred.",
-        "options": [{"text": "600"}, {"text": "680"}, {"text": "700"}],
+        "say": "Round 276 to the nearest hundred.",
+        "options": [{"text": "200"}, {"text": "280"}, {"text": "300"}],
         "answer": 2,
-        "hints": [
-          "682 is between 600 and the next hundred. Is it past the halfway point, 650?",
-          "We are rounding to a hundred, so the answer ends in 00. Which hundred is closer?"
-        ],
-        "praise": "682 is past 650, so it rounds up."
+        "hints": ["276 is between 200 and the next hundred. Is it past the halfway point, 250?", "We are rounding to a hundred, so the answer ends in 00. Which hundred is closer?"],
+        "praise": "276 is past 250, so it rounds up."
       },
       {
         "type": "choose",
-        "say": "Round 849 to the nearest hundred.",
-        "options": [{"text": "900"}, {"text": "800"}, {"text": "850"}],
+        "say": "Round 641 to the nearest hundred.",
+        "options": [{"text": "700"}, {"text": "600"}, {"text": "650"}],
         "answer": 1,
-        "hints": [
-          "849 is between 800 and 900. Where is the halfway point?",
-          "Is 849 before or past 850?"
-        ]
+        "hints": ["641 is between 600 and 700. Where is the halfway point?", "Is 641 before or past 650?"]
       },
       {
         "type": "choose",
-        "say": "Round 951 to the nearest hundred.",
-        "options": [{"text": "900"}, {"text": "1,000"}, {"text": "950"}],
+        "say": "Round 987 to the nearest hundred.",
+        "options": [{"text": "900"}, {"text": "1,000"}, {"text": "990"}],
         "answer": 1,
-        "hints": [
-          "951 is between 900 and the next hundred. What comes after 9 hundreds?",
-          "Halfway between 900 and the next hundred is 950. Is 951 before or past it?"
-        ]
+        "hints": ["987 is between 900 and the next hundred. What comes after 9 hundreds?", "Halfway between 900 and the next hundred is 950. Is 987 before or past it?"]
       },
       {
         "type": "choose",
-        "say": "Ana rounded 449 to the nearest hundred and got 500. Is Ana right?",
-        "options": [{"text": "No, 449 rounds to 400"}, {"text": "Yes, Ana is right"}],
+        "say": "Ana rounded 648 to the nearest hundred and got 700. Is Ana right?",
+        "options": [{"text": "No, 648 rounds to 600"}, {"text": "Yes, Ana is right"}],
         "answer": 0,
-        "hints": [
-          "449 is between 400 and 500. Is it more than 450 or less?",
-          "Ana rounded to 450 first and then rounded again. Look at the whole number 449 instead."
-        ]
+        "hints": ["648 is between 600 and 700. Is it more than 650 or less?", "Ana rounded to 650 first and then rounded again. Look at the whole number 648 instead."]
       },
       {
         "type": "sort",

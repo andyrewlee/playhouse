@@ -5,9 +5,7 @@
   "strand": "math",
   "domain": "Math",
   "week": 27,
-  "standards": [
-    "K.CC.A.2"
-  ],
+  "standards": ["K.CC.A.2"],
   "objective": "Given any number up to about 90, your child starts counting from that number (not from 1) and counts forward correctly, including across a decade change.",
   "objectiveChild": "I can start counting at any number and keep going.",
   "durationMin": 15,
@@ -16,7 +14,7 @@
     "A paper bag",
     "A marker",
     "About 30 crackers or small blocks",
-    "Number cards 5 to 20",
+    "Number cards 5 to 16",
     "Number line 0 to 20",
     "Hundred chart",
     "Number path board game (1 to 20)",
@@ -31,14 +29,8 @@
     "k3-pr-number-path-game"
   ],
   "vocabulary": [
-    {
-      "word": "start",
-      "meaning": "The number we begin on."
-    },
-    {
-      "word": "count on",
-      "meaning": "Keep counting forward from a number, without going back to 1."
-    }
+    {"word": "start", "meaning": "The number we begin on."},
+    {"word": "count on", "meaning": "Keep counting forward from a number, without going back to 1."}
   ],
   "checks": [
     {
@@ -46,9 +38,7 @@
       "prompt": "'Start at 5 and count to 10.'",
       "lookFor": "5, 6, 7, 8, 9, 10 (starting at 5)",
       "ifNotYet": "Play Caller's Choice Count every day for a few more days, starting with numbers under 10.",
-      "standards": [
-        "K.CC.A.2"
-      ],
+      "standards": ["K.CC.A.2"],
       "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction. Your child must start at the given number, not at 1."
     },
     {
@@ -56,9 +46,7 @@
       "prompt": "'Start at 17 and count to 23.'",
       "lookFor": "17, 18, 19, 20, 21, 22, 23",
       "ifNotYet": "Play Caller's Choice Count every day for a few more days, starting with numbers under 10.",
-      "standards": [
-        "K.CC.A.2"
-      ],
+      "standards": ["K.CC.A.2"],
       "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction. Your child must start at the given number, not at 1."
     },
     {
@@ -66,9 +54,7 @@
       "prompt": "'Start at 48 and count to 53.'",
       "lookFor": "48, 49, 50, 51, 52, 53",
       "ifNotYet": "Play Caller's Choice Count every day for a few more days, starting with numbers under 10.",
-      "standards": [
-        "K.CC.A.2"
-      ],
+      "standards": ["K.CC.A.2"],
       "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction. Your child must start at the given number, not at 1."
     },
     {
@@ -76,15 +62,11 @@
       "prompt": "Put 7 in a bag and 2 beside it. 'How many in all?'",
       "lookFor": "9, by counting on from 7",
       "ifNotYet": "Play Caller's Choice Count every day for a few more days, starting with numbers under 10.",
-      "standards": [
-        "K.CC.A.2"
-      ],
+      "standards": ["K.CC.A.2"],
       "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction. Your child must start at the given number, not at 1."
     }
   ],
-  "printablePdfs": [
-    "printables/lessons/k3-m08-l05.pdf"
-  ],
+  "printablePdfs": ["printables/lessons/k3-m08-l05.pdf"],
   "printableSpec": {
     "worksheets": [
       {
@@ -93,32 +75,17 @@
         "items": [
           {
             "type": "missing-number",
-            "sequence": [
-              8,
-              9,
-              null,
-              11
-            ],
+            "sequence": [8, 9, null, 11],
             "prompt": "Start at 8. Count on. Write the missing number."
           },
           {
             "type": "missing-number",
-            "sequence": [
-              16,
-              17,
-              18,
-              null
-            ],
+            "sequence": [16, 17, 18, null],
             "prompt": "Start at 16. Count on. Write the missing number."
           },
           {
             "type": "missing-number",
-            "sequence": [
-              42,
-              null,
-              44,
-              45
-            ],
+            "sequence": [42, null, 44, 45],
             "prompt": "Start at 42. Count on. Write the missing number."
           },
           {
@@ -148,17 +115,11 @@
         "say": "Start where the frog is. Count on. Where does it land? Start on 7. Hop 3 forward.",
         "from": 0,
         "to": 20,
-        "missing": [
-          10
-        ],
-        "options": [
-          9,
-          10,
-          11
-        ],
+        "missing": [10],
+        "options": [9, 10, 11],
         "hints": [
           "Put your finger on 7. Don't count 7 again. Hop forward one space at a time. How many hops will you make?",
-          "Count the hops out loud as you go: one, two... Which number are you on after 3 hops?"
+          "Say each number you land on, and put up one finger for each hop. Which number are you on after 3 hops?"
         ]
       },
       {
@@ -166,17 +127,11 @@
         "say": "Start on 12. Hop 4 forward.",
         "from": 0,
         "to": 20,
-        "missing": [
-          16
-        ],
-        "options": [
-          15,
-          16,
-          17
-        ],
+        "missing": [16],
+        "options": [15, 16, 17],
         "hints": [
           "Put your finger on 12. Don't count 12 again. Hop forward one space at a time. How many hops will you make?",
-          "Count the hops out loud as you go: one, two... Which number are you on after 4 hops?"
+          "Say each number you land on, and put up one finger for each hop. Which number are you on after 4 hops?"
         ]
       },
       {
@@ -184,17 +139,11 @@
         "say": "Start on 28. Hop 3 forward.",
         "from": 20,
         "to": 40,
-        "missing": [
-          31
-        ],
-        "options": [
-          30,
-          31,
-          32
-        ],
+        "missing": [31],
+        "options": [30, 31, 32],
         "hints": [
           "Put your finger on 28. Don't count 28 again. Hop forward one space at a time. How many hops will you make?",
-          "Count the hops out loud as you go: one, two... Which number are you on after 3 hops?"
+          "Say each number you land on, and put up one finger for each hop. Which number are you on after 3 hops?"
         ]
       },
       {
@@ -202,17 +151,11 @@
         "say": "Start on 56. Hop 5 forward.",
         "from": 50,
         "to": 70,
-        "missing": [
-          61
-        ],
-        "options": [
-          60,
-          61,
-          62
-        ],
+        "missing": [61],
+        "options": [60, 61, 62],
         "hints": [
           "Put your finger on 56. Don't count 56 again. Hop forward one space at a time. How many hops will you make?",
-          "Count the hops out loud as you go: one, two... Which number are you on after 5 hops?"
+          "Say each number you land on, and put up one finger for each hop. Which number are you on after 5 hops?"
         ]
       },
       {
@@ -220,14 +163,8 @@
         "say": "Start at the first number and count on. What's missing?",
         "from": 14,
         "to": 17,
-        "missing": [
-          17
-        ],
-        "options": [
-          16,
-          17,
-          18
-        ],
+        "missing": [17],
+        "options": [16, 17, 18],
         "hints": [
           "Point to each number and count along out loud. What do you say in the gap?",
           "What comes just after 16? Say 16, then the next number."
@@ -238,14 +175,8 @@
         "say": "Start at the first number and count on. What's missing?",
         "from": 33,
         "to": 36,
-        "missing": [
-          35
-        ],
-        "options": [
-          34,
-          35,
-          36
-        ],
+        "missing": [35],
+        "options": [34, 35, 36],
         "hints": [
           "Point to each number and count along out loud. What do you say in the gap?",
           "What comes just after 34? Say 34, then the next number."
@@ -256,14 +187,8 @@
         "say": "Start at the first number and count on. What's missing?",
         "from": 59,
         "to": 62,
-        "missing": [
-          60
-        ],
-        "options": [
-          59,
-          60,
-          61
-        ],
+        "missing": [60],
+        "options": [59, 60, 61],
         "hints": [
           "Point to each number and count along out loud. What do you say in the gap?",
           "What comes just after 59? Say 59, then the next number."
@@ -274,14 +199,8 @@
         "say": "Start at the first number and count on. What's missing?",
         "from": 85,
         "to": 88,
-        "missing": [
-          88
-        ],
-        "options": [
-          87,
-          88,
-          89
-        ],
+        "missing": [88],
+        "options": [87, 88, 89],
         "hints": [
           "Point to each number and count along out loud. What do you say in the gap?",
           "What comes just after 87? Say 87, then the next number."
@@ -293,11 +212,7 @@
         "a": 6,
         "b": 2,
         "op": "+",
-        "options": [
-          7,
-          8,
-          9
-        ],
+        "options": [7, 8, 9],
         "answer": 8,
         "picture": "apple",
         "hints": [
@@ -311,16 +226,12 @@
         "a": 9,
         "b": 3,
         "op": "+",
-        "options": [
-          11,
-          12,
-          13
-        ],
+        "options": [11, 12, 13],
         "answer": 12,
         "picture": "bird",
         "hints": [
-          "Count the pictures. How many are in the first group? Hold up 9 fingers.",
-          "Now put up 3 more and count on from 9. How many fingers are up?"
+          "There are 9 already, so say nine. Put up one finger for each new bird. What do you say after nine?",
+          "Stop when 3 fingers are up. What number did you say on the last one?"
         ]
       },
       {
@@ -329,11 +240,7 @@
         "a": 10,
         "b": 4,
         "op": "+",
-        "options": [
-          13,
-          14,
-          15
-        ],
+        "options": [13, 14, 15],
         "answer": 14,
         "picture": "frog",
         "hints": [

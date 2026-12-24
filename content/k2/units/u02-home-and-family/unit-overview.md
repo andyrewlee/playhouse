@@ -158,7 +158,7 @@ CROWD prompts for our story: "Four spoons for four ___" (Completion); "What did 
 
 ## Materials for the whole unit
 
-**Printables** (from `k2/manipulatives/`; print once and keep in labeled zip bags):
+**Cards to print** (they are on this unit's page; print once and keep in labeled zip bags):
 - `rhyme-cards` (6 home pairs: cat/hat, can/fan, dish/fish, mouse/house, sock/clock, bee/tree)
 - `letter-cards` (P p I i N n C c, plus M m S s A a T t from Unit 1) and `alphabet-chart`
 - `picture-cards` (p, i, n and c sets; skip the "net" and "pan" pictures, which look like a soccer goal and a fried egg)
@@ -167,7 +167,7 @@ CROWD prompts for our story: "Four spoons for four ___" (Completion); "What did 
 - `race-board` (1-10 board and spinner) for Number Race
 - `shape-cards` (including the tilted, skinny and "not" cards), `sort-mats`
 - `pattern-tiles` (red and blue circles, yellow squares, green triangles, purple hearts, orange stars)
-- Each lesson's printable student page (in `k2/printables/u02/`)
+- The lesson pages: each lesson has one to print, at the end of its own page here
 
 **From around the house:** a stuffed animal (Rhyme Bear, who also plays Hungry Bear), a pillowcase or paper bag, a tissue, a hand mirror, play dough (or salt dough), a tray with salt or sugar, paper strips and sticky notes, a dark marker and a green crayon, a craft stick or spoon, small blocks or toy cars, crackers or cereal, small bowls or cups, spoons and forks, socks and shoes, straws or craft sticks, painter's tape or chalk, a paper towel tube, a pot and spoon (a drum), a shoebox (mailbox).
 
@@ -216,7 +216,7 @@ Unit 3 warm-ups will bring back Unit 2's week 7 lessons (N and C, words and spac
 
 **Every family is different.** The stories and examples mention a mom, a dad, a grandma and a pet. Swap in the people and pets in your home, the foods you eat and the words you use. If your family speaks more than one language, rhyming and counting in both is welcome.
 
-**A note on C.** C's name ("see") starts with the sound /s/, and C does say /s/ in some words (city, circle). In K2 we teach its main sound, /k/, because that is the sound in most early words (cat, can, cup). If your child says /s/, say "That's its name! What's its cookie sound?"
+**A note on C.** C's name ("see") starts with the sound /s/, and C does say /s/ in some words (city, circle). In Pre-K 4 we teach its main sound, /k/, because that is the sound in most early words (cat, can, cup). If your child says /s/, say "That's its name! What's its cookie sound?"
 
 **A note on I.** Short i is one of the hardest sounds to hear, and our picture library has few short-i pictures (iguana, insect, igloo). Use spoken words too: in, it, itch, inch, if. It's fine if /i/ is still "almost" by week 8; it comes back all year.
 

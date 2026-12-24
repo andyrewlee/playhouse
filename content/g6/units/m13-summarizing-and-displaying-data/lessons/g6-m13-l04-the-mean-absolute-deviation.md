@@ -81,7 +81,7 @@ About 10 minutes.
 
 **Say:** "What if we kept the signs: 2 - 6, 4 - 6, 8 - 6, 10 - 6? Add those up."
 
-**Your child:** "-4, -2, 2, 4. They add to 0."
+**Your child:** "-4, -2, 2, 4. They add to 0." If negative answers are new, say "2 is 4 below the mean, so write -4," and let each step below cancel a step above.
 
 **Say:** "What will happen if we try it with Bus B?"
 

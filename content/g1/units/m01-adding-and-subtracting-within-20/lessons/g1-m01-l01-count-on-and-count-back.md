@@ -146,7 +146,7 @@ Both buttons start on 10. Shuffle the cards face down. On your turn, flip the to
 
 **You need:** a picture book with page numbers, a die
 
-Open the book to a page from 5 to 15. Your child rolls the die: 1, 2 or 3 means count on that many pages; 4, 5 or 6 means count back 1, 2 or 3. Before turning any pages, your child says which page you'll land on. Then turn one page at a time to check. A right guess earns reading that page aloud together; try for five right guesses in a row.
+Open the book to a page from 5 to 15. Your child rolls the die: 1, 2 or 3 means count on that many pages; 4, 5 or 6 means count back 1, 2 or 3. Before turning any pages, your child says which page you'll land on. Then touch the page numbers one at a time to check. (Both sides of a page have a number, so count the numbers, not the turns.) A right guess earns reading that page aloud together; try for five right guesses in a row.
 
 ## Connect to life
 

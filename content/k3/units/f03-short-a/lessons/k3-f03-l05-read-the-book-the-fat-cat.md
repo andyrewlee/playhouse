@@ -83,7 +83,7 @@ Ten minutes. Print the mini-book, fold it and staple it. The picture boxes are e
 
 ## Day 2: Practice
 
-On day 2, your child rereads the book to you and plays Race for the Tan Hat (below). Then they illustrate each page, reading it aloud before they draw it, and do the worksheet. In the app they read the story and put its events in order, like the retelling in step 6.
+On day 2, your child rereads the book to you and plays Race for the Tan Hat (below). Then they illustrate each page, reading it aloud before they draw it, and do the worksheet. The small gray "Draw" line in each box is for you to read to them. Don't skip the last one: it leads into the next book. In the app they read the story and put its events in order, like the retelling in step 6.
 
 ### Worksheet: The Fat Cat: After Reading
 
@@ -91,7 +91,7 @@ On day 2, your child rereads the book to you and plays Race for the Tan Hat (bel
 
 **What is on the page (with answers):**
 
-1. Read the sentence. Draw a line to its picture. (left: I see a rat., Pat had a nap., Nat had a tan hat.; right: hat (picture), rat (picture), nap (picture))
+1. Read the sentence. Draw a line to its picture. (left: I see a rat., Pat had a nap., Nat had a tan hat.; right: hat (picture), rat (picture), nap (picture)) Answer: I see a rat: rat. Pat had a nap: nap. Nat had a tan hat: hat.
 2. Your child reads “Pat the cat sat.” Read it. Draw it.
 3. Your child reads “Nat ran.” Read it. Draw it.
 4. Your child reads “Pat had the hat!” Read it. Draw it.
@@ -101,7 +101,7 @@ On day 2, your child rereads the book to you and plays Race for the Tan Hat (bel
 
 - Echo read: you read a page, pointing, then your child reads the same page.
 - Read the book together at the same time before your child reads it alone.
-- Cover the rest of the page with a card so only the line your child's reading shows.
+- Cover the rest of the page with a card so only the line your child is reading shows.
 
 ## If your child is ready for more
 
@@ -135,7 +135,7 @@ Ask who made the book: someone wrote the words and made up Pat and Nat, and your
 - **How:** On day 2, your child reads the whole book to you without help. Count the words they read correctly (the book has 63 words). Then ask the three after-reading questions.
 - **Look for:** Your child points to each word, sounds out or knows each word, self-corrects most errors, and answers with details from the story.
 - **Mastery:** At least 57 of 63 words read correctly (about 9 out of 10), and 2 of 3 questions answered with story details.
-- **If not yet:** If your child misreads more than 5 words, reread the book together (echo, then choral) once a day for 3 more days, and practice the missed words with sound and slide. If the missed words are heart words, add a heart-word game before each reread. If they read well but can't answer the questions, pause after every two pages to talk about what happened.
+- **If not yet:** If your child misreads more than 6 words, reread the book together (you read a page and they repeat it, then you both read it at once) once a day for 3 more days, and practice the missed words with sound and slide. If the missed words are heart words, add a heart-word game before each reread. If they read well but can't answer the questions, pause after every two pages to talk about what happened.
 
 ## Quick check
 

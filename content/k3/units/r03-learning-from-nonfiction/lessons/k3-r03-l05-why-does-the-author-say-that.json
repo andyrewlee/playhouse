@@ -130,8 +130,8 @@
       {
         "type": "choose",
         "say": "What can a clever octopus open to get a snack?",
-        "options": [{"picture": "tree"}, {"picture": "jug"}, {"picture": "cloud"}],
-        "answer": 1,
+        "options": [{"picture": "tree"}, {"picture": "cloud"}, {"picture": "jug"}],
+        "answer": 2,
         "hints": [
           "What does the author keep talking about?",
           "What did the author say right after 'Here is why'?"
@@ -150,8 +150,8 @@
       {
         "type": "choose",
         "say": "The author says: bees are helpful. Which picture shows a reason bees are helpful?",
-        "options": [{"picture": "pizza"}, {"picture": "apple"}, {"picture": "ball"}],
-        "answer": 1,
+        "options": [{"picture": "apple"}, {"picture": "pizza"}, {"picture": "ball"}],
+        "answer": 0,
         "hints": [
           "Does that picture show something fun about winter?",
           "Could you do that in winter, or in summer?"

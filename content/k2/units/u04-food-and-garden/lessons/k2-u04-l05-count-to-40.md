@@ -72,12 +72,12 @@ By the end of Kindergarten your child should count to 100 (K.CC.1) and count up 
 
 **Farm Stand Counting.**
 
-1. Set up a pretend farm stand with piles to count: 15 grapes or blueberries (washed, for snack), 13 crackers, 10 pasta pieces, 15 cotton balls ("cotton plants").
-2. **Say:** "Welcome to my farm stand! I'd like 9 grapes, please." Your child counts them onto a plate. "How many did you give me?"
-3. Swap: you count out an order and your child checks by recounting. Skip one grape on purpose and see if your child catches the short order.
+1. Set up a pretend farm stand with piles to count: 15 small crackers (for snack), 13 pieces of cereal, 10 pasta pieces, 15 cotton balls ("cotton plants").
+2. **Say:** "Welcome to my farm stand! I'd like 9 crackers, please." Your child counts them onto a plate. "How many did you give me?"
+3. Swap: you count out an order and your child checks by recounting. Skip one cracker on purpose and see if your child catches the short order.
 4. Lay one group in a straight line and one in a heap. **Say:** "Which is easier to count? Why?"
 5. End by marching around the room counting to 40, stamping louder on 10, 20, 30 and 40.
-6. Finish with the printable page: count the groups and the row of seeds, say the numbers 21 to 40 along the path, then draw 15 seeds while counting out loud. In the app lesson your child counts seeds and fills a garden; sit beside them and ask "So how many?" after each one. Then eat the grapes.
+6. Finish with the printable page: count the groups and the row of seeds, say the numbers 21 to 40 along the path, then draw 15 seeds while counting out loud. In the app lesson your child counts seeds and fills a garden; sit beside them and ask "So how many?" after each one. Then eat the crackers.
 
 Day 3: choose **Number Race: Garden Path** or **Seed Packet Store** from the unit's Activities.
 

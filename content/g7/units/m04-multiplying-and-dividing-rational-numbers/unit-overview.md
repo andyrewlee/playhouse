@@ -29,7 +29,11 @@ Everything is household or paper. Keep the number line and cards in a folder for
 - Index cards and scissors
 - Colored pencils in at least two colors
 - Grid paper for long division
-- Play money or slips of paper marked in dollars
+- Play money or slips of paper marked in dollars, with 20 dimes and 20 pennies (or slips marked 10¢ and 1¢)
+- Masking tape and sticky notes
+- A 1/3 cup and a 1-cup measure, a bowl and 2 cups of dry rice or beans (lesson 4)
+- Three small plates (lesson 5)
+- A deck of playing cards and three dice, for the games
 - A calculator, for checking answers only
 - A weather forecast for a cold place, from a newspaper or a weather site
 - Paper and a pencil

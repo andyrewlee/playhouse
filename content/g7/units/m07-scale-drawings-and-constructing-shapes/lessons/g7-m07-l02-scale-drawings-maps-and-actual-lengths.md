@@ -14,7 +14,7 @@ About 12 minutes.
 
 - Pick a room with a long wall your child can measure, such as the living room or a bedroom.
 - Find a piece of furniture online or in a catalog you might like for that wall (a sofa, a bookcase, a desk) and write its length on a sticky note. A sofa of about 2.1 m works well.
-- On plain paper, draw a map with three towns, Ash, Birch and Cedar. Put Ash and Birch 8 cm apart, Birch and Cedar 5 cm apart, and Ash and Cedar 11 cm apart. Draw a scale bar 2 cm long and label it "5 km".
+- On plain paper, draw a map with three towns, Ash, Birch and Cedar. Put Ash and Birch 8 cm apart, and Cedar 5 cm from Birch in a different direction. Draw a scale bar 2 cm long and label it "5 km".
 - Write "1:50" on one index card and "1 cm represents 2 m" on another.
 - Have a tape measure, grid paper with 1 cm squares, a ruler, a piece of string about 30 cm long, a calculator and a pencil. A toy car or other model with a scale such as 1:64 printed underneath is a bonus.
 

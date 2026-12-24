@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This lesson opens the optional computer unit with the big idea under all of computing: a computer does exactly what its steps say, in order, and nothing else. Your child orders the steps of jobs they already know, find a missing step, and give a grown-up robot exact instructions out loud.
+This lesson opens the optional computer unit with the big idea under all of computing: a computer does exactly what its steps say, in order, and nothing else. Your child puts in order the steps of jobs they already know. They find a missing step, and give exact instructions out loud to a grown-up robot.
 
 ## Why it matters
 
@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. On a tray: 2 slices of bread (or 2 squares of cardboard as pretend bread), a jar of jam or another spread your family uses with the lid screwed on, a butter knife and a plate. You hold the knife the whole time. Put 4 index cards and some crayons beside the tray. For the game, pick a small toy that is easy to hide, such as a toy car.
+Five minutes. On a tray: 2 slices of bread in a closed bag (or 2 squares of cardboard as pretend bread), a jar of jam or another spread your family uses with the lid screwed on, a butter knife and a plate. You hold the knife the whole time. Put 4 index cards and some crayons beside the tray. For the game, pick a small toy that is easy to hide, such as a toy car.
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
@@ -27,7 +27,7 @@ Five minutes. On a tray: 2 slices of bread (or 2 squares of cardboard as pretend
 
 **Do:** Stand by the tray with stiff arms and talk in a flat robot voice. Don't touch anything yet.
 
-> **Say:** "Beep. I am Snack Robot. My batteries are low and I need a jam sandwich. I only do exactly what you say, one step at a time. Can you get me to make one?"
+> **Say:** "Beep. I am Snack Robot. My batteries are low and I need a jam sandwich. I only do exactly what you say, one step at a time. Can you tell me how to make one?"
 
 **Your child says or does:** Usually "Make a sandwich!" Stay frozen: "Beep. Make a sandwich is too big for me. What is the first small thing my hands do?"
 
@@ -97,7 +97,7 @@ On day 2, play Robot, Fetch! (below) for a few rounds. Then do the worksheet. In
 
 ## If your child is ready for more
 
-- Your child bosses the robot with their hands behind them back the whole time: words only, no pointing.
+- Your child bosses the robot with their hands behind their back the whole time: words only, no pointing.
 - Write a 5 or 6 step program for a job you really do, like feeding the cat or watering a plant, and run it together. Ask "Which two cards could swap and still work? Which two can't?"
 
 ## Common mistakes and fixes
@@ -118,7 +118,7 @@ On day 2, play Robot, Fetch! (below) for a few rounds. Then do the worksheet. In
 
 ## Quick check
 
-1. Lay out mixed cards: seed, water, sprout. 'Put these in order.' **Answer:** Seed, water, sprout.
+1. Draw a seed, some water and a sprout on 3 scraps and mix them up. 'Put these in order.' **Answer:** Seed, water, sprout.
 2. 'Tell me the steps to brush your teeth.' **Answer:** At least three steps in a workable order, such as paste, brush, rinse.
 3. 'Wash your hands: water, then ..., then dry. What is missing?' **Answer:** Soap (rub with soap).
 4. 'Be my robot boss: tell me how to put this toy in the box.' Follow the words exactly. **Answer:** Clear, exact steps, such as 'Pick up the car. Put it in the box.'

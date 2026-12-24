@@ -42,7 +42,7 @@ About 10 minutes.
 
 ### Step 2. Walk: the day on the floor (5 min)
 
-**Do:** Lay the day line on the floor. Your child stands at the left end holding the paper clock with both hands on 12. They walk slowly toward noon, turning the short hand one number for each step, while you narrate: "1 o'clock, everyone's asleep. 6 o'clock, the sun's coming up. 8 o'clock, breakfast." At noon, stop.
+**Do:** Lay the day line on the floor and set both hands of the paper clock to 12. Your child walks a small toy from the left end toward noon in 12 little hops. For each hop, they turn the short hand on one number, while you narrate: "1 o'clock, everyone's asleep. 6 o'clock, the sun's coming up. 8 o'clock, breakfast." At noon, stop.
 
 **Say:** "Your short hand went all the way around, and we're only halfway through the day. What happens next?"
 

@@ -26,9 +26,9 @@ After every third turn, roll the die. On 5 or 6, a passenger climbs on, and the 
 
 **Standards:** MS-PS2-3, MS-PS2-5
 
-**You need:** a magnet, a paper clip tied to 30 centimeters of thread, tape, index cards, foil, cloth, a steel lid
+**You need:** a magnet, a paper clip tied to 30 centimeters of thread, tape, index cards, foil, cloth, a steel lid, 10 beans for each player
 
-Tape the end of the thread to the table. Hold the magnet above the clip so that the clip floats in the air, straining toward the magnet but not touching it. Now ask what can pass through the gap without making the clip fall. Take turns to name a material and bet 1 to 3 beans on "falls" or "stays", then slide it through. (Paper, cloth and foil don't bother the field. A steel lid does, because steel takes up the field itself.) The most beans after eight materials wins.
+Tape the end of the thread to the table. Hold the magnet above the clip so that the clip floats in the air, straining toward the magnet but not touching it. Now ask what can pass through the gap without making the clip fall. Take turns to name a material and bet 1 to 3 beans on "falls" or "stays", then slide it through. If you're right you win that many beans, and if you're wrong you lose them. (Paper, cloth and foil don't bother the field. A steel lid does, because steel takes up the field itself.) The most beans after eight materials wins.
 
 Then measure. Raise the magnet a card's thickness at a time until the clip drops. How big a gap can you get? Repeat it three times. Is your answer good enough to trust?
 

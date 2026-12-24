@@ -22,7 +22,7 @@ Each lesson runs over two days of about 20 minutes: day 1 teaches, day 2 practic
 ## Materials for the unit
 
 - Lined paper and pencils
-- About 20 index cards or paper squares, and a marker
+- About 150 index cards or paper squares, and a marker
 - Scissors and tape
 - A small toy animal and a few other small toys or buttons
 - A beginning dictionary or children's dictionary (a library has them)

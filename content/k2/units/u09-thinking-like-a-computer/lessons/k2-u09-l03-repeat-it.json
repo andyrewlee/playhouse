@@ -13,7 +13,7 @@
   "sessions": 3,
   "materials": [
     "pattern tiles or two colors of blocks",
-    "the floor grid and toy rabbit from lesson 1 (make it 4 squares long)",
+    "the floor grid and toy rabbit from lesson 1 (make it 5 squares long, for 4 hops)",
     "a drum or a pot and spoon",
     "one sticky note with an arrow drawn on it"
   ],
@@ -27,7 +27,7 @@
       "lookFor": "says a loop the short way (\"hop, repeat 3 times\") and does a given loop with the right count.",
       "ifNotYet": "Almost: does the loop with counting help, or says it the short way with a hint.\nNot yet: repeats without stopping or doesn't link the number to the times. Keep playing loop games with 2 repeats.",
       "standards": ["PK.CS", "MP7", "K.CC.B.5"],
-      "ifEasy": "Loops in a pattern: \"red, red, blue, repeat 3 times\" with tiles. How many tiles in all?",
+      "ifEasy": "Loops in a pattern: \"red, red, blue, repeat 3 times\" with tiles. How many tiles in all? (9)",
       "milestone": "Says a repeated plan the short way (\"hop, repeat 3 times\") and acts it out with the right count, and finds the part that repeats in an AB pattern, on 2 different days, in 2 formats (body moves and the app's Repeat block)."
     }
   ],

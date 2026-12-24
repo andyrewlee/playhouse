@@ -11,7 +11,7 @@ You tell tiny stories about helpers: "2 firefighters sat on the truck. **And the
 
 ## Why it matters
 
-Kindergarten asks children to show adding and taking away with objects, fingers, drawings and acting out (K.OA.1), and to solve story problems by using objects (K.OA.2). The Common Core progressions describe "add to" stories, where some join a group, as one of the easiest problem types, which is why K2 starts here [CCSS Progressions 2011]. At this age children solve story problems by acting them out and counting all, not by remembering facts [Clements & Sarama 2014], and early adding and subtracting is part of the number knowledge that predicts later math [Jordan et al. 2009]. Stories about helpers your child knows make the math mean something, and guided play, where you set the goal and your child does the doing, suits this age [Weisberg et al. 2016].
+Kindergarten asks children to show adding and taking away with objects, fingers, drawings and acting out (K.OA.1), and to solve story problems by using objects (K.OA.2). The Common Core progressions describe "add to" stories, where some join a group, as one of the easiest problem types, which is why Pre-K 4 starts here [CCSS Progressions 2011]. At this age children solve story problems by acting them out and counting all, not by remembering facts [Clements & Sarama 2014], and early adding and subtracting is part of the number knowledge that predicts later math [Jordan et al. 2009]. Stories about helpers your child knows make the math mean something, and guided play, where you set the goal and your child does the doing, suits this age [Weisberg et al. 2016].
 
 ## Materials
 

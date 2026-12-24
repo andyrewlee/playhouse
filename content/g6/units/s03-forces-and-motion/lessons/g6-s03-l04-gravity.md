@@ -16,7 +16,7 @@ Three facts carry the lesson.
 
 **More distance, less pull.** Twice as far, measured from center to center, gives a quarter of the pull. It fades but never quite reaches zero.
 
-So why do a bowling ball and a marble hit the ground together? The Earth pulls the bowling ball hundreds of times harder. But, as your child found with the truck, the ball also has hundreds of times more mass to get moving. The two cancel out exactly. (A feather falls slowly because of air, not because of gravity.)
+So why do a bowling ball and a marble hit the ground together? The Earth pulls the bowling ball about a thousand times harder. But, as your child found with the truck, the ball also has about a thousand times more mass to get moving. The two cancel out exactly. (A feather falls slowly because of air, not because of gravity.)
 
 **What many adults get wrong:** that there's no gravity in space. The space station is only about 250 miles up, and gravity there is almost as strong as in your kitchen. Astronauts float because they and the station are falling around the Earth together, all the time. If gravity switched off, the station would fly away in a straight line. The Moon would, too.
 
@@ -102,7 +102,7 @@ A weight on a string is called a plumb line. Builders use one to find out if a w
 
 The trouble is that you can't see that a string is leaning if you've nothing straight to compare it with. So Maskelyne used the stars, which no mountain can move. On the south side of Schiehallion he measured the angle between his plumb line and certain stars as they passed overhead. Then the whole camp was packed up and carried around to the north side, and he measured the same stars again. If the mountain was pulling the string, it would pull north on one side and south on the other, and the angles wouldn't match.
 
-They didn't match. The difference was only a few thousandths of a degree, but it was there. The mountain had pulled.
+They didn't match. Part of the difference was only because the two camps were in different places on the round Earth, and he could work out how much. When he had taken that away, a few thousandths of a degree were left over. The mountain had pulled.
 
 Now came the sums. If you know how hard the mountain pulls, and how hard the Earth pulls, and how much mass there is in the mountain, you can work out how much mass there is in the Earth. So somebody had to measure a mountain. Surveyors took thousands of heights all over it, and a mathematician named Charles Hutton had to make sense of them. He had once worked in a coal mine. He joined up all the points of the same height with curved lines, so that the shape of the hill stood out from the page. You have probably seen lines like that on a hiking map. They're called contour lines, and this is one of the first places they were ever used.
 
@@ -196,9 +196,9 @@ Stretch the cloth over the bowl and put the orange in the middle, so that the cl
 
 ### Weigh the Worlds (8 min)
 
-**You need:** a kitchen scale, a bag of rice
+**You need:** a kitchen scale, an apple, a bag of rice, three small bags
 
-Gravity at the surface is about 0.17 of the Earth's on the Moon and 0.38 on Mars. Your child makes "one apple" for each world: weigh a real apple, then pour out rice to match what it would weigh on the Moon and on Mars. Line them up. Now close your eyes and guess which bag is which.
+Gravity at the surface is about 0.17 of the Earth's on the Moon and 0.38 on Mars. Your child makes "one apple" for each world: weigh a real apple, then pour out rice to match what it would weigh here, on the Moon and on Mars. Line them up. Now close your eyes and guess which bag is which.
 
 ## Connect to life
 

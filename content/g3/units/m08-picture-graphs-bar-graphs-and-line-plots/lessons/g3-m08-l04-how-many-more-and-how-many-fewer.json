@@ -36,9 +36,9 @@
     },
     {
       "id": "g3-m08-l04-c2",
-      "prompt": "Using the same graph, say: 'How many more cans were collected in weeks 3 and 4 together than in weeks 1 and 2 together? Tell me your steps.'",
-      "lookFor": "20. Weeks 3 and 4: 55 + 30 = 85. Weeks 1 and 2: 40 + 25 = 65. Then 85 - 65 = 20. Your child names the steps before or while solving.",
-      "ifNotYet": "Write each step on its own plan card ('Add weeks 3 and 4', 'Add weeks 1 and 2', 'Subtract') before doing any math. Solve one two-step graph problem a day with plan cards for a week.",
+      "prompt": "Using the same graph, say: 'How many fewer cans were collected in week 3 than in weeks 1 and 4 together? Tell me your steps.'",
+      "lookFor": "15. Weeks 1 and 4: 40 + 30 = 70. Then 70 - 55 = 15. Your child names the steps before or while solving.",
+      "ifNotYet": "Write each step on its own plan card ('Add weeks 1 and 4', 'Subtract week 3') before doing any math. Solve one two-step graph problem a day with plan cards for a week.",
       "standards": ["3.MD.B.3"],
       "milestone": "Both checks right on one day, with a plan for each step."
     }
@@ -57,8 +57,8 @@
           {"type": "problem", "text": "How many more cans were collected in weeks 1 and 3 together than in weeks 2 and 4 together?", "answer": "box", "work": 0.6},
           {"type": "problem", "text": "Suppose the goal had been 175 cans. How many more cans would the class have needed?", "answer": "box", "work": 0.6},
           {"type": "problem", "text": "How many votes did tacos get?", "answer": "box"},
-          {"type": "problem", "text": "How many more votes did pizza get than salad and soup together?", "answer": "box", "work": 0.6},
-          {"type": "problem", "text": "How many fewer votes did tacos get than pizza and salad together?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "How many more votes did tacos and soup get together than pizza?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "How many fewer votes did soup get than tacos and salad together?", "answer": "box", "work": 0.6},
           {"type": "problem", "text": "Which is more: the cans in week 3, or the cans in weeks 2 and 4 together? By how many?", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Write your own two-step question about the cans graph. Solve it and show your plan cards.", "answer": "lines", "lines": 3}
         ]
@@ -108,13 +108,10 @@
       },
       {
         "type": "choose",
-        "say": "The class wanted 200 cans. The four weeks had 40, 25, 55 and 30 cans. How many more cans did they need to reach 200?",
-        "options": [{"numeral": 150}, {"numeral": 50}, {"numeral": 60}],
+        "say": "The class wanted 120 bottles. The three weeks had 35, 20 and 45 bottles. How many more bottles did they need to reach 120?",
+        "options": [{"numeral": 100}, {"numeral": 20}, {"numeral": 30}],
         "answer": 1,
-        "hints": [
-          "First step: find the total for all four weeks.",
-          "Second step: how far is that total from 200?"
-        ]
+        "hints": ["First step: find the total for all three weeks.", "Second step: how far is that total from 120?"]
       },
       {
         "type": "choose",

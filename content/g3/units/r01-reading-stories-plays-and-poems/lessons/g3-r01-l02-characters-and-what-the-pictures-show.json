@@ -173,7 +173,7 @@
       },
       {
         "type": "choose",
-        "say": "In picture 2, Marcus rolls his eyes but smiles. The words don't mention him at all. What does the picture add?",
+        "say": "In picture 2, Marcus rolls his eyes but smiles. The words never say how he feels about the deal. What does the picture add?",
         "options": [
           {"text": "Marcus is angry and won't go."},
           {"text": "Marcus is asleep at the table."},
@@ -184,7 +184,7 @@
           "Rolling your eyes and smiling at the same time. What does that usually mean?",
           "If Marcus were really angry, would he be smiling?"
         ],
-        "praise": "Yes. The picture shows us a character the words left out."
+        "praise": "Yes. The picture shows us a feeling the words left out."
       },
       {
         "type": "done",

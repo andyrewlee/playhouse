@@ -24,7 +24,7 @@ The keeper secretly chooses someone you both know, and puts five clues about tha
 
 **Standards:** D2.His.1.K-2, D2.His.2.K-2, D2.His.4.K-2, D2.His.9.K-2
 
-**You need:** 4 sheets of paper folded and stapled into a book, crayons, a photo or two if you like, your notes from the interview
+**You need:** 2 sheets of paper folded and stapled into a book (that makes 8 pages), crayons, a photo or two if you like, your notes from the interview
 
 Your child makes a real history book about someone they know, and reads it to that person.
 

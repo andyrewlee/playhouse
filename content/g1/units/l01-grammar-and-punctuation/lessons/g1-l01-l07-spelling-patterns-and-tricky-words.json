@@ -43,8 +43,8 @@
     },
     {
       "id": "g1-l01-l07-c3",
-      "prompt": "Say: 'Here is a word we haven't practiced: pumpkin. Write it the best you can by its sounds.'",
-      "lookFor": "A letter for every sound, in order, such as pumpkin or pumcin. The spelling does not need to be correct.",
+      "prompt": "Say: 'Here is a word we haven't practiced: insect. Write it the best you can by its sounds.'",
+      "lookFor": "A letter for every sound, in order, such as insect or insekt. The spelling does not need to be correct.",
       "ifNotYet": "Say the word slowly together and push a button for each sound first, then write one letter or letter team for each button.",
       "standards": ["L.1.2.e"],
       "milestone": "Secure: every sound has a letter, in order, with sensible letter choices."

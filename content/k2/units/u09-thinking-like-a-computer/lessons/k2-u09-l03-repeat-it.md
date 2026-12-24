@@ -17,13 +17,13 @@ Loops are one of the core ideas in the CSTA K-2 computer science standards: a sh
 
 - **pattern-tiles** (or blocks in two colors) and **counters**
 - **numeral-cards** 2, 3 and 4
-- The floor grid stretched to 4 squares in a row, with the rabbit and carrot
+- The floor grid stretched to 5 squares in a row (4 hops from end to end), with the rabbit and carrot
 - One sticky note with an arrow drawn on it
 - A drum, or a pot and a wooden spoon
 
 ## Before you start (2 minutes)
 
-1. Lay out the floor grid 4 squares long, with the rabbit at one end and the carrot at the far end.
+1. Lay out the floor grid 5 squares long, with the rabbit on the first square and the carrot on the last. That makes 4 hops.
 2. Draw one arrow on one sticky note. Keep the rest of the pad out of sight.
 3. Put the numeral cards 2, 3 and 4 face up beside the grid.
 4. Make a short tile pattern: red, blue, red, blue, red, blue.
@@ -87,7 +87,7 @@ If they say only the number ("3!"), ask: "3 of what? Tell me the move first."
 
 ## If it's easy (extend)
 
-1. **Loops in a pattern:** "red, red, blue, repeat 3 times" with tiles. How many tiles in all?
+1. **Loops in a pattern:** "red, red, blue, repeat 3 times" with tiles. How many tiles in all? (9)
 2. **Loop plus a step:** "Hop, repeat 2 times, then turn." Follow the whole plan.
 3. **Spot a loop:** in a song like "The Wheels on the Bus," find a part that repeats ("round and round").
 

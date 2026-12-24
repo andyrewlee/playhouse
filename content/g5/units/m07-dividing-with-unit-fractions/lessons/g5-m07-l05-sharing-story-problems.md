@@ -142,7 +142,7 @@ You play a pretend homework helper, a computer program. Write three of its answe
 
 **You need:** 23 index cards: fraction cards (two each of 1/2, 1/3, 1/4, 1/6), people cards (two each of 2, 3, 4, 6) and 7 target cards (1/4, 1/6, 1/8, 1/12, 1/12, 1/18, 1/24)
 
-Deal each player 3 fraction cards and 3 people cards; the rest make two draw piles. Turn up one target. On your turn, play a fraction card and a people card whose share is the target, with a one-sentence story: for 1/12, "1/3 of a pan of cornbread for 4 cousins: 1/12 of the pan each." The other player checks with multiplication. If it works, take the target, refill your hand and turn up a new one. If not, draw a card and pass. If neither of you can make the target, turn up a new one. First to 3 targets wins. The choice: 1/12 can be made four ways, so which cards do you spend and which do you save?
+Deal each player 3 fraction cards and 3 people cards; the rest make two draw piles. Turn up one target. On your turn, play a fraction card and a people card whose share is the target, with a one-sentence story: for 1/12, "1/3 of a pan of cornbread for 4 cousins: 1/12 of the pan each." The other player checks with multiplication. If it works, take the target, refill your hand and turn up a new one. If not, draw a card and pass. If neither of you can make the target, turn up a new one. When a draw pile runs out, shuffle its used cards. First to 3 targets wins. The choice: 1/12 can be made four ways, so which cards do you spend and which do you save?
 
 ### Garden Plot Planner (8 min)
 

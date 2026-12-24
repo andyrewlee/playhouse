@@ -13,6 +13,7 @@
   "durationMin": 12,
   "materials": [
     "music for freeze dance",
+    "green paper and a green crayon",
     "4 feeling faces drawn on a card",
     "a toy car",
     "a stuffed animal",
@@ -76,56 +77,57 @@
   },
   "interactive": {
     "screenMin": 3,
-    "parentIntro": "Sit beside your child. They drive side-to-side roads with their finger. Say: start at the dot, zoom across.",
+    "parentIntro": "Sit beside your child. They find roads that go side to side and draw one with a finger. Say: start here, zoom across.",
     "screens": [
       {
-        "type": "place",
-        "say": "Drive the car to the house.",
-        "hints": [
-          "Hmm, let's try again. Drive to the house.",
-          "Start at the green dot. Go across.",
-          "Zoom across, like this. Now you drive."
-        ],
-        "praise": "You drove all the way across. The car is home!",
-        "parentCard": "Your child's finger stays on the car from the dot to the house.",
-        "items": [{"picture": "car", "name": "the car"}],
-        "spots": [{"picture": "house", "name": "the house"}],
-        "answer": [0]
-      },
-      {
-        "type": "place",
-        "say": "Drive the bus to Grandma.",
-        "hints": [
-          "Hmm, let's try again. Drive to Grandma.",
-          "Start at the green dot. Go across.",
-          "Zoom across, like this. Now you drive."
-        ],
-        "praise": "You made a road to Grandma. Side to side!",
-        "parentCard": "Say it with your child: start at the dot, zoom across.",
-        "items": [{"picture": "bus", "name": "the bus"}],
-        "spots": [{"picture": "grandma", "name": "Grandma"}],
-        "answer": [0]
-      },
-      {
         "type": "show",
-        "say": "Make a road in the air with your arm.",
-        "praise": "Your arm went side to side, like a road!",
-        "parentCard": "Do it with your child. Tap thumbs up when they sweep across.",
-        "show": {"picture": "truck"}
+        "say": "Watch the road. Start here, zoom across.",
+        "parentCard": "Sweep your arm across from left to right with your child.",
+        "show": {"picture": "line-across"}
       },
       {
-        "type": "place",
-        "say": "Ride the bike across to the park.",
+        "type": "choose",
+        "say": "Which one is a road? It goes side to side.",
         "hints": [
-          "Where does the road start?",
-          "Put your finger on the bike. Which way is the park?",
-          "Watch. Zoom across. Now you drive it!"
+          "One falls down, like rain. One goes across.",
+          "Move your arm side to side. Which line looks like that?",
+          "This one goes across. It's a road! Tap it."
         ],
-        "praise": "You rode all the way across to the park.",
-        "parentCard": "Ask: Did your road go across or down?",
+        "praise": "You found the road. It goes side to side!",
+        "parentCard": "Ask: What does the other line look like? Rain!",
+        "options": [{"picture": "line-down"}, {"picture": "line-across"}],
+        "answer": 1
+      },
+      {"type": "draw", "say": "Draw a road! Start on this side and go all the way across."},
+      {
+        "type": "place",
+        "say": "The bike rides on a road. Drag the bike to the road.",
+        "hints": [
+          "Which line goes across?",
+          "Rain falls down. A road goes side to side.",
+          "This one is the road. Drag the bike here."
+        ],
+        "praise": "The bike is on the road. Side to side!",
+        "parentCard": "Ask: Does a road go across or down?",
         "items": [{"picture": "bike", "name": "the bike"}],
-        "spots": [{"picture": "park", "name": "the park"}],
+        "spots": [
+          {"picture": "line-across", "name": "the road"},
+          {"picture": "line-down", "name": "the rain"}
+        ],
         "answer": [0]
+      },
+      {
+        "type": "choose",
+        "say": "The car wants to drive. Which one can it drive on?",
+        "hints": [
+          "Which line goes side to side?",
+          "Make a road with your arm. Which line looks like that?",
+          "This one goes across. Tap the road."
+        ],
+        "praise": "The car can drive on the road!",
+        "parentCard": "Drive a toy car across the table together.",
+        "options": [{"picture": "line-across"}, {"picture": "line-down"}],
+        "answer": 0
       },
       {
         "type": "done",

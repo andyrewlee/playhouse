@@ -35,9 +35,9 @@
     },
     {
       "id": "g3-m10-l02-c2",
-      "prompt": "Say: 'A rectangle has a perimeter of 24 inches. It is 8 inches long. How wide is it? Draw it and show me how you know.'",
-      "lookFor": "4 inches: the two long sides use 16 inches, 24 - 16 = 8 inches is left for the two short sides, and 8 ÷ 2 = 4.",
-      "ifNotYet": "Draw the rectangle and write 8 on both long sides. Ask 'How much of the 24 do the long sides use? What's left? How many short sides share it?' Practice with string rectangles from this lesson for a week, then ask again.",
+      "prompt": "Say: 'A rectangle has a perimeter of 28 inches. It is 9 inches long. How wide is it? Draw it and show me how you know.'",
+      "lookFor": "5 inches: the two long sides use 18 inches, 28 - 18 = 10 inches is left for the two short sides, and 10 ÷ 2 = 5.",
+      "ifNotYet": "Draw the rectangle and write 9 on both long sides. Ask 'How much of the 28 do the long sides use? What's left? How many short sides share it?' Practice with string rectangles from this lesson for a week, then ask again.",
       "standards": ["3.MD.D.8"],
       "milestone": "Both checks right on one day, with an equation or a clear way to explain the steps."
     }
@@ -69,36 +69,27 @@
       {"type": "show", "say": "If you know the perimeter, you can find a missing side. Add the sides you know, then find how much is left.", "show": [{"text": "8 + 7 + 6 + ? = 30"}]},
       {
         "type": "choose",
-        "say": "A shape has 4 sides. Three sides are 8 cm, 7 cm and 6 cm. The perimeter is 30 cm. How long is the fourth side?",
-        "options": [{"text": "21 cm"}, {"text": "51 cm"}, {"text": "9 cm"}],
+        "say": "A shape has 4 sides. Three sides are 9 cm, 5 cm and 8 cm. The perimeter is 29 cm. How long is the fourth side?",
+        "options": [{"text": "22 cm"}, {"text": "51 cm"}, {"text": "7 cm"}],
         "answer": 2,
-        "hints": [
-          "Add the three sides you know. How far around is that?",
-          "How much more do you need to get from that number up to 30?"
-        ]
+        "hints": ["Add the three sides you know. How far around is that?", "How much more do you need to get from that number up to 29?"]
       },
       {
         "type": "equation",
-        "say": "A square has a perimeter of 28 cm. All 4 sides are equal. How long is each side? 28 divided by 4.",
-        "a": 28,
+        "say": "A square has a perimeter of 24 cm. All 4 sides are equal. How long is each side? 24 divided by 4.",
+        "a": 24,
         "b": 4,
         "op": "÷",
-        "options": [7, 24, 32],
-        "answer": 7,
-        "hints": [
-          "The perimeter is shared equally by how many sides?",
-          "What number times 4 makes 28?"
-        ]
+        "options": [6, 20, 28],
+        "answer": 6,
+        "hints": ["The perimeter is shared equally by how many sides?", "What number times 4 makes 24?"]
       },
       {
         "type": "choose",
-        "say": "A rectangle has a perimeter of 20 inches. It is 6 inches long. How wide is it?",
-        "options": [{"text": "8 inches"}, {"text": "4 inches"}, {"text": "14 inches"}],
+        "say": "A rectangle has a perimeter of 22 inches. It is 7 inches long. How wide is it?",
+        "options": [{"text": "8 inches"}, {"text": "4 inches"}, {"text": "15 inches"}],
         "answer": 1,
-        "hints": [
-          "A rectangle has two long sides of 6 inches. How much of the 20 do they use together?",
-          "What is left is shared by the two short sides. Split it in half."
-        ]
+        "hints": ["A rectangle has two long sides of 7 inches. How much of the 22 do they use together?", "What is left is shared by the two short sides. Split it in half."]
       },
       {
         "type": "equation",

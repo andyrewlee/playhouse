@@ -50,7 +50,7 @@ Changing color, squeezing, squirting ink and using its arms: an octopus has many
 
 **Say:** "There's no single right answer. Pick one and tell me why it doesn't fit with the others."
 
-**Your child:** Might pick the ink strip ("it's the only one with a color word") or the sandy one. Praise the reason. If they pick the shark strip, ask "What are the other three about?" (Things an octopus does to stay safe.) Keep that idea; it is the main topic in disguise.
+**Your child:** Might pick the sandy strip ("it's the only one with a color") or the shark one. Praise the reason. If they pick the shark strip, ask "What are the other three about?" (Things an octopus does to stay safe.) Keep that idea; it is the main topic in disguise.
 
 ### Step 2. Read: label each paragraph (6 min)
 
@@ -167,7 +167,7 @@ Your child writes a topic they know well, such as "How we get ready for the pool
 
 ### Topic umbrella sort (8 min)
 
-**You need:** the umbrella and the four focus cards, 12 sticky notes, a pencil
+**You need:** the umbrella and the four focus cards, 14 sticky notes, a pencil
 
 Write a true detail on each note: three that fit each focus card are enough (for example "It can turn white when it is scared", "It can slip through a gap under a rock", "Its ink cloud is dark like smoke", "It can taste with its suckers"), plus two true facts that fit no card: "An octopus has three hearts" and "An octopus has blue blood". Shuffle the notes face down. On your turn, flip one, read it aloud and stick it under a focus card, or out in the "rain" beside the umbrella if it fits nowhere. The other player may challenge. If the challenger is right, they take the note; if not, you keep it. The most notes wins. The tricky part: those two facts are true, but do they belong?
 

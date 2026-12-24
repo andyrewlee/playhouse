@@ -60,7 +60,7 @@ Tom came down the ladder last. Ahead of him came an old woman he'd been holding 
 
 They walked home in a line, holding on to one another's coats: Nell, Tom, the old woman, the father and the baby. It took them three hours to go six blocks. When they reached Grand Street, Mama opened the door, and she didn't ask who the strangers were. She just put more water on the stove.
 
-That night, nine people slept on the Brennans' floor. Nell lay awake listening to the wind and to all of them breathing. The storm had taken the trains and the wires and the whole city, she thought, and somehow it had given them a family.
+More knocks came after dark. That night, nine people slept on the Brennans' floor. Nell lay awake listening to the wind and to all of them breathing. The storm had taken the trains and the wires and the whole city, she thought, and somehow it had given them a family.
 
 ### The Blizzard of 1888 (a historical account)
 

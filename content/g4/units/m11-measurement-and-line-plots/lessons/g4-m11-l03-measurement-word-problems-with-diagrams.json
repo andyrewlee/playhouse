@@ -41,9 +41,9 @@
     },
     {
       "id": "g4-m11-l03-c2",
-      "prompt": "Say: 'A jug holds 3 liters of juice. Each cup holds 250 milliliters. How many cups can you fill?'",
-      "lookFor": "12 cups, because 3 L is 3,000 mL and 3,000 ÷ 250 = 12 (or 4 cups for each liter, times 3).",
-      "ifNotYet": "Fill a liter bottle with 250 mL cups of water and count: 4 cups. 'So how many cups for 3 bottles?' Practice one sharing problem a day for a week.",
+      "prompt": "Say: 'A jug holds 5 liters of juice. Each cup holds 250 milliliters. How many cups can you fill?'",
+      "lookFor": "20 cups, because 5 L is 5,000 mL and 5,000 ÷ 250 = 20 (or 4 cups for each liter, times 5).",
+      "ifNotYet": "Fill a liter bottle with 250 mL cups of water and count: 4 cups. 'So how many cups for 5 bottles?' Practice one sharing problem a day for a week.",
       "standards": ["4.MD.A.2"],
       "milestone": "All checks right on one day, each with a diagram."
     },

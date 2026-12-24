@@ -28,9 +28,9 @@
   "checks": [
     {
       "id": "g4-m02-l01-c1",
-      "prompt": "Give your child 12 paper squares. Say: 'Make every rectangle you can that uses all 12 squares. Write the factor pair for each one.'",
-      "lookFor": "Three rectangles: 1 by 12, 2 by 6 and 3 by 4, written as 1 × 12, 2 × 6 and 3 × 4. Your child may say a 4 by 3 rectangle is the same as 3 by 4, just turned.",
-      "ifNotYet": "Build the 1 by 12 row together, then ask 'Can we make 2 equal rows?' Move squares to try 2 rows, then 3, then 4, writing the multiplication each time it works. Do one number a day for a week (8, 10, 12, 15, 16), then ask again.",
+      "prompt": "Give your child 32 paper squares. Say: 'Make every rectangle you can that uses all 32 squares. Write the factor pair for each one.'",
+      "lookFor": "Three rectangles: 1 by 32, 2 by 16 and 4 by 8, written as 1 × 32, 2 × 16 and 4 × 8. Your child may say an 8 by 4 rectangle is the same as 4 by 8, just turned.",
+      "ifNotYet": "Go back to 12 squares. Build the 1 by 12 row together, then ask 'Can we make 2 equal rows?' Move squares to try 2 rows, then 3, then 4, writing the multiplication each time it works. Do one number a day for a week (8, 10, 12, 15, 16), then ask again.",
       "standards": ["4.OA.B.4"],
       "milestone": "2 of 2 checks right on one day."
     },

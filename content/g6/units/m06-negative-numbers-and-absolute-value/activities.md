@@ -24,9 +24,9 @@ Draw a setting card and say what 0 means there (the ground floor, the water's su
 
 **Standards:** 6.NS.C.6.c, 6.NS.C.7.a, 6.NS.C.7.b
 
-**You need:** a deck of playing cards with face cards removed (red cards are negative, black are positive), a long strip of paper with a number line from −10 to 10, two pencils in different colors
+**You need:** a deck of playing cards with the face cards and 10s removed (an ace is 1; red cards are negative, black are positive), a long strip of paper with a number line from −10 to 10, two pencils in different colors
 
-Each player flips two cards and makes a number with a decimal point between them (red 3 and red 5 can be −3.5 or −5.3; the player chooses). Both players mark their numbers on the shared strip in their own color. The greater number wins the round, and the winner must say the inequality out loud and give it a meaning: "−3.5 > −5.3, so −3.5 °C is warmer." If a mark is in the wrong place, the other player can point it out and steal the round. Play to 7 points. Choosing which card goes first is the whole game: with two red cards you want the smaller digit in front, and with two black cards the bigger one.
+Each player flips two cards and makes a number with a decimal point between them (red 3 and red 5 can be −3.5 or −5.3; the player chooses). If the two cards are different colors, the card in front sets the sign: red 3 and black 5 can be −3.5 or 5.3. Both players mark their numbers on the shared strip in their own color. The greater number wins the round, and the winner must say the inequality out loud and give it a meaning: "−3.5 > −5.3, so −3.5 °C is warmer." If a mark is in the wrong place, the other player can point it out and steal the round. Play to 7 points. Choosing which card goes first is the whole game: with two red cards you want the smaller digit in front, with two black cards the bigger one, and with one of each the black one.
 
 **Make it easier:** Flip one card each, so every number is an integer.
 

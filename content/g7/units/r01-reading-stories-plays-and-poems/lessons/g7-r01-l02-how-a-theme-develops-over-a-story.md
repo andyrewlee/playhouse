@@ -56,7 +56,7 @@ The bread recipe was on top, soft as cloth from handling. Lena had read the fron
 
 On the back, in Grandma's slanted handwriting, was a list.
 
-*Gave starter to: Ingrid Lindqvist, 1979. The Parks, 1988. Dolores at church, 2003. Mr. Haddad's daughter, 2009. Lena's school bake sale (a whole jar!), 2016.*
+*Gave starter to:* *Ingrid Lindqvist, 1979. The Parks, 1988. Dolores at church, 2003. Mr. Haddad's daughter, 2009. Lena's school bake sale (a whole jar!), 2016.*
 
 The list went on, down the card and up the margin. Thirty-one names. Lena counted twice.
 

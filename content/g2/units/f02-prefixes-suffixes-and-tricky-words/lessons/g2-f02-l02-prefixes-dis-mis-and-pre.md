@@ -116,7 +116,7 @@ Your child files each word card in the envelope for its prefix: disobey, misplac
 
 ## Common mistakes and fixes
 
-- **Reading pre- as /preh/, as in preh-heat.** Your child knows press and pretty, where pre says /preh/. Say both versions and ask, "Which one is a word?" In prefix words, pre- says /pree/.
+- **Reading pre- as /preh/, as in preh-heat.** Your child knows press, where pre says /preh/. Say both versions and ask, "Which one is a word?" In prefix words, pre- says /pree/.
 - **Reading misspell as "miss-pell".** Your child splits the word after the first s. Cover mis- so only spell shows, read spell, then add mis- back.
 - **Calling dish or mist a prefix word.** Cover the first three letters: "Is what's left a real word?"
 - **Mixing up dis- and mis- when reading fast.** The two look alike. Have your child tap the first letter before reading, and keep the sock (mis-, wrong) and the coin (dis-, gone) on the table as reminders.
@@ -137,7 +137,7 @@ Your child files each word card in the envelope for its prefix: disobey, misplac
 
 **You need:** the twelve base word cards, the five prefix cards
 
-Put the five prefix cards face up in a row and the base word cards face down. On your turn, flip a base word and choose a prefix from the row that makes a real word with it: like takes dis- or un-, read takes mis- or re-. Read the word and say what it means, then keep the base word card and move that prefix card aside, out of play. If no prefix left in the row works, put the base word back face down. When all five prefixes are used, put them back in the row. The player with the most base word cards at the end wins. Choose carefully: if you use pre- on pay, the next player may get stuck with heat.
+Put the five prefix cards face up in a row and the base word cards face down. On your turn, flip a base word and choose a prefix from the row that makes a real word with it: like takes dis- or un-, read takes mis- or re-. Read the word and say what it means, then keep the base word card and move that prefix card aside, out of play. If no prefix left in the row works, put the base word back face down. When all five prefixes are used, or neither of you can make a word, put them all back in the row. The player with the most base word cards at the end wins. Choose carefully: if you use pre- on pay, the next player may get stuck with heat.
 
 ### Act It, Read It (8 min)
 

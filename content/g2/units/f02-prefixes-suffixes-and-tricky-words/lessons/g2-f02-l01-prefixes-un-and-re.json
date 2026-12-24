@@ -131,7 +131,7 @@
       {
         "type": "choose",
         "say": "Read each sentence. Which one makes sense?",
-        "options": [{"text": "It is cold, so I will unpack my hat."}, {"text": "We got home, so I will unpack my bag."}, {"text": "It is cold, so I will repaint my hat."}],
+        "options": [{"text": "It is bedtime, so I will unlock my pillow."}, {"text": "We got home, so I will unpack my bag."}, {"text": "It is cold, so I will repaint my hat."}],
         "answer": 1,
         "hints": ["Read each sentence out loud. Think about what un and re mean.", "Unpack means take things out. When do you take things out of a bag?"]
       },

@@ -23,7 +23,7 @@ Everything is household or paper. Gather these once and keep them in a box for t
 
 - The paper place-value pieces from unit 3, with extras: about 10 hundred squares, 20 tens strips and 20 ones
 - The place-value mat from unit 3: a sheet with three columns labeled Hundreds, Tens and Ones
-- Index cards with three-digit numbers, and four action cards that say +10, -10, +100 and -100
+- Index cards with three-digit numbers, and eight action cards, two each of +10, -10, +100 and -100
 - A long strip of paper for an open number line, and a paper number line from 0 to 1,000 marked every 100
 - About 10 one-dollar bills or paper slips marked $1, 15 dimes and 10 pennies
 - A thick chapter book, a stuffed animal, two toy cars and masking tape for a road on the floor

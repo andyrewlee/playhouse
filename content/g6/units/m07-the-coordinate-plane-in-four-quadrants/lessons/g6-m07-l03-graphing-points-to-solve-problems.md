@@ -12,7 +12,7 @@ The last two lessons were about the plane itself: quadrants, signs and reflectio
 
 About 15 minutes.
 
-- Make a tabletop town: on a flattened cardboard box, a poster board or four sheets of paper taped together, draw two axes from −6 to 6 with squares about 2 inches wide. Put sticky notes at the ends: E at the right, W at the left, N at the top and S at the bottom.
+- Make a tabletop town: on a flattened cardboard box, a poster board or four sheets of paper taped together, draw two axes from −6 to 6 with squares about 1 1/4 inches (3 cm) wide, or wider if your box is big enough. Put sticky notes at the ends: E at the right, W at the left, N at the top and S at the bottom.
 - Gather 6 small household objects to stand in for buildings: a salt shaker for town hall, plus things like a book, a cup, a box of tea, a spool of thread and a block. A toy car.
 - Graph paper with axes from −8 to 8, a ruler, colored pencils and a pencil.
 
@@ -110,7 +110,7 @@ The app game for this lesson moves a marker around a town map and asks where it 
 ## If your child is ready for more
 
 - Ask "The park is in quadrant II. It is 4 blocks from the y-axis and 6 blocks from the x-axis. Where is it?" ((−4, 6).)
-- Ask "Two corners of a square are (−2, 1) and (3, 1). Where could the other two be? Is there more than one answer?" ((−2, 6) and (3, 6), or (−2, −4) and (3, −4).)
+- Ask "Two corners of a square are (−2, 1) and (3, 1). Where could the other two be? Is there more than one answer?" ((−2, 6) and (3, 6), or (−2, −4) and (3, −4). If the two given corners are opposite each other, (0.5, 3.5) and (0.5, −1.5) work too.)
 - Give a treasure trail: "Start at (−6, −6). Go 9 east, 10 north, 5 west, 3 south. Where is the treasure?" ((−2, 1).)
 
 ## Computer science twist
@@ -150,7 +150,7 @@ Your child secretly draws a shape with corners on grid points that crosses at le
 
 **You need:** the paper town map from Day 1, a toy car or coin for each player, 16 index cards, 5 small coins or buttons for passengers
 
-Write 16 direction cards: 1, 2, 3 and 4 blocks for each of east, west, north and south. Put a passenger coin on the library, pool, market, bakery and bus stop. Both taxis start at town hall, and each player holds 3 cards. On your turn, play one card, move your taxi, and say your new coordinates. If the coordinates are wrong, move back and your turn ends. Then draw a card. Land exactly on a place with a passenger and you pick them up. The first taxi with 3 passengers wins. The choice is which card to play: the quick move toward the nearest passenger, or the one that saves a big card for later.
+Write 16 direction cards: 1, 2, 3 and 4 blocks for each of east, west, north and south. Put a passenger coin on the library, pool, market, bakery and bus stop. Both taxis start at town hall, and each player holds 3 cards. On your turn, play one card, move your taxi, and say your new coordinates. If the coordinates are wrong, move back and your turn ends. Then draw a card, shuffling the used cards when the pile runs out. Land exactly on a place with a passenger and you pick them up. The first taxi with 3 passengers wins. The choice is which card to play: the quick move toward the nearest passenger, or the one that saves a big card for later.
 
 ### Room Map (10 min)
 

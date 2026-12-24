@@ -138,16 +138,16 @@
       },
       {
         "type": "choose",
-        "say": "Teddy solved −6x + 1 < 19 and got x < −3. Test x = 0 in the original inequality. Is Teddy right?",
+        "say": "Teddy solved −5x + 2 < 22 and got x < −4. Test x = 0 in the original inequality. Is Teddy right?",
         "options": [
-          {"text": "Yes. −6x < 18, so x < −3."},
-          {"text": "No. x = 0 works in the original, but 0 is not less than −3. The answer is x > −3."},
-          {"text": "No. The answer is x < 3."}
+          {"text": "Yes. −5x < 20, so x < −4."},
+          {"text": "No. x = 0 works in the original, but 0 is not less than −4. The answer is x > −4."},
+          {"text": "No. The answer is x < 4."}
         ],
         "answer": 1,
         "hints": [
-          "What is −6 times 0, plus 1? Is that less than 19?",
-          "So 0 is a solution. Is 0 in Teddy's answer, x < −3?"
+          "What is −5 times 0, plus 2? Is that less than 22?",
+          "So 0 is a solution. Is 0 in Teddy's answer, x < −4?"
         ]
       },
       {

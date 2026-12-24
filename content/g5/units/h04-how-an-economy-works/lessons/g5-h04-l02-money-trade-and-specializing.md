@@ -147,7 +147,7 @@ Put the cards, map and notes away.
 
 ## If your child is ready for more
 
-- Suppose that Ana is better at *both* jobs: 6 loaves or 6 baskets an hour, and Ben makes 1 loaf or 3 baskets. Could they still gain by trading? Try some numbers. This puzzle surprises most adults.
+- Suppose that Ana is better at *both* jobs: 6 loaves or 6 baskets an hour, and Ben makes 1 loaf or 3 baskets. Could they still gain by trading? Try some numbers. This puzzle surprises most adults. (Yes. In two hours, with an hour on each job, they make 7 loaves and 9 baskets. If Ben only weaves, he makes 6 baskets. Ana can bake 7 loaves in 70 minutes and weave 5 baskets in the 50 that are left. That's 7 loaves and 11 baskets.)
 - Cacao beans could be faked, by filling empty shells with mud. What makes money hard to fake today? Look closely at a bill.
 - "Should a country grow all its own food, just in case?" Give a cost and a benefit.
 

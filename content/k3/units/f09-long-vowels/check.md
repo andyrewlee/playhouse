@@ -49,7 +49,6 @@ Tick the score as you go.
 - *Your child reads (show them these words):* **cake kite bone cube**
 - *Your child:* Reads each word by blending its sounds.
 - *Answer:* cake, kite, bone, cube.
-- *App option:* a `read-word` activity ('Read the word. Tap its picture.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Reads all 4, blending on their own (saying the sounds first is fine).
   - ☐ **1**: Reads 3 of 4, or needs one 'say the sounds' hint.
@@ -93,7 +92,6 @@ Tick the score as you go.
 - *Your child reads (show them these words):* **tub tube pin pine**
 - *Your child:* Sorts by vowel sound.
 - *Answer:* Short: tub, pin. Long: tube, pine.
-- *App option:* a `sort` activity ('Is the vowel long or short?'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Reads and sorts all 4.
   - ☐ **1**: 3 of 4.
@@ -117,7 +115,6 @@ Tick the score as you go.
 - *You need:* sight word cards
 - *Your child:* Finds the sight word you say.
 - *Answer:* they.
-- *App option:* a `sight-word` activity ('Tap the word they.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **1**: Points to 'they' right away.
   - ☐ **0**: Not yet, or only with your help.
@@ -140,7 +137,6 @@ Tick the score as you go.
 - *Your child reads (show them these words):* **They made a kite. What is on the kite? A red fox!**
 - *Your child:* Reads and answers.
 - *Answer:* Reads it; 'a kite', 'a red fox'.
-- *App option:* a `read-book` activity ('Read the book.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Reads it and answers both.
   - ☐ **1**: Needs hints, or answers one.

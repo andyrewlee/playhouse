@@ -51,7 +51,7 @@ The length of the waggle run shows the distance. The farther away the food, the 
 
 #### Testing the idea
 
-Not every scientist was convinced. In the 1960s, some researchers argued that new foragers found food only by following its smell, and that the dance meant nothing. The debate went on for years. In 2005, a team of British scientists settled much of it. They attached tiny radar tags to bees that had just followed a dance and tracked their flights. The bees flew out in the direction and about the distance the dance had shown, even when the scientists moved them to a new spot before letting them go, so that the flight no longer led to the food.
+Not every scientist was convinced. In the 1960s, some researchers argued that new foragers found food only by following its smell, and that the dance meant nothing. The debate went on for years. In 2005, a team of British and German scientists settled much of it. They attached tiny radar tags to bees that had just followed a dance and tracked their flights. The bees flew out in the direction and about the distance the dance had shown, even when the scientists moved them to a new spot before letting them go, so that the flight no longer led to the food.
 
 In 1973, von Frisch shared the Nobel Prize in Physiology or Medicine for his discoveries about animal behavior. Today, scientists know that the dance is only one of many ways a colony works together, using scent, sound and touch. Still, the waggle dance remains one of the most remarkable examples of animal communication ever found: a tiny insect, in the dark, passing along a map made of motion.
 

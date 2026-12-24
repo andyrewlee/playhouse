@@ -66,7 +66,7 @@ About 10 minutes.
 
 ### Step 5. Turn: count the same box by side slices (7 min)
 
-**Do:** Tip the built box onto its side so a 3 by 2 face is on the table. Your child counts one slice of the new layers (6 cubes) and the number of slices (4). Write (4 × 3) × 2 = 24 and 4 × (3 × 2) = 24.
+**Do:** Rebuild the box with the same cubes, standing on a 3 by 2 face (loose cubes fall apart if you tip them). Your child counts one slice of the new layers (6 cubes) and the number of slices (4). Write (4 × 3) × 2 = 24 and 4 × (3 × 2) = 24.
 
 **Say:** "Same cubes, standing a different way. Did the volume change? Which multiplication matches the way it stands now?"
 
@@ -120,7 +120,7 @@ Write three ways to find a box's volume. Way A: count every cube. Way B: count o
 - **Adding the edges (4 + 3 + 2).** The child sees three numbers and adds them, as in perimeter. Build the box and count: 9 is far too few. Ask "Which numbers count one layer?"
 - **Stopping at one layer.** Length × width gives 12 and the child writes 12. Stack the second layer on the grid drawing and ask "Is the box full yet?"
 - **Using the height as a side of the base.** On a drawing, the child multiplies the two edges they can see on the front face. Have them put a finger on the face the box sits on and shade it: that is the base.
-- **Believing the order changes the volume.** Tip the built box onto each of its faces and count: the cubes never change.
+- **Believing the order changes the volume.** Rebuild the box standing on each of its faces, with the same cubes, and count: the cubes never change.
 
 ## Quick check
 
@@ -137,7 +137,7 @@ Write three ways to find a box's volume. Way A: count every cube. Way B: count o
 
 **You need:** the 16 cards (aces to 4s), about 30 cubes, paper and a pencil
 
-The goal is a box as close to 24 cubic units as you can get without going over. On your turn, draw 3 cards. Pick two for the base and say the base area out loud before anything else; the third is the height. Then you may swap one card for the top card of the pile, once. Say the volume as base area × height ("8 × 3 = 24"). After both players go, the closer box scores 1 point, or 2 points for exactly 24. Build the winning box like a layer cake to check, saying the running total as each layer goes on. First to 5 points wins. Talk about it: does it matter which card you call the height?
+The goal is a box as close to 24 cubic units as you can get without going over. On your turn, draw 3 cards. Pick two for the base and say the base area out loud before anything else; the third is the height. Then you may swap one card for the top card of the pile, once. Say the volume as base area × height ("8 × 3 = 24"). After both players go, the closer box scores 1 point, or 2 points for exactly 24. Build the winning box like a layer cake to check, saying the running total as each layer goes on. Shuffle all the cards together again after each round. First to 5 points wins. Talk about it: does it matter which card you call the height?
 
 ### Predict and Build (6 min)
 

@@ -65,7 +65,7 @@
         "items": [
           {"type": "problem", "text": "Fix the capitals: we celebrate new year's day in january.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Fix the capitals: dina's family drove across the mississippi river.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Fix the capitals: Dad bought sparkle bright toothpaste.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix the capitals (the toothpaste has a brand name): Dad bought sparkle bright toothpaste.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Which words need capitals? Circle them.\nWe swam in the lake near lake michigan.", "answer": "none"},
           {"type": "problem", "text": "Add the comma: **Dear Uncle Tomas**", "answer": "none"},
           {"type": "problem", "text": "Add the comma: **Your nephew**", "answer": "none"},

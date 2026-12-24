@@ -163,7 +163,7 @@ Write one reader question on each slip: Who was there? Where were you? What did 
 
 **You need:** a cloth bag or pillowcase, a few household objects (an orange, a pinecone, a sponge, a spoon)
 
-For 2 players. The hider secretly puts one object in the bag and feels it, then gives the guesser one detail at a time ("It's bumpy." "It smells like a lemon."). The guesser can guess after each detail. The hider scores 3 points for a right guess after 1 detail, 2 points after 2 details, 1 point after 3 or more. Swap roles each round. After each of you has hidden three things, the most points wins. The choice: which detail do you give first, so the guess comes fast?
+For 2 players on one team. The hider secretly puts one object in the bag and feels it, then gives the guesser one detail at a time ("It's bumpy." "It smells like a lemon."). The guesser can guess after each detail. Your team scores 3 points for a right guess after 1 detail, 2 points after 2 details, 1 point after 3 or more. Swap roles each round. After each of you has hidden three things, add up your score and try to beat it next time. The choice: which detail do you give first, so the guess comes fast?
 
 ## Connect to life
 

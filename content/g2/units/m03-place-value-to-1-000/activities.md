@@ -26,7 +26,7 @@ On your turn, roll the die three times. After each roll, choose which empty colu
 
 **You need:** index cards with starting numbers (245, 380, 160, 495, 705, 397), a second set of cards that say "by 5s", "by 10s" and "by 100s", a small ball or beanbag
 
-Turn over one starting card and one "by" card. Toss the ball back and forth: whoever catches it says the next number in the count. "245." Toss. "250." Toss. "255." If someone says a wrong number, the other player calls "Check!" and you both work it out with pieces. A right "Check!" wins the round; if ten catches go by with no mistakes, the round is a tie and both players get a point. The player who's ahead chooses the next "by" card, so pick the one you think the other player finds hardest. First to 5 points wins.
+Turn over one starting card and one "by" card. Toss the ball back and forth: whoever catches it says the next number in the count. "245." Toss. "250." Toss. "255." If someone says a wrong number, the other player calls "Check!" and you both work it out with pieces. A right "Check!" wins the round; if ten catches go by with no mistakes, or the next jump would pass 1,000, the round is a tie and both players get a point. The player who's ahead chooses the next "by" card, so pick the one you think the other player finds hardest. First to 5 points wins.
 
 **Make it easier:** Use only "by 10s" and "by 100s" from numbers that end in 0.
 

@@ -19,7 +19,7 @@ About 10 minutes.
 
 ## Questions to ask
 
-- **Warm-up:** "This giant triangle is about 80 times bigger than the little one. Does it have more degrees inside? How many more?"
+- **Warm-up:** "This giant triangle covers more than 60 times as much space as the little one. Does it have more degrees inside? How many more?"
 - **Ask, don't tell:** "If you tear off the corners and put their points together, what will happen?" "How could we be sure it works for every triangle, even ones nobody has cut out?" "Where are the parallel lines in the row of three copies?" "The outside angle and angle C make a straight line. What else adds with C to make 180?"
 - **If your child is stuck:** Go back to the torn corners: "What angle do the three colors make together?" For the exterior angle, write "outside + C = 180" and "A + B + C = 180" side by side and let your child compare.
 - **When they get it right:** "Convince me without the paper." "Is there a second way to find that angle?" "Does your argument use anything that's only true for this one triangle?"
@@ -75,7 +75,7 @@ About 10 minutes.
 
 ### Step 5. Extend: the outside angle shortcut (12 min)
 
-**Do:** Your child traces one of the three copies on paper and, with the ruler, extends one side past corner c. They shade the angle between the extension and the triangle.
+**Do:** Your child traces one of the three copies on paper, labels its corners a, b and c (and the same colors on the copy you will tear), and, with the ruler, extends side bc past corner c. They shade the angle between the extension and the triangle.
 
 **Say:** "This outside angle is an exterior angle. Corners a and b are its remote interior angles, the two inside angles not touching it. Tear corners a and b off another copy and fit them into the exterior angle."
 

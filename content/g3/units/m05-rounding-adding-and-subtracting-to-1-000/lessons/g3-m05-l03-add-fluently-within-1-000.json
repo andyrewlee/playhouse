@@ -85,31 +85,21 @@
       },
       {
         "type": "equation",
-        "say": "What is 386 plus 247?",
-        "a": 386,
-        "b": 247,
+        "say": "What is 286 plus 457?",
+        "a": 286,
+        "b": 457,
         "op": "+",
-        "options": [523, 633, 5133],
-        "answer": 633,
-        "hints": [
-          "Add the ones: 6 and 7. Do you need to trade?",
-          "Add the tens with the new ten: 1 and 8 and 4. Trade again, then add the hundreds."
-        ],
+        "options": [643, 743, 7413],
+        "answer": 743,
+        "hints": ["Add the ones: 6 and 7. Do you need to trade?", "Add the tens with the new ten: 1 and 8 and 5. Trade again, then add the hundreds."],
         "praise": "Two trades, and you kept track of both."
       },
       {
         "type": "choose",
-        "say": "Which is the same as 458 + 367?",
-        "options": [
-          {"text": "700 + 110 + 15"},
-          {"text": "700 + 11 + 15"},
-          {"text": "800 + 110 + 15"}
-        ],
+        "say": "Which is the same as 356 + 279?",
+        "options": [{"text": "500 + 120 + 15"}, {"text": "500 + 12 + 15"}, {"text": "600 + 120 + 15"}],
         "answer": 0,
-        "hints": [
-          "Add the hundreds first: 4 hundreds and 3 hundreds.",
-          "Now the tens: 5 tens and 6 tens is 11 tens. How much is 11 tens worth?"
-        ]
+        "hints": ["Add the hundreds first: 3 hundreds and 2 hundreds.", "Now the tens: 5 tens and 7 tens is 12 tens. How much is 12 tens worth?"]
       },
       {
         "type": "equation",
@@ -126,29 +116,23 @@
       },
       {
         "type": "equation",
-        "say": "What is 606 plus 297?",
-        "a": 606,
-        "b": 297,
+        "say": "What is 407 plus 298?",
+        "a": 407,
+        "b": 298,
         "op": "+",
-        "options": [803, 893, 903],
-        "answer": 903,
-        "hints": [
-          "Ones: 6 and 7 make 13. What do you write, and what do you trade?",
-          "Tens: 0 and 9 and the new 1 make 10 tens. What do you trade now?"
-        ]
+        "options": [605, 695, 705],
+        "answer": 705,
+        "hints": ["Ones: 7 and 8 make 15. What do you write, and what do you trade?", "Tens: 0 and 9 and the new 1 make 10 tens. What do you trade now?"]
       },
       {
         "type": "equation",
-        "say": "What is 468 plus 532?",
-        "a": 468,
-        "b": 532,
+        "say": "What is 357 plus 643?",
+        "a": 357,
+        "b": 643,
         "op": "+",
         "options": [900, 990, 1000],
         "answer": 1000,
-        "hints": [
-          "8 and 2 make 10 ones. Trade them for a ten. How many tens now?",
-          "6 tens and 3 tens and the new ten make 10 tens. Trade them for a hundred. How many hundreds now?"
-        ],
+        "hints": ["7 and 3 make 10 ones. Trade them for a ten. How many tens now?", "5 tens and 4 tens and the new ten make 10 tens. Trade them for a hundred. How many hundreds now?"],
         "praise": "Ten hundreds make one thousand."
       },
       {

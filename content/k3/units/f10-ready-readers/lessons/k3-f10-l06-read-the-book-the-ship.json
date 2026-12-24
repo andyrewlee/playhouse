@@ -6,7 +6,7 @@
   "domain": "Phonics and Word Reading",
   "week": 32,
   "standards": ["RF.K.4"],
-  "objective": "Your child reads a 10-page decodable book that uses everything from this year: short-vowel words, silent e words (lake, wave, came, home), the letter teams sh, ch and th (ship, fish, chips, this, then, them, with), the -s ending (chips, ships) and their heart words, including where, one, three, do and with. They read it once to figure out the words, reread for smoothness and expression, and answers questions and retells the story to show they understood it.",
+  "objective": "Your child reads a 10-page decodable book that uses everything from this year: short-vowel words, silent e words (lake, wave, came, home), the letter teams sh, ch and th (ship, fish, chips, this, then, them, with), the -s ending (chips, ships) and their heart words, including where, one, three, do and with. They read it once to figure out the words, reread for smoothness and expression, and answer questions and retell the story to show they understood it.",
   "objectiveChild": "I can read the book The Ship smoothly and tell what happened.",
   "durationMin": 15,
   "sessions": 2,
@@ -223,7 +223,7 @@
       {
         "type": "choose",
         "say": "Listen to the question. Tap the answer. Who hid in the box?",
-        "options": [{"picture": "cat"}, {"picture": "dog"}, {"picture": "fish"}],
+        "options": [{"picture": "cat"}, {"picture": "dog"}, {"picture": "pig"}],
         "answer": 0,
         "hints": [
           "Think back to the book. What happened in that part?",

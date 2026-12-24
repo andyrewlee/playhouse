@@ -78,7 +78,7 @@ After the shaking ends, check whether anyone is hurt, and watch for things that 
 
 **Say:** "Build each text so its shape shows how it works. Which strips can't you move without breaking it?"
 
-**Your child:** Text 3 is quick. In Text 1, children often put "This shaking is an earthquake" first. Ask "What has to happen before the shaking?" so they rebuild the chain: plates push, edges stick, stress builds, rocks slip, waves, shaking. Some strips (like the eggshell comparison) fit nowhere in the chain; set them aside as extra details.
+**Your child:** Text 3 is quick. In Text 1, children often put "This shaking is an earthquake" first. Ask "What has to happen before the shaking?" so they rebuild the chain: edges stick, plates keep pushing, stress builds, rocks slip, waves, shaking. Some strips (like the eggshell comparison) fit nowhere in the chain; set them aside as extra details.
 
 ### Step 5. Compare: same topic, different builds (6 min)
 
@@ -111,7 +111,7 @@ Reread the three texts together, with your child reading Text 2 alone. Then read
 5. Text 3, because time order lists exactly what to do, step by step: drop, cover, hold on.
 6. Text 1 answers why earthquakes happen, in cause and effect; Text 3 answers what to do before, during and after one, in time order.
 7. Alike: both link one thing to another, and both use words like when and as a result or thanks to. Different: Text 1 links natural causes to effects; Text 2 names a problem for people and explains the solutions engineers made.
-8. Text 1: a chain of arrows (plates move, edges stick, stress builds, rocks slip, waves, shaking). Text 2: a two-column chart (problem; solutions). Text 3: a numbered list (before, during, after steps).
+8. Text 1: a chain of arrows (edges stick, plates keep pushing, stress builds, rocks slip, waves, shaking). Text 2: a two-column chart (problem; solutions). Text 3: a numbered list (before, during, after steps).
 9. Comparison; signal words such as both, alike, different, however, unlike, but.
 
 **In the app:** the earthquake game repeats the strip layout on screen: your child orders a cause and effect chain, sorts signal words and picks a structure for a new purpose.
@@ -144,7 +144,7 @@ Your child writes the program, starting with an event: "WHEN the ground starts s
 ## Common mistakes and fixes
 
 - **Naming the topic as the structure.** "It's about earthquakes" fits all three. Ask "Same topic. What question does this one answer?"
-- **Deciding from one signal word.** Text 2 has when, so it gets called time order. Have your child count highlighted words in each color: the color that wins tells the overall structure.
+- **Deciding from one signal word.** Text 2 has when, so it gets called time order. Have your child count the signal words of each kind: the kind that wins usually tells the overall structure.
 - **Mixing up cause and effect with problem and solution.** Both link two things. Ask "Is a person trying to fix something?" If yes, it's probably problem and solution.
 - **Comparing content, not structure.** "Text 1 is about plates and Text 3 is about safety" compares what, not how. Point at the strip shapes: "Compare these."
 

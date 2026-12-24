@@ -112,7 +112,7 @@ Kai's drafts are printed with the page. Items 1 to 8 are short answers; item 9 i
 3. Emeka wrote about a checkup: "The doctor used a thing to listen to my heart." Replace the vague words.
 4. Replace the vague words: "Plants use the sun to make their food stuff."
 5. Yusuf wrote this in a report on germs. Explain the expert word right after it appears: "The scientist looked at the cells under a microscope."
-6. Keiko interviewed a grandparent and wrote this. Fix the quotation: My grandmother said that school was harder back then and they walked far.
+6. Keiko's notes from an interview with a grandparent give the exact words: "School was harder back then. We walked two miles each way." Fix this sentence from Keiko's report: My grandmother said that "school was harder and they walked far."
 7. A section is called "How Bees Make Honey." Which sentence doesn't belong? (a) "Worker bees collect nectar, a sugary liquid, from flowers." (b) "Bees store nectar in wax cells and fan it with their wings until much of the water evaporates." (c) "Some people are allergic to bee stings."
 8. Name two subject-specific words for each topic: weather, the American Revolution, computers.
 9. Write a second section of your own informative piece with at least three kinds of information and two explained expert words.
@@ -124,7 +124,7 @@ Kai's drafts are printed with the page. Items 1 to 8 are short answers; item 9 i
 3. Answers vary, such as "The doctor used a stethoscope to listen to my heart."
 4. Answers vary, such as "Plants use energy from sunlight to make their own food, sugar, in a process called photosynthesis."
 5. Answers vary, such as "The scientist looked at the cells under a microscope, a tool that makes tiny things look much bigger."
-6. Answers vary, using her exact words in quotation marks, such as: My grandmother said, "We walked two miles to school, and nobody drove us."
+6. My grandmother said, "School was harder back then. We walked two miles each way." Quoting just one of the two sentences exactly is fine. So is taking the quotation marks off, because then it is a paraphrase.
 7. (c). It is true, but it isn't about how bees make honey.
 8. Answers vary. Weather: humidity, precipitation, front, forecast. The American Revolution: colonies, independence, tax, Patriot, Loyalist. Computers: program, data, processor, memory, internet.
 9. Answers vary. Look for information that fits the heading, three kinds of development, any quotation in quotation marks with the speaker named, and two expert words explained where they first appear.

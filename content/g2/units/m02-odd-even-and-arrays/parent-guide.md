@@ -62,4 +62,4 @@ Think out loud: "I'll count by 2s: 2, 4, 6, 8, 10, 12, 14, 16, 18. I jumped righ
 
 ## Where this fits
 
-Your child brings doubles and quick adding from the last unit. In Grade 3, "4 rows of 5" will become 4 x 5, and arrays will explain why 4 x 5 and 5 x 4 match. If adding the rows is slow, use twos and fives, which are easy to count by, and keep real objects on the table.
+Your child brings doubles and quick adding from the last unit. In Grade 3, "4 rows of 5" will become 4 × 5, and arrays will explain why 4 × 5 and 5 × 4 match. If adding the rows is slow, use twos and fives, which are easy to count by, and keep real objects on the table.

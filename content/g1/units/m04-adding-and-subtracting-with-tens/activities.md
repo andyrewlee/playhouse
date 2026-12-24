@@ -12,7 +12,7 @@ Play these on any day of the unit, on top of the lessons. Two are race games whe
 
 **You need:** the 120 chart, a small toy for each player, index cards that say +10, -10, +20 and +30 (three of each)
 
-Each player starts on a number from 31 to 39. Shuffle the cards and deal 2 to each player. On your turn, play one of your cards. Plus cards move your own toy; a -10 card can move your own toy or the other player's, your choice. Say where the toy will land, then move it by rows to check: +10 is one row down, -10 is one row up. If you said the right number before moving, you score a point. Draw back up to 2. When a player's toy reaches 100 or more, the game ends and the player with the most points wins. Ask now and then: "How did you know without counting?"
+Each player starts on a number from 31 to 39. Shuffle the cards and deal 2 to each player. On your turn, play one of your cards. Plus cards move your own toy; a -10 card can move your own toy or the other player's, your choice. Say where the toy will land, then move it by rows to check: +10 is one row down, -10 is one row up. If you said the right number before moving, you score a point. Draw back up to 2 (when the pile runs out, shuffle the used cards). When a player's toy reaches 100 or more, the game ends and the player with the most points wins. Ask now and then: "How did you know without counting?"
 
 **Make it easier:** Use only +10 and -10 cards.
 

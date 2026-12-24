@@ -10,7 +10,7 @@
   "durationMin": 30,
   "sessions": 2,
   "materials": [
-    "Paper place-value disks for 1, 10 and 100, about 30 of each",
+    "Paper place-value disks: about 40 each of 1 and 10, and 10 of 100",
     "4 cups or small plates",
     "A bowl for the bank",
     "A die",
@@ -29,8 +29,8 @@
   "checks": [
     {
       "id": "g4-m06-l02-c1",
-      "prompt": "Say: 'Share 72 equally into 3 cups with your disks. Tell me each time you trade.'",
-      "lookFor": "24. Your child shares 2 tens into each cup, trades the 1 leftover ten for 10 ones, has 12 ones, and shares 4 ones into each cup.",
+      "prompt": "Say: 'Share 78 equally into 3 cups with your disks. Tell me each time you trade.'",
+      "lookFor": "26. Your child shares 2 tens into each cup, trades the 1 leftover ten for 10 ones, has 18 ones, and shares 6 ones into each cup.",
       "ifNotYet": "Do it together, saying 'Can every cup get one more ten? No? Then trade.' Share one two-digit number with a trade each day for a week, then ask again.",
       "standards": ["4.NBT.B.6"],
       "milestone": "All checks right on one day, with each trade explained."
@@ -65,7 +65,7 @@
           {"type": "equation", "expression": "85 ÷ 5 = ___"},
           {"type": "equation", "expression": "96 ÷ 6 = ___"},
           {"type": "problem", "answer": "none", "text": "368 ÷ 2 = ___", "work": 0.7},
-          {"type": "problem", "answer": "none", "text": "Tariq shares 525 marbles equally into 5 bags and says each bag gets 15. Is Tariq right? Each bag gets ___ marbles.", "work": 0.7},
+          {"type": "problem", "answer": "none", "text": "Tariq shares 535 marbles equally into 5 bags and says each bag gets 17. Is Tariq right? Each bag gets ___ marbles.", "work": 0.7},
           {"type": "problem", "answer": "none", "text": "A school splits 744 new pencils equally among 3 grades. Each grade gets ___ pencils.", "work": 0.7},
           {"type": "problem", "answer": "none", "text": "Amara puts 256 stickers on 4 album pages, the same number on each page. Each page gets ___ stickers.", "work": 0.7},
           {"type": "problem", "text": "A library shares 375 books equally among 5 classrooms. How many books does each classroom get?", "answer": "box", "work": 0.6}

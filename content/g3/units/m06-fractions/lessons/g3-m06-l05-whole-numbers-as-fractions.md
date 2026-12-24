@@ -21,7 +21,7 @@ About 10 minutes.
 - **Warm-up:** Point at the pile of slices. "Each slice is 1/4 of a pizza. How many whole pizzas do you think we can build?"
 - **Ask, don't tell:** "You put 4 fourths together. What did you make? So what is another name for 4/4?" "What will happen on the number line when the toy hops past 4/4?" "Why does a pizza we never cut get a 1 on the bottom?" "Teddy says 5/5 and 5/1 are both just 5. Is Teddy right?"
 - **If your child is stuck:** Go back to one plate. "Put the slices of one pizza together. Count them by fourths with me: 1/4, 2/4, 3/4, 4/4. Is anything missing?" Then hand over a second pile of slices and let your child count alone.
-- **When they get it right:** "How do you know 8/4 is 2? Show me on the line." "Can you write 2 as a fraction a different way, with halves?" "We cut 3 oranges into halves for a soccer snack. How many halves is that? How many whole oranges?"
+- **When they get it right:** "How do you know 8/4 is 2? Show me on the line." "Can you write 2 as a fraction a different way, with halves?" "We cut 5 apples into halves for a snack. How many halves is that? How many whole apples?"
 - **Come back to it:** In two days, ask "What is another name for 1, using eighths?" Next week, ask "What whole number is 12/4? How do you know?"
 
 ## Day 1: Teach
@@ -134,7 +134,7 @@ Draw a table with three columns: Pizzas, Fourths, Fraction. Fill in the first ro
 
 ### Whole Number Snap (8 min)
 
-**You need:** about 30 index cards, a pencil
+**You need:** 22 index cards, a pencil
 
 Make cards for 1, 2 and 3, for fractions that equal them (2/2, 4/4, 8/8, 3/3, 6/6, 4/2, 8/4, 6/3, 12/4, 6/2, 1/1, 2/1, 3/1), and for some that don't (3/4, 5/8, 7/4, 1/3, 5/6, 1/2). Deal them out face down. Players take turns flipping their top card onto one pile in the middle. When a card that equals a whole number lands, the first player to slap it and say the whole number ("8/4 is 2!") takes the whole pile. Slap a card that isn't a whole number and you give one card to the other player. Whoever holds all the cards, or the most when time is up, wins. The real choice is whether to risk a fast slap on 7/4.
 

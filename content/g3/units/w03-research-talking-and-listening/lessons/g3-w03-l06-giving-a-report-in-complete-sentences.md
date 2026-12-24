@@ -12,7 +12,7 @@ In grade 3, children start giving reports to the class and telling what they lea
 
 About 10 minutes.
 
-- Hide a snack in the kitchen, such as crackers in a tin on a high shelf.
+- Hide a snack in the kitchen, such as crackers in a blue tin, on the highest shelf your child can reach with both feet on the floor. Change the words in Step 1 to fit your hiding place.
 - Read How Honeybees Make Honey (below) to yourself so you can give it as a model talk.
 - Your child's research report from lesson 2 and 6 blank index cards.
 - A piece of string tied between two chairs, and 6 clothespins (or tape the cards along a table edge).
@@ -53,7 +53,7 @@ So the honey on your toast began as nectar in a flower, and many busy bees worke
 
 **Say:** "Did my directions work? What was wrong with them?"
 
-**Your child:** Usually "You didn't say where up!" Give them again as one complete sentence: "The crackers are on the top shelf in the kitchen, inside the blue tin." They find the snack. Ask "What did the whole sentence add?" (who or what, and where.)
+**Your child:** Usually "You didn't say where up!" Give them again as one complete sentence: "The crackers are in the kitchen, on the shelf by the window, inside the blue tin." They find the snack. Ask "What did the whole sentence add?" (who or what, and where.)
 
 ### Step 2. Listen: the honey report (5 min)
 

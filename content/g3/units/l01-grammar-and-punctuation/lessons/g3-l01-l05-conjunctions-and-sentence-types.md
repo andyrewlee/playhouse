@@ -57,7 +57,7 @@ About 8 minutes.
 
 ### Step 4. Flip: move the leaning part to the front (6 min)
 
-**Do:** Write "We lined up when the bell rang." on a strip. Cut it right before when, swap the two pieces and tape them: "When the bell rang we lined up." Your child adds the missing comma where the pieces meet. Then go back to the four Step 1 strips and label them simple, compound, complex or "not a sentence".
+**Do:** Write "We lined up when the bell rang." on a strip. Cut it right before when, swap the two pieces and tape them: "When the bell rang we lined up." Your child fixes the capital and the period, then adds the missing comma where the pieces meet. Then go back to the four Step 1 strips and label them simple, compound, complex or "not a sentence".
 
 **Say:** "When the leaning part comes first, the reader needs a pause to know where it ends. Where does the pause go?"
 

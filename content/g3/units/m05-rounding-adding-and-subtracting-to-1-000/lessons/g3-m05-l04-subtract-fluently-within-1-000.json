@@ -91,39 +91,29 @@
       },
       {
         "type": "equation",
-        "say": "What is 645 take away 283?",
-        "a": 645,
-        "b": 283,
+        "say": "What is 857 take away 394?",
+        "a": 857,
+        "b": 394,
         "op": "-",
-        "options": [342, 362, 442],
-        "answer": 362,
-        "hints": [
-          "Ones: 5 take away 3. Then tens: 4 tens take away 8 tens. Is there enough?",
-          "Break 1 hundred into 10 tens. Now there are 14 tens. Take away 8 tens."
-        ]
+        "options": [443, 463, 543],
+        "answer": 463,
+        "hints": ["Ones: 7 take away 4. Then tens: 5 tens take away 9 tens. Is there enough?", "Break 1 hundred into 10 tens. Now there are 15 tens. Take away 9 tens."]
       },
       {
         "type": "equation",
-        "say": "What is 724 take away 358?",
-        "a": 724,
-        "b": 358,
+        "say": "What is 632 take away 265?",
+        "a": 632,
+        "b": 265,
         "op": "-",
-        "options": [366, 434, 476],
-        "answer": 366,
-        "hints": [
-          "Ones: 4 take away 8. Is there enough? Break a ten into 10 ones.",
-          "Now the tens: only 1 ten is left, and you need to take 5. Break a hundred into 10 tens."
-        ],
+        "options": [433, 367, 477],
+        "answer": 367,
+        "hints": ["Ones: 2 take away 5. Is there enough? Break a ten into 10 ones.", "Now the tens: only 2 tens are left, and you need to take 6. Break a hundred into 10 tens."],
         "praise": "You broke a ten and a hundred. Two breaks!"
       },
       {
         "type": "choose",
-        "say": "In 503 - 268 you need more ones, but there are no tens. What do you do?",
-        "options": [
-          {"text": "Break a hundred into 10 tens, then a ten into 10 ones"},
-          {"text": "Take 3 away from 8 instead"},
-          {"text": "Write 0 and go on"}
-        ],
+        "say": "In 402 - 156 you need more ones, but there are no tens. What do you do?",
+        "options": [{"text": "Break a hundred into 10 tens, then a ten into 10 ones"}, {"text": "Take 2 away from 6 instead"}, {"text": "Write 0 and go on"}],
         "answer": 0,
         "hints": [
           "Where can you get more pieces? Which place has some?",
@@ -132,29 +122,23 @@
       },
       {
         "type": "equation",
-        "say": "What is 503 take away 268?",
-        "a": 503,
-        "b": 268,
+        "say": "What is 402 take away 156?",
+        "a": 402,
+        "b": 156,
         "op": "-",
-        "options": [235, 245, 365],
-        "answer": 235,
-        "hints": [
-          "Break 1 hundred into 10 tens, then 1 ten into 10 ones. Now you have 4 hundreds, 9 tens and 13 ones.",
-          "13 ones take away 8. 9 tens take away 6. 4 hundreds take away 2."
-        ]
+        "options": [246, 256, 354],
+        "answer": 246,
+        "hints": ["Break 1 hundred into 10 tens, then 1 ten into 10 ones. Now you have 3 hundreds, 9 tens and 12 ones.", "12 ones take away 6. 9 tens take away 5. 3 hundreds take away 1."]
       },
       {
         "type": "equation",
-        "say": "What is 800 take away 347?",
-        "a": 800,
-        "b": 347,
+        "say": "What is 700 take away 428?",
+        "a": 700,
+        "b": 428,
         "op": "-",
-        "options": [453, 547, 553],
-        "answer": 453,
-        "hints": [
-          "800 has no tens and no ones. Break a hundred into 10 tens, then a ten into 10 ones.",
-          "Now there are 7 hundreds, 9 tens and 10 ones. Take away 3 hundreds, 4 tens and 7 ones."
-        ]
+        "options": [328, 372, 272],
+        "answer": 272,
+        "hints": ["700 has no tens and no ones. Break a hundred into 10 tens, then a ten into 10 ones.", "Now there are 6 hundreds, 9 tens and 10 ones. Take away 4 hundreds, 2 tens and 8 ones."]
       },
       {
         "type": "choose",

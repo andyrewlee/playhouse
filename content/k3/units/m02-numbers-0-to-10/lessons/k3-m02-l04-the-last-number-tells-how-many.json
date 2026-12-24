@@ -94,7 +94,7 @@
       },
       {
         "type": "choose",
-        "say": "Bear counted 5 cars from left to right and got 5. Now Bear counts from right to left. How many cars will there be?",
+        "say": "Bear counted the cars from left to right and got 5. Now Bear counts from right to left. How many cars will there be?",
         "options": [{"numeral": 4}, {"numeral": 5}, {"numeral": 6}],
         "answer": 1,
         "hints": [
@@ -183,7 +183,7 @@
         "type": "say-aloud",
         "say": "Count your fingers starting with your thumb, then starting with your little finger. What did you find?"
       },
-      {"type": "say-aloud", "say": "Tell me the counting secret."},
+      {"type": "say-aloud", "say": "Finish the counting secret: If I only move things around, how many there are..."},
       {
         "type": "done",
         "say": "You did it! Now let's play away from the screen.",

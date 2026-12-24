@@ -2,7 +2,7 @@
 
 ## At a glance
 
-You draw one b on thin paper, hold it to the window, flip it, and it turns into a d. Turn it upside down: q. Flip again: p. Then your child learns a "move" for each: **b** is a bat, then a ball; **d** starts like a c; **p** and **q** go down into the basement. Mix-ups are normal at 4 and 5.
+You draw one b on thin paper, hold it to the window, flip it, and it turns into a d. Turn it upside down: p. Flip again: q. Then your child learns a "move" for each: **b** is a bat, then a ball; **d** starts like a c; **p** and **q** go down into the basement. Mix-ups are normal at 4 and 5.
 
 ## Objective
 
@@ -37,7 +37,7 @@ The Kindergarten standard asks children to name every letter (CCSS RF.K.1d), and
 ### Warm-up: quick review (2 min)
 **Say:** "Q and U are best friends. What do they say together?" (Wait for /kw/, from k2-u07-l02.) Then flash uppercase B (k2-u05-l02), D (k2-u03-l02) and P (k2-u02-l02): "Name? Sound?"
 **Do:** Hold up your paper b against the window. **Say:** "Here's a little b. Watch closely. Magic!" Flip the paper over.
-**Listen for:** Gasps, giggles, "It's a d!" or "It's backwards!" Some children still call it b. Say: "Look where the ball is now. Same shape, but it moved to the other side. That makes a new letter." Turn it upside down (q), then flip again (p). **Say:** "One shape, four letters! These are the tricky twins. Let's learn their secret moves so they can't fool us."
+**Listen for:** Gasps, giggles, "It's a d!" or "It's backwards!" Some children still call it b. Say: "Look where the ball is now. Same shape, but it moved to the other side. That makes a new letter." Turn it upside down (p), then flip it over again (q). **Say:** "One shape, four letters! These are the tricky twins. Let's learn their secret moves so they can't fool us."
 
 ### I do: show (3 min)
 **Do:** Lay out the b, d, p and q cards.

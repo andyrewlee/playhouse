@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Yesterday your child took objects away when you told them to. Today they have to figure out from a story what is happening: things fly away, swim off, get eaten, pop. They use the same 'listen, show, tell' routine from the addition unit, now for take-from stories.
+Last time your child took objects away when you told them to. Today they have to figure out from a story what is happening: things fly away, swim off, get eaten, pop. They use the same 'listen, show, tell' routine from the addition unit, now for take-from stories.
 
 ## Why it matters
 
@@ -75,7 +75,7 @@ Cut 8 small paper squares to be "stickers" (or use real ones). Lay out the tree 
 
 ## Day 2: Practice
 
-On day 2, play Sneaky Story (below), then do the printable page. The app's last screens ask "Did more come or did some go away?" before your child sorts each story, the same question as Step 4.
+On day 2, play Sneaky Story (below), then do the printable page. The app's sorting screens ask "Did more come or did some go away?" before your child sorts each story, the same question as Step 4.
 
 ### Worksheet: How Many Are Left?
 
@@ -83,11 +83,11 @@ On day 2, play Sneaky Story (below), then do the printable page. The app's last 
 
 **What is on the page (with answers):**
 
-1. 1. 7 bees were on a flower. 3 flew away.
+1. Story 1: 7 bees were on a flower. 3 flew away.
 2. Color 7. X the 3 that flew away. How many are left? \_\_ (ten frame, 7)
-3. 2. 5 fish were in the bowl. 1 fish was moved to a new tank.
+3. Story 2: 5 fish were in the bowl. 1 fish was moved to a new tank.
 4. Color 5. X the 1 that moved. How many are left? \_\_ (five frame, 5)
-5. 3. There were 6 cupcakes. We ate 4. Show it with circles and Xs. How many are left? \_\_
+5. Story 3: There were 6 cupcakes. We ate 4. Show it with circles and Xs. How many are left? \_\_
 
 ## If your child needs more support
 

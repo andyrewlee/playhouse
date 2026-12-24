@@ -83,7 +83,7 @@ Use this data: how much 10 bean plants in Wei's class garden grew in one week, i
 9. Dmitri says the 7/8 inch plant grew 1/2 inch more than the 1/4 inch plant. Is Dmitri right? Explain.
 10. Next week, every plant grows twice as much as this week. What will the total growth of all 10 plants be?
 
-**Answer key:** 1. 1 X at 1/4, 3 at 1/2, 1 at 5/8, 3 at 3/4, 1 at 7/8, 1 at 1. 2. 6 plants. 3. 3 × 3/4 = 9/4 = 2 1/4 inches. 4. 3 × 1/2 = 1 1/2 inches. 5. 2 1/4 - 1 1/2 = 3/4 inch. 6. 1 - 1/4 = 3/4 inch. 7. 2/8 + 12/8 + 5/8 + 18/8 + 7/8 + 8/8 = 52/8 = 6 1/2 inches. 8. 2 1/4 + 1 1/2 = 3 3/4 inches; 3 3/4 ÷ 6 = 15/4 ÷ 6 = 15/24 = 5/8 inch. 9. No: 7/8 - 1/4 = 7/8 - 2/8 = 5/8 inch more, not 1/2. 10. 2 × 6 1/2 = 13 inches.
+**Answer key:** 1. 1 X at 1/4, 3 at 1/2, 1 at 5/8, 3 at 3/4, 1 at 7/8, 1 at 1. 2. 6 plants. 3. 3 × 3/4 = 9/4 = 2 1/4 inches. 4. 3 × 1/2 = 1 1/2 inches. 5. 2 1/4 - 1 1/2 = 3/4 inch. 6. 1 - 1/4 = 3/4 inch. 7. 2/8 + 12/8 + 5/8 + 18/8 + 7/8 + 8/8 = 52/8 = 6 1/2 inches. 8. 2 1/4 + 1 1/2 = 3 3/4 inches; that is 30/8, and 30 eighths shared by 6 is 5 eighths each, 5/8 inch. 9. No: 7/8 - 1/4 = 7/8 - 2/8 = 5/8 inch more, not 1/2. 10. 2 × 6 1/2 = 13 inches.
 
 The app's game asks multi-step questions about one plot. Keep colored pencils by the screen so your child can circle the groups on scrap paper first.
 

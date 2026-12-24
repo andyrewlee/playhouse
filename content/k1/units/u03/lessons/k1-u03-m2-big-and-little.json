@@ -126,8 +126,8 @@
           "The elephant is BIG! Say big."
         ],
         "praise": "You said the elephant is big.",
-        "parentCard": "Tap thumbs-up when your child answers. Ask: and the mouse?",
-        "show": {"picture": "elephant"}
+        "parentCard": "Ask: And the mouse?",
+        "show": [{"picture": "elephant"}, {"picture": "mouse", "size": 0.4}]
       },
       {
         "type": "done",

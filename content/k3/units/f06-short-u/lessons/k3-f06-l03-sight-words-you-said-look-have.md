@@ -37,7 +37,7 @@ Find a picture book where characters talk a lot, and a two-page spread with said
 
 > **Say:** "Snap them fast! ... This word is said. It's in almost every story. Guess: how many times is it on these two pages?"
 
-**Your child says or does:** Guesses run wild, from 2 to "a hundred". Write them guess down. Count together; it's usually 3 to 6. Say "Close! By the end of today, you'll read every one of them yourself."
+**Your child says or does:** Guesses run wild, from 2 to "a hundred". Write their guess down. Count together; it's usually 3 to 6. Say "Close! By the end of today, you'll read every one of them yourself."
 
 ### Step 2. New today: map look and have (3 min)
 
@@ -61,7 +61,7 @@ Find a picture book where characters talk a lot, and a two-page spread with said
 
 **Do:** Show said: /s/ /e/ /d/. Dots under s and d; one heart under a and i together. Then you: /y/ /oo/. A dot under y; a heart under o and u together. Your child builds each word with tiles, naming the letters, and puts their finger on the heart part.
 
-> **Say:** "Said: /s/ /e/ /d/. The s and d are easy. What do a and i say together here? /e/! That's super tricky, so it gets a heart. You: y says /y/, like yak. The o and u say /oo/. Heart."
+> **Say:** "Said: /s/ /e/ /d/. The s and d are easy. What do a and i say together here? /e/! That's super tricky, so it gets a heart. You: y says /y/, like yak. The o and u say /oo/, like in moo. Heart."
 
 **Your child says or does:** They build and read said and you. They may read said as "sad". Say "Close! Where's the heart? a and i say /e/ in this word."
 
@@ -94,7 +94,7 @@ On day 2, flash all 16 snap words for one minute, then play Heart Hop Path. Afte
 1. Trace and write you and said. you you said said
 2. Trace and write look and have. look look have have
 3. Your child reads “Look at the bug.” Read it. Draw it.
-4. Your child reads "I have a pup," said Mom.. Read it. Draw it.
+4. Your child reads "I have a pup," said Mom. Read it. Draw it.
 5. Draw a line between the words that are the same. (left: said, look, you, have; right: you, have, said, look)
 
 ## If your child needs more support

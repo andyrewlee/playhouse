@@ -106,7 +106,7 @@ In the lessons app, the three-number screens work like the bowls. Before tapping
 
 **You need:** the playing cards, paper, a pencil
 
-Together, write a recipe, one line per step: "1. Look for two numbers that make 10. 2. If you find them, add them first. 3. If not, start with the biggest number. 4. Add the last number." Deal three cards. Your child reads the recipe aloud and you follow it exactly. Try 8, 3, 2 (finds a ten), then 5, 3, 4 (no ten, so step 3). Once, skip step 1 and add left to right; your child catches it.
+Together, write a recipe, one line per step: "1. Look for two numbers that make 10. 2. If you find them, add them first. 3. If not, start with the biggest number and add either of the others. 4. Add the last number." Deal three cards. Your child reads the recipe aloud and you follow it exactly. Try 8, 3, 2 (finds a ten), then 5, 3, 4 (no ten, so step 3). Once, skip step 1 and add left to right; your child catches it.
 
 > **Say:** "I'm following your recipe exactly. Step 1 says look for a ten. Did I do that? Does the recipe still work when there's no ten?"
 

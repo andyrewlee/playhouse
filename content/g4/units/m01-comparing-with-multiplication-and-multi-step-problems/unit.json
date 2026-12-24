@@ -12,8 +12,8 @@
   "checks": [
     {
       "id": "g4-m01-check-01",
-      "prompt": "Write 42 = 6 × 7 on paper. Say: 'Read this as a times-as-many sentence. Now read it a second way.'",
-      "lookFor": "'42 is 6 times as many as 7' and '42 is 7 times as many as 6'. Your child may point to a strip drawing: 6 strips of 7 or 7 strips of 6.",
+      "prompt": "Write 56 = 7 × 8 on paper. Say: 'Read this as a times-as-many sentence. Now read it a second way.'",
+      "lookFor": "'56 is 7 times as many as 8' and '56 is 8 times as many as 7'. Your child may point to a strip drawing: 7 strips of 8 or 8 strips of 7.",
       "ifNotYet": "Revisit g4-m01-l01. Play Times-as-Many Towers for a week, saying both sentences for every tower, then ask again on a new day.",
       "standards": ["4.OA.A.1"],
       "lessons": ["g4-m01-l01"]
@@ -28,16 +28,16 @@
     },
     {
       "id": "g4-m01-check-03",
-      "prompt": "Say: '29 kids are going on a field trip. Each van holds 6 kids. How many vans do they need? Why?'",
-      "lookFor": "5 vans. Your child finds 29 ÷ 6 = 4 R5 and says the 5 kids left over still need a van, so the answer rounds up.",
-      "ifNotYet": "Revisit g4-m01-l05. Act it out with 29 beans and cups that hold 6. Do one remainder story a day for a week, asking 'What happens to the leftovers?', then ask again.",
+      "prompt": "Say: '39 kids are going on a field trip. Each van holds 5 kids. How many vans do they need? Why?'",
+      "lookFor": "8 vans. Your child finds 39 ÷ 5 = 7 R4 and says the 4 kids left over still need a van, so the answer rounds up.",
+      "ifNotYet": "Revisit g4-m01-l05. Act it out with 39 beans and cups that hold 5. Do one remainder story a day for a week, asking 'What happens to the leftovers?', then ask again.",
       "standards": ["4.OA.A.3"],
       "lessons": ["g4-m01-l05"]
     },
     {
       "id": "g4-m01-check-04",
-      "prompt": "Say: 'Write an equation for this sentence: sixty-three is 9 times as many as 7.'",
-      "lookFor": "63 = 9 × 7 (or 9 × 7 = 63). Your child can say which number is the total and which numbers are being compared.",
+      "prompt": "Say: 'Write an equation for this sentence: twenty-seven is 9 times as many as 3.'",
+      "lookFor": "27 = 9 × 3 (or 9 × 3 = 27). Your child can say which number is the total and which numbers are being compared.",
       "ifNotYet": "Revisit g4-m01-l01. Each day for a week, say one times-as-many sentence and have your child write it as an equation, then draw it as strips. Then ask again.",
       "standards": ["4.OA.A.1"],
       "lessons": ["g4-m01-l01"]
@@ -52,24 +52,24 @@
     },
     {
       "id": "g4-m01-check-06",
-      "prompt": "Say: 'Noah has 50 dollars. He buys 3 books that cost 8 dollars each. Write one equation with a letter for the money he has left, then solve it.'",
-      "lookFor": "An equation such as 50 - 3 × 8 = m, and m = 26 dollars. Your child multiplies first (24) and says what the letter stands for.",
-      "ifNotYet": "Revisit g4-m01-l04. Write the two steps on two lines first (3 × 8 = 24, 50 - 24 = 26), then join them into one equation. Do one story a day for a week, then ask again.",
+      "prompt": "Say: 'Noah has 80 dollars. He buys 5 books that cost 9 dollars each. Write one equation with a letter for the money he has left, then solve it.'",
+      "lookFor": "An equation such as 80 - 5 × 9 = m, and m = 35 dollars. Your child multiplies first (45) and says what the letter stands for.",
+      "ifNotYet": "Revisit g4-m01-l04. Write the two steps on two lines first (5 × 9 = 45, 80 - 45 = 35), then join them into one equation. Do one story a day for a week, then ask again.",
       "standards": ["4.OA.A.3"],
       "lessons": ["g4-m01-l04"]
     },
     {
       "id": "g4-m01-check-07",
-      "prompt": "Say: 'A building is 56 feet tall. That is 8 times as tall as a shed. How tall is the shed? How did you know whether to multiply or divide?'",
-      "lookFor": "7 feet, from 56 ÷ 8 = 7 or 8 × s = 56. Your child says 56 is the bigger amount, so they divide to find the smaller one.",
+      "prompt": "Say: 'A building is 28 feet tall. That is 4 times as tall as a shed. How tall is the shed? How did you know whether to multiply or divide?'",
+      "lookFor": "7 feet, from 28 ÷ 4 = 7 or 4 × s = 28. Your child says 28 is the bigger amount, so they divide to find the smaller one.",
       "ifNotYet": "Revisit g4-m01-l02. Before solving each problem for a week, ask 'Do you know the big amount or the small one?' and draw the strips. Then ask again.",
       "standards": ["4.OA.A.2"],
       "lessons": ["g4-m01-l02"]
     },
     {
       "id": "g4-m01-check-08",
-      "prompt": "Say: 'A store had 412 apples. It sold 189 on Monday and 96 on Tuesday. Leo says 317 apples are left. Estimate: is Leo's answer reasonable? Then find the exact answer.'",
-      "lookFor": "'No.' About 400 - 200 - 100 = 100, and 317 is far from 100. The exact answer is 127 (412 - 189 = 223, 223 - 96 = 127).",
+      "prompt": "Say: 'A store had 623 pears. It sold 278 on Monday and 189 on Tuesday. Leo says 356 pears are left. Estimate: is Leo's answer reasonable? Then find the exact answer.'",
+      "lookFor": "'No.' About 600 - 300 - 200 = 100, and 356 is far from 100. The exact answer is 156 (623 - 278 = 345, 345 - 189 = 156).",
       "ifNotYet": "Revisit g4-m01-l06. For a week, estimate before solving every problem by rounding to the nearest hundred, and compare the estimate with the answer. Then ask again.",
       "standards": ["4.OA.A.3"],
       "lessons": ["g4-m01-l06"]

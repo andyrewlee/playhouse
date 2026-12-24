@@ -36,7 +36,7 @@ An aluminum can holds a drink for only a few minutes, yet the metal in it can be
 
 **Where Aluminum Comes From**
 
-Aluminum is the most common metal in Earth's crust, but it is never found pure in nature. Instead, it is locked inside rocks. Most new aluminum comes from bauxite, a reddish ore, which is rock that contains a useful metal. First, miners dig bauxite out of the ground. Next, it is refined into a white powder called alumina, a compound of aluminum and oxygen. Then, at a plant called a smelter, a powerful electric current separates the aluminum from the oxygen. Because this last step needs enormous amounts of electricity, making new aluminum uses a great deal of energy.
+Aluminum is the most common metal in Earth's crust, but it is almost never found pure in nature. Instead, it is locked inside rocks. Most new aluminum comes from bauxite, a reddish ore, which is rock that contains a useful metal. First, miners dig bauxite out of the ground. Next, it is refined into a white powder called alumina, a compound of aluminum and oxygen. Then, at a plant called a smelter, a powerful electric current separates the aluminum from the oxygen. Because this last step needs enormous amounts of electricity, making new aluminum uses a great deal of energy.
 
 **Sorting: Finding the Cans**
 
@@ -154,7 +154,7 @@ Your child draws a flowchart from Jonah's sorting section: START, then a diamond
 
 > **Say:** "Beep. I am the sorting line. Where does each item end up? With the questions swapped, where does the soup can go?"
 
-**Look for:** Every item reaching exactly one bin, and your child noticing that the order of decisions matters, just as the order of steps and transitions does in writing.
+**Look for:** Every item reaching exactly one bin, and your child noticing that the order of decisions matters, just as the order of steps and transitions does in writing. (With the questions swapped, the steel can would reach the eddy current's spinning magnet first and stick to it instead of being pushed off, which could jam the line. That is why the steel comes off first.)
 
 ## Common mistakes and fixes
 

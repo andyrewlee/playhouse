@@ -52,7 +52,7 @@ When steady rains finally returned around 1940, the plains turned green again. T
 
 ### Step 1. Predict: the two-pan dust storm (5 min)
 
-**Do:** Set the two pans side by side. Each of you takes a straw. Before anyone blows, your child predicts which pan loses more dirt. Then you both blow hard across the pans, close to the surface, for ten seconds.
+**Do:** Set the two pans side by side. Each of you takes a straw. Before anyone blows, your child predicts which pan loses more dirt. Then stand side by side, so no dirt flies at anyone's face, and both blow hard across the pans, close to the surface, for ten seconds.
 
 **Say:** "Same wind, same dirt. Why did one pan barely change?"
 
@@ -86,7 +86,7 @@ When steady rains finally returned around 1940, the plains turned green again. T
 
 **Do:** Turn over the slanted summary card. Your child circles every judgment word in red pencil: greedy, foolishly, sad, terrible, luckily, brilliant, fixed everything.
 
-**Say:** "Every fact in this card is true. So what's wrong with it as a summary?"
+**Say:** "Everything this card is about really happened. So what's wrong with it as a summary?"
 
 **Your child:** Catches "greedy" and "brilliant" fast and often misses "terrible" and "luckily." Ask "Would someone who loves the farmers write that word?" Point out that the article judges once too: "a natural disaster made far worse by human choices." In a summary it becomes "The author argues that human choices made the disaster worse."
 
@@ -126,7 +126,7 @@ Reread the article, with your child reading Drought and dust aloud on their own.
 9. "The Dust Bowl had been a natural disaster made far worse by human choices." In a summary: "The author concludes that human choices made the natural disaster much worse."
 10. Answers vary. Look for the central idea, a key point from each section, own words and no opinion words.
 
-**In the app:** the Dust Bowl game picks up where the sticky-note column left off: your child chooses the central idea from four near misses, picks the detail that best holds it up, and throws opinion sentences out of a summary.
+**In the app:** the Dust Bowl game picks up where the sticky-note column left off: your child chooses the central idea from three close choices, picks the detail that best holds it up, and throws opinion sentences out of a summary.
 
 ## If your child needs more support
 

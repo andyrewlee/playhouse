@@ -356,7 +356,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 
 **Materials:** the number-road board and spinner, two pieces (a little baby doll and a bigger figure are fun). For the theme, draw a baby bottle at the start and a birthday cake past 10.
 
-**Setup:** The road goes from your child left to them right. "This is the growing road. From baby all the way to big kid!"
+**Setup:** The road goes from your child's left to their right. "This is the growing road. From baby all the way to big kid!"
 
 **The Number Road rules (the same every time):**
 - The road is a straight line, 1 on the left and 10 on the right.

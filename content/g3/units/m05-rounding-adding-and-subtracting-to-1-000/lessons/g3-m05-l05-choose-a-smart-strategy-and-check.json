@@ -80,81 +80,63 @@
       {
         "type": "show",
         "say": "Look at the numbers first. When a number is close to a friendly number, move to it.",
-        "show": [{"text": "498 + 267"}, {"text": "500 + 265"}]
+        "show": [{"text": "399 + 156"}, {"text": "400 + 155"}]
       },
       {
         "type": "choose",
-        "say": "Which is the same as 498 + 267?",
-        "options": [{"text": "500 + 267"}, {"text": "500 + 265"}, {"text": "490 + 267"}],
+        "say": "Which is the same as 297 + 468?",
+        "options": [{"text": "300 + 468"}, {"text": "300 + 465"}, {"text": "290 + 468"}],
         "answer": 1,
-        "hints": [
-          "498 needs 2 more to be a friendly number. Where can the 2 come from?",
-          "If 498 gets 2 more, then 267 must give up 2. What is 267 take away 2?"
-        ]
+        "hints": ["297 needs 3 more to be a friendly number. Where can the 3 come from?", "If 297 gets 3 more, then 468 must give up 3. What is 468 take away 3?"]
       },
       {
         "type": "equation",
-        "say": "What is 498 plus 267?",
-        "a": 498,
-        "b": 267,
+        "say": "What is 297 plus 468?",
+        "a": 297,
+        "b": 468,
         "op": "+",
         "options": [755, 765, 775],
         "answer": 765,
-        "hints": [
-          "Move 2 from 267 over to 498. What two numbers do you have now?",
-          "Adding a number to 500 is quick. Add the hundreds first."
-        ],
+        "hints": ["Move 3 from 468 over to 297. What two numbers do you have now?", "Adding a number to 300 is quick. Add the hundreds first."],
         "praise": "You moved to a friendly number and kept the total the same."
       },
       {
         "type": "equation",
-        "say": "What is 803 take away 397? Try counting up from 397.",
-        "a": 803,
-        "b": 397,
+        "say": "What is 704 take away 298? Try counting up from 298.",
+        "a": 704,
+        "b": 298,
         "op": "-",
-        "options": [406, 416, 494],
+        "options": [406, 416, 594],
         "answer": 406,
-        "hints": [
-          "From 397, how far is it to 400?",
-          "From 400 to 800 is how far? Then from 800 to 803? Add the jumps."
-        ]
+        "hints": ["From 298, how far is it to 300?", "From 300 to 700 is how far? Then from 700 to 704? Add the jumps."]
       },
       {
         "type": "choose",
-        "say": "Which has the same difference as 602 - 198?",
-        "options": [{"text": "600 - 200"}, {"text": "602 - 200"}, {"text": "604 - 200"}],
+        "say": "Which has the same difference as 705 - 397?",
+        "options": [{"text": "702 - 400"}, {"text": "705 - 400"}, {"text": "708 - 400"}],
         "answer": 2,
-        "hints": [
-          "If you move both numbers up by the same amount, the distance between them stays the same.",
-          "198 needs 2 more to make a friendly number. Give 602 the same 2."
-        ]
+        "hints": ["If you move both numbers up by the same amount, the distance between them stays the same.", "397 needs 3 more to make a friendly number. Give 705 the same 3."]
       },
       {
         "type": "equation",
-        "say": "358 plus what makes 600?",
-        "a": 358,
-        "b": 242,
+        "say": "265 plus what makes 700?",
+        "a": 265,
+        "b": 435,
         "op": "+",
         "unknown": "b",
-        "options": [242, 252, 342],
-        "answer": 242,
-        "hints": [
-          "Count up from 358. How far to 360? Then to 400?",
-          "From 400 to 600 is 2 hundreds. Add all your jumps."
-        ]
+        "options": [435, 445, 535],
+        "answer": 435,
+        "hints": ["Count up from 265. How far to 270? Then to 300?", "From 300 to 700 is 4 hundreds. Add all your jumps."]
       },
       {
         "type": "equation",
-        "say": "What is 702 take away 695? Look at the numbers first.",
-        "a": 702,
-        "b": 695,
+        "say": "What is 503 take away 496? Look at the numbers first.",
+        "a": 503,
+        "b": 496,
         "op": "-",
         "options": [7, 13, 107],
         "answer": 7,
-        "hints": [
-          "Are 695 and 702 close together or far apart?",
-          "Count up: from 695 to 700, then from 700 to 702."
-        ]
+        "hints": ["Are 496 and 503 close together or far apart?", "Count up: from 496 to 500, then from 500 to 503."]
       },
       {
         "type": "choose",

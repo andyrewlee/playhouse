@@ -182,7 +182,7 @@ Two players or teams each get a sheet of foil and a spring (a mark on a pile of 
 
 **You need:** a piece of card the size of a postcard, a pen
 
-Write a tiny letter that would tell someone in 2,000 years a lot about your life without meaning to.Swap, and see how much each of you can work out from the other's.
+Write a tiny letter that would tell someone in 2,000 years a lot about your life without meaning to. Swap, and see how much each of you can work out from the other's.
 
 ## Connect to life
 

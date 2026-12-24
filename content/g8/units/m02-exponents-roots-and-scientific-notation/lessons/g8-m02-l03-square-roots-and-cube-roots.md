@@ -6,7 +6,7 @@ Your child will undo squaring and cubing. They will solve equations such as x² 
 
 ## Why it matters
 
-Square roots and cube roots answer real questions backward: a square garden has an area of 196 square feet, so how long is each side? A cube box holds 343 cubic inches, so how long is each edge? Your child will need them all year: in the Pythagorean theorem, which finds lengths with square roots, and in volume. This lesson also finishes a story that began last year, when your child learned that every fraction's decimal ends or repeats. Here they meet a number whose decimal does neither, and give a real reason why: this is one of the oldest proofs in mathematics, and it is within your child's reach.
+Square roots and cube roots answer real questions backward: a square garden has an area of 196 square feet, so how long is each side? A cube box holds 343 cubic inches, so how long is each edge? Your child will need them all year: in the Pythagorean theorem, which finds lengths with square roots, and in volume. This lesson also finishes a story that began last year, when your child learned that every fraction's decimal ends or repeats. In the last unit they met √2, whose decimal does neither. Here they give a real reason why: this is one of the oldest proofs in mathematics, and it is within your child's reach.
 
 ## Prep
 

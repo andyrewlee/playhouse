@@ -109,9 +109,9 @@ In the app game, ask your child to say the factor out loud before tapping each m
 
 Write the program on the card: "Start with a fraction. Repeat: add the first numerator to the top and the first denominator to the bottom, and write the new fraction. Stop when the denominator is 12." Your child runs it on 1/2 (2/4, 3/6, 4/8, 5/10, 6/12, stop) and on 3/4 (6/8, 9/12, stop). Then run it on 2/5: the denominators go 10, 15, 20 and never land on 12.
 
-> **Say:** "After four times round the loop, what have we really multiplied by? Why does the loop never stop for 2/5? How would you fix the stop rule?"
+> **Say:** "After three times round the loop, 1/2 is 4/8. What have we really multiplied by? Why does the loop never stop for 2/5? How would you fix the stop rule?"
 
-**Look for:** Your child seeing that each pass adds one more copy, so the fourth pass is the same as multiplying by 4, and a fixed rule such as "Stop when the denominator is 12 or more."
+**Look for:** Your child seeing that each pass adds one more copy, so three passes added to the one you started with is the same as multiplying by 4, and a fixed rule such as "Stop when the denominator is 12 or more."
 
 ## Common mistakes and fixes
 

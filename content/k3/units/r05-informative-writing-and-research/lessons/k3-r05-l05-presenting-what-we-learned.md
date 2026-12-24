@@ -68,7 +68,7 @@ Five minutes. Read Leo's Big Share to yourself and mark the line "His cheeks fel
 
 ## Day 2: Practice
 
-On day 2, your child does one quick run for the stuffed animals, then presents to the real audience, in person or on a video call. The audience claps, each person asks one question, and they answer. Then play Point and Tell (below), do the printable page and the app activities, and look at them 'I can' record page together: color only the skills they have now shown on two different days. Read the Bird Wonder Chart one last time: "Which of our questions did we answer?"
+On day 2, your child does one quick run for the stuffed animals, then presents to the real audience, in person or on a video call. The audience claps, each person asks one question, and they answer. Then play Point and Tell (below), do the printable page and the app activities, and look at their 'I can' record page together: color only the skills they have now shown on two different days. Read the Bird Wonder Chart one last time: "Which of our questions did we answer?"
 
 ### Worksheet: My Presentation Plan
 
@@ -78,7 +78,7 @@ On day 2, your child does one quick run for the stuffed animals, then presents t
 
 1. I will start by saying: This is all about \_\_\_\_\_\_\_\_.
 2. Who will you present to? Circle them. (pictures: family, grandma, grandpa, teddy)
-3. Match each part of a bird to its job. (left: feathers, beak, wings; right: fly, pick up food, stay warm)
+3. Match each part of a bird to its job. (left: feathers, beak, wings; right: fly, pick up food, stay warm) Answer: feathers: stay warm. beak: pick up food. wings: fly.
 4. Draw your visual: a big bird. Write the first letter of each label.
 5. After: draw the person who asked you a question. What did they ask?
 

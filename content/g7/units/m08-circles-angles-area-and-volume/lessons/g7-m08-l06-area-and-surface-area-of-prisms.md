@@ -14,7 +14,7 @@ About 15 minutes.
 
 - An empty cereal box (or any thin cardboard box). Measure it to the nearest inch and write its length, width and height on a sticky note. The script uses 12 by 8 by 3 inches.
 - A few sheets of printer paper, and scissors that can cut cardboard.
-- On grid paper, draw a "house" shape: a rectangle 8 squares wide and 5 squares tall with a triangle on top whose base is the top edge and whose height is 3 squares. Beside it, draw an L shape: a 10 by 8 rectangle with a 4 by 3 corner cut out.
+- On grid paper, draw a "house" shape: a rectangle 8 squares wide and 5 squares tall with a triangle on top whose base is the top edge and whose height is 3 squares. Beside it, draw an L shape: a 9 by 7 rectangle with a 4 by 2 corner cut out.
 - On another sheet of grid paper, draw a right triangle with legs of 3 and 4 squares (its slanted side is 5 squares).
 - A ruler, tape, colored pencils, a pencil and a calculator.
 
@@ -58,7 +58,7 @@ About 15 minutes.
 
 **Say:** "Now the L. Find its area two different ways."
 
-**Your child:** "The whole rectangle is 80, minus the missing 12 corner: 68. Or cut it into two rectangles and add."
+**Your child:** "The whole rectangle is 63, minus the missing 8 corner: 55. Or cut it into two rectangles and add."
 
 ### Step 4. Fold: a paper tent and its wrap-around strip (10 min)
 
@@ -109,7 +109,7 @@ The app game (about 9 minutes) asks how many side faces a pentagon prism has and
 ## If your child is ready for more
 
 - Ask "Two boxes hold the same amount: 4 by 4 by 4 and 2 by 4 by 8. Which takes less cardboard? Which shape of box with a volume of 64 uses the least cardboard of all?" (The cube: 96 square units against 112. A cube uses the least.)
-- Give your child an L-shaped prism: its base is the L from Step 3 (sides of 10, 8, 6, 3, 4 and 5 m, all meeting at right angles), and it is 2 m tall. Ask for its surface area. (2 × 68 + 36 × 2 = 136 + 72 = 208 square meters.)
+- Give your child an L-shaped prism: its base is the L from practice problem 2 (sides of 10, 8, 6, 3, 4 and 5 m, all meeting at right angles), and it is 2 m tall. Ask for its surface area. (2 × 68 + 36 × 2 = 136 + 72 = 208 square meters.)
 
 ## Computer science twist
 

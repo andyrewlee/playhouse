@@ -47,7 +47,7 @@ Then clap, pat your knees, clap, pat. **Say: "Clap, pat, clap, pat. That's a pat
 
 Show copying once. Point to your model. **Say: "Here's my snack train: apple, star, apple, star."** Touch each piece.
 **Say: "Watch me copy it."** Put one apple right under your first apple. **Say: "Apple under apple."** Then star under star.
-Open the app and sit beside your child. They drag each piece into the copy row under the model. Say the pattern out loud as they go. If they drag the other piece, let the hint play, then point to the model piece above.
+Open the app and sit beside your child. They pick the piece that goes under each part of the model. Say the pattern out loud as they go. If they pick the other piece, let the hint play, then point to the model piece above.
 
 ### 4. Play it (5-8 min, off screen, session B)
 

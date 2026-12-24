@@ -58,7 +58,7 @@ Five minutes. Read Birds in the Backyard to yourself. On a small plate, set out 
 
 ### Step 5. Sort: empty the net onto the organizers (2 min)
 
-**Do:** Tip out the strips. Your child puts each one on the organizer it answers and draws a quick picture beside it: feathers and a beak on one, seeds, a worm and a bug on the other. Write the book's title in 'Where we found it' together.
+**Do:** Tip out the strips. Your child puts each one on the organizer it answers and draws a quick picture beside it: feathers and a beak on one, seeds, a worm and a bug on the other. Under 'Where we found it', check the box for 'a book' and write the book's title beside it together.
 
 > **Say:** "Researchers write things down so they don't forget. Which question does 'beak' answer? Where did we find it?"
 
@@ -70,7 +70,7 @@ Five minutes. Read Birds in the Backyard to yourself. On a small plate, set out 
 
 > **Say:** "Now you're the asker. What do you want to know about birds? Start with 'what' or 'how'."
 
-**Your child says or does:** "How do birds sleep?" Often they tell instead of asks ("Birds sleep in trees"). Hold up the card: "Start with how. How do..." A question the book doesn't answer is a great question: "This book doesn't say. Let's keep it for another book."
+**Your child says or does:** "How do birds sleep?" Often they tell instead of ask ("Birds sleep in trees"). Hold up the card: "Start with how. How do..." A question the book doesn't answer is a great question: "This book doesn't say. Let's keep it for another book."
 
 ## Day 2: Practice
 
@@ -82,10 +82,10 @@ On day 2, reread Birds in the Backyard so your child can shout "Stop!" on their 
 
 **What is on the page (with answers):**
 
-1. What keeps a bird warm and dry? Circle it. (pictures: feather, hat-winter, umbrella)
-2. What does a robin pull out of the ground? (pictures: worm, seed, ice)
-3. What does a cardinal crack open with its thick beak? (pictures: seed, egg, rock)
-4. Which bird uses its wings to swim? (pictures: penguin, owl, chick)
+1. What keeps a bird warm and dry? Circle it. (pictures: feather, hat-winter, umbrella) Answer: feather.
+2. What does a robin pull out of the ground? (pictures: worm, seed, ice) Answer: worm.
+3. What does a cardinal crack open with its thick beak? (pictures: seed, egg, rock) Answer: seed.
+4. Which bird uses its wings to swim? (pictures: penguin, owl, chick) Answer: penguin.
 5. Draw a bird. Show its feathers, beak, wings and feet.
 6. What do you still wonder about birds? Draw it. Your grown-up writes your question.
 
@@ -113,7 +113,7 @@ You play an answer machine in a flat robot voice. Your child asks it bird questi
 
 > **Say:** "Beep. I answer fast and I always sound sure. But a machine can be wrong. How can we find out if my answer is true?"
 
-**Look for:** Your child checks each answer in the book before they believe it and catch both wrong ones.
+**Look for:** Your child checks each answer in the book before they believe it and catches both wrong ones.
 
 ## Common mistakes and fixes
 
@@ -121,7 +121,7 @@ You play an answer machine in a flat robot voice. Your child asks it bird questi
 |---|---|
 | Shouts "Stop!" at every sentence. | Hold up the question card before each paragraph: "Listen for food." When a strip doesn't answer it, it falls out of the net. Praise your child when they wait. |
 | Answers from their own ideas ("Birds eat pizza!"). | Ask "Did the book say that? Let's look." Reread the part. "You may have seen a bird eat a crumb, and that's true too. Today we're catching what the book says." |
-| Tells instead of asks when it's your child's turn ("Birds fly."). | Hold up the question word card and start it with your child: "What do... birds do at night?" Then let them try one alone. |
+| Tells instead of asks when it's their turn ("Birds fly."). | Hold up the question word card and start it with your child: "What do... birds do at night?" Then let them try one alone. |
 
 ## Check for understanding
 

@@ -14,7 +14,7 @@ About 15 minutes.
 
 - Pick a ball about the size of a tennis ball (an orange works, but a real ball gives a cleaner result).
 - Wrap a strip of card stock around the ball to make a tube that just fits it, and tape the seam. Stand the ball inside and trim the tube so its top is level with the top of the ball. Tape a card stock circle on as the bottom. The can is exactly as tall as the ball is wide.
-- Put the can, the ball, about 2 cups of rice, a ruler and a spoon on a tray.
+- Put the can, the ball, about 2 cups of rice, a bowl, a ruler and a spoon on a tray.
 - Fill the measuring jug about halfway with water, and have an orange or another round fruit, a 50 cm piece of string and the calculator nearby.
 
 ## Questions to ask
@@ -49,7 +49,7 @@ About 15 minutes.
 
 ### Step 3. Pour: rice around the ball (8 min)
 
-**Do:** With the ball in the can, your child spoons rice into every gap until the rice is level with the rim. Then they lift the ball out over the tray, brush the rice on it back into the can, shake the can level and measure how deep the rice is.
+**Do:** With the ball in the can, your child spoons rice into the gap above the ball until it is level with the rim. The snug ball blocks the way to the gap below, but that gap is exactly the same size. So tip the ball and the rice into a bowl, put the ball back in the can, fill the top gap once more with fresh rice, and tip that into the bowl too. Now the bowl holds both gaps. Take the ball out, pour the bowl of rice into the empty can, shake it level and measure how deep the rice is.
 
 **Say:** "That rice is the empty space around the ball. What part of the can is it?"
 
@@ -112,7 +112,7 @@ The lesson's app game shows balls of different sizes in their snug cans. Ask you
 
 ## If your child is ready for more
 
-- Ask "Earth's radius is about 6,400 km and the Moon's is about 1,700 km. About how many Moons would fit inside Earth by volume?" (6,400 ÷ 1,700 is about 3.8, and 3.8 cubed is about 53, so about 50.)
+- Ask "Earth's radius is about 6,400 km and the Moon's is about 1,700 km. About how many Moons would fit inside Earth by volume?" (6,400 ÷ 1,700 is about 3.76, and 3.76 cubed is about 53, so about 50.)
 - Ask "A tennis ball can holds 3 balls stacked up, each with a radius of 3.3 cm, and fits them snugly. What fraction of the can is empty?" (The can is π × 3.3² × 19.8 = 6 × π × 3.3³ and the balls are 4 × π × 3.3³, so one third is empty.)
 - Ask why every ball fills exactly 2/3 of its snug can, whatever its size.
 

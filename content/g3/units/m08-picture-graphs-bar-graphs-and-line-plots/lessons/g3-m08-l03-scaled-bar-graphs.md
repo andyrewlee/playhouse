@@ -15,7 +15,7 @@ About 10 minutes.
 - On a sheet of paper, write four scales in a square, one in each corner: A "0, 2, 4, 6, 8", B "0, 5, 10, 15, 20", C "0, 10, 20, 30, 40", D "0, 2, 4, 5, 10".
 - About 25 sticky notes, a strip of paper about 2 feet long and tape, for a door your child can reach.
 - An index card with the reading minutes table: Monday 20, Tuesday 35, Wednesday 15, Thursday 40.
-- On graph paper, draw the Pets on our street bar graph: a scale up the left counting by 2s from 0 to 16, with a number on every second grid line, and bars for Dogs 14, Cats 9, Fish 6 and Birds 3. Write the title at the top.
+- On graph paper, draw the Pets on our street bar graph: a scale up the left counting by 2s from 0 to 16, with a number on every grid line so that one square stands for 2 pets, and bars for Dogs 14, Cats 9, Fish 6 and Birds 3. Write the title at the top.
 - Blank graph paper, a ruler, crayons and a die.
 
 ## Questions to ask
@@ -34,7 +34,7 @@ About 10 minutes.
 
 **Say:** "One of these doesn't belong. Which one, and why? There's more than one good answer."
 
-**Your child:** Usually "D, because it goes 4 then 5." Agree, then push: "Why might C not belong?" (All its numbers end in 0.) "Or A?" (It never reaches 10.) "Or B?" (Only one with odd numbers.) End on D: "Which could you trust on a graph?"
+**Your child:** Usually "D, because it goes 4 then 5." Agree, then push: "Why might C not belong?" (All its numbers end in 0.) "Or A?" (It never reaches 10.) "Or B?" (It's the only one that counts by 5s.) End on D: "Which could you trust on a graph?"
 
 ### Step 2. Stack: a sticky note bar graph on the door (8 min)
 

@@ -73,7 +73,7 @@ Scientists who study volcanoes are called volcanologists. They monitor, or keep 
 
 **Say:** "Authors often explain a hard word right next to it, after 'called', a comma, or the word or. What does accumulates mean?"
 
-**Your child:** "Builds up. It says 'accumulates, or builds up.'" A common slip: putting vent under Or restatement. Ask "Is there an or? What word comes right before vent?" (called, so it's a definition).
+**Your child:** "Builds up. It says 'accumulates, or builds up.'" A common slip: putting vent under Or restatement. Ask "Is there an or? What words come right before vent?" (called a, so it's a definition).
 
 ### Step 4. Piece it together: words with harder clues (8 min)
 

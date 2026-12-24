@@ -30,7 +30,7 @@
       "id": "k1-u03-m3-check",
       "prompt": "During play on a later day, flash the 1, 2 and 3 cards for about 2 seconds each, mixed up, twice each. Say: Quick look... how many?",
       "lookFor": "on their own they name 1, 2 and 3 without counting aloud, on 2 of 2 tries each.",
-      "ifNotYet": "Not yet looks like: your child counts each dot, or mixes up 2 and 3. A week of Bears under the cup with 1 and 2, then add 3.",
+      "ifNotYet": "Not yet looks like: your child counts each dot, or mixes up 2 and 3. A week of Peek and Keep with 1 and 2, then add 3.",
       "standards": ["K.CC.B.4.b", "K.CC.B.5"]
     }
   ],
@@ -44,24 +44,9 @@
         "layout": "cut-out",
         "items": [
           {"pictures": ["frog"], "count": 1, "arrangement": "single", "task": "How many frogs?"},
-          {
-            "pictures": ["duck", "duck"],
-            "count": 2,
-            "arrangement": "line",
-            "task": "How many ducks?"
-          },
-          {
-            "pictures": ["fish", "fish", "fish"],
-            "count": 3,
-            "arrangement": "line",
-            "task": "How many fish?"
-          },
-          {
-            "pictures": ["frog", "frog", "frog"],
-            "count": 3,
-            "arrangement": "dice",
-            "task": "How many frogs?"
-          }
+          {"pictures": ["duck"], "count": 2, "arrangement": "line", "task": "How many ducks?"},
+          {"pictures": ["fish"], "count": 3, "arrangement": "line", "task": "How many fish?"},
+          {"pictures": ["frog"], "count": 3, "arrangement": "dice", "task": "How many frogs?"}
         ]
       },
       {
@@ -91,14 +76,18 @@
       },
       {
         "type": "flash",
-        "say": "Quick look! How many frogs?",
-        "hints": ["Let's look again. Quick!", "Look at the middle. Quick!", "One frog! Say one."],
-        "praise": "You saw one frog in one quick look.",
-        "parentCard": "Tap thumbs-up when your child says one.",
+        "say": "Quick look! How many dots?",
+        "hints": [
+          "Let's look again. Quick!",
+          "Look at the middle. Quick!",
+          "One dot! Now you tap 1."
+        ],
+        "praise": "You saw one dot in one quick look.",
+        "parentCard": "Your child says the number first. Then help them tap it.",
         "dots": 1,
         "layout": "dice",
         "flashMs": 2000,
-        "options": [1, 2, 3],
+        "options": [1, 2],
         "answer": 1
       },
       {
@@ -116,14 +105,18 @@
       },
       {
         "type": "flash",
-        "say": "Quick look! How many bees?",
-        "hints": ["Let's look again. Quick!", "They're in a line. Quick!", "Three bees! Say three."],
-        "praise": "You saw three bees in one quick look.",
-        "parentCard": "Tap thumbs-up when your child says three. Ask: How did you see it?",
+        "say": "Quick look! How many dots?",
+        "hints": [
+          "Let's look again. Quick!",
+          "They're in a line. Quick!",
+          "Three dots! Now you tap 3."
+        ],
+        "praise": "You saw three dots in one quick look.",
+        "parentCard": "Your child says the number first. Ask: How did you see it?",
         "dots": 3,
         "layout": "dice",
         "flashMs": 2000,
-        "options": [2, 3, 4],
+        "options": [2, 3],
         "answer": 3
       },
       {

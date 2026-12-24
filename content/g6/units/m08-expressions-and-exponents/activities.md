@@ -12,7 +12,7 @@ These four games are for any day of the unit, on top of the lessons, and each on
 
 **You need:** a deck of playing cards with the face cards removed (aces count as 1), paper and a pencil for each player
 
-Each round, deal three cards face up to each player. Using all three numbers, one exponent of 2 or 3 and any operations and parentheses, each player builds the biggest expression they can and evaluates it, rewriting after every step. Draws of 2, 5 and 3 could make (2 + 5)³ = 343 or 5³ × 2 = 250, and the choice of where the parentheses go decides the round. Swap papers and check each other's order of operations: a mistake loses the round. The bigger correct value wins the round, and the first player to win 5 rounds wins the game.
+Each round, deal three cards face up to each player. Using each of the three numbers once, with any operations and parentheses, each player builds the biggest expression they can and evaluates it, rewriting after every step. A 2 or a 3 may be used as the exponent; a hand with no 2 or 3 may square one single card for free. Draws of 2, 5 and 3 could make 2 × 5³ = 250 or (2 × 5)³ = 1,000, and the choice of where the parentheses go decides the round. Swap papers and check each other's order of operations: a mistake loses the round. The bigger correct value wins the round, and the first player to win 5 rounds wins the game.
 
 **Make it easier:** Use only cards 1 to 5 and only the exponent 2, and allow a calculator for checking each step.
 
@@ -38,7 +38,7 @@ Each player writes five phrase cards for the other, such as "subtract n from 20"
 
 **Standards:** 6.EE.A.2.c
 
-**You need:** index cards with expressions and formulas (4x + 7, x² − 3x, 2(x + 5)², 10 − x/2, V = s³, A = 6s²), a die, paper and a pencil for each player
+**You need:** index cards with expressions and formulas (20x + 7, x² + 3x, 2(x + 1)², 10 − x/2, V = s³, A = 6s²), a die, paper and a pencil for each player
 
 Lay the six cards in a row. Each round, roll the die for the value of the variable. Before anyone works anything out, each player secretly writes which card they think will give the biggest value for that roll. Then run the relay: players take turns evaluating the next card in the row, writing the substitution line, and the other player checks it before taking the next card. A correct card scores 1 point, and a correct guess of the biggest card scores 2. Keep a table of every card's value for each roll. After a few rounds, the guesses get sharper: "Which card grows fastest as the number gets bigger? Why?" First to 15 points wins.
 

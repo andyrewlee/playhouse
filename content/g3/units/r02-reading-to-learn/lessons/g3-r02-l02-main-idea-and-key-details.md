@@ -13,7 +13,7 @@ In grade 2 your child named the topic of a text. Grade 3 asks for more: the main
 About 8 minutes.
 
 - Read Why Leaves Change Color once. Print or copy it in large type and number the paragraphs 1 to 6.
-- Find two leaves, one green and one yellow, red or brown. If it isn't fall, use a photo of a tree in fall on a phone or in a book.
+- Find two leaves, one green and one yellow, red or brown, from the same kind of tree if you can. If it isn't fall, use a photo of a tree in fall on a phone or in a book.
 - Set out 4 paper cups, a small hardcover book, 6 index cards, sticky notes, a marker and a pencil.
 
 ## Questions to ask

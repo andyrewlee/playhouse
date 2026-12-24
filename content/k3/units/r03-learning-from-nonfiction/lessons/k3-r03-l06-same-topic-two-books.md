@@ -76,8 +76,8 @@ On day 2, play Pond Crossing (below), then do the plate sort again without help.
 
 **What is on the page (with answers):**
 
-1. What topic are both books about? Circle it. (pictures: fish, frog, turtle)
-2. Which book told us this? Glue each card under Book 1, Book 2 or Both. (groups: Book 1 / Book 2 / Both; cards: eggs in jelly, sticky tongue catches bugs, frogs and water, tadpoles nibble plants, frogs sing at night)
+1. What topic are both books about? Circle it. (pictures: fish, frog, turtle) Answer: frog.
+2. Which book told us this? Glue each card under Book 1, Book 2 or Both. (groups: Book 1 / Book 2 / Both; cards: eggs in jelly, sticky tongue catches bugs, frogs and water, tadpoles nibble plants, frogs sing at night) Answer: Book 1: eggs in jelly, tadpoles nibble plants. Book 2: sticky tongue catches bugs, frogs sing at night. Both: frogs and water.
 3. Draw something BOTH books told you.
 4. What do you still wonder about frogs? Draw it. Tell me your question and I will write it.
 
@@ -113,7 +113,7 @@ Your child draws three frog facts, one per box, and you write their words. Besid
 |---|---|
 | Says the books are the same 'because they're both books'. | Agree, then go deeper: "Yes! And what are they both about? What did both books tell us?" |
 | Mixes up which book said what. | Use the tadpole hand and the frog hand. Reread one short part and ask which hand it matches. |
-| Nods along and never asks, even when your child's lost. | Slip a made-up word into a sentence ("the frog sat on a flimbit") and cheer when your child taps to ask. Answer every question warmly. |
+| Nods along and never asks, even when they are lost. | Slip a made-up word into a sentence ("the frog sat on a flimbit") and cheer when your child taps to ask. Answer every question warmly. |
 
 ## Check for understanding
 

@@ -33,7 +33,7 @@ The calendar is a guide, not a race. Sick week? Holiday? Pick up where you left 
 
 ### A week: one short sitting a day
 
-One short sitting a day, 10 to 15 minutes. The app's Today page gives you one part of a lesson from Monday to Thursday and a game to play again on Friday. Each lesson takes two days: **session A** (warm-up, hook, screen time, talk about it) and then **session B** (warm-up, play it, talk about it).
+One short sitting a day, 10 to 15 minutes. The app's Today page gives you one part of a lesson from Monday to Thursday and a game to play again on Friday. Each lesson takes two days: **session A** (warm-up, hook, screen time, a 3-minute first round of play, talk about it) and then **session B** (warm-up, play it, talk about it).
 
 | When | What you do |
 |---|---|
@@ -57,9 +57,13 @@ Every lesson has the same five parts, so your child always knows what's coming.
 4. **Play it (5 to 8 min, off screen).** Hands-on play with the printable or manipulatives, ending with counting or naming real things.
 5. **Talk about it (1 to 2 min).** One or two easy questions, end on something your child got right, then a clear goodbye.
 
-Session A is parts 1, 2, 3 and 5. Session B is parts 1, 4 and 5. If a session runs over 10 minutes, add a 1-minute movement break using the unit game.
+Session A is parts 1, 2 and 3, then a 3-minute first round of part 4, then part 5. Session B is parts 1, 4 and 5. If a session runs over 10 minutes, add a 1-minute movement break using the unit game.
 
 Each lesson file also has Why this matters, **Guided play** (your goal and questions), Scaffold (too hard), Extend (too easy), Common mistakes, Check for understanding and Everyday moments. Before a session, read "At a glance" and that day's parts of "Teach it". Read the rest when you have a minute.
+
+**The printed pages.** The pictures are already in color. When a page says "color it", your child makes any crayon mark on it.
+
+**Small things and food.** Three-year-olds still put things in their mouths. Stay beside your child for any game with counters, buttons, beans or other small pieces, and put them away after. Use only toys that don't fit inside a toilet paper tube if your child still mouths things. Cut grapes and cherry tomatoes lengthwise into quarters, and skip nuts, popcorn and hard candy. They sit down to eat.
 
 **Rules of thumb.** Stop at the first sign of frustration. Your child should succeed most of the time. No screen part within an hour of bed. Practice before a nap is fine and helps memory.
 
@@ -260,7 +264,7 @@ Every warm-up has a 10-second check-in: "How do you feel?" with **4 faces**. **E
 
 ### Emotion coaching
 
-You are the main tool. Emotion coaching has five steps: **notice** your child's feeling, **see it as a chance** to connect, **listen and accept** it, **help their name it**, then **set limits on behavior and solve the problem together**. In a randomized trial of a parent program built on this, parents became less dismissive of feelings and child behavior problems fell more than in the comparison group.
+You are the main tool. Emotion coaching has five steps: **notice** your child's feeling, **see it as a chance** to connect, **listen and accept** it, **help them name it**, then **set limits on behavior and solve the problem together**. In a randomized trial of a parent program built on this, parents became less dismissive of feelings and child behavior problems fell more than in the comparison group.
 
 Your child's tower falls and they throw a block:
 
@@ -360,7 +364,7 @@ Being slower on a skill is not, on its own, a sign that anything is wrong. If yo
 
 ## Glossary
 
-**Session A and B.** The two days of one lesson. A: warm-up, hook, screen, talk. B: warm-up, play, talk.
+**Session A and B.** The two days of one lesson. A: warm-up, hook, screen, a first round of play, talk. B: warm-up, play, talk.
 
 **Review day.** Friday, or a second sitting: short games for the skills due today.
 

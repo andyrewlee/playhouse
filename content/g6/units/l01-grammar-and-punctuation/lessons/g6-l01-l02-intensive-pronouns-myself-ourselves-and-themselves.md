@@ -51,7 +51,7 @@ About 8 minutes.
 
 **Say:** "Which ones are for one person and which for more than one? Why do you think hisself and theirselves are out of the family, even though they follow the pattern of myself?"
 
-**Your child:** "Ourselves, yourselves and themselves are more than one." On hisself, many say "it sounds right, like myself." Agree that it follows a pattern, and that some dialects use it every day. In standard English the family uses him and them: himself, themselves. Ourself goes out too, because we is plural.
+**Your child:** "Ourselves, yourselves and themselves are more than one." On hisself, many say "it sounds right, like myself." Agree that it follows a pattern, and that some dialects use it every day. In standard English the family uses him and them: himself, themselves. Ourself goes out too, because we is plural. Themself is newer: some dictionaries now list it for one person who is called they. For more than one person, and in most school writing, use themselves.
 
 ### Step 4. Remove it: spotlight or mirror? (10 min)
 

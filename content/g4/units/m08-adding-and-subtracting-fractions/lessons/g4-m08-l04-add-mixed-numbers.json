@@ -38,17 +38,17 @@
     },
     {
       "id": "g4-m08-l04-c2",
-      "prompt": "Write 2 3/4 + 1 2/4 on paper. Say: 'Find the sum. Make sure the fraction part is less than 1.'",
-      "lookFor": "3 5/4 = 4 1/4. Your child sees that 5/4 is 1 whole and 1/4 and moves the whole into the whole number.",
-      "ifNotYet": "Lay out 2 3/4 and 1 2/4 with strips, then ask 'Can you fill one more whole strip with the loose fourths? How many are left?' Ask again on a new day with eighths.",
+      "prompt": "Write 3 3/4 + 2 3/4 on paper. Say: 'Find the sum. Make sure the fraction part is less than 1.'",
+      "lookFor": "5 6/4 = 6 2/4. Your child sees that 6/4 is 1 whole and 2/4 and moves the whole into the whole number.",
+      "ifNotYet": "Lay out 3 3/4 and 2 3/4 with strips, then ask 'Can you fill one more whole strip with the loose fourths? How many are left?' Ask again on a new day with eighths.",
       "standards": ["4.NF.B.3.c"],
       "milestone": "All checks right on one day, with the fraction part less than 1."
     },
     {
       "id": "g4-m08-l04-c3",
-      "prompt": "Write 1 5/8 + 2 6/8 on paper. Say: 'Solve it a second way, by changing both to eighths first. Do you get the same answer?'",
-      "lookFor": "13/8 + 22/8 = 35/8 = 4 3/8, the same as 3 11/8 = 4 3/8.",
-      "ifNotYet": "Rename one mixed number together (1 5/8 = 8/8 + 5/8 = 13/8), then have your child rename the other. Ask again with fourths on a new day.",
+      "prompt": "Write 1 3/5 + 2 4/5 on paper. Say: 'Solve it. Then solve it a second way, by changing both to fifths first. Do you get the same answer?'",
+      "lookFor": "8/5 + 14/5 = 22/5 = 4 2/5, the same as 3 7/5 = 4 2/5.",
+      "ifNotYet": "Rename one mixed number together (1 3/5 = 5/5 + 3/5 = 8/5), then have your child rename the other. Ask again with fourths on a new day.",
       "standards": ["4.NF.B.3.c"],
       "milestone": "All checks right on one day, with the fraction part less than 1."
     }

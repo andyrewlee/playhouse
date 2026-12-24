@@ -25,24 +25,24 @@
   "checks": [
     {
       "id": "g3-m03-l04-c1",
-      "prompt": "Write 8 × ? = 48 and ? ÷ 6 = 7. Say: 'What number goes in place of each question mark? How do you know?'",
-      "lookFor": "6, because 8 × 6 = 48, and 42, because 6 × 7 = 42 so 42 ÷ 6 = 7.",
-      "ifNotYet": "Read each equation aloud as a question ('8 times what is 48?') and build it with counters. Do two a day for a week, then ask again.",
+      "prompt": "Write 8 × ? = 32 and ? ÷ 4 = 7. Say: 'What number goes in place of each question mark? How do you know?'",
+      "lookFor": "4, because 8 × 4 = 32, and 28, because 4 × 7 = 28 so 28 ÷ 4 = 7.",
+      "ifNotYet": "Read each equation aloud as a question ('8 times what is 32?') and build it with counters. Do two a day for a week, then ask again.",
       "standards": ["3.OA.A.4"],
       "milestone": "All checks right on one day, each answer checked by putting it back in."
     },
     {
       "id": "g3-m03-l04-c2",
-      "prompt": "Write 5 = ? ÷ 3 and 36 = 4 × ?. Say: 'Find the unknown in each one, then check it.'",
-      "lookFor": "15, checked with 15 ÷ 3 = 5, and 9, checked with 4 × 9 = 36. Your child is not thrown by the equal sign coming first.",
+      "prompt": "Write 6 = ? ÷ 3 and 40 = 5 × ?. Say: 'Find the unknown in each one, then check it.'",
+      "lookFor": "18, checked with 18 ÷ 3 = 6, and 8, checked with 5 × 8 = 40. Your child is not thrown by the equal sign coming first.",
       "ifNotYet": "Play Cover-Up Equations (in this lesson's hands-on activities) with the equal sign on the left for a week. Then ask again.",
       "standards": ["3.OA.A.4"],
       "milestone": "All checks right on one day, each answer checked by putting it back in."
     },
     {
       "id": "g3-m03-l04-c3",
-      "prompt": "Write 56 ÷ ? = 8. Say: 'What is the unknown? Tell me the question this equation asks.'",
-      "lookFor": "7, and a question such as '56 divided by what makes 8?' or '8 times what makes 56?'.",
+      "prompt": "Write 54 ÷ ? = 9. Say: 'What is the unknown? Tell me the question this equation asks.'",
+      "lookFor": "6, and a question such as '54 divided by what makes 9?' or '9 times what makes 54?'.",
       "ifNotYet": "Write each new equation's fact family next to it for a week, so your child sees which times fact holds the unknown. Then ask again.",
       "standards": ["3.OA.A.4"],
       "milestone": "All checks right on one day, each answer checked by putting it back in."

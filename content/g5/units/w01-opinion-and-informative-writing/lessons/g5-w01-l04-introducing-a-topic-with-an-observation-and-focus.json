@@ -38,8 +38,8 @@
   "checks": [
     {
       "id": "g5-w01-l04-c1",
-      "prompt": "Say: 'Our topic is bats, and our focus is how bats find food in the dark. Which of these is a general observation that could lead into it? Most animals find food by looking for it. Bats are cute. Bats have fur.' Then say: 'Write an introduction with a general observation and a focus sentence.'",
-      "lookFor": "Picks 'Most animals find food by looking for it' as the general observation, and writes an introduction that moves from that big idea to bats and states the focus, such as 'Bats have a different trick. In this piece, you will learn how bats find food in the dark.'",
+      "prompt": "Say: 'Our topic is bats, and our focus is how bats find food in the dark. Which of these is a general observation that could lead into it? Many animals find food by looking for it. Bats are cute. Bats have fur.' Then say: 'Write an introduction with a general observation and a focus sentence.'",
+      "lookFor": "Picks 'Many animals find food by looking for it' as the general observation, and writes an introduction that moves from that big idea to bats and states the focus, such as 'Bats have a different trick. In this piece, you will learn how bats find food in the dark.'",
       "ifNotYet": "Draw a funnel on paper: wide at the top for the big idea about the world, narrow at the bottom for the focus. Your child writes one sentence at each level, top to bottom.",
       "standards": ["W.5.2.a"],
       "milestone": "Introduces a topic with a general observation and a clear focus."
@@ -93,7 +93,7 @@
       {
         "type": "choose",
         "say": "Which sentence is a general observation that leads into Sam's octopus piece?",
-        "options": [{"text": "Most sea animals that get hunted have some kind of armor."}, {"text": "An octopus has eight arms."}, {"text": "I think octopuses are the coolest animals."}],
+        "options": [{"text": "Most sea animals that get hunted have some way to protect themselves."}, {"text": "An octopus has eight arms."}, {"text": "I think octopuses are the coolest animals."}],
         "answer": 0,
         "hints": [
           "A general observation is a big, true statement about the world, not just about octopuses. Which sentence is about many animals?",
@@ -116,7 +116,7 @@
         "type": "order",
         "say": "Put the sentences of Sam's introduction in order, from wide to narrow.",
         "items": [
-          {"text": "Most sea animals that get hunted have some kind of armor."},
+          {"text": "Most sea animals that get hunted have some way to protect themselves."},
           {"text": "The octopus has no shell, no bones and no school to hide in."},
           {"text": "In this piece, you'll learn the three main tricks an octopus uses to escape."}
         ],

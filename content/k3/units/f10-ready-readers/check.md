@@ -58,7 +58,6 @@ Tick the score as you go.
 - *Your child reads (show them these words):* **ship chin thin fish bath**
 - *Your child:* Reads each word by blending its sounds.
 - *Answer:* ship, chin, thin, fish, bath.
-- *App option:* a `read-word` activity ('Read the word. Tap its picture.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Reads all 5, blending on their own (saying the sounds first is fine).
   - ☐ **1**: Reads 4 of 5, or needs one 'say the sounds' hint.
@@ -78,7 +77,6 @@ Tick the score as you go.
 - *You need:* letter tiles
 - *Your child:* Shows that a sound can be spelled with two letters.
 - *Answer:* 3 sounds, 4 letters; s and h make /sh/.
-- *App option:* a `build-word` activity ('Build the word ship.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Builds shop and explains sh.
   - ☐ **1**: Builds it with help or can't explain.
@@ -111,7 +109,6 @@ Tick the score as you go.
 - *You need:* sight word bingo board
 - *Your child:* Finds sight words you call.
 - *Answer:* Covers do, with, where, two.
-- *App option:* a `sight-word` activity ('Tap the word where.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: All 4.
   - ☐ **1**: 3.
@@ -135,7 +132,6 @@ Tick the score as you go.
 - *Your child reads (show them these words):* **I see two red ships. Do you like ships?**
 - *Your child:* Rereads smoothly with expression and understands.
 - *Answer:* Reads it; second reading smoother with a question voice; 'two'.
-- *App option:* a `read-book` activity ('Read the book.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Second reading is smooth with expression, and your child answers.
   - ☐ **1**: Reads it right but choppy, or misses the question.

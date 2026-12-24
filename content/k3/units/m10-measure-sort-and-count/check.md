@@ -96,7 +96,6 @@ Tick the score as you go.
 - *You need:* 12 buttons, sorting mat
 - *Your child:* Sorts into given categories.
 - *Answer:* Three color groups with nothing in the wrong place.
-- *App option:* a `sort` activity ('Sort by kind: animals or food?'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **1**: All sorted correctly.
   - ☐ **0**: Not yet, or only with your help.
@@ -218,7 +217,7 @@ Tick the score as you go.
 - Balance with hands: hold one object in each hand, 'Which is heavier?', then check with a hanger balance.
 - Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.
 
-**K.MD.B.3** (Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%).)
+**K.MD.B.3** (Secure (mastered): all 3 points.)
 - Revisit: k3-m10-l04, k3-m10-l05
 - Sock or toy sort on sorting mats (k3-pr-sorting-mats): sort, count each group, then line the groups up from most to fewest.
 - Picture graph (k3-pr-graph-mat): place cards in columns, count, 'Which has the most? the fewest?'

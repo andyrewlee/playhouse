@@ -87,7 +87,7 @@ Apollo was a magnificent achievement. It was also a choice, and every choice has
 
 **Say:** "Find the common ground first. Then, what did each author choose that the other left out?"
 
-**Your child:** Both: about $25 billion, the 4 percent, about 400,000 workers, the July 1969 landing, Soviet robot probes, computer chips. Only Reyes: 600 million viewers, seamstresses, 842 pounds of samples, how the Moon formed, Earthrise, Earth Day, inspired children. Only Marsh: over $200 billion today, beating the Soviet Union, canceled landings, no one since 1972, Abernathy's protest, the polls, Velcro and Tang. A common slip: putting the robots in one author's lane. Ask "Does Marsh mention them too?"
+**Your child:** Both: about $25 billion, the 4 percent, about 400,000 workers, the first landing, Soviet robot probes, computer chips. Only Reyes: 600 million viewers, seamstresses, 842 pounds of samples, how the Moon formed, Earthrise, Earth Day, inspired children. Only Marsh: over $200 billion today, beating the Soviet Union, canceled landings, no one since 1972, Abernathy's protest, the polls, Velcro and Tang. A common slip: putting the robots in one author's lane. Ask "Does Marsh mention them too?"
 
 ### Step 5. Frame: same fact, two sets of words (7 min)
 
@@ -123,7 +123,7 @@ Reread both texts, with your child reading Text 2 aloud. Then your child answers
 **Answer key:**
 
 1. Reyes: Apollo was worth it, "a bargain" ("Apollo proved that when a nation sets a bold goal, it can reach it"). Marsh: it was a costly choice that should be questioned ("It was also a choice, and every choice has a price").
-2. Any three: about $25 billion; about 4 percent of federal spending in 1966; about 400,000 workers; the Apollo 11 landing in July 1969; Soviet robot probes returned Moon samples; computer chips.
+2. Any three: about $25 billion; about 4 percent of federal spending in 1966; about 400,000 workers; the first landing, Apollo 11; Soviet robot probes returned Moon samples; computer chips.
 3. Reyes: "NASA received only about 4 cents of every dollar the federal government spent," which sounds small. Marsh: "more than 4 percent of all federal spending, a larger share than the agency has received in any year since," which sounds large.
 4. Reyes: they "returned less than a pound," against Apollo's 842 pounds, so Apollo was better for science. Marsh: they brought back samples "without risking a single human life," and robots "cost far less," so the science could have been done more cheaply.
 5. No. Reyes says Apollo "became one of the biggest early buyers of integrated circuits" and helped bring prices down. Marsh says chips "would have improved without the Moon race, because businesses and the military wanted them too."

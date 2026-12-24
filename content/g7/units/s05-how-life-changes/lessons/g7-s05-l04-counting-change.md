@@ -26,7 +26,7 @@ It's like tasting a soup while you cook. You don't write the perfect recipe firs
 
 About 10 minutes.
 
-- 40 small paper fish, or squares, and a pencil. Write a size on 20 of them: two 4s, five 5s, six 6s, five 7s, two 8s.
+- About 100 small paper fish, or squares, and a pencil. Write a size on 20 of them: two 4s, five 5s, six 6s, five 7s, two 8s.
 - A die, a calculator, graph paper.
 - Two copies of the table from Step 2.
 

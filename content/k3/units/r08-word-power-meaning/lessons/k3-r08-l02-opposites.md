@@ -16,7 +16,7 @@ What research says, in plain words, and where it comes from:
 - Guided play, where an adult steers a playful activity toward a learning goal, is an effective way to teach young children. *Source: Weisberg, Hirsh-Pasek, Golinkoff, Kittredge & Klahr (2016), Current Directions in Psychological Science 25(3)*
 
 ## Prep
-Three minutes. Fill one cup to the top with water and leave a matching cup empty. Hide both under a dish towel on the table. Cut out 6 pairs from the opposites pair cards (hot and cold, big and little, fast and slow, happy and sad, full and empty, push and pull). Know where a door, a drawer and a light switch are, and put a toy car on the floor. Read the poem once to yourself so you can act it out as you read.
+Three minutes. Fill one cup to the top with water and leave a matching cup empty. Hide both under a dish towel on the table. Cut out 6 pairs from the opposites pair cards (hot and cold, big and small, fast and slow, happy and sad, day and night, up and down). Know where a door, a drawer and a light switch are, and put a toy car on the floor. Read the poem once to yourself so you can act it out as you read.
 
 ## Day 1: Teach, step by step (about 15 minutes)
 *Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. You'll find the poem 'Opposite Day' near the end, just before Connect to life.*
@@ -62,17 +62,17 @@ Three minutes. Fill one cup to the top with water and leave a matching cup empty
 **Your child says or does:** "Dry. Close. Cry." For empty: "It means not full." That is the sentence to celebrate: they just explained a word with its opposite.
 
 ## Day 2: Practice
-On day 2, read the poem once more and let your child shout every second word. Play Find My Other Half (below) with the same cards, then do the printable page. The app matches many of the same pictures, like the snail and the moon, so ask them to say both words out loud as they tap.
+On day 2, read the poem once more and let your child shout every second word. Play Find My Other Half (below) with the same cards, then do the printable page. The app matches many of the same pictures, like the snail and the cheetah, so ask them to say both words out loud as they tap.
 
 ### Worksheet: Opposites Match
 
-**How to run it:** Name every picture with your child's first. For the matching item, they draw a line from each picture to its opposite and say both words. For the circling items, read the direction; they circle the picture that is the opposite. For the drawing, they draw a full cup and an empty cup (or a full and empty basket), and you write 'full' and 'empty' under them as they say the words.
+**How to run it:** Name every picture with your child first. For the matching item, they draw a line from each picture to its opposite and say both words. For the circling items, read the direction; they circle the picture that is the opposite. For the drawing, they draw a full cup and an empty cup (or a full and empty basket), and you write 'full' and 'empty' under them as they say the words.
 
 **What is on the page (with answers):**
 
-1. Draw a line to the opposite. (left: hot (picture), happy (picture), fast-cheetah (picture), big-elephant (picture); right: sad (picture), small-mouse (picture), cold (picture), slow-snail (picture))
-2. Circle the opposite of night. (pictures: moon, sun, star)
-3. Circle the opposite of laugh. (pictures: clap, cry, dance)
+1. Draw a line to the opposite. (left: hot (picture), happy (picture), fast-cheetah (picture), big-elephant (picture); right: sad (picture), small-mouse (picture), cold (picture), slow-snail (picture)) Answer: hot and cold, happy and sad, fast and slow, big and small.
+2. Circle the picture that shows the opposite of night. (pictures: moon, sun, star) Answer: sun (day).
+3. Circle the picture that shows the opposite of laugh. (pictures: clap, cry, dance) Answer: cry.
 4. Draw something full. Draw something empty.
 5. Draw yourself pushing something. Then draw yourself pulling something.
 
@@ -87,7 +87,7 @@ On day 2, read the poem once more and let your child shout every second word. Pl
 - Make un- opposites with your child's shoe: tie and untie, lock and unlock. This leads to the last lesson of the unit.
 
 ## Computer science twist
-*An optional harder version for a day your child gives opposites with ease. No screen needed. Machines notice the world with sensors: a night-light has a light sensor that tells dark from light, and a heater has a sensor that tells cold from warm. Many machines then do one of two opposite actions, like on and off. Here they are a sensor machine that reports opposites and turn on or off to match. It builds toward the AI4K12 big idea "computers perceive the world using sensors."*
+*An optional harder version for a day your child gives opposites with ease. No screen needed. Machines notice the world with sensors: a night-light has a light sensor that tells dark from light, and a heater has a sensor that tells cold from warm. Many machines then do one of two opposite actions, like on and off. Here they are a sensor machine that reports opposites and turns on or off to match. It builds toward the AI4K12 big idea "computers perceive the world using sensors."*
 
 ### Be a sensor machine (5 min)
 

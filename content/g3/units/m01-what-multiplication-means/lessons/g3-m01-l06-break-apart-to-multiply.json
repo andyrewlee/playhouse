@@ -31,9 +31,9 @@
   "checks": [
     {
       "id": "g3-m01-l06-c1",
-      "prompt": "Give your child grid paper. Say: 'Draw an array for 6 × 7. Split it into two easier facts and use them to find 6 × 7.'",
-      "lookFor": "42, with a split such as 6 × 5 = 30 and 6 × 2 = 12, then 30 + 12 = 42, and a line drawn through the array between the two parts.",
-      "ifNotYet": "Color the first 5 columns of each row in one color and the last 2 in another. 'What is the first color? The second color? Both together?' Do one colored split a day for a week, then ask again.",
+      "prompt": "Give your child grid paper. Say: 'Draw an array for 6 × 9. Split it into two easier facts and use them to find 6 × 9.'",
+      "lookFor": "54, with a split such as 6 × 5 = 30 and 6 × 4 = 24, then 30 + 24 = 54, and a line drawn through the array between the two parts.",
+      "ifNotYet": "Color the first 5 columns of each row in one color and the rest in another. 'What fact is the first color? The second color? Both together?' Do one colored split a day for a week, then ask again.",
       "standards": ["3.OA.B.5"],
       "milestone": "3 of 3 checks right on one day."
     },

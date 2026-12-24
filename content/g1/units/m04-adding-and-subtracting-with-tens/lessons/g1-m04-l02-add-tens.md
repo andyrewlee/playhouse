@@ -136,7 +136,7 @@ Your child tells you the steps for 43 + 30, one per card, while you write: "1. M
 
 **You need:** cards with 10, 20, 30, 40, 50 and 60 on them (two of each), bundles of ten
 
-Shuffle and deal 3 cards to each player. On your turn, choose 2 of your 3 cards to add, and try to get as close to 90 as you can without going over. Build both numbers with bundles, push them together and say it: "3 tens and 5 tens is 8 tens. 80." Closest to 90 without going over wins the round and scores a point. Discard what you used, draw back up to 3, and play to 5 points. The choice: holding 60, 40 and 20, which two get closest to 90?
+Shuffle and deal 3 cards to each player. On your turn, choose 2 of your 3 cards to add, and try to get as close to 90 as you can without going over. Build both numbers with bundles, push them together and say it: "3 tens and 5 tens is 8 tens. 80." Closest to 90 without going over wins the round and scores a point. Discard what you used, draw back up to 3 (when the pile runs out, shuffle the used cards), and play to 5 points. The choice: holding 60, 40 and 20, which two get closest to 90?
 
 ### Dime Shop (6 min)
 

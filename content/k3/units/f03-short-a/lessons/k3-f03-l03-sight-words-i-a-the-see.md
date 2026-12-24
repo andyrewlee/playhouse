@@ -6,7 +6,7 @@ With only short a words, your child can read 'cat' and 'map' but not a sentence.
 
 ## Why it matters
 
-A handful of words like the, a and I make up a large share of the words in books. Knowing them instantly lets your child read whole sentences and their first book next week. Linking a word's letters to its sounds, even the tricky parts, makes it stick better than memorizing its shape. By the end of K3 they'll know 34 of these words.
+A handful of words like the, a and I make up a large share of the words in books. Knowing them instantly lets your child read whole sentences and their first book next week. Linking a word's letters to its sounds, even the tricky parts, makes it stick better than memorizing its shape. By the end of Kindergarten they'll know 34 of these words.
 
 ## The evidence
 
@@ -41,7 +41,7 @@ Five minutes. Write I, a, the and see on index cards, one word each, big, with r
 
 ### Step 2. New today: draw the heart on the tricky part (4 min)
 
-**Do:** Show see. Tap under each letter, then draw a red heart over the ee: the part to learn by heart. Do the same way, with a heart over the e. Then show I and a: I is one letter that says its name, and a by itself says /uh/ in "a cat".
+**Do:** Show see. Tap under each letter, then draw a red heart over the ee: the part to learn by heart. Do "the" the same way, with a heart over the e. Then show I and a: I is one letter that says its name, and a by itself says /uh/ in "a cat".
 
 > **Say:** "See. S says /s/, just like always. These two e's say /ē/. That's new, so they get a heart. We learn it by heart. Now the: t and h together say /th/, and e says /uh/. Heart!"
 
@@ -93,7 +93,7 @@ On day 2, play Swat the word (below) with the four heart words and four short a 
 
 1. Trace and read each heart word. the the see see
 2. Trace and read each heart word. I I a a
-3. the   cat   see   a   the   man   I   see   the   map   see
+3. the   cat   see   a   the   man   I   see   the   map   see Answer: 3 yellow (the), 3 blue (see).
 4. Your child reads “I see a cat.” Read it. Draw it.
 5. Your child reads “I see the map.” Read it. Draw it.
 

@@ -69,7 +69,7 @@
     {
       "id": "g3-h03-check-08",
       "prompt": "Say: 'What caused so many Mandan people to die in 1837? What happened afterward? Where is that nation now?'",
-      "lookFor": "Smallpox, a sickness new to them, came up the river by boat. The survivors joined with the Hidatsa and Arikara. The MHA Nation is in North Dakota today.",
+      "lookFor": "Smallpox came up the river by boat, and few people there had ever had it. The survivors joined with the Hidatsa and Arikara. The MHA Nation is in North Dakota today.",
       "ifNotYet": "Revisit g3-h03-l04. Retell the chain down the river, one line each, and always end with today.",
       "standards": ["D2.His.14.3-5"],
       "lessons": ["g3-h03-l04"]

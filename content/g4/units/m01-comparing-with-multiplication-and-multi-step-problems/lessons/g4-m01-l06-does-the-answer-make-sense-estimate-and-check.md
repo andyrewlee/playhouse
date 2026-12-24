@@ -45,7 +45,7 @@ About 10 minutes.
 
 **Say:** "Where does 512 go? Which hundred is closer, 500 or 600? How do you know?"
 
-**Your child:** "Just past 500. It's way closer to 500." Most children get these fast. If they round 251 down to 200, ask "Which note is closer? Count steps." A number exactly halfway, like 250, rounds up to 300.
+**Your child:** "Just past 500. It's way closer to 500." Most children get these fast. Then call out 251, a harder one. If they round it down to 200, ask "Is it before the middle, 250, or past it?" A number exactly halfway, like 250, rounds up to 300.
 
 ### Step 3. Ballpark first: the egg farm (6 min)
 

@@ -62,7 +62,7 @@
         "items": [
           {"picture": "carrot", "count": 9, "choices": [6, 9, 11]},
           {"picture": "strawberry", "count": 12, "choices": [10, 12, 15]},
-          {"picture": "peas", "count": 15, "choices": [15, 13, 5]}
+          {"picture": "tomato", "count": 15, "choices": [15, 13, 5]}
         ]
       },
       {
@@ -131,9 +131,9 @@
       },
       {
         "type": "count",
-        "say": "Count all the peas.",
-        "hints": ["One number for each pea. What was the last number?"],
-        "picture": "peas",
+        "say": "Count all the tomatoes.",
+        "hints": ["One number for each tomato. What was the last number?"],
+        "picture": "tomato",
         "count": 15,
         "arrangement": "line",
         "options": [5, 15, 10],

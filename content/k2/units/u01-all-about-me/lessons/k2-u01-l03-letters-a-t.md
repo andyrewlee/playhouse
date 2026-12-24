@@ -11,7 +11,7 @@ Your child meets the sounds of two letters they likely know by name: A says /a/,
 
 ## Why it matters
 
-In Kindergarten, children name all upper- and lowercase letters (RF.K.1d), give the main sound for each consonant (RF.K.3a), and know the short sound of each vowel (RF.K.3b). A is the first vowel your child learns, and /a/ will be in the very first words they build at the end of K2 (am, at, sat). T is an easy win: its sound is right at the start of its name, "tee," and children learn those letters faster [Treiman et al. 1998]. A is trickier, because its name ("ay") is not the sound we teach first, so we say the name and the sound together every time [Piasta & Wagner 2010b]. Short, mixed review of the letters already learned makes them stick.
+In Kindergarten, children name all upper- and lowercase letters (RF.K.1d), give the main sound for each consonant (RF.K.3a), and know the short sound of each vowel (RF.K.3b). A is the first vowel your child learns, and /a/ will be in the very first words they build at the end of Pre-K 4 (am, at, sat). T is an easy win: its sound is right at the start of its name, "tee," and children learn those letters faster [Treiman et al. 1998]. A is trickier, because its name ("ay") is not the sound we teach first, so we say the name and the sound together every time [Piasta & Wagner 2010b]. Short, mixed review of the letters already learned makes them stick.
 
 ## Materials
 
@@ -71,7 +71,7 @@ In Kindergarten, children name all upper- and lowercase letters (RF.K.1d), give 
 - **Warm-up:** Mix the M, S, A and T cards. Ask "Which one says aaa? Which one puffs t?" Knows A and T already? Go straight to Letter Grab and the Day 2 mailbox. M and S shaky? Start there.
 - **Ask, don't tell:** Ask "Open your mouth wide like an alligator. What sound comes out?" and "Put your hand by your mouth and say t. What do you feel? Why do you think that happens?" Then: "Teddy says apple starts with tuh. Is Teddy right?"
 - **If your child is stuck:** "Say aaa and look in the mirror. Is your mouth open or closed?" Then two choices: "Tiger: aaa or t?" Do one together with the motion, then let your child do the next with the motion alone.
-- **When they get it right:** Ask "How do you know tent goes with T?" Then on a walk: "Can you find something that starts like tiger? Like ant?" (tree, tail, apple).
+- **When they get it right:** Ask "How do you know tent goes with T?" Then on a walk: "Can you find something that starts like tiger? Like ant?" (tire, tail, apple).
 - **Come back to it:** In a day or two, while brushing teeth, ask "Tooth starts with which sound? Which letter?" Later, point to the curly book a in a story and ask "Who is this, in a hat?"
 
 ## Day 2: practice in a new format

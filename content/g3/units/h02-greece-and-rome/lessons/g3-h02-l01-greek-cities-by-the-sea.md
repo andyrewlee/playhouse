@@ -70,7 +70,7 @@ About 10 minutes.
 | about 508 BCE: Athens begins to let its citizens rule | about 500 BCE: Monte Albán is begun in Mexico |
 | 447 BCE: work starts on the Parthenon, a temple in Athens | |
 
-**Say:** "Which is longer ago, 600 BCE or 300 BCE? Which way do the numbers run?"
+**Say:** "BCE years count down to year 1. After that come the CE years, which count up, and we're in one now. So which is longer ago, 600 BCE or 300 BCE?"
 
 **Your child:** Often puts 300 first, since it's smaller. "Think of the countdown before a rocket. Which comes first, ten or three?"
 

@@ -15,14 +15,14 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 ## The check
 
-1. **Read a comparison (4.OA.A.1).** Write 42 = 6 × 7. "Read this as a times-as-many sentence. Now read it a second way." **Answer:** 42 is 6 times as many as 7; 42 is 7 times as many as 6
+1. **Read a comparison (4.OA.A.1).** Write 56 = 7 × 8. "Read this as a times-as-many sentence. Now read it a second way." **Answer:** 56 is 7 times as many as 8; 56 is 8 times as many as 7
 2. **Find the bigger amount (4.OA.A.2).** "A goldfish is 3 inches long. A koi fish is 8 times as long. Draw a strip diagram, write an equation with a letter for the unknown, and find the length of the koi." **Answer:** 8 × 3 = k, 24 inches
-3. **Round up a remainder (4.OA.A.3).** "29 kids are going on a field trip. Each van holds 6 kids. How many vans do they need? Why?" **Answer:** 5 vans (29 ÷ 6 = 4 R5, the 5 kids need a van too)
-4. **Write a comparison as an equation (4.OA.A.1).** "Write an equation for this sentence: sixty-three is 9 times as many as 7." **Answer:** 63 = 9 × 7
+3. **Round up a remainder (4.OA.A.3).** "39 kids are going on a field trip. Each van holds 5 kids. How many vans do they need? Why?" **Answer:** 8 vans (39 ÷ 5 = 7 R4, the 4 kids need a van too)
+4. **Write a comparison as an equation (4.OA.A.1).** "Write an equation for this sentence: twenty-seven is 9 times as many as 3." **Answer:** 27 = 9 × 3
 5. **Times or more (4.OA.A.2).** "Sara has 9 books. Ty has 4 times as many books as Sara. Ana has 4 more books than Sara. How many books do Ty and Ana each have?" **Answer:** Ty 36 (4 × 9), Ana 13 (9 + 4)
-6. **One equation for a two-step problem (4.OA.A.3).** "Noah has 50 dollars. He buys 3 books that cost 8 dollars each. Write one equation with a letter for the money he has left, then solve it." **Answer:** 50 - 3 × 8 = m, 26 dollars
-7. **Find the smaller amount (4.OA.A.2).** "A building is 56 feet tall. That is 8 times as tall as a shed. How tall is the shed? How did you know whether to multiply or divide?" **Answer:** 7 feet (56 ÷ 8), divide because 56 is the bigger amount
-8. **Is it reasonable? (4.OA.A.3).** "A store had 412 apples. It sold 189 on Monday and 96 on Tuesday. Leo says 317 apples are left. Estimate: is Leo's answer reasonable? Then find the exact answer." **Answer:** No, the estimate is about 100; exact answer 127
+6. **One equation for a two-step problem (4.OA.A.3).** "Noah has 80 dollars. He buys 5 books that cost 9 dollars each. Write one equation with a letter for the money he has left, then solve it." **Answer:** 80 - 5 × 9 = m, 35 dollars
+7. **Find the smaller amount (4.OA.A.2).** "A building is 28 feet tall. That is 4 times as tall as a shed. How tall is the shed? How did you know whether to multiply or divide?" **Answer:** 7 feet (28 ÷ 4), divide because 28 is the bigger amount
+8. **Is it reasonable? (4.OA.A.3).** "A store had 623 pears. It sold 278 on Monday and 189 on Tuesday. Leo says 356 pears are left. Estimate: is Leo's answer reasonable? Then find the exact answer." **Answer:** No, the estimate is about 100; exact answer 156
 9. **Mixed: comparison inside a multi-step problem (4.OA.A.2, 4.OA.A.3).** "Ella saved 7 dollars. Her brother saved 4 times as much. Together they want a game that costs 50 dollars. How much more money do they need? Write equations with letters as you go." **Answer:** Brother 28, together 35, they need 15 dollars more
 10. **Mixed: comparison and a remainder (4.OA.A.1, 4.OA.A.3).** "On a trip there are 6 times as many students as teachers. There are 8 teachers. Write the comparison as an equation and find the number of students. Each van holds 9 people, students and teachers. How many vans do they need?" **Answer:** s = 6 × 8 = 48 students; 56 people; 56 ÷ 9 = 6 R2, so 7 vans
 
@@ -32,14 +32,14 @@ Date: ____________
 
 | Item | Standard | Answer | Got it, Almost or Not yet | Notes |
 | --- | --- | --- | --- | --- |
-| 1 | 4.OA.A.1 | 42 is 6 times as many as 7, and 7 times as many as 6 | | |
+| 1 | 4.OA.A.1 | 56 is 7 times as many as 8, and 8 times as many as 7 | | |
 | 2 | 4.OA.A.2 | 8 × 3 = k, 24 inches | | |
-| 3 | 4.OA.A.3 | 5 vans | | |
-| 4 | 4.OA.A.1 | 63 = 9 × 7 | | |
+| 3 | 4.OA.A.3 | 8 vans | | |
+| 4 | 4.OA.A.1 | 27 = 9 × 3 | | |
 | 5 | 4.OA.A.2 | Ty 36, Ana 13 | | |
-| 6 | 4.OA.A.3 | 50 - 3 × 8 = m, 26 dollars | | |
+| 6 | 4.OA.A.3 | 80 - 5 × 9 = m, 35 dollars | | |
 | 7 | 4.OA.A.2 | 7 feet | | |
-| 8 | 4.OA.A.3 | Not reasonable; 127 | | |
+| 8 | 4.OA.A.3 | Not reasonable; 156 | | |
 | 9 | 4.OA.A.2, 4.OA.A.3 | 15 dollars | | |
 | 10 | 4.OA.A.1, 4.OA.A.3 | 48 students, 7 vans | | |
 

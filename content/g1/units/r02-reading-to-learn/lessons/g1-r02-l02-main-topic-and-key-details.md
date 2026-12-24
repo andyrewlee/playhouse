@@ -15,7 +15,7 @@ About 8 minutes.
 - Copy or print Ducks (below) in large type.
 - Rub a few drops of cooking oil onto one half of a scrap of paper. Set it on a plate with a spoonful of water.
 - Find a real umbrella you can open indoors. If you have none, draw a big one on a sheet of paper.
-- Have 8 index cards, crayons and a marker ready. On 3 cards, write the trick facts: "Squirrels bury nuts", "Frogs live in ponds" and "Ducks say quack".
+- Have 10 index cards, crayons and a marker ready (3 of them are for the optional twist). On 3 cards, write the trick facts: "Squirrels bury nuts", "Frogs live in ponds" and "Ducks say quack".
 
 ## Questions to ask
 
@@ -33,7 +33,7 @@ Ducks are birds that live near water. You can see them on ponds, lakes and river
 
 A duck's feet are made for swimming. Its toes are joined by skin, so each foot is like a paddle. These are called webbed feet. The duck pushes its feet back and forth to move through the water.
 
-A duck's feathers keep it dry. The duck uses its bill to rub oil from near its tail onto its feathers. The oil keeps the water out, so the water rolls right off.
+A duck's feathers keep it dry. The duck uses its bill to rub oil from near its tail onto its feathers. The oil helps keep the water out, so the water rolls right off.
 
 Ducks eat many kinds of food. Some ducks tip their heads under the water to find plants and tiny animals. When they do, their tails stick straight up in the air!
 
@@ -101,7 +101,7 @@ Reread Ducks together, taking turns by paragraph or by sentence. Then read each 
 2. Ducks.
 3. Near water: on ponds, lakes and rivers.
 4. Feet with skin joining the toes, so each foot is like a paddle.
-5. The duck rubs oil from near its tail onto its feathers, and the oil keeps the water out.
+5. The duck rubs oil from near its tail onto its feathers, and the oil helps keep the water out.
 6. Tipping its head under the water to find plants and tiny animals to eat.
 7. Ducklings.
 8. No. Ponds come up once, but every part of the text is about ducks.

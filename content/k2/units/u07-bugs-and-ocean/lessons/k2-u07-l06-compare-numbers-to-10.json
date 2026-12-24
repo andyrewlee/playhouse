@@ -17,7 +17,7 @@
   "durationMin": 18,
   "sessions": 3,
   "materials": [
-    "numeral cards 1-10",
+    "numeral cards 1-10, 2 sets (or a second 4 and 5 written on paper)",
     "20 counters (or cereal, buttons, pasta)",
     "2 ten frames",
     "the 1-20 number path",
@@ -31,7 +31,7 @@
   "checks": [
     {
       "id": "k2-u07-l06-check",
-      "prompt": "On Day 2 or 3, during play: Numerals: show pairs 3 and 8, 9 and 6, 5 and 5, 2 and 10, 7 and 4. \"Which is more? How do you know?\" Got it: 4 of 5 right, with a way to check (path, counters or counting). Almost: right on far-apart pairs, unsure on close ones, or right but can't show how. Not yet: picks by guessing; go back to building groups to 5 and matching them up. Groups: put 8 buttons in a long spread-out row and 9 buttons bunched up. \"Which has more?\" Got it: counts or matches to find 9. Not yet: picks the long row because it looks bigger; play the matching game for another week. Record what you saw on the unit check sheet .",
+      "prompt": "On Day 2 or 3, during play: Numerals: show pairs 3 and 8, 9 and 6, 5 and 5, 2 and 10, 7 and 4. \"Which is more? How do you know?\" Got it: 4 of 5 right, with a way to check (path, counters or counting). Almost: right on far-apart pairs, unsure on close ones, or right but can't show how. Not yet: picks by guessing; go back to building groups to 5 and matching them up. Groups: put 8 buttons in a long spread-out row and 9 buttons bunched up. \"Which has more?\" Got it: counts or matches to find 9. Not yet: picks the long row because it looks bigger; play the matching game for another week. Record what you saw on the unit check sheet.",
       "lookFor": "Given two numerals from 1 to 10, says which is more (or that they are the same) and checks it with counters or the number path, 4 of 5 pairs; and compares two groups of up to 10 objects by matching or counting; on 2 different days, in 2 formats.",
       "ifNotYet": "Numbers far apart. Compare 2 and 9, 1 and 8. Then 3 and 6. Leave close pairs (6 and 7) for later.",
       "standards": ["K.CC.C.6", "K.CC.C.7"],

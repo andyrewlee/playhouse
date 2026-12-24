@@ -48,7 +48,7 @@
     {
       "id": "g6-r02-l06-c3",
       "prompt": "Ask: 'Find two claims in the piece that are not supported by reasons or evidence. Why aren't they supported?'",
-      "lookFor": "Any two of: every student would be happier, healthier and more successful; everyone knows early mornings are the main reason teenagers are grumpy; no one can learn while feeling like a zombie; our teams will adjust just fine. Each has no facts, numbers or reasons, and some use words like every or everyone that no one could prove.",
+      "lookFor": "Any two of: every student would be happier, healthier and more successful; everyone knows early mornings are the main reason teenagers are grumpy; tired kids are miserable kids; no one can learn while feeling like a zombie; our teams will adjust just fine. Each has no facts, numbers or reasons, and some use words like every or everyone that no one could prove.",
       "ifNotYet": "Read the fifth paragraph one sentence at a time and ask 'How could she know that? Could someone check it?'",
       "standards": ["RI.6.8"],
       "milestone": "Distinguishes claims supported by reasons and evidence from claims that are not."

@@ -23,7 +23,7 @@ Think of a dam. It lights up a city. It also drowns a valley. If you live in the
 About 8 minutes.
 
 - 12 dominoes, small boxes or books that stand on end.
-- 10 blank slips of paper and a pencil.
+- 12 blank slips of paper and a pencil.
 - About 1 meter of string and some tape.
 - A map of North America.
 
@@ -119,7 +119,7 @@ One ship can carry a gift and a disaster. Neither is the whole story, and the st
 
 ### Step 3. Follow it: down the river (8 min)
 
-**Do:** Tell this true chain about the Mandan, Hidatsa and Arikara one line at a time, and let your child say what might come next: sickness left few people in the towns; the three peoples joined together in one new village; the United States set the borders of their land, and later made it smaller; around 1950 a great dam was built downstream, and the water covered their farms and towns; families had to move to higher ground, far from one another; today the MHA Nation runs its own government on what remains.
+**Do:** Tell this true chain about the Mandan, Hidatsa and Arikara one line at a time, and let your child say what might come next: in 1837 a boat brought smallpox up the river, few people in the towns had ever had it, and it killed most of them; the three peoples joined together in one new village; the United States set the borders of their land, and later made it smaller; around 1950 a great dam was built downstream, and the water covered their farms and towns; families had to move to higher ground, far from one another; today the MHA Nation runs its own government on what remains.
 
 **Say:** "The dam made electricity and stopped floods for people downriver. Who paid for it?"
 
@@ -138,15 +138,15 @@ One ship can carry a gift and a disaster. Neither is the whole story, and the st
 Put the slips and passage out of sight. If the page feels heavy after 4, take a break and do the rest later.
 
 1. What is a cause? What is an effect?
-2. How did horses first come back to America, and how did they spread across the plains?
+2. How did horses get to America from Europe, and how did they spread across the plains?
 3. Name two effects that horses had on life on the plains.
 4. What did smallpox do to the Mandan towns, and where had it come from?
 5. What two kinds of evidence showed that Native nations had horses before 1680?
 6. Finish the chain with two more steps: A town's only bridge washes away. So...
-7. A big lake is made by a dam. Name one person who might be glad and one who might not, and say why.
+7. A town closes its main street to cars, so that people can walk and sit there. Name one person who might be glad and one who might not, and say why.
 8. Someone says, "When the newcomers came, life got better." What question would you ask? What would you tell them?
 
-**Answer key:** 1. A cause makes something happen; an effect is what happens because of it. 2. Spanish ships brought them; Native nations traded them from one to the next. 3. Any two, such as faster hunting, moving more things, new wealth, more fights over horses. 4. It killed most of the people; it was a sickness brought by newcomers. 5. The bones of old horses, and the histories told by Native nations. 6. Any two steps where each follows from the last, such as: people can't cross to the shops, so the shops close early. 7. Such as: a person who gets electricity; a farmer whose land is under water. 8. "Better for whom?" It was better for many newcomers, but many Native people died or lost their land; some new things, such as horses, were welcome.
+**Answer key:** 1. A cause makes something happen; an effect is what happens because of it. 2. Spanish ships brought them; Native nations traded them from one to the next. 3. Any two, such as faster hunting, moving more things, new wealth, more fights over horses. 4. It killed most of the people; it was a sickness brought by newcomers. 5. The bones of old horses, and the histories told by Native nations. 6. Any two steps where each follows from the last, such as: people can't cross to the shops, so the shops close early. 7. Such as: a cafe owner, because more people walk by; a delivery driver, who has to go the long way around. 8. "Better for whom?" It was better for many newcomers, but many Native people died or lost their land; some new things, such as horses, were welcome.
 
 ## If your child needs more support
 

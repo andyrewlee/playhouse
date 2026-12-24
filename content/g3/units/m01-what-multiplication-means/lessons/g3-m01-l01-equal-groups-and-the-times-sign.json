@@ -28,8 +28,8 @@
   "checks": [
     {
       "id": "g3-m01-l01-c1",
-      "prompt": "Give your child cups and beans. Say: 'Show me 4 × 6. How many beans are there in all? How do you know?'",
-      "lookFor": "4 cups with 6 beans in each, and 24, found by skip counting by 6s (6, 12, 18, 24). Your child says '4 groups of 6'.",
+      "prompt": "Give your child cups and beans. Say: 'Show me 5 × 6. How many beans are there in all? How do you know?'",
+      "lookFor": "5 cups with 6 beans in each, and 30, found by skip counting by 6s (6, 12, 18, 24, 30). Your child says '5 groups of 6'.",
       "ifNotYet": "Build it together, saying 'one group of 6' as each cup is filled. Do one cups-and-beans fact a day for a week, always saying 'groups of' out loud, then ask again.",
       "standards": ["3.OA.A.1"],
       "milestone": "3 of 3 checks right on one day."

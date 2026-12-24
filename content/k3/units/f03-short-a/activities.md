@@ -85,11 +85,11 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 **What your child learns:** They see how a word family works: change the first sound, keep the ending, and get a new word. (RF.K.2c, RF.K.3b)
 
-**Words your child reads themselves:** cat, hat, mat, sat, bat, rat, pat, can, fan, man, pan, van, cap, map, nap, tap, lap
+**Words your child reads themselves:** cat, hat, mat, sat, bat, rat, pat, can, man, pan, ran, cap, map, sap, rap
 
 **Make it easier:** Put only 3 letters on the strip at first (c, h, m).
 
-**Make it harder:** Your child writes each real word they make on a list and read the list back fast.
+**Make it harder:** Your child writes each real word they make on a list and reads the list back fast.
 
 ## Sight Word Splat
 
@@ -231,9 +231,9 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 **What your child learns:** They read a decodable book, matching each word they say to a word on the page, and show they understand it. (RF.K.4, RF.K.1b)
 
-**Words your child reads themselves:** the, fat, cat, sat, a, mat, see, I
+**Words your child reads themselves:** I, see, a, the, fat, cat, Pat, sat, had, nap, rat, Nat, hat, tan, tap, ran, bam, at
 
-**Make it easier:** Read each page to your child's first, then they read the same page.
+**Make it easier:** Read each page to your child first, then they read the same page.
 
 **Make it harder:** Your child reads it to someone else in the family with no help.
 

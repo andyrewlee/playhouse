@@ -28,7 +28,7 @@
       "id": "k1-u03-m5-check",
       "prompt": "Later, during play, build a 3-block model and hand your child 3 matching blocks. Say: Can you make one like mine? Then give them the 4-piece puzzle.",
       "lookFor": "on their own they copy the model, right blocks in the right places, and finish the 4-piece puzzle (help with one turn is fine).",
-      "ifNotYet": "Not yet looks like: your child's blocks are in the wrong order or places, or you place most pieces. A week of 2-block models and 3-placed puzzles.",
+      "ifNotYet": "Not yet looks like: your child's blocks are in the wrong order or places, or you place most pieces. A week of 2-block models and puzzles with 3 pieces already placed.",
       "standards": ["K.G.A.1", "K.G.B.6"]
     }
   ],
@@ -89,21 +89,21 @@
     "screens": [
       {
         "type": "show",
-        "say": "Watch the blocks. On top! Next to!",
+        "say": "The bear is on top. Now the bear is next to it!",
         "praise": "You watched on top and next to.",
         "parentCard": "Show on top and next to with two real blocks.",
-        "show": {"picture": "red"}
+        "show": [{"picture": "bear-on-block"}, {"picture": "bear-next-to-block"}]
       },
       {
         "type": "place",
-        "say": "Make it match. Put red on top.",
+        "say": "Finish the tower. Put red on top.",
         "hints": [
           "Hmm, let's listen again.",
-          "Look at the model. The top spot glows.",
+          "Look at the tower. Where is the top?",
           "Watch red go on top. Now you do it."
         ],
-        "praise": "Your tower matches! Red is on top.",
-        "parentCard": "Point from the model to your child's tower, block by block.",
+        "praise": "Red is on top. You finished the tower!",
+        "parentCard": "Ask: What is on the bottom?",
         "items": [{"token": "square-red", "name": "the red block"}],
         "spots": [
           {"empty": true, "name": "the top of the tower"},
@@ -127,18 +127,17 @@
         "answer": 0
       },
       {
-        "type": "place",
-        "say": "Put the last piece in the puzzle.",
+        "type": "choose",
+        "say": "Tap the bear next to the block.",
         "hints": [
-          "Hmm, let's listen again.",
-          "Look at the empty spot. It glows.",
-          "Watch the piece slide in. Now you do it."
+          "Hmm, let's look again.",
+          "Next to means right beside it. Which bear is beside the block?",
+          "This bear is next to the block. Now you tap it."
         ],
-        "praise": "You finished the turtle puzzle. Every piece fits!",
-        "parentCard": "Ask: What part of the turtle was missing?",
-        "items": [{"picture": "turtle", "name": "the turtle piece"}],
-        "spots": [{"picture": "turtle", "empty": true, "name": "the empty spot"}],
-        "answer": [0]
+        "praise": "You found the bear next to the block.",
+        "parentCard": "Ask: Where is the other bear?",
+        "options": [{"picture": "bear-on-block"}, {"picture": "bear-next-to-block"}],
+        "answer": 1
       },
       {
         "type": "done",

@@ -58,7 +58,7 @@ About 10 minutes.
 
 **Do:** Add maybe, probably and definitely to the line. Hand your child the closed bag. Before each pull, they predict the color with one of the three words, then pull without looking, show you and put it back. Do 5 pulls.
 
-**Say:** "You've pulled red four times and blue once. What's next: definitely red, probably red, or maybe?"
+**Say:** "So far you've pulled red three times and blue once. (Use your own count.) What's next: definitely red, probably red, or maybe?"
 
 **Your child:** After a few reds, many say "definitely red." Ask, "Is there any way it could be blue?" ("Yes, there's blue in there.") "Then is definitely the honest word?" Let them peek in the bag at the end: "Now you know there are 8 red and 2 blue."
 

@@ -65,11 +65,11 @@ About 10 minutes.
 
 ### Step 5. Swap: homophones by meaning (7 min)
 
-**Do:** Write these sets on paper: their, there, they're; your, you're; than, then; accept, except; affect, effect; principal, principle. Your child writes a sentence for each word about something from your house or family.
+**Do:** Write these sets on paper: their, there, they're; your, you're; than, then; accept, except; affect, effect; principal, principle. From each set, your child picks the word they find trickiest and writes it in a short sentence about your house or family. They say a sentence aloud for each of the other words.
 
 **Say:** "Which sets can you check by saying the long form? What trick could help with the others?"
 
-**Your child:** "They're, you're and who's are contractions, so I can say they are, you are, who is." Common tricks: "Than is for comparing, then is for time." "The principal is your pal." "Affect is usually the action, effect the result." If they write "the principle of my school," ask "Is that a rule or a person?"
+**Your child:** "They're and you're are contractions, so I can say they are and you are." Common tricks: "Than is for comparing, then is for time." "The principal is your pal." "Affect is usually the action, effect the result." If they write "the principle of my school," ask "Is that a rule or a person?"
 
 ### Step 6. Invent: tricks for your own list (7 min)
 
@@ -145,7 +145,7 @@ Your child writes the rule as pseudocode: "IF the suffix starts with a vowel AND
 
 ### Suffix machine (10 min)
 
-**You need:** a shoebox with a slot cut in the lid, 15 base word cards, the suffix cards, a dictionary, paper for the score
+**You need:** a shoebox with a slot cut in the lid, the 14 base word cards from the lesson plus two new ones (fix and notice), the suffix cards, a dictionary, paper for the score
 
 One player is the machine (sitting behind the box) and one is the operator. The operator chooses a base word and a suffix card and feeds both through the slot. The machine has ten seconds to say the rule and call out the spelling, letter by letter. The operator checks it in the dictionary: right with the rule named scores the machine 2 points, right without the rule scores 1, wrong scores the operator 1. Swap after five words. The choice that matters: the operator picks the pairs, so feeding in tricky ones (fix + ed, notice + able, carry + ing) can earn points, but if the machine gets them right, it scores. Most points after three rounds wins.
 

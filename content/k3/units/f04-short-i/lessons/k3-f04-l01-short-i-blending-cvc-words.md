@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Short a gave your child the first words they could read. Adding short i doubles the number of words they can read and, more importantly, make them look at the middle letter of every word. Until now every word had an a in the middle, so they could get away with only reading the first and last letters. From today they have to read every letter.
+Short a gave your child the first words they could read. Adding short i doubles the number of words they can read and, more importantly, makes them look at the middle letter of every word. Until now every word had an a in the middle, so they could get away with only reading the first and last letters. From today they have to read every letter.
 
 ## Why it matters
 
@@ -87,12 +87,12 @@ On day 2, play Wake the Cat (below) first for twenty quick reads, then the print
 
 ### Worksheet: Short i Detective
 
-**How to run it:** Read the directions aloud one at a time, because your child can't read them yet. For the word boxes, say the picture's name slowly and they write one letter in each box. For the reading lines, they read the word or sentence themselves, then draw or circles. Help them only by pointing to a letter and asking 'What sound?'
+**How to run it:** Read the directions aloud one at a time, because your child can't read them yet. For the word boxes, say the picture's name slowly and they write one letter in each box. For the reading lines, they read the word or sentence themselves, then draw or circle. Help them only by pointing to a letter and asking 'What sound?'
 
 **What is on the page (with answers):**
 
 1. Trace i: pencil down, dot on top. Say /i/ each time. i i i i
-2. Circle the pictures with /i/ in the middle. (pictures: pig, cat, lid, fin, map, pin)
+2. Circle the pictures with /i/ in the middle. (pictures: pig, cat, lid, fin, map, pin) Answer: pig, lid, fin, pin.
 3. Picture: pig, 3 sound boxes (p-i-g)
 4. Picture: lid, 3 sound boxes (l-i-d)
 5. Read the word. Draw a line to its picture. (left: sit, fin, bib; right: bib (picture), sit (picture), fin (picture))
@@ -106,7 +106,7 @@ On day 2, play Wake the Cat (below) first for twenty quick reads, then the print
 
 ## If your child is ready for more
 
-- Build made-up words for the car to drive over: fip, tib, lin. A reader can read a word your child has never seen.
+- Build made-up words for the car to drive over: fip, tib, lin. A reader can read a word they have never seen.
 - A word chain where one tile changes each time: sit, sip, tip, tap, map. Your child reads each new word before you change the next tile.
 - Your child builds a word for you to read, and you read it wrong on purpose so they can fix you.
 
@@ -118,11 +118,11 @@ On day 2, play Wake the Cat (below) first for twenty quick reads, then the print
 
 **You need:** word cards sit, dig, tip, tap, nap, rip, zip and fan
 
-Feed your child's one card at a time, in a mixed order. They read it and act it out: they sit for sit, dig for dig, tip a pretend hat for tip, tap their head for tap, zips a pretend coat for zip, naps for nap. Then swap: they feed the cards to you, and once your output doesn't match (the card says tip and you tap your head) so they can catch it.
+Feed your child one card at a time, in a mixed order. They read it and act it out: they sit for sit, dig for dig, tip a pretend hat for tip, tap their head for tap, zip a pretend coat for zip, nap for nap, rip a scrap of paper for rip and fan their face for fan. Then swap: they feed the cards to you, and once your output doesn't match (the card says tip and you tap your head) so they can catch it.
 
 > **Say:** “This card is the input. Read it, and your body is the output. ... Now I'm the computer. Did my output match the input?”
 
-**Look for:** Your child reads the whole card before they act, and catch that tapping your head doesn't match tip because its middle letter is i.
+**Look for:** Your child reads the whole card before they act, and catches that tapping your head doesn't match tip because its middle letter is i.
 
 ## Common mistakes and fixes
 

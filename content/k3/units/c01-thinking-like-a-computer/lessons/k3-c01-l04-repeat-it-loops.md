@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Ten minutes. Cut a piece of yarn or string about as long as your child's arm, knot one end and wrap tape around the other end like a needle. Fill a bowl with about 20 pasta tubes (penne or rigatoni) and color half of them with a marker, so you have two colors. Write two notes on paper: on a long strip, draw 8 little clapping hands in a row; on a small scrap, draw one clapping hand and write x8. On an index card, draw a program: a red dot, a white dot, then x4. Stretch the tape grid from lesson 2 to 4 squares by 4 squares, so the bunny has room to hop 3 in a row. Have the toy bunny, carrot and arrow cards, the x2 and x3 repeat cards and 10 counters. For the game, set out 10 paper plates or sticky notes in a line on the floor, numbered 1 to 10, and 2 dice.
+Ten minutes. Cut a piece of yarn or string about as long as your child's arm, knot one end and wrap tape around the other end like a needle. Fill a bowl with about 20 pasta tubes (penne or rigatoni) and color half of them with a marker, so you have two colors. Write two notes on paper: on a long strip, draw 8 little clapping hands in a row; on a small scrap, draw one clapping hand and write x8. On an index card, draw a program: a red dot, a white dot, then x4. Stretch the tape grid from lesson 2 to 4 squares by 4 squares, so the bunny has room to hop 3 in a row. Have the toy bunny, carrot and arrow cards, the x2 and x3 repeat cards and 10 counters. (Turn an arrow card to make it point any way you need.) For the game, set out 10 paper plates or sticky notes in a line on the floor, numbered 1 to 10, and 2 dice.
 
 ## Day 1: Teach, step by step (about 15 minutes)
 

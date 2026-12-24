@@ -12,7 +12,7 @@ Grade 5 compares stories in the same genre. When two stories share a genre and a
 
 About 12 minutes.
 
-- Read both mysteries yourself once. Print them in large type. The bakery story's narrator is never named; this lesson calls her Tess. (5 min)
+- Read both mysteries yourself once. Print them in large type. (5 min)
 - Set up a tiny mystery: move the salt shaker (or the TV remote) into a cupboard. Where it usually sits, leave a red herring, such as a pet's toy or a sibling's sock, and a real clue: a sticky note in your handwriting that says "Refill." (2 min)
 - On a large sheet of paper, draw a chart with three columns, The Missing Trophy, Both and The Flour Footprints, and five rows: What's missing, Who is blamed and why, Clues and red herrings, How it's solved, Theme. (3 min)
 - Gather sticky notes and a pencil. (2 min)
@@ -57,7 +57,7 @@ For four mornings in a row, a cinnamon roll vanished from Grandpa's bakery.
 
 Grandpa bakes them before sunrise and sets them on a tall cooling rack by the back door. Every morning there were twenty-four. Every morning, by the time the shop opened, there were twenty-three.
 
-"It's your brother," Grandpa grumbled on Thursday. "Max has a key, and Max would trade his own shoes for a cinnamon roll."
+"It's your brother, Tess," Grandpa grumbled on Thursday. "Max has a key, and Max would trade his own shoes for a cinnamon roll."
 
 It was true that Max loved cinnamon rolls. It was also true that on Wednesday he'd had crumbs on his sweater. But Max swore he was innocent, and I'm his sister, so I know what Max looks like when he's lying. He looks at the ceiling. He wasn't looking at the ceiling.
 

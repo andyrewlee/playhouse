@@ -123,7 +123,7 @@
 ### k2-u03-c09: Position words
 **Lessons:** k2-u03-l08 **Builds toward:** K.G.1, L.K.1e
 **Game:** "Where's Bear?" Use a stuffed animal, a box and 2 cups.
-**Say:** "Put Bear under the box." Then next to, behind, in front of, and between the cups. Then you place Bear on the box and behind the box, and ask: "Where is Bear?"
+**Say:** "Put Bear on the box." Then under, next to, behind, in front of, and between the cups. Then you place Bear on the box, behind it and next to it, and ask each time: "Where is Bear?"
 - **Got it:** Places Bear correctly for 5 of 6 words and says at least 3 different where-words to describe placements.
 - **Next step:** Add inside, above and below, and two-step directions ("Put Bear on the box, then the cup next to Bear").
 - **Almost:** Places correctly but describes by pointing or "there," or mixes up in front of and behind.

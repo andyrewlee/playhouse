@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Two minutes. Put 10 toy cars (or 10 small toys of one kind) in a sock or small bag. Have a sticker or one toy that looks different, to mark where a circle starts. Lay out number cards 1 to 10 face up, a sheet of paper and a crayon. For the game, find a dish towel.
+Two minutes. Put 10 toy cars (or 10 small toys of one kind) in a pillowcase or a bag wide enough for both your child's hands. Have a sticker or one toy that looks different, to mark where a circle starts. Lay out number cards 1 to 10 face up, a sheet of paper and a crayon. For the game, find a dish towel.
 
 ## Questions to ask
 
@@ -31,13 +31,13 @@ Two minutes. Put 10 toy cars (or 10 small toys of one kind) in a sock or small b
 
 *Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them.*
 
-### Step 1. Estimate: how many in one grab? (3 min)
+### Step 1. Estimate: how many in one big scoop? (3 min)
 
-**Do:** Hold out the sock of cars. Your child reaches in, grabs one handful and keeps their fist closed.
+**Do:** Hold out the bag of cars. Your child reaches in with both hands, scoops up as many cars as they can and hugs them to their tummy. If they come out with fewer than 5, let them scoop once more and add those.
 
-> **Say:** "Don't open your hand yet! How many cars do you think you grabbed? Guess first."
+> **Say:** "Don't look yet! How many cars do you think you grabbed? Guess first."
 
-**Your child says or does:** A guess, often a big one like "100!" or a small one like "2". Any guess is fine: "Let's find out." Write them guess on the paper.
+**Your child says or does:** A guess, often a big one like "100!" or a small one like "2". Any guess is fine: "Let's find out." Write their guess on the paper.
 
 ### Step 2. Park: count the cars in a row, then say how many (4 min)
 
@@ -67,7 +67,7 @@ Two minutes. Put 10 toy cars (or 10 small toys of one kind) in a sock or small b
 
 ## Day 2: Practice
 
-On day 2, play Count It, Cover It (below), then do the practice page and the app activity. The app's closing suggestion, Grab Bag, is Steps 1 and 2 again: let your child grab, guess and count once more before you put the sock away.
+On day 2, play Count It, Cover It (below), then do the practice page and the app activity. The app's closing suggestion, Grab Bag, is Steps 1 and 2 again: let your child grab, guess and count once more before you put the bag away.
 
 ### Worksheet: How Many?
 
@@ -77,13 +77,13 @@ On day 2, play Count It, Cover It (below), then do the practice page and the app
 
 1. Count the 6 cars and circle 6 (choices 5, 6, 7)
 2. Count the 8 flowers and circle 8 (choices 6, 8, 9)
-3. Count the 9 fishes and circle 9 (choices 7, 9, 10)
+3. Count the 9 fish and circle 9 (choices 7, 9, 10)
 4. Count the 10 cookies and circle 10 (choices 8, 9, 10)
 5. Draw 7 circles. Count them. How many?
 
 ## If your child needs more support
 
-- Grab with two fingers instead of a whole hand, so groups stay at 3 to 5.
+- Grab with one hand instead of two, so groups stay small.
 - Park the cars on the ten frame mat, one per box, so the last box filled is easy to see.
 - Give two choices after your child counts: "Is it 5 or 6?"
 

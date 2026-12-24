@@ -75,7 +75,7 @@ About 10 minutes.
 
 **Say:** "Who would build this train a statue? Who wouldn't?"
 
-**Your child:** May say everyone was glad. Remind them of Lakota and Cheyenne hunting lands.
+**Your child:** May say everyone was glad. Tell them that the tracks cut through Lakota and Cheyenne hunting lands, and brought hunters who killed nearly all the buffalo those nations lived on. In the end they were forced onto reservations.
 
 ## Reading passage
 
@@ -85,7 +85,7 @@ On May 10, 1869, two locomotives stood nose to nose in the Utah desert. A photog
 
 It tells it wrong because of who isn't there. The western half of the first railroad across the country was built mostly by Chinese workers. Look for them in that photograph, and you will hardly find one.
 
-They had come from southern China, where there was war and hunger, to earn money to send home. The Central Pacific Railroad didn't want them at first. In 1864 its managers tried out fifty. Soon they were hiring thousands, because the men worked so well.
+They had come from southern China, where there was war and hunger, to earn money to send home. The Central Pacific Railroad didn't want them at first. In 1865 its managers tried out fifty. Soon they were hiring thousands, because the men worked so well.
 
 What they did is hard to imagine even now. They cut tunnels through the solid granite of the Sierra Nevada. One winter the snow was so deep that they dug tunnels through *that* to get to work. Rockfalls, explosions and avalanches killed men. Hundreds may have died, perhaps more than a thousand. The company didn't keep count.
 
@@ -176,7 +176,7 @@ Clear everything away. Your child may draw before they write.
 
 ### Track Layers (15 min)
 
-**You need:** grid paper 10 squares by 10, two colored pencils, a die, 10 beans for each player
+**You need:** grid paper 10 squares by 10, two colored pencils, a die, a pile of about 30 beans
 
 Mark a harbor in one corner and a city in the opposite one. Scatter six small towns, two wheat fields and two mines. One player builds from the harbor, the other from the city. On your turn, roll the die and color that many squares of track, joined to your own. A hill square (shade ten of them first) uses up two. Each town you reach pays you 2 beans, and each field or mine 3, but only the first railroad there gets paid. When the two tracks meet, the player who joins them gets 3 beans and the game ends. Most beans wins. Do you hurry to the middle, or wander off to the mine? Afterward, what will happen to the towns nobody reached?
 

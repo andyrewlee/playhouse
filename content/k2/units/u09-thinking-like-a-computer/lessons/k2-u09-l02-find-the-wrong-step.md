@@ -18,7 +18,7 @@ Debugging is the second big idea of the CSTA K-2 computer science standards: fin
 - One of your own socks and shoes
 - The floor grid, rabbit, carrot and cushion rock from lesson 1 (k2-u09-l01)
 - 4 sticky notes with one arrow drawn on each, to lay out a plan in a row
-- **story-cards**: one 3-card story, plus one card that doesn't belong in it
+- 3 scraps of paper with quick drawings of Teddy's bedtime: a bath, shoes, a bed. For Day 2: 3 more scraps with a story in 3 steps, such as a seed, a sprout and a flower
 - A stuffed animal to be Teddy
 
 ## Before you start (2 minutes)
@@ -26,7 +26,7 @@ Debugging is the second big idea of the CSTA K-2 computer science standards: fin
 1. Take off one sock and shoe and leave them by your chair.
 2. Set up the floor grid with the rabbit in a corner and the carrot two squares away in a straight line.
 3. Lay 2 arrow notes in a row by Teddy: the first points toward the carrot, the second points the wrong way.
-4. Pick a 3-card story and the one card that doesn't belong.
+4. Draw the 3 bedtime pictures (bath, shoes, bed). Stick drawings are fine.
 
 ## Lesson script
 
@@ -43,14 +43,14 @@ Debugging is the second big idea of the CSTA K-2 computer science standards: fin
 **Do:** Turn the bad note to point the right way. Put Rabbit back at the start. **Say:** "Now we test it. That means run the whole plan again from the start." Run it. "It works!"
 
 ### We do: together (4 min)
-**Do:** Put the cushion rock on the grid. Lay out 3 arrow notes where the second one bumps Rabbit into the rock and the third one is fine.
+**Do:** Put the cushion rock on the grid. Lay out 3 arrow notes where the second one bumps Rabbit into the rock and the third one is fine. One that works: Rabbit in the top left corner, the rock on the middle square, the carrot at the right end of the middle row, and the notes right, down, down. (The second note should be right.)
 **Say:** "Let's run it slowly, one step at a time. Say stop if something goes wrong."
 **Do:** Hop step 1. Hop step 2 into the rock: "Bonk!"
 **Listen for:** "That one!" Many children point to the last arrow, because the plan ended there. **Say:** "Let's run it again and freeze at the bonk. Which note did we just do?" Let them turn the wrong note and test again.
-**Do:** Lay out Teddy's bedtime story-cards: bath, put on shoes, go to bed. **Say:** "Is Teddy's bedtime plan right? Which step is the bug? What should go there?" **Listen for:** "No shoes in bed!" and a fix like "pajamas" or "brush teeth."
+**Do:** Lay out Teddy's bedtime drawings: bath, put on shoes, go to bed. **Say:** "Is Teddy's bedtime plan right? Which step is the bug? What should go there?" **Listen for:** "No shoes in bed!" and a fix like "pajamas" or "brush teeth."
 
 ### You do: your child's turn (3 min)
-**Do:** Lay out a new plan of 3 or 4 arrows with one wrong step in the middle. Hand them Rabbit: they run it, find the bug, fix the note and test it.
+**Do:** Lay out a new plan of 3 or 4 arrows with one wrong step in the middle. (With the carrot in the bottom right corner: right, right, up, down. The "up" should be "down".) Hand them Rabbit: they run it, find the bug, fix the note and test it.
 **Say:** "How do you know that's the wrong one? Show me with Rabbit."
 **Listen for:**
 - Running the plan one step at a time.
@@ -72,7 +72,7 @@ If they fix it but skip the test, say: "How do we know Rabbit gets there now?"
 ## Day 2: practice in a new format
 
 **Silly step stories.**
-1. **Out-of-order story (4 min).** Lay out 3 story-cards with two of them swapped. **Say:** "My story robot mixed up the steps. Can you fix it?" They move the cards and tell the story in order.
+1. **Out-of-order story (4 min).** Lay out your 3 story drawings with two of them swapped. **Say:** "My story robot mixed up the steps. Can you fix it?" They move the drawings and tell the story in order.
 2. **Silly step (4 min).** Tell a 3-step plan with one silly step: "To wash hands: turn on the water, eat the soap, dry your hands." They find the silly step, say a better one, and you act out the fixed plan at the sink to test it.
 3. **Their bug (4 min).** They make a plan with a bug on purpose for you to find. Find it, but once pick the wrong step and let them argue: "Is that the bug? Show me."
 
@@ -87,7 +87,7 @@ If they fix it but skip the test, say: "How do we know Rabbit gets there now?"
 
 ## If it's easy (extend)
 
-1. **Two bugs:** a 5-arrow plan with two wrong arrows. They find and fix both, then tests.
+1. **Two bugs:** a 5-arrow plan with two wrong arrows. They find and fix both, then test.
 2. **Missing step:** a plan with an arrow left out, so Rabbit stops one square short. "What's missing?"
 3. **Explain the fix:** they tell you why it works: "Because the rock was there, so we go down first."
 

@@ -81,11 +81,11 @@ Five minutes. On a paper strip, write "I like my dog." in big letters with wide 
 
 ## Day 2: Practice
 
-On day 2, make a sentence about your child ('\[Her name\] can jump.'), write it, cut it up and let them rebuild it and tap it. Then do the One Word, One Tap page together. In the app they listen to a sentence and count its words, the same counting they did with their finger guesses.
+On day 2, make a sentence about your child ('\[Name\] can jump.'), write it, cut it up and let them rebuild it and tap it. Then do the One Word, One Tap page together. In the app they listen to a sentence and count its words, the same counting they did with their finger guesses.
 
 ### Worksheet: One Word, One Tap
 
-**How to run it:** Read each line of the rhyme to your child twice, then say it together while they tap each word with their finger, then they color a small dot under each word. For the matching, they draw a line between words that look exactly the same (letter by letter). For the sort, they cut out the word cards and sort them by length: short words and long words. Read the words to them as they sort.
+**How to run it:** Read each line of the rhyme to your child twice, then say it together while they tap each word with their finger. Then they color a small dot under each word. For the matching, they draw a line between words that look exactly the same (letter by letter). For the sort, they cut out the word cards and sort them by length: short words and long words. Read the words to them as they sort.
 
 **What is on the page (with answers):**
 
@@ -93,7 +93,7 @@ On day 2, make a sentence about your child ('\[Her name\] can jump.'), write it,
 went up the hill.
 2. I like my dog.
 3. Draw a line between words that look exactly the same. (left: cat, dog, pig, hen; right: hen, pig, cat, dog)
-4. Cut out the words. Glue the short words on one side and the long words on the other. (groups: Short word / Long word; cards: cat, elephant, sun, butterfly, bee, watermelon)
+4. Cut out the words. Glue the short words on one side and the long words on the other. (groups: Short word / Long word; cards: cat, elephant, sun, butterfly, bee, watermelon) Answer: Short: cat, sun, bee. Long: elephant, butterfly, watermelon.
 5. Write your name. Count your letters. Write your name again with the same letters.
 
 ## If your child needs more support
@@ -128,14 +128,14 @@ Read the lines to your child once, pointing. Then they are the search tool: they
 |---|---|
 | Taps once per clap, so "puppy" or "cupcake" takes two taps and your child runs ahead. | Point to the word: "This is one word: puppy. Two claps, one tap." Practice one tricky word in a short sentence. |
 | Skips the little words, tapping 3 times for "I see a cat." | Circle each word, even a. "Every group of letters is a word, even a tiny one." |
-| Slides your child's finger along without landing on each word. | Your child's finger is a frog: it hops from word to word and lands once on each. |
+| Slides a finger along without landing on each word. | Your child's finger is a frog: it hops from word to word and lands once on each. |
 | Thinks a big thing has a long word, so bear must be longer than caterpillar. | Write both. "A bear is big, but bear is a short word. Long words have lots of sounds." |
 
 ## Check for understanding
 
 - **How:** At the end of day 2, write a new 4-word sentence your child has heard a few times ('I see a cat.'). Read it once. Then they point to each word as they say it with you. Ask them to show you the word 'cat'.
 - **Look for:** One tap per word, finishing on the last word as your child says it, and finding 'cat' (they may use where it is in the sentence).
-- **Mastery:** Already has it (move faster): your child matches every word in the rhyme line on day 1, including with one two-syllable word. Skip day 2 and go to lesson 3. On track: one tap per word on a 4-word sentence by the end of day 2.
+- **Mastery:** Already has it (move faster): your child matches every word in the rhyme line on day 1 and gives a two-part word like cupcake one tap. Skip day 2 and go to lesson 3. On track: one tap per word on a 4-word sentence by the end of day 2.
 - **If not yet:** Needs more time: practice pointing during one short book or rhyme each day, using only 3 to 4 word sentences with one-syllable words, and recheck during lesson 3. This skill grows naturally as your child starts reading in F03, so keep pointing during every read-aloud.
 
 ## Quick check

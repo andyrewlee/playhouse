@@ -24,9 +24,9 @@ Kindergarten asks children to name all upper- and lowercase letters (RF.K.1d) an
 
 ## Before you start (2 minutes)
 
-1. Tape Y and Z on the two bags. Shuffle the 9 picture cards (7 y and z cards, plus web and van).
+1. Set out the two bags. You will tape the Y and Z cards on them after your child has met the letters. Shuffle the 9 picture cards (7 y and z cards, plus web and van).
 2. Practice the sounds with the mirror. /y/: smile a little, press the middle of your tongue up toward the roof of your mouth, and glide into the next sound, like the start of "yes" without the "es." Keep it short; no "yuh." /z/: teeth close together, tongue just like for /s/, then turn on your voice: "zzzz." Hand on your throat should buzz.
-3. Know this for later: y says other sounds at the end of words (my, happy). That is for K3 and first grade. In K2, Y at the start of a word says /y/.
+3. Know this for later: y says other sounds at the end of words (my, happy). That is for Kindergarten and first grade. In Pre-K 4, Y at the start of a word says /y/.
 4. Put the jacket with the zipper nearby.
 
 ## Lesson script
@@ -53,7 +53,7 @@ Kindergarten asks children to name all upper- and lowercase letters (RF.K.1d) an
 
 ### We do: together (4 min)
 **Say:** "Let's sort the mail. Each picture goes in the Y bag or the Z bag. If it doesn't start with /y/ or zzz, it goes back to the post office!"
-**Do:** Turn over the first card. Say it slowly together.
+**Do:** Tape the Y card on one bag and the Z card on the other. Turn over the first card. Say it slowly together.
 **Say:** "Yo-yo. /y/, /y/, yo-yo. Smile and glide? Or zzz?"
 **Listen for:** "/y/! Y!" Your child drops it in the Y bag.
 **Do:** Take turns until the pile is gone. When web or van comes up:
@@ -123,7 +123,6 @@ Together, make a little chart for the pretend computer. Left side, the input: th
 | What you might see | Why it happens | What to do |
 |---|---|---|
 | Gives "w" (/w/) as the sound of Y | The name "why" starts with a /w/ sound | Show the mirror: "The name is why, but the sound is /y/: smile, not round lips." Use "yes" and "yarn" as hooks. |
-
 | Mixes up /z/ and /s/ | Same mouth, but /z/ uses the voice | Hand on throat: Z buzzes, S hisses. Play "Buzz or hiss?" |
 | Calls lowercase y a "v" | They look alike at the top | "Little y has a long tail that hangs down. V has no tail." Trace the tail together. |
 | Writes Z backward, like an S shape | Diagonal direction is hard to remember at 4 to 5 | That is normal. Model "across, slant down to the left, across" and praise the try. Don't correct every reversal. |

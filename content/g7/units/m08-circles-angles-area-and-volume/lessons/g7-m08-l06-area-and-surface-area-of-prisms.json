@@ -40,8 +40,8 @@
     },
     {
       "id": "g7-m08-l06-c2",
-      "prompt": "Say: 'A prism has trapezoid bases. Each trapezoid has parallel sides of 3 cm and 9 cm, a height of 4 cm and slanted sides of 5 cm. The prism is 8 cm long. Find its surface area.'",
-      "lookFor": "224 square cm. Each base is (3 + 9) ÷ 2 × 4 = 24, so 2 × 24 = 48. The perimeter of the base is 3 + 9 + 5 + 5 = 22, and the lateral faces are 22 × 8 = 176. 48 + 176 = 224.",
+      "prompt": "Say: 'A prism has trapezoid bases. Each trapezoid has parallel sides of 3 cm and 9 cm, a height of 4 cm and slanted sides of 5 cm. The prism is 11 cm long. Find its surface area.'",
+      "lookFor": "290 square cm. Each base is (3 + 9) ÷ 2 × 4 = 24, so 2 × 24 = 48. The perimeter of the base is 3 + 9 + 5 + 5 = 22, and the lateral faces are 22 × 11 = 242. 48 + 242 = 290.",
       "ifNotYet": "Draw the net with the four lateral rectangles in a row and the trapezoids above and below. Label each rectangle's width with a side of the trapezoid, and see that the row is as long as the perimeter. Do one prism a day for a week, then ask again.",
       "standards": ["7.G.B.6"],
       "milestone": "Both checks right on one day, with every face accounted for."

@@ -137,7 +137,7 @@ You play a robot that has only seen cat and cats, dog and dogs, cup and cups. As
 
 **You need:** 15 cards, one word on each: foot, feet, tooth, teeth, child, children, mouse, mice, goose, geese, man, men, and three trick cards: foots, mouses, childs
 
-Shuffle and deal all the cards between two players, face down. Take turns flipping your top card onto one pile in the middle. When the card just flipped is the right plural of the card under it (feet on foot, mice on mouse), the first player to slap the pile and say both words in a sentence ("One foot, two feet") wins the pile. The trick cards are traps: slap foots on foot and you hand the whole pile to the other player. When one player runs out of cards, the player holding the most cards wins. The choice that matters: slap fast, or wait a beat to be sure it isn't a trick.
+Shuffle and deal all the cards between two players, face down. Take turns flipping your top card into a row in the middle, so every card shows. When a new card makes a right pair with a card in the row (foot and feet, mouse and mice), the first player to slap the new card and say both words in a sentence ("One foot, two feet") wins every card in the row and keeps them in a pile. The trick cards are traps: slap foots, mouses or childs and the whole row goes to the other player. When all the cards have been flipped, the player who won the most cards wins. The choice that matters: slap fast, or wait a beat to be sure it isn't a trick.
 
 ### Group noun match (6 min)
 

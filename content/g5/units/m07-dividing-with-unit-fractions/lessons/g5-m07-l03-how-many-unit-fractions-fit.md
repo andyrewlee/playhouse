@@ -90,9 +90,9 @@ Your child writes each division as a "how many fit" question, then answers it in
 7. 6 ÷ (1/3)
 8. Amara's party sub is 2 feet long. How many 1/6-foot slices (2 inches each) can be cut from it? 2 ÷ (1/6)
 9. Which is greater, 7 ÷ (1/2) or 7 ÷ (1/5)? Explain without solving.
-10. Write the division that this question asks, then answer it: "How many 1/8-inch marks fit in 2 inches on a ruler?"
+10. Write the division that this question asks, then answer it: "How many 1/8-inch spaces fit in 2 inches on a ruler?"
 
-**Answer key:** 1. How many thirds fit in 1? 3. 2. How many halves fit in 2? 4 episodes. 3. How many halves fit in 6? 12. 4. How many fourths fit in 2? 8 laps. 5. How many thirds fit in 3? 9. 6. How many fourths fit in 4? 16. 7. How many thirds fit in 6? 18. 8. How many sixths fit in 2? 12 slices. 9. 7 ÷ (1/5), because fifths are smaller pieces, so more of them fit in 7 (35 against 14). 10. 2 ÷ (1/8) = 16 marks.
+**Answer key:** 1. How many thirds fit in 1? 3. 2. How many halves fit in 2? 4 episodes. 3. How many halves fit in 6? 12. 4. How many fourths fit in 2? 8 laps. 5. How many thirds fit in 3? 9. 6. How many fourths fit in 4? 16. 7. How many thirds fit in 6? 18. 8. How many sixths fit in 2? 12 slices. 9. 7 ÷ (1/5), because fifths are smaller pieces, so more of them fit in 7 (35 against 14). 10. 2 ÷ (1/8) = 16 spaces.
 
 The app game shows number lines and asks how many jumps reach a whole number, which is the tape line on a screen. If your child hesitates, let them stand up and hop it.
 

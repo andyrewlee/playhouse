@@ -62,9 +62,9 @@
     "screens": [
       {
         "type": "show",
-        "say": "A circle. Watch it turn. Still a circle!",
+        "say": "A circle. A big one and a little one. Both are circles!",
         "parentCard": "Trace a circle in the air together.",
-        "show": {"token": "circle-turning"}
+        "show": [{"shape": "circle"}, {"shape": "circle", "size": 0.5}]
       },
       {
         "type": "choose",
@@ -89,7 +89,7 @@
         ],
         "praise": "A little circle is still a circle. You found it!",
         "parentCard": "Say: Big or little, it's still a circle.",
-        "options": [{"shape": "square"}, {"token": "circle-small"}],
+        "options": [{"shape": "square"}, {"shape": "circle", "size": 0.5}],
         "answer": 1
       },
       {

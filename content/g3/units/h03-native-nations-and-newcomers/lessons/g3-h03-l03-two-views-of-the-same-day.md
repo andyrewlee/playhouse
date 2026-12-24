@@ -22,7 +22,6 @@ About 8 minutes.
 
 - 2 sheets of paper and pencils for each person.
 - 4 slips with these words, one on each: *half our people died last winter*; *most of the people in many of our towns have died*; *we want more settlers to come and join us*; *we need allies against a strong neighbor*.
-- An envelope or a folded card.
 - A map that shows Massachusetts.
 
 ## Questions to ask

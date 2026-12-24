@@ -26,7 +26,7 @@ Both buttons start on 0. On your turn, roll both dice and choose: move by one di
 
 **You need:** 24 index cards, a pencil
 
-Make 6 fact families with totals from 10 to 18, writing each family's four facts on four cards: for example 8 + 5 = 13, 5 + 8 = 13, 13 - 8 = 5 and 13 - 5 = 8. Shuffle and deal five cards each; spread the rest face down. On your turn, ask the other player for a card from a family you're holding: "Do you have a fact with 8 and 13 in it?" If they do, take it and ask again. If not, draw a card from the pile and your turn ends. When you hold all four cards of a family, lay them down and read the four facts aloud. When the cards run out, the player with the most families wins. The choice is which family to chase: one where you hold three cards is close to done, but the other player may be hoarding the fourth.
+Make 6 fact families with totals from 10 to 18 (no doubles such as 8 + 8, which make only two facts), writing each family's four facts on four cards: for example 8 + 5 = 13, 5 + 8 = 13, 13 - 8 = 5 and 13 - 5 = 8. Shuffle and deal five cards each; spread the rest face down. On your turn, ask the other player for a card from a family you're holding: "Do you have a fact with 8 and 13 in it?" If they do, take it and ask again. If not, draw a card from the pile and your turn ends. When you hold all four cards of a family, lay them down and read the four facts aloud. When the cards run out, the player with the most families wins. The choice is which family to chase: one where you hold three cards is close to done, but the other player may be hoarding the fourth.
 
 **Make it easier:** Use families with totals of 10 or less.
 

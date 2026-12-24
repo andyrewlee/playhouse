@@ -28,17 +28,17 @@
   "checks": [
     {
       "id": "g3-m02-l01-c1",
-      "prompt": "Put out 20 counters and 4 bowls. Say: 'Share these equally into the 4 bowls. How many are in each bowl? Write the division.'",
-      "lookFor": "Your child deals the counters so every bowl gets the same number, finds 5 in each bowl and writes 20 ÷ 4 = 5.",
+      "prompt": "Put out 24 counters and 4 bowls. Say: 'Share these equally into the 4 bowls. How many are in each bowl? Write the division.'",
+      "lookFor": "Your child deals the counters so every bowl gets the same number, finds 6 in each bowl and writes 24 ÷ 4 = 6.",
       "ifNotYet": "Deal together, one counter to each bowl in turn, saying 'one for you, one for you' until the pile is gone. Share two small totals a day (12 into 3 bowls, 10 into 2 bowls) for a week.",
       "standards": ["3.OA.A.2"],
       "milestone": "2 of 2 checks right on one day."
     },
     {
       "id": "g3-m02-l01-c2",
-      "prompt": "Write 18 ÷ 3 = 6. Say: 'Tell me a sharing story for this. What does the 6 mean in your story?'",
-      "lookFor": "A story where 18 things are shared equally among 3 people or places, and your child says the 6 is how many each one gets.",
-      "ifNotYet": "Give the start of a story: '18 grapes, 3 friends, shared fairly.' Your child acts it out with counters and finishes the story. Try a new division the next day.",
+      "prompt": "Write 16 ÷ 2 = 8. Say: 'Tell me a sharing story for this. What does the 8 mean in your story?'",
+      "lookFor": "A story where 16 things are shared equally between 2 people or places, and your child says the 8 is how many each one gets.",
+      "ifNotYet": "Give the start of a story: '16 grapes, 2 friends, shared fairly.' Your child acts it out with counters and finishes the story. Try a new division the next day.",
       "standards": ["3.OA.A.2"],
       "milestone": "2 of 2 checks right on one day."
     }

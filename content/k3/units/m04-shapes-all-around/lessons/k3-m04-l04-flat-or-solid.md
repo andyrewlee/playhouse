@@ -85,7 +85,7 @@ On day 2, play Slot or Stack (below), then do the Flat or Solid? page. In the ap
 
 1. Color the flat shapes blue. (shapes: circle, cube, triangle, sphere, rectangle)
 2. Color the solid shapes red. (shapes: cylinder, square, cone, hexagon, rectangular-prism)
-3. These are all solid things. Circle the ones with a flat face you could print with paint. (pictures: ball, dice, can, box, globe)
+3. These are all solid things. Circle the ones with a flat face you could print with paint. (pictures: ball, dice, can, box, globe; answer dice, can, box)
 4. Trace around the bottom of a can or cup. What flat shape did you draw?
 5. Trace around one face of a block or box. What flat shape did you draw?
 

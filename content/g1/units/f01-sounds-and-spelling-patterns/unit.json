@@ -39,8 +39,8 @@
     },
     {
       "id": "g1-f01-check-04",
-      "prompt": "Say the sounds with short pauses: '/s/ /l/ /e/ /d/. What word?'",
-      "lookFor": "Sled, with the /l/ kept.",
+      "prompt": "Say the sounds with short pauses: '/f/ /l/ /a/ /t/. What word?'",
+      "lookFor": "Flat, with the /l/ kept.",
       "ifNotYet": "Revisit g1-f01-l03. Play Robot Talk with blend words (frog, jump, swim) for about a week, then redo this standard's items on a new day.",
       "standards": ["RF.1.2.b"],
       "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
@@ -48,8 +48,8 @@
     },
     {
       "id": "g1-f01-check-05",
-      "prompt": "Say: 'Say frog one sound at a time. Tap the table for each sound.'",
-      "lookFor": "/f/ /r/ /o/ /g/, four taps.",
+      "prompt": "Say: 'Say glad one sound at a time. Tap the table for each sound.'",
+      "lookFor": "/g/ /l/ /a/ /d/, four taps.",
       "ifNotYet": "Revisit g1-f01-l04. Play Button boxes with blend words for about a week, then redo this standard's items on a new day.",
       "standards": ["RF.1.2.d"],
       "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
@@ -102,8 +102,8 @@
     },
     {
       "id": "g1-f01-check-11",
-      "prompt": "Say the sounds with short pauses: '/p/ /l/ /a/ /n/ /t/. What word?'",
-      "lookFor": "Plant.",
+      "prompt": "Say the sounds with short pauses: '/b/ /l/ /a/ /s/ /t/. What word?'",
+      "lookFor": "Blast, with all five sounds kept.",
       "ifNotYet": "Revisit g1-f01-l03. Roll a toy car along the sound road while blending end-blend words (nest, lamp, hand) for about a week, then redo this standard's items on a new day.",
       "standards": ["RF.1.2.b"],
       "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
@@ -111,8 +111,8 @@
     },
     {
       "id": "g1-f01-check-12",
-      "prompt": "Say: 'How many sounds are in brush? Say them.'",
-      "lookFor": "Four: /b/ /r/ /u/ /sh/.",
+      "prompt": "Say: 'How many sounds are in flash? Say them.'",
+      "lookFor": "Four: /f/ /l/ /a/ /sh/.",
       "ifNotYet": "Revisit g1-f01-l04. Practice letter team words in the sound boxes (ship, bath, chin), one button for each team, for about a week, then redo this standard's items on a new day.",
       "standards": ["RF.1.2.d"],
       "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
@@ -120,7 +120,7 @@
     },
     {
       "id": "g1-f01-check-13",
-      "prompt": "Write: 'Chad and Beth jump in the pond.' 'Read this sentence to me.'",
+      "prompt": "Write: 'Then the fish and the crab swim in the pond.' 'Read this sentence to me.'",
       "lookFor": "Every word read correctly, with blends and teams blended.",
       "ifNotYet": "Revisit g1-f01-l06. Reread the story Beth and Chad at the Pond together, one line each, for about a week, then redo this standard's items on a new day.",
       "standards": ["RF.1.3.b"],
@@ -129,8 +129,8 @@
     },
     {
       "id": "g1-f01-check-14",
-      "prompt": "Show the sentence from the last item. 'Point to the first word. How do you know it is first? What is at the end?'",
-      "lookFor": "Points to Chad, says it starts with a capital letter, and names the period.",
+      "prompt": "Show the sentence from the last item. 'Point to the first word. What shows you that a sentence starts there? What is at the end?'",
+      "lookFor": "Points to Then, says it starts with a capital letter, and names the period.",
       "ifNotYet": "Revisit g1-f01-l06. Play Scrambled sentences with the capital and end mark as clues for about a week, then redo this standard's items on a new day.",
       "standards": ["RF.1.1.a"],
       "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",

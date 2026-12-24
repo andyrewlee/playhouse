@@ -13,7 +13,7 @@ Last lesson, moving the stress turned a strange-sounding try into a real word. F
 About 10 minutes.
 
 - A sticky note on the fridge, in your handwriting: "Record the game tonight! Then put the old record back on the shelf."
-- Two-way word cards, one word per index card, with the thing meaning and its stress on one side (REC-ord, a music disc) and the action meaning on the other (re-CORD, to save): record, present, project, object, desert, produce, conduct, content, refuse, contract.
+- Two-way word cards, one word per index card, with the thing meaning and its stress on one side (REC-ord, a music disc) and the action meaning on the other (re-CORD, to save): record; present (a gift; to show); project (a big piece of work; to shine on a wall or stick out); object (a thing; to say no); desert (a dry place; to leave behind); produce (fruits and vegetables; to make); conduct (how you behave; to lead); content (what is inside; happy, which is a describing word, not an action); refuse (trash; to say no); contract (a signed agreement; to shrink).
 - A stop card: a square of red paper or a red sticky note.
 - The fix-up ladder on a sticky note: 1. Reread. 2. Read on to the end of the sentence. 3. Say it in your own words. 4. Who or what is he, she, it or they? 5. Ask.
 - The Desert Project (below) in large print, or read from this page, with a pencil for marking.
@@ -135,7 +135,7 @@ In the app game, your child picks how a two-way word is said in a sentence. Have
 
 **You need:** the two-way word cards, paper, a pencil
 
-You play a read-aloud machine that only knows letters, so it always says the thing side: REC-ord, OB-ject. Your child feeds you sentences from the story and catches each wrong word, then writes the machine a rule: "If the word before it is to, will or we, use the action stress." Test it on "We will break the record." The rule says re-CORD, so your child improves it.
+You play a read-aloud machine that only knows letters, so it always says the thing side: REC-ord, OB-ject. Your child feeds you sentences from the story and catches each wrong word, then writes the machine a rule: "If the word before it is to, will or we, use the action stress." Test it on "The river rose to record heights." The rule says re-CORD, but the right way is REC-ord, so your child improves it.
 
 > **Say:** "My machine read every letter right and still got the word wrong. What does it need to know that letters can't tell it? Can your rule be fooled?"
 

@@ -29,25 +29,25 @@
   "checks": [
     {
       "id": "g3-m09-l04-c1",
-      "prompt": "Say: 'A rug is 5 feet wide and 8 feet long. How many square feet of floor does it cover?'",
-      "lookFor": "5 × 8 = 40 square feet, found by multiplying the sides, with the unit named.",
+      "prompt": "Say: 'A rug is 6 feet wide and 7 feet long. How many square feet of floor does it cover?'",
+      "lookFor": "6 × 7 = 42 square feet, found by multiplying the sides, with the unit named.",
       "ifNotYet": "Sketch the rug as a rectangle and label the sides. Ask 'If we tiled it with square feet, how many rows would there be? How many in each row?' Solve one picture problem a day for a week.",
       "standards": ["3.MD.C.7.b"],
       "milestone": "2 of 3 checks right on one day, with units."
     },
     {
       "id": "g3-m09-l04-c2",
-      "prompt": "Give your child grid paper. Say: 'Draw a rectangle that shows 3 × 8 as an area. Then draw a different rectangle with the same area.'",
-      "lookFor": "A 3 by 8 rectangle with an area of 24 square units, and a second rectangle such as 4 by 6, 2 by 12 or 1 by 24.",
-      "ifNotYet": "Draw the 3 by 8 rectangle together, then cut it out and count the squares. Ask 'Can you make 24 squares into different rows?' Use 24 paper squares to try. Draw one product a day for a week.",
+      "prompt": "Give your child grid paper. Say: 'Draw a rectangle that shows 3 × 6 as an area. Then draw a different rectangle with the same area.'",
+      "lookFor": "A 3 by 6 rectangle with an area of 18 square units, and a second rectangle: 2 by 9 or 1 by 18.",
+      "ifNotYet": "Draw the 3 by 6 rectangle together, then cut it out and count the squares. Ask 'Can you make 18 squares into different rows?' Use 18 paper squares to try. Draw one product a day for a week.",
       "standards": ["3.MD.C.7.b"],
       "milestone": "2 of 3 checks right on one day, with units."
     },
     {
       "id": "g3-m09-l04-c3",
-      "prompt": "Say: 'Max says a garden 6 meters by 4 meters has an area of 10 square meters. Is Max right? What would you tell Max?'",
-      "lookFor": "'No, Max added the sides. You multiply: 6 × 4 = 24 square meters.'",
-      "ifNotYet": "Draw a 6 by 4 rectangle on grid paper and count the squares. 'Is it 10?' Then ask which numbers you multiply. Do one Teddy mistake a day for a week.",
+      "prompt": "Say: 'Max says a garden 7 meters by 3 meters has an area of 10 square meters. Is Max right? What would you tell Max?'",
+      "lookFor": "'No, Max added the sides. You multiply: 7 × 3 = 21 square meters.'",
+      "ifNotYet": "Draw a 7 by 3 rectangle on grid paper and count the squares. 'Is it 10?' Then ask which numbers you multiply. Do one Teddy mistake a day for a week.",
       "standards": ["3.MD.C.7.b"],
       "milestone": "2 of 3 checks right on one day, with units."
     }

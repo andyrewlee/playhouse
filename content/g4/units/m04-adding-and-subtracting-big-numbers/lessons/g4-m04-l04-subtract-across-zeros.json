@@ -30,7 +30,7 @@
       "id": "g4-m04-l04-c1",
       "prompt": "Say: 'Subtract 8,000 - 3,457. Show me how you renamed 8,000.'",
       "lookFor": "4,543, with 8,000 renamed as 7 thousands, 9 hundreds, 9 tens and 10 ones (the 8 crossed out to 7, each 0 crossed out to 9, and 10 in the ones).",
-      "ifNotYet": "Build 8,000 with 8 thousand disks. Trade 1 thousand for 10 hundreds, 1 hundred for 10 tens and 1 ten for 10 ones, writing each trade. Count what's left in each place: 7, 9, 9 and 10. Rename one round number this way each day for a week, then try again.",
+      "ifNotYet": "Build 8,000 with 8 thousands disks. Trade 1 thousand for 10 hundreds, 1 hundred for 10 tens and 1 ten for 10 ones, writing each trade. Count what's left in each place: 7, 9, 9 and 10. Rename one round number this way each day for a week, then try again.",
       "standards": ["4.NBT.B.4", "MP8"],
       "milestone": "2 of 2 checks right on one day."
     },

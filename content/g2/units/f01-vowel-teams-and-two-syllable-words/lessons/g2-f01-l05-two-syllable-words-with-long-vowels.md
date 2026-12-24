@@ -95,7 +95,7 @@ In the app game, your child points to the vowel sounds in each word on the scree
 
 ## If your child is ready for more
 
-- Read words with teams in both parts: playground, toothbrush, cartoon, highlight, freeway, peanut.
+- Read words with teams in both parts: playground, highlight, freeway, weekday. Then try a team in just one part: toothbrush, cartoon, peanut.
 - Try three-syllable words, using the same steps for each part: grasshopper, understand, afternoon.
 - Sort word cards by part type: closed (short), team, or silent e.
 

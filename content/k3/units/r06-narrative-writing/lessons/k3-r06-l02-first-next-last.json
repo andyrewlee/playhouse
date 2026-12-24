@@ -70,7 +70,7 @@
     "worksheets": [
       {
         "title": "First, Next, Last",
-        "instructions_parent": "Read each item aloud. For the three boxes, your child sketches something they did today (or a story you read) in order, then say a sentence for each box; write their words on the lines, or let them write the first sound of each word. For the stretch box, read the sentence and help them add a part.",
+        "instructions_parent": "Read each item aloud. For the three boxes, your child sketches something they did today (or a story you read) in order, then says a sentence for each box; write their words on the lines, or let them write the first sound of each word. For the stretch box, read the sentence and help them add a part.",
         "items": [
           {"type": "draw-box", "prompt": "First, ...", "lines": 1},
           {"type": "draw-box", "prompt": "Next, ...", "lines": 1},
@@ -139,8 +139,8 @@
       {
         "type": "choose",
         "say": "Which one is a whole sentence?",
-        "options": [{"text": "At the park."}, {"text": "We go to the park."}],
-        "answer": 1,
+        "options": [{"text": "We go to the park."}, {"text": "At the park."}],
+        "answer": 0,
         "hints": ["Does it tell who and what they did?", "Read both. Which one tells a whole idea?"]
       },
       {

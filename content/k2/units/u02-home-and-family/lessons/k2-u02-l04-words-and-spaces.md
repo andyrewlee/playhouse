@@ -11,7 +11,7 @@ Three big ideas about print: written words say exactly what someone said, the sa
 
 ## Why it matters
 
-Three Kindergarten standards meet here: following print left to right and top to bottom (RF.K.1a), knowing that spoken words are written with specific letters (RF.K.1b), and knowing that spaces separate words (RF.K.1c). Your child needs these to match spoken words to printed ones when real reading starts in K3. Talking about print during read-alouds raised preschoolers' print knowledge [Justice & Ezell 2002], a larger classroom trial found gains in print and alphabet knowledge [Justice et al. 2009], and children whose teachers did it all year read and spelled better a year or two later [Piasta et al. 2012]. So a few seconds of print talk in many read-alouds matters more than one big lesson. Your child's own name, which children know earliest [Treiman & Broderick 1998], is the first proof that print uses the same letters in the same order every time.
+Three Kindergarten standards meet here: following print left to right and top to bottom (RF.K.1a), knowing that spoken words are written with specific letters (RF.K.1b), and knowing that spaces separate words (RF.K.1c). Your child needs these to match spoken words to printed ones when real reading starts in Kindergarten. Talking about print during read-alouds raised preschoolers' print knowledge [Justice & Ezell 2002], a larger classroom trial found gains in print and alphabet knowledge [Justice et al. 2009], and children whose teachers did it all year read and spelled better a year or two later [Piasta et al. 2012]. So a few seconds of print talk in many read-alouds matters more than one big lesson. Your child's own name, which children know earliest [Treiman & Broderick 1998], is the first proof that print uses the same letters in the same order every time.
 
 ## Materials
 
@@ -19,7 +19,7 @@ Three Kindergarten standards meet here: following print left to right and top to
 - A dark marker, and a green crayon or sticker for the "start dot."
 - A craft stick or clean spoon: the **space stick**.
 - 6 small blocks or toy cars.
-- Scissors (for you).
+- Scissors (for you) and tape.
 - A picture book with large print and a short line or two on each page. Any favorite works; *Goodnight Moon* by Margaret Wise Brown is a good choice, or any book about bedtime or home.
 - `name-card` with your child's name (from Unit 1).
 

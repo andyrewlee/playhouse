@@ -37,7 +37,7 @@ Five minutes. Line up three cups, blocks or toy train cars and name them: engine
 
 > **Say:** "Which one doesn't belong? Why? ... Where's the /s/ in sun? In bus? In fan?"
 
-**Your child says or does:** Often "fan, it's not an animal" or "bus, it's big". Agree that works, then: "Listen for /s/. Sun, sock... bussss." They may notice bus has /s/ at the end, the idea of today.
+**Your child says or does:** Often "sun, it's up in the sky" or "bus, it's big". Agree that works, then: "Listen for /s/. Sun, sock... bussss." They may notice bus has /s/ at the end, the idea of today.
 
 ### Step 2. New today: load the sound train (3 min)
 
@@ -89,10 +89,10 @@ On day 2, load the sound train with 6 new picture cards, then play Roll the Trai
 
 **What is on the page (with answers):**
 
-1. Circle the pictures that START with /b/. (pictures: bus, cat, bed, bat, sun)
-2. Circle the pictures that END with /t/. (pictures: hat, net, dog, cat, pig)
-3. Circle the pictures with /a/ in the MIDDLE. (pictures: fan, box, map, hen, bag)
-4. Cut out the pictures. Glue each one under its middle sound. (groups: /a/ like apple / /u/ like up; cards: cat picture, sun picture, van picture, bug picture, hat picture, bus picture)
+1. Circle the pictures that START with /b/. (pictures: bus, cat, bed, bat, sun) Answer: bus, bed, bat.
+2. Circle the pictures that END with /t/. (pictures: hat, net, dog, cat, pig) Answer: hat, net, cat.
+3. Circle the pictures with /a/ in the MIDDLE. (pictures: fan, box, map, hen, bag) Answer: fan, map, bag.
+4. Cut out the pictures. Glue each one under its middle sound. (groups: /a/ like apple / /u/ like up; cards: cat picture, sun picture, van picture, bug picture, hat picture, bus picture) Answer: /a/: cat, van, hat. /u/: sun, bug, bus.
 5. Draw something that ends with /g/ (like dog or bug).
 
 ## If your child needs more support
@@ -163,4 +163,4 @@ Pick a caboose sound, /t/ or /p/. Your child hunts for things that end with it (
 
 ## Connect to life
 
-In the car, name things out the window and ask for the caboose sound: "Bus. What's last?" At dinner, ask for the middle of ham or jam. While folding laundry, let your child's quiz you: "What's the first sound in sock?"
+In the car, name things out the window and ask for the caboose sound: "Bus. What's last?" At dinner, ask for the middle of ham or jam. While folding laundry, let your child quiz you: "What's the first sound in sock?"

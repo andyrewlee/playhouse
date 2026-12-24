@@ -52,7 +52,7 @@ About 5 minutes.
 
 ### Step 4. Color: the even products in the table (7 min)
 
-**Do:** Your child colors every even product in the multiplication table. Then they build 3 rows of 5, pair rows 1 and 2, and look at row 3.
+**Do:** Your child puts a quick dot of color on every even product in the multiplication table. Then they build 3 rows of 5, pair rows 1 and 2, and look at row 3.
 
 **Say:** "Which rows and columns are colored all the way along? Why? What about the white squares? Look at your 3 rows of 5."
 

@@ -12,7 +12,7 @@ These games are for any day of the unit, on top of the lessons. Three of them ar
 
 **You need:** two dice, grid paper, a pencil
 
-Draw six interval boxes: 2 to 3, 4 to 5, 6 to 7, 8 to 9, 10 to 11 and 12 to 13. Players take turns claiming intervals, one at a time, until each player owns two. Then take turns rolling both dice and tallying the sum in its interval. The first interval to reach 8 tallies wins the game for its owner. The choice is which intervals to claim, and it matters: some sums can be rolled many more ways than others. After the race, use every roll to draw the histogram, then find the five-number summary of the same sums and draw a box plot under it on the same scale. Ask "What does each display show that the other one hides? Which intervals will you grab next time?"
+Draw six interval boxes: 2 to 3, 4 to 5, 6 to 7, 8 to 9, 10 to 11 and 12 to 13. Players take turns claiming intervals, one at a time, until each player owns two. Then take turns rolling both dice, writing down the sum in a list and tallying it in its interval (you will need the exact sums later). The first interval to reach 8 tallies wins the game for its owner. The choice is which intervals to claim, and it matters: some sums can be rolled many more ways than others. After the race, use every roll to draw the histogram, then find the five-number summary of the same sums and draw a box plot under it on the same scale. Ask "What does each display show that the other one hides? Which intervals will you grab next time?"
 
 **Make it easier:** Race to 5 tallies and make only the histogram.
 

@@ -1,6 +1,6 @@
 # Unit 8 activities: Ready to Grow
 
-Hands-on games for Day 3 of each lesson, for review days in Week 32, and for any time. Each one takes 10 to 15 minutes and uses household things plus the K2 printables. Most are real games with turns and a winner, but nobody is ever "out": a game ends when the pile, the plate or the path runs out. Let your child lead; your job is to set it up, take your turns, make the odd silly mistake for your child to catch, and slip in the questions.
+Hands-on games for Day 3 of each lesson, for review days in Week 32, and for any time. Each one takes 10 to 15 minutes and uses household things plus the Pre-K 4 printables. Most are real games with turns and a winner, but nobody is ever "out": a game ends when the pile, the plate or the path runs out. Let your child lead; your job is to set it up, take your turns, make the odd silly mistake for your child to catch, and slip in the questions.
 
 Pure sounds reminder: hold stretchy sounds ("mmm", "sss", "fff"); say stop sounds (t, p, k, b, d, g) short and crisp with no "uh".
 
@@ -16,7 +16,7 @@ Pure sounds reminder: hold stretchy sounds ("mmm", "sss", "fff"); say stop sound
 3. Hop one box per sound and you keep the card. On your own turns, now and then hop "sun" with only 2 hops. If your child shouts "You missed a sound!", they take your card.
 4. When the pile runs out, both players line up their cards and count. The one with more bangs the win bell.
 5. Letter round (after l03): put tiles a and t beside the boxes. **Say:** "Hop 'at': aaa, t. Now put a letter in each box you hopped." Your child places a, then t, and hops it again to read it.
-**Make it easier:** Use 2-sound words (up, egg, ax) on 2 boxes, or say the sounds together as your child hops.
+**Make it easier:** Use 2-sound words (up, egg, bee) on 2 boxes, or say the sounds together as your child hops.
 **Make it harder:** No pictures: the caller says a word and the hopper splits it from listening alone. Ask, "What sound did you land on in the middle box?"
 **Why it works:** A hop for each sound turns invisible sounds into something your child can see and feel, and active, whole-body play keeps a hard listening task joyful.
 
@@ -32,7 +32,7 @@ Pure sounds reminder: hold stretchy sounds ("mmm", "sss", "fff"); say stop sound
 4. Letter round: Robot Bug holds up a letter card. **Say:** "Robot Bug wants something that starts with this letter's sound." The first to say the letter's name and sound and point to a match takes it.
 5. When the basket is empty, count your bowls. Then Robot Bug asks for everything back, in robot talk, of course.
 **Make it easier:** Only 3 objects out, all with stretchy first sounds (sock, mop, net).
-**Make it harder:** Robot Bug asks without objects out: "Bring me something from the kitchen that sounds like f-o-r-k." (4 sounds, just for fun.)
+**Make it harder:** Robot Bug asks without objects out: "Bring me something from the kitchen that sounds like m-i-l-k." (4 sounds, just for fun.)
 **Why it works:** Switching between blending and splitting in a silly game gives many quick, successful tries in both directions [Anthony et al. 2003].
 
 ## Alphabet Treasure Hunt
@@ -94,7 +94,7 @@ Pure sounds reminder: hold stretchy sounds ("mmm", "sss", "fff"); say stop sound
 4. The first to finish 1 to 5 wins, and the other player finishes too. Then walk down both staircases together: "5, one less is 4, one less is 3..."
 5. Countdown finish: knock the top block off each tower one at a time, saying "one less!"
 **Make it easier:** Build to 3 and use a die with dots 1 to 3 (cover 4, 5, 6 with tape).
-**Make it harder:** Build to 10. Ask, "How many more blocks does your 7 step need to become 8?"
+**Make it harder:** Build to 6 (21 blocks each). Ask, "How many more blocks does your 5 step need to become 6?"
 **Why it works:** Seeing each step grow by exactly one block shows that every next number means one more [Sarnecka & Carey 2008].
 
 ## Number Path Hop
@@ -116,13 +116,13 @@ Pure sounds reminder: hold stretchy sounds ("mmm", "sss", "fff"); say stop sound
 
 **Skill:** add-to and take-from story problems within 5 (k2-u08-l06)
 **Time:** 15 minutes
-**You need:** a blanket, 5 stuffed animals, a plate, 5 small snacks (crackers, grapes or cereal), the five-frame, a small cup for each player
+**You need:** a blanket, 5 stuffed animals, a plate, 5 small snacks (crackers or cereal), the five-frame, a small cup for each player
 **How to play:**
 1. Spread the blanket. Each player picks a teddy to feed and puts a cup beside it. **Say:** "The teddy bears are having a picnic! Tell a story, and if you solve it, your teddy gets a snack."
 2. Take turns being the storyteller. The storyteller chooses: an add-to story ("2 bears sit down. 2 more bears come. How many bears at the picnic?") or a take-from story ("5 crackers on the plate. The bears eat 3. How many are left?").
 3. Before acting it out, the solver shows "more" (big arms) or "fewer" (small hands). Then act it out with the toys and snacks. A right answer drops one snack in the solver's teddy's cup.
 4. When you are the solver, get one wrong on purpose so your child can check by counting and steal your snack for their teddy.
-5. When the plate is empty, count each teddy's snacks, then share them out for real: "There are 5 grapes and 2 of us..." (fair-share talk is a bonus, not a goal).
+5. When the plate is empty, count each teddy's snacks, then share them out for real: "There are 5 crackers and 2 of us..." (fair-share talk is a bonus, not a goal).
 **Make it easier:** Only add-to stories, starting at 1 or 2.
 **Make it harder:** Put the snacks on the five-frame and ask, "How many empty spaces? How many more to fill it?"
 **Why it works:** Acting out a story with real things is how four- and five-year-olds solve problems, and it builds the meaning of adding and taking away [CCSS Progressions 2011].
@@ -177,9 +177,9 @@ Pure sounds reminder: hold stretchy sounds ("mmm", "sss", "fff"); say stop sound
 
 ## Look How I've Grown Show
 
-**Skill:** the whole of K2, as a celebration (all Unit 8 lessons, k2-u08-l01 to k2-u08-l08)
+**Skill:** the whole of Pre-K 4, as a celebration (all Unit 8 lessons, k2-u08-l01 to k2-u08-l08)
 **Time:** 15 to 20 minutes (one special day)
-**You need:** an audience (family, grandparents on a video call, stuffed animals), a "stage", the "Look How I Grow" book, letter tiles m s a t, pattern tiles, the number path, a homemade "K2 Star" certificate or crown, a snack to celebrate
+**You need:** an audience (family, grandparents on a video call, stuffed animals), a "stage", the "Look How I Grow" book, letter tiles m s a t, pattern tiles, the number path, a homemade "Pre-K 4 Star" certificate or crown, a snack to celebrate
 **How to play:**
 1. Make a program together: 4 or 5 "acts", chosen by your child from what they're proud of. Your child draws a tiny picture for each act on a strip of paper, so they can run the show. For example:
    - **Act 1:** sing the alphabet song while pointing to every letter on the chart.
@@ -187,9 +187,9 @@ Pure sounds reminder: hold stretchy sounds ("mmm", "sss", "fff"); say stop sound
    - **Act 3:** build "sat" with tiles and read it to the audience.
    - **Act 4:** read "Look How I Grow" from the Author's Chair.
    - **Act 5:** the pattern dance, with the audience joining in.
-2. **Say:** "Ladies and gentlemen, welcome to the Look How I've Grown Show! Our star started K2 knowing a few letters. Now watch!"
+2. **Say:** "Ladies and gentlemen, welcome to the Look How I've Grown Show! Our star started Pre-K 4 knowing a few letters. Now watch!"
 3. After each act, the audience claps. Between acts, tell one specific thing you noticed: "Remember when 'b' and 'd' were so tricky? Now look!"
-4. End with the certificate or crown and the celebration snack. **Say:** "You worked so hard this year. You grew so much. You're ready for K3!"
+4. End with the certificate or crown and the celebration snack. **Say:** "You worked so hard this year. You grew so much. You're ready for Kindergarten!"
 **Make it easier:** 2 or 3 acts only, and do them with your child.
 **Make it harder:** Your child is also the announcer and introduces each act.
 **Why it works:** Looking back at real progress, with specific praise for effort, builds pride and a love of learning more than any prize could.

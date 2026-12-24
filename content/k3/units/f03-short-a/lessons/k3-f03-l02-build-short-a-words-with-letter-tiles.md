@@ -106,7 +106,7 @@ On day 2, play Swap Shop (below), starting from cat this time. Then your child d
 ## If your child is ready for more
 
 - Your child builds a train for you: they say the next word, you swap the tile, and they check your work.
-- Run a longer train that changes the last letter twice: cat, cap, can, man, map.
+- Run a longer train that changes the last letter three times: cat, cap, can, man, map.
 - Build a four-sound word with a blend in four boxes: s-n-a-p, f-l-a-t.
 
 ## Computer science twist
@@ -161,7 +161,7 @@ Build cat in the middle of the table. Two players take turns. On your turn, pull
 
 **You need:** letter tiles, a cup to cover them
 
-Build a word in secret and cover it with the cup. Give one clue: "It's an animal that flies at night." Your child says what they think it is, then lift the cup and read the tiles to check (bat). If their guess and the tiles don't match, the tiles win. Then they build a mystery word under the cup for you.
+Build a word in secret and cover it with the cup. Give one clue: "It's an animal that flies at night." Your child says what they think it is, then lifts the cup and reads the tiles to check (bat). If their guess and the tiles don't match, the tiles win. Then they build a mystery word under the cup for you.
 
 ## Connect to life
 

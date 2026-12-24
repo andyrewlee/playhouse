@@ -54,7 +54,7 @@ About 10 minutes.
 | State | Free people | Enslaved people |
 | --- | --- | --- |
 | Virginia | 455,000 | 293,000 |
-| Pennsylvania | 430,000 | 4,000 |
+| Pennsylvania | 431,000 | 4,000 |
 | South Carolina | 142,000 | 107,000 |
 | Delaware | 50,000 | 9,000 |
 

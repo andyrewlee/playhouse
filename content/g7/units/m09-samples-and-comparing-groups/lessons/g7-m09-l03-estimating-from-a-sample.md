@@ -149,7 +149,7 @@ Your child writes a procedure card: "procedure estimateCount(hits, sampleSize, p
 
 ## Quick check
 
-1. "A random sample of 20 of 300 students has 5 with braces. About how many of the 300 have braces?" **Answer:** About 75 (5 ÷ 20 = 25%, and 25% of 300 = 75)
+1. "A random sample of 25 of 400 students has 6 with braces. About how many of the 400 have braces?" **Answer:** About 96 (6 ÷ 25 = 24%, and 24% of 400 = 96)
 2. "A population has 600 members and a random sample has 30. How many members does each sampled member stand for?" **Answer:** 20
 3. "A random sample of 4 pumpkins from a patch weighs 8, 10, 12 and 10 pounds. Estimate the mean weight of the patch's pumpkins." **Answer:** About 10 pounds
 4. "Why do we say 'about' when we estimate from a sample?" **Answer:** We didn't measure everyone, and a different random sample would give a slightly different estimate

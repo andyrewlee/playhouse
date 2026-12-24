@@ -27,8 +27,8 @@
   "checks": [
     {
       "id": "g7-m09-l02-c1",
-      "prompt": "Write 7485 2605 7479 3809 2752. Say: 'A club has 40 members, numbered 01 to 40. Read these random digits two at a time to pick a random sample of 4 members. Which members are picked?'",
-      "lookFor": "Members 26, 05, 38 and 09. The pairs 74, 85, 74 and 79 are skipped because no member has those numbers.",
+      "prompt": "Write 9137 6402 8819 3756 2540. Say: 'A club has 40 members, numbered 01 to 40. Read these random digits two at a time to pick a random sample of 4 members. Which members are picked?'",
+      "lookFor": "Members 37, 02, 19 and 25. The pairs 91, 64, 88 and 56 are skipped because no member has those numbers, and the second 37 is skipped because that member is already picked.",
       "ifNotYet": "Draw a line after every two digits first, then cross out each pair above 40. Pick one small sample from a row of random digits a day for a week.",
       "standards": ["7.SP.A.1", "MP5"],
       "milestone": "Reads the digits in pairs and skips numbers that belong to no one."

@@ -61,7 +61,6 @@ Tick the score as you go.
 - *You need:* equation cards
 - *Your child:* Records subtraction with an equation.
 - *Answer:* 7 - 3 = 4.
-- *App option:* a `equation` activity ('Seven muffins. Three are sold. How many are left?'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Builds 7 - 3 = 4.
   - ☐ **1**: Builds it with one card fixed by you.
@@ -74,7 +73,6 @@ Tick the score as you go.
 - *You need:* counters
 - *Your child:* Solves a take-from problem.
 - *Answer:* 5.
-- *App option:* a `word-problem` activity ('Listen to the story.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Acts it out or draws and gets 5.
   - ☐ **1**: Gets 5 after a retell.
@@ -125,7 +123,6 @@ Tick the score as you go.
 **09.** Quick facts: '5 - 2? 4 - 1? 3 - 3? 5 - 4?'
 - *Your child:* Subtraction facts within 5 quickly.
 - *Answer:* 3, 3, 0, 1.
-- *App option:* a `equation` activity ('Quick! What's left?'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: All 4 right, each within about 3 seconds.
   - ☐ **1**: All right but some counted on fingers.
@@ -159,7 +156,7 @@ Tick the score as you go.
 - *Watch for:* Is your child fluent once their fingers are down?
 - *Puts together:* K.OA.A.5 and K.OA.A.1 (from k3-m07-l01, k3-m07-l03, k3-m07-l04, k3-m07-l06, k3-m07-l07)
 - *Score (tick one):*
-  - ☐ **2**: Shows 3 with your child's fingers and answers both facts quickly.
+  - ☐ **2**: Shows 3 with their fingers and answers both facts quickly.
   - ☐ **1**: Gets one of the two parts on their own, or both with one hint.
   - ☐ **0**: Not yet, even with a hint.
 

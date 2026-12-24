@@ -15,7 +15,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 ## The check
 
 1. **Share into equal groups (3.OA.A.2).** Put out 24 counters and 6 bowls. "Share these equally into the 6 bowls. How many are in each bowl? Write the division." **Answer:** 4 in each bowl, 24 ÷ 6 = 4
-2. **A missing factor (3.OA.B.6).** Write 32 ÷ 8 = ?. "Write a multiplication with a missing factor that asks the same question. What is the answer?" **Answer:** 8 × ? = 32; 32 ÷ 8 = 4 because 8 × 4 = 32
+2. **A missing factor (3.OA.B.6).** Write 24 ÷ 8 = ?. "Write a multiplication with a missing factor that asks the same question. What is the answer?" **Answer:** 8 × ? = 24; 24 ÷ 8 = 3 because 8 × 3 = 24
 3. **How many groups (3.OA.A.2).** "35 eggs are packed in boxes of 5. How many boxes? Write the division and tell me what each number means." **Answer:** 35 ÷ 5 = 7; 35 eggs in all, 5 in a box, 7 boxes
 4. **A fact family (3.OA.B.6).** Write 6, 9 and 54 on the triangle. "Write all four facts in this family." **Answer:** 6 × 9 = 54, 9 × 6 = 54, 54 ÷ 6 = 9, 54 ÷ 9 = 6
 5. **Two kinds of story (3.OA.A.2).** Write 21 ÷ 7 = 3. "Tell me a sharing story and a grouping story for this division. What does the 3 mean in each?" **Answer:** for example 21 grapes shared by 7 friends, 3 each; 21 grapes in bags of 7, 3 bags
@@ -30,7 +30,7 @@ Date: ____________
 | Item | Standard | Answer | Got it, Almost or Not yet | Notes |
 | --- | --- | --- | --- | --- |
 | 1 | 3.OA.A.2 | 24 ÷ 6 = 4 | | |
-| 2 | 3.OA.B.6 | 8 × 4 = 32, so 4 | | |
+| 2 | 3.OA.B.6 | 8 × 3 = 24, so 3 | | |
 | 3 | 3.OA.A.2 | 7 boxes | | |
 | 4 | 3.OA.B.6 | 6 × 9, 9 × 6, 54 ÷ 6, 54 ÷ 9 | | |
 | 5 | 3.OA.A.2 | sharing and grouping stories, 3 | | |

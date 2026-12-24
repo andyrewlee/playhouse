@@ -138,7 +138,7 @@ You are a robot bus driver that does only what a card says. Tell the story: "6 r
 
 **You need:** 20 counters or small toys, three bowls, a die, paper, a pencil
 
-On your turn, roll the die once for each bowl and put that many counters in it. You may roll one bowl over again, once, if you want. Then tell a story about your bowls ("3 puppies, 5 kittens and 4 hamsters at the pet shop"), write the equation with a ? and say the total. The other player tips the bowls together and counts to check. A wrong total scores nothing. When both players have had a turn, the total closest to 15 without going past it wins the round, and the first player to win 3 rounds wins the game. The choice that matters: you have 11 and your last bowl has 6, which puts you at 17. Roll it again or keep it?
+On your turn, roll the die once for each bowl and put that many counters in it. You may roll one bowl over again, once, if you want. Then tell a story about your bowls ("3 puppies, 5 kittens and 4 hamsters at the pet shop"), write the equation with a ? and say the total. The other player tips the bowls together and counts to check. A wrong total scores nothing. When both players have had a turn, the total closest to 15 without going past it wins the round, and the first player to win 3 rounds wins the game. The choice that matters: your first two bowls have 8 and your last bowl has 3, which puts you at 11. Keep it, or roll the last bowl again and hope for more?
 
 ### Doorway Count Hunt (5 min)
 

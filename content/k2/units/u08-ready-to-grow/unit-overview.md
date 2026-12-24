@@ -1,8 +1,8 @@
 # Unit 8: Ready to Grow
 
-This is the last unit of K2, and it is a celebration. Think back to the start of the year: your child knew a handful of letters, counted to about 20 and could tell when two words rhymed. Now your child knows all 26 letters, big and little, says their sounds, counts to 50, blends sounds into words, solves little story problems and makes patterns of their own. That is a whole year of growing, done a few playful minutes at a time, by the two of you together. Take a moment to enjoy it.
+This is the last unit of Pre-K 4, and it is a celebration. Think back to the start of the year: your child knew a handful of letters, counted to about 20 and could tell when two words rhymed. Now your child knows all 26 letters, big and little, says their sounds, counts to 50, blends sounds into words, solves little story problems and makes patterns of their own. That is a whole year of growing, done a few playful minutes at a time, by the two of you together. Take a moment to enjoy it.
 
-Unit 8 does three things. It **finishes the K2 sound path** (splitting a word into its 3 sounds). It gives your child a **first, guaranteed-to-succeed taste of building words with letters** (am, at, sat), which is where K3 starts. And it **brings back everything from the year** in games, so that the skills are fresh and secure before K3 begins. The unit ends with a 4-day "End-of-K2 readiness check" (in the unit check), played as games, and a "Look How I've Grown" show for the family.
+Unit 8 does three things. It **finishes the Pre-K 4 sound path** (splitting a word into its 3 sounds). It gives your child a **first, guaranteed-to-succeed taste of building words with letters** (am, at, sat), which is where Kindergarten starts. And it **brings back everything from the year** in games, so that the skills are fresh and secure before Kindergarten begins. The unit ends with a 4-day "End-of-Pre-K 4 readiness check" (in the unit check), played as games, and a "Look How I've Grown" show for the family.
 
 ## Big ideas
 
@@ -15,9 +15,9 @@ Unit 8 does three things. It **finishes the K2 sound path** (splitting a word in
 ## What your child will learn
 
 **Literacy (lessons l01 to l04)**
-- **Sound play:** split a 3-sound word into its sounds (sun is /s/ /u/ /n/), pushing a token or tapping for each sound (k2-u08-l01). Splitting is the last and hardest step of the K2 sound path; help with the middle vowel is expected.
+- **Sound play:** split a 3-sound word into its sounds (sun is /s/ /u/ /n/), pushing a token or tapping for each sound (k2-u08-l01). Splitting is the last and hardest step of the Pre-K 4 sound path; help with the middle vowel is expected.
 - **Letters:** name all 26 lowercase and uppercase letters, say each consonant's common sound and each vowel's short sound, and match big and little partners (k2-u08-l02). You end with a short "still growing" list for daily practice.
-- **Building words (preview):** with only m, s, a and t on the table, build and "touch and read" am, at, sat, mat and Sam (k2-u08-l03). This is a preview with lots of modeling; reading and spelling words is taught in K3.
+- **Building words (preview):** with only m, s, a and t on the table, build and "touch and read" am, at, sat, mat and Sam (k2-u08-l03). This is a preview with lots of modeling; reading and spelling words is taught in Kindergarten.
 - **Writing and books:** make a 4-page book, "Look How I Grow", by drawing, dictating and writing a name and first-sound letters, then read it aloud from the Author's Chair (k2-u08-l04).
 - **Making something about a story, then adding to it:** respond to a book read aloud or something they did by drawing it, acting it out or making up a rhyme; after someone asks a friendly question about it ("Who lives in your house?"), add the answer and say what was added (k2-u08-l09).
 
@@ -27,7 +27,7 @@ Unit 8 does three things. It **finishes the K2 sound path** (splitting a word in
 - **Data:** sort a collection into 3 groups, count each, build a real picture graph, and say which group has the most and the fewest (k2-u08-l07).
 - **Patterns:** design your own AB, AAB, ABB or ABC pattern, name the part that repeats, and show it a new way with claps, stomps or a pattern code (k2-u08-l08).
 
-Common Core standards these lessons build toward: RF.K.2d, RF.K.1d, RF.K.3a, RF.K.3b, RF.K.1, W.K.2, W.K.3, W.K.5 (literacy); K.CC.2, K.CC.4c, K.OA.1, K.OA.2, K.MD.3, and Mathematical Practice 7 for patterns (math). See `../../standards-map.md`.
+Common Core standards these lessons build toward: RF.K.2d, RF.K.1d, RF.K.3a, RF.K.3b, RF.K.1, W.K.2, W.K.3, W.K.5 (literacy); K.CC.2, K.CC.4c, K.OA.1, K.OA.2, K.MD.3, and Mathematical Practice 7 for patterns (math).
 
 ## Weekly plan
 
@@ -51,13 +51,13 @@ Four learning days a week, about 25 minutes a day: one literacy lesson and one m
 | 31 | 5 | l09 Day 2: Tell Me More with your child's book; then literacy item c10 | (fifth day: Number Path Hop and a favorite book) |
 | 32 | 1 | Unit 8 check, literacy items (as games) + Robot Bug Says | Unit 8 check, math items (as games) + Number Path Hop |
 | 32 | 2 | Review play: any favorite activity from this unit | Review play: any favorite activity from this unit |
-| 32 | 3 | End-of-K2 readiness check, Day 1 (literacy games) | End-of-K2 readiness check, Day 1 (math games) |
-| 32 | 4 | End-of-K2 readiness check, Day 2 | End-of-K2 readiness check, Day 2 |
-| 33* | 1-2 | End-of-K2 readiness check, Days 3 and 4 | then the **Look How I've Grown Show** (from the unit's Activities) |
+| 32 | 3 | End-of-Pre-K 4 readiness check, Day 1 (literacy games) | End-of-Pre-K 4 readiness check, Day 1 (math games) |
+| 32 | 4 | End-of-Pre-K 4 readiness check, Day 2 | End-of-Pre-K 4 readiness check, Day 2 |
+| 33* | 1-2 | End-of-Pre-K 4 readiness check, Days 3 and 4 | then the **Look How I've Grown Show** (from the unit's Activities) |
 
 **Added lesson (l09).** Tell Me More runs on a fifth day in weeks 30 and 31, after Make My Own Book has started. Its Day 3 (activity "Author's Chair Party" again, now with a question from each listener and an added detail) fits on a week 32 review day. In a 4-day week, use the week 32 review days for its Day 1 and Day 2, and do item c10 with the rest of the Unit 8 check.
 
-*Week 33 uses the spare weeks built into the K2 year. If your calendar is tight, run readiness Days 3 and 4 in place of the Week 32 review days. Before K3 starts, take a week or two to repeat any lesson the readiness check points to.
+*Week 33 uses the spare weeks built into the Pre-K 4 year. If your calendar is tight, run readiness Days 3 and 4 in place of the Week 32 review days. Before Kindergarten starts, take a week or two to repeat any lesson the readiness check points to.
 
 ## Vocabulary
 
@@ -71,7 +71,7 @@ Four learning days a week, about 25 minutes a day: one literacy lesson and one m
 
 ## Books to read this unit
 
-Read aloud every day if you can, using the K2 habits: stop to ask "What's happening here?", add a word to your child's answer, and point under a line of print now and then.
+Read aloud every day if you can, using the Pre-K 4 habits: stop to ask "What's happening here?", add a word to your child's answer, and point under a line of print now and then.
 - **Chicka Chicka Boom Boom** by Bill Martin Jr. and John Archambault, or any alphabet book. All 26 letters climb a coconut tree; pause and let your child name each letter as it climbs (l02).
 - **Leo the Late Bloomer** by Robert Kraus, or any book about growing up at your own pace. Leo can't read, write or draw yet... until he can. A gentle book for the end of a learning year (unit theme).
 - **The Carrot Seed** by Ruth Krauss, or any book about planting and growing. A boy keeps caring for a seed that everyone says won't come up (unit theme; good for retelling beginning, middle and end).
@@ -104,7 +104,7 @@ Read this story on the first day of the unit and again at the end. It is short o
 Everything is household items or the cards to print on this unit's page.
 - **Printables:** sound-boxes (3-box and 2-box mats, tokens), picture-cards, letter-cards (all 52), letter-tiles (m, s, a, t for l03; more for free play), alphabet-chart, name-card, story-cards, number-path (1-20), numeral-cards (0-10), ten-frame, five-frame, counters (two-color and picture counters: cars, bears, balls), part-whole-mat, graph-mat, sort-mats, pattern-tiles, shape-cards
 - **Household:** pennies or buttons for tokens, a blue towel (pond), a wooden spoon (fishing rod), two baskets, sticky notes, a marker, crayons, plain paper and a stapler (for the book), 15 blocks or cups, a small toy frog or any small toy, 5 small toys of one kind, a plate, a flashlight, masking tape, two-color cereal or pasta and yarn (necklaces), music
-- **Optional:** a baby photo of your child (for the book), a party hat (for the pattern party and the end-of-K2 show)
+- **Optional:** a baby photo of your child (for the book), a party hat (for the pattern party and the end-of-Pre-K 4 show)
 
 ## Spaced review this unit
 
@@ -122,15 +122,15 @@ Every warm-up brings back earlier skills, with gaps that grow, so nothing from t
 | l07 Sort, Count and Graph | sorting (k2-u01-l08), more, fewer, same (k2-u03-l07), comparing numbers (k2-u07-l06), counting 20 things (k2-u06-l05) |
 | l08 Pattern Party | AB patterns (k2-u02-l08), ABB, AAB, ABC (k2-u05-l08), shapes (k2-u05-l07), putting shapes together (k2-u07-l08) |
 
-The daily routines keep running too: calendar count (now try counting on from yesterday's date instead of from 1), letter of the day (use the "still growing" list from l02), the alphabet song with pointing, and quick looks with dot cards. The end-of-K2 readiness check then touches every K2 exit skill once more.
+The daily routines keep running too: calendar count (now try counting on from yesterday's date instead of from 1), letter of the day (use the "still growing" list from l02), the alphabet song with pointing, and quick looks with dot cards. The end-of-Pre-K 4 readiness check then touches every Pre-K 4 exit skill once more.
 
 ## Notes for parents
 
 - **Celebrate the year, out loud.** Tell your child specifically what they can do now: "In the fall you knew the letters in your name. Now you know all 26!" Specific, honest praise of effort and progress is better than "you're so smart". Skip sticker charts and prizes for learning; the pride is the reward.
-- **Splitting sounds and building words are previews.** Lessons l01 and l03 reach into K3 on purpose. If your child splits the first and last sounds but needs help with the middle, or builds "sat" only with you, that is right where a child finishing K2 typically is. Keep it light and successful; K3 teaches these step by step.
-- **The book is a keepsake.** Date it and keep it. You might make the same kind of book at the end of K3 and read them side by side.
+- **Splitting sounds and building words are previews.** Lessons l01 and l03 reach into Kindergarten on purpose. If your child splits the first and last sounds but needs help with the middle, or builds "sat" only with you, that is right where a child finishing Pre-K 4 typically is. Keep it light and successful; Kindergarten teaches these step by step.
+- **The book is a keepsake.** Date it and keep it. You might make the same kind of book at the end of Kindergarten and read them side by side.
 - **"Still growing" is a good word.** Use it for letters, numbers or skills that are not secure yet. It tells your child that not knowing yet is normal and temporary. The readiness check says exactly which lesson to repeat for each skill.
-- **The readiness check is not a test.** It's a few short games over 4 days so that you know where your child stands before K3. Your child should not feel checked. If a game goes badly on one day, try it again on another day; young children's performance changes a lot from day to day.
-- **Going on to K3.** K3 starts with warm-up units that review the K2 skills, so a few "still growing" items are expected and fine. Use the readiness check to decide whether to spend a week or two repeating K2 lessons first.
-- **If something worries you,** the K2 developmental expectations page explains the wide normal range at this age and when the CDC suggests talking with your pediatrician. Not yet knowing a K2 goal is not, on its own, a reason to worry.
+- **The readiness check is not a test.** It's a few short games over 4 days so that you know where your child stands before Kindergarten. Your child should not feel checked. If a game goes badly on one day, try it again on another day; young children's performance changes a lot from day to day.
+- **Going on to Kindergarten.** Kindergarten starts with warm-up units that review the Pre-K 4 skills, so a few "still growing" items are expected and fine. Use the readiness check to decide whether to spend a week or two repeating Pre-K 4 lessons first.
+- **If something worries you,** the Pre-K 4 developmental expectations page explains the wide normal range at this age and when the CDC suggests talking with your pediatrician. Not yet knowing a Pre-K 4 goal is not, on its own, a reason to worry.
 - **End with a party.** The "Look How I've Grown Show" in the unit's Activities lets your child show the family what they learned this year: a song, a pattern dance, their book and a word they built. You've both earned it.

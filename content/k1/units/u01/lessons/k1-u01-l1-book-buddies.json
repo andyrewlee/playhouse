@@ -92,8 +92,8 @@
         "say": "Tap the corner to turn one page.",
         "hints": [
           "Hmm, let's look again.",
-          "The corner is glowing, right here.",
-          "Watch me pinch the corner. Now you tap it!"
+          "One corner is yellow. Can you find it?",
+          "This is the corner. Now you tap it!"
         ],
         "praise": "You turned one page. A new picture!",
         "parentCard": "Ask: What do you see on this new page?",
@@ -102,11 +102,11 @@
       },
       {
         "type": "say-aloud",
-        "say": "Tell your grown-up what you see.",
+        "say": "Open your real book. Tell your grown-up what you see.",
         "hints": [
-          "Let's look at the picture again.",
+          "Let's look at the page again.",
           "Point to something you like.",
-          "I see a dog. Now you tell what you see."
+          "Your grown-up says one thing they see. Now you say one."
         ],
         "praise": "You told about the picture. That is book talk!",
         "parentCard": "Repeat your child's words and add one more. Tap thumbs-up when they talk."

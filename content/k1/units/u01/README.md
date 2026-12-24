@@ -21,7 +21,7 @@ None of this is "school" yet. It is short, joyful play with you beside your chil
 
 ## How a week runs
 
-One short sitting a day, 10 to 15 minutes. The app's Today page gives you one part of a lesson from Monday to Thursday and a game to play again on Friday. Each lesson takes two days: **session A** (warm-up, hook, screen time, talk about it) and then **session B** (warm-up, play it, talk about it).
+One short sitting a day, 10 to 15 minutes. The app's Today page gives you one part of a lesson from Monday to Thursday and a game to play again on Friday. Each lesson takes two days: **session A** (warm-up, hook, screen time, a 3-minute first round of the game, talk about it) and then **session B** (warm-up, play it, talk about it).
 
 | When | What you do |
 |---|---|
@@ -118,7 +118,7 @@ From week 5 the secure rule starts, so begin the paper due list on the fridge th
 - Say 1 to 5 in order and touch-count 3 objects.
 - Point to the happy face, freeze when the music stops, and take a flower-and-candle breath with you.
 
-These are first exposures, not deadlines. The unit check (the unit check) is a set of games run during normal play, not a test.
+These are first exposures, not deadlines. The unit check, on the unit's page, is a set of games run during normal play, not a test.
 
 ## Materials for the whole unit
 

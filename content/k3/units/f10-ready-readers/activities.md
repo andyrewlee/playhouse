@@ -78,7 +78,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 **How to play**
 
-1. Set up a pretend fish and chip shop. Write a menu with decodable items: fish, chips, mash, chops, a dish of chips.
+1. Set up a pretend fish and chip shop. Write a menu with decodable items: fish, chips, mash, chops, a big dish.
 2. You come in as a customer and say: 'What is on the menu today?'
 3. Your child reads you the menu and writes your order on their notepad (spelling by sounds is fine).
 4. Your child serves the food and reads the order back: 'Fish and chips!'
@@ -86,7 +86,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 **What your child learns:** They read words with sh and ch, which are two-letter teams that make one sound. (RF.K.1b)
 
-**Words your child reads themselves:** fish, chips, mash, chops, dish, chop, and, a
+**Words your child reads themselves:** fish, chips, mash, chops, dish, chop, big, and, a
 
 **Make it easier:** Put only 3 items on the menu and draw a picture next to each.
 
@@ -114,7 +114,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 4. The other player watches your mouth and points to the tile they think it is. Right guess: the guesser takes a penny. Wrong guess: you take it. Then show the picture and say the whole word together.
 5. Swap jobs each turn. The first to five pennies wins. Choosing a picture whose mouth shape is hard to read (sh and ch look alike!) is a sneaky move.
 
-**What your child learns:** They learn how each team looks and feel in their mouth, and link each sound to its two letters. (RF.K.1b)
+**What your child learns:** They learn how each team looks and feels in their mouth, and link each sound to its two letters. (RF.K.1b)
 
 **Words your child reads themselves:** sh, ch, th
 
@@ -197,7 +197,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 1. Your child is the host of a radio story show. Practice an opening: 'Welcome to Story Time Radio!'
 2. Your child reads The Ship once to warm up, getting any tricky words sorted out with you.
-3. Record your child's reading it for the show. Remind them: 'Read it like you are talking, not like a robot.'
+3. Record your child reading it for the show. Remind them: 'Read it like you are talking, not like a robot.'
 4. Listen back together. Ask: 'Which part sounded great? Which part do you want to make smoother?'
 5. Record one more take and compare. Save the best one to share with family.
 
@@ -228,7 +228,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 1. Plan a reading picnic in the yard, a park or on the living room floor, and invite family or stuffed animals.
 2. Your child chooses three favorite books from the year and reads them to their guests.
 3. Play one round of sight word bingo with everyone.
-4. Look at your child 'I can' record page together. Color any reading circle they have now shown on their own on two different days.
+4. Look at your child's 'I can' record page together. Color any reading circle they have now shown on their own on two different days.
 5. Tell your child specifically what they can do now that they could not at the start of the year: 'You can read whole books by yourself.'
 
 **What your child learns:** They celebrate reading by reading their books aloud with fluency and showing their sight words. (RF.K.4, RF.K.3c)

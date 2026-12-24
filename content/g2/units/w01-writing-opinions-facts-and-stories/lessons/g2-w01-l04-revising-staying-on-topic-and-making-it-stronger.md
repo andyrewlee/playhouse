@@ -33,7 +33,7 @@ About 10 minutes.
 
 The Snow Fort, by Ava
 
-On Saturday it snowed a lot. My brother and I built a snow fort. And then we rolled big snowballs. And then we put them in a circle. My friend has a new puppy. And then we made a door. And then we went inside. It was fun. The end.
+On Saturday my brother and I built a snow fort. And then we rolled big snowballs. And then we put them in a circle. My friend has a new puppy. And then we made a door. And then we went inside. It snowed a lot that morning. It was fun. The end.
 
 ### After revising
 
@@ -63,7 +63,7 @@ Finally, Mom called us in for hot soup. My cheeks were bright red and my nose wa
 
 **Say:** "What did Ava take out? What did she add? What did she swap the And thens for?"
 
-**Your child:** Finds the puppy gone, the gasp and frozen fingers added, And then swapped for First, Next and After that. Move is hardest. Hint: "Where is the deep snow in each version?"
+**Your child:** Finds the puppy gone, the gasp and frozen fingers added, And then swapped for First, Next and After that. Move is hardest. Hint: "Where does Ava tell about all the snow in each version?" (Near the end of the draft, at the start of the new one.)
 
 ### Step 3. Listen: one like, one question, one idea (3 min)
 

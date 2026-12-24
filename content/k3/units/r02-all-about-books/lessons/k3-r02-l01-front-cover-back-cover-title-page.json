@@ -69,7 +69,7 @@
     "worksheets": [
       {
         "title": "Make My Own Book",
-        "instructions_parent": "This page is the plan for their own mini-book. Read each box to them. They draw a front cover, a title page and a back cover. Write the title they tell you lightly so they can trace it, or let them write the first letters themselves. Then copy them three parts onto your stapled mini-book (or cut the boxes out and glue them in).",
+        "instructions_parent": "This page is the plan for their own mini-book. Read each box to them. They draw a front cover, a title page and a back cover. Write the title they tell you lightly so they can trace it, or let them write the first letters themselves. Then copy the three parts onto your stapled mini-book (or cut the boxes out and glue them in).",
         "items": [
           {
             "type": "draw-box",
@@ -179,15 +179,15 @@
       },
       {
         "type": "order",
-        "say": "Put the parts of a book in order, first to last.",
+        "say": "Think about Poppy Makes a Book. Put what happened in order, first to last.",
         "items": [
           {"picture": "crayon", "text": "Poppy draws pictures of the garden."},
           {"picture": "book", "text": "Poppy writes the title on the front cover."},
           {"picture": "grandma", "text": "Grandma reads the back cover and laughs."}
         ],
         "hints": [
-          "What do you see when you pick the book up?",
-          "Which part do you see last, when you close the book?"
+          "What did Poppy do on the empty pages, before she had a cover?",
+          "Who read the book at the very end of the story?"
         ]
       },
       {

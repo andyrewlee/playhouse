@@ -52,7 +52,7 @@ About 15 minutes.
 
 ### Step 3. Build: a chain of becauses (12 min)
 
-**Do:** Write one event on each slip: *1820 Missouri and Maine; 1850 California and the Fugitive Slave Act; 1854 Kansas may vote on slavery; 1857 the Scotts lose in the Supreme Court; 1860 Lincoln is elected; 1860 South Carolina leaves; 1861 war begins; 1863 Emancipation Proclamation; 1865 slavery is ended by the 13th Amendment; over 600,000 soldiers die.* Your child sorts them into causes and effects of the war and hangs the dated ones on the timeline.
+**Do:** Write one event on each slip: *1820 Missouri and Maine; 1850 California and the Fugitive Slave Act; 1854 Kansas may vote on slavery; 1857 the Scotts lose in the Supreme Court; 1860 Lincoln is elected; 1860 South Carolina leaves; 1861 war begins; 1863 Emancipation Proclamation; 1865 slavery is ended by the 13th Amendment; over 600,000 soldiers die.* As you write, explain two of them. The 1850 act made people in free states help capture those who had escaped. Dred and Harriet Scott asked the courts for their freedom, because they had lived where slavery was banned. The Supreme Court said no. It said that Black people could not be citizens, and that Congress couldn't keep slavery out of the territories. Your child sorts the slips into causes and effects of the war and hangs the dated ones on the timeline.
 
 **Say:** "Say each link out loud with *so* or *because*. Which link is the strongest?"
 
@@ -174,7 +174,7 @@ Lay the causes in a line that leads to *war begins*. One of you takes a card awa
 
 **You need:** an outline map of the United States, two colors, a pencil
 
-Shade the 11 states that left: South Carolina, Mississippi, Florida, Alabama, Georgia, Louisiana, Texas, Virginia, Arkansas, North Carolina and Tennessee. Stripe the slave states that stayed: Delaware, Maryland, Kentucky and Missouri. Where would you worry most if you were president? What do you notice about the four in the middle?
+Shade the 11 states that left: South Carolina, Mississippi, Florida, Alabama, Georgia, Louisiana, Texas, Virginia, Arkansas, North Carolina and Tennessee. Stripe the slave states that stayed: Delaware, Maryland, Kentucky and Missouri. (West Virginia was part of Virginia in 1861. It broke away and joined the Union in 1863.) Where would you worry most if you were president? What do you notice about the four in the middle?
 
 ## Connect to life
 

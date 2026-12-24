@@ -75,7 +75,7 @@ That night, Jade wrote a new list. At the bottom it said: LEAVE ROOM FOR DETOURS
 
 ### Step 2. Read: Two Paddles in two voices (7 min)
 
-**Do:** Read Two Paddles aloud. Your child reads Marcus's lines and you read Jade's. Stop after "You're missing everything."
+**Do:** Tell your child that a portage is a place where paddlers carry the canoe over land from one stretch of water to the next. Then read Two Paddles aloud. Your child reads Marcus's lines and you read Jade's. Stop after "You're missing everything."
 
 **Say:** "Who's right, Jade or Marcus? Keep reading and see if you change your mind."
 

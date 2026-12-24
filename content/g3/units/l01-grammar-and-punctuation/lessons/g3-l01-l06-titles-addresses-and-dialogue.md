@@ -88,7 +88,7 @@ Your child works the printed page. Keep the title rule card from Step 2 on the t
 9. Add the marks: We won shouted the team
 10. Add the marks: I'll help you said Grandpa Arjun
 
-**Answer key:** 1. The Day the River Froze 2. A House for a Mouse 3. The Girl Who Ran with the Wind 4. Seattle, Washington 5. Auntie Bisi flew from Tampa, Florida, to Phoenix, Arizona. 6. Hill Valley, Ohio 7. Dad said, "Clean up your room." 8. "Can I have a snack?" asked Tomás. 9. "We won!" shouted the team. 10. "I'll help you," said Grandpa Arjun.
+**Answer key:** 1. The Day the River Froze 2. A House for a Mouse 3. The Girl Who Ran with the Wind (With is fine too, because some publishers capitalize it.) 4. Seattle, Washington 5. Auntie Bisi flew from Tampa, Florida, to Phoenix, Arizona. 6. Hill Valley, Ohio 7. Dad said, "Clean up your room." 8. "Can I have a snack?" asked Tomás. 9. "We won!" shouted the team. 10. "I'll help you," said Grandpa Arjun.
 
 In the app game, your child puts a finger on the exact spoken words first on each dialogue screen, the way they did with the sticky-note bubbles.
 

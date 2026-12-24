@@ -140,7 +140,7 @@
     {
       "id": "k3-r08-check-m1",
       "prompt": "'Name three animals. Now tell me the opposite of fast. Which of your animals is fast, and which is slow?'",
-      "lookFor": "Three animals; slow; one fast and one slow animal from your child's list. do they stay inside the animal group?",
+      "lookFor": "Three animals; slow; one fast and one slow animal from your child's list. Does your child stay inside the animal group?",
       "ifNotYet": "Revisit k3-r08-l01, k3-r08-l02. Play: Category opposites: name a group (animals, foods, toys) and sort the things in it by an opposite pair. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
       "standards": ["L.K.5.a", "L.K.5.b"],
       "lessons": ["k3-r08-l01", "k3-r08-l02"]

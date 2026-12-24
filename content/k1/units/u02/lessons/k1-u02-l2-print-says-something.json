@@ -76,7 +76,7 @@
         "hints": [
           "Hmm, let's look again. Tap the words.",
           "Look for the letters. Picture or words?",
-          "Here are the words. I see Dad. Tap the words."
+          "Here are the words. They say: I see you. Tap the words."
         ],
         "praise": "You tapped the words. Words tell us what to read!",
         "parentCard": "Ask: Do I read the picture or the words?",
@@ -85,16 +85,19 @@
       },
       {
         "type": "place",
-        "say": "Where do we start? Drag the bug there.",
+        "say": "We start to read at the green dot. Drag the bug to the start.",
         "hints": [
-          "Hmm, let's look again. Where do we start?",
-          "Find the green dot at this end.",
+          "Hmm, let's look again. Which dot is green?",
+          "Red is where we stop. Where do we start?",
           "We start here, at the green dot. Drag the bug here."
         ],
         "praise": "You found the start. We read this way!",
-        "parentCard": "Show the direction with your finger.",
+        "parentCard": "Show the direction with your finger, from the green dot to the red dot.",
         "items": [{"picture": "ladybug", "name": "the ladybug"}],
-        "spots": [{"token": "circle-green", "name": "the green dot"}],
+        "spots": [
+          {"token": "circle-green", "name": "the green dot"},
+          {"token": "circle-red", "name": "the red dot"}
+        ],
         "answer": [0]
       },
       {
@@ -103,9 +106,9 @@
         "hints": [
           "Hmm, let's look again. Tap the words.",
           "Look for the letters. Picture or words?",
-          "These are the words. I love Grandma. Tap them."
+          "These are the words. They say: I see you. Tap them."
         ],
-        "praise": "You found the words. I love Grandma!",
+        "praise": "You found the words. They say: I see you!",
         "parentCard": "Read it together, sliding left to right.",
         "options": [{"picture": "grandma"}, {"picture": "print-line"}],
         "answer": 1

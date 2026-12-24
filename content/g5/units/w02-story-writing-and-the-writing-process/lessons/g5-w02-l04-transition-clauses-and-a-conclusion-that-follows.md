@@ -40,7 +40,7 @@ About 8 minutes.
 
 **Say:** "A word is one word. A phrase is a few words with no one doing anything. A clause has its own who and does what. How can you tell which one this is?"
 
-**Your child:** Often puts "two hours later" with the clauses because it's long. Ask "Who is doing something in it?" Nobody, so it's a phrase. In Ruby's story: On Saturday morning (phrase), Meanwhile (word), While the pie baked and As soon as he said it (clauses).
+**Your child:** Often puts "two hours later" with the clauses because it's long. Ask "Who is doing something in it?" Nobody, so it's a phrase. In Ruby's story: On Saturday morning, By ten fifteen, At last and That night (phrases), Meanwhile and Then (words), While the pie baked and As soon as he said it (clauses).
 
 ### Step 3. Join: the class garden (6 min)
 

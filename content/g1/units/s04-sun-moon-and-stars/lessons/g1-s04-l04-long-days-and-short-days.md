@@ -81,7 +81,7 @@ About 8 minutes.
 
 ### The Town Where the Sun Stays Up
 
-Way up at the top of Alaska is a town by the sea. It is called Utqiagvik. You can say it like this: oot-kay-AH-vik. More than half of the people there are Iñupiat. Their families have lived in the north for a very long time.
+Way up at the top of Alaska is a town by the sea. It is called Utqiagvik. You can say it like this: oot-kee-AH-vik. More than half of the people there are Iñupiat. Their families have lived in the north for a very long time.
 
 In May, the sun comes up, and it does not go down. It goes around and around the sky. It is light at noon. It is light at bedtime. It is light in the middle of the night! The sun does not set until August. That is more than 80 days.
 

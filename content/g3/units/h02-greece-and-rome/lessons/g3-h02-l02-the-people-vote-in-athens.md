@@ -63,7 +63,7 @@ About 10 minutes.
 
 ### Step 4. Find out: count them again (7 min)
 
-**Do:** Now take away the children, then the women, then the people who had come from other cities, then the people who were enslaved. Leave 3. Say each group aloud as you move it. Nobody knows the exact numbers. The beans are a fair guess.
+**Do:** Now take away the children, then the women, then the people who had come from other cities, then the people who were enslaved. Try 6, 3, 2 and 6 beans. That leaves 3. Say each group aloud as you move it. Nobody knows the exact numbers. The beans are a fair guess.
 
 **Say:** "Three beans out of twenty. Is this rule by the people? What would you call it?"
 
@@ -182,7 +182,7 @@ This is a two-player game about persuading. Write a wish for each of the 9 voter
 
 **You need:** the lot machine
 
-Guess how many people will be chosen before you run it. Run it five times with the same names. Did anyone get picked every time? Is it still fair?
+Before you run it, guess which rows will be chosen. Run it five times with the same names. Did anyone get picked every time? Is it still fair?
 
 ## Connect to life
 

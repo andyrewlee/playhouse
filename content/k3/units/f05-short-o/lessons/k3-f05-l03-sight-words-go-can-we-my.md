@@ -79,7 +79,7 @@ Five minutes. On a sheet of paper, write dog in big letters with go right under 
 
 > **Say:** "Read it to move! Can you reach me before the cards run out?"
 
-**Your child says or does:** They read each card and steps forward. Note any card that made them stop; it goes in their practice pile.
+**Your child says or does:** They read each card and step forward. Note any card that made them stop; it goes in their practice pile.
 
 ## Day 2: Practice
 
@@ -111,7 +111,7 @@ On day 2, flash all 12 snap words for one minute, then play Got Any We? with the
 
 ## Computer science twist
 
-*An optional harder version for a day your child reads them 12 snap words fast. No screen needed. A loop repeats the same steps until something tells it to stop. The walk across the room in Step 6 is a loop, and here they draw it as one, run it, and then change what makes it stop. It builds toward CSTA K-2 standard 1A-AP-10: programs with sequences and simple loops.*
+*An optional harder version for a day your child reads the 12 snap words fast. No screen needed. A loop repeats the same steps until something tells it to stop. The walk across the room in Step 6 is a loop, and here they draw it as one, run it, and then change what makes it stop. It builds toward CSTA K-2 standard 1A-AP-10: programs with sequences and simple loops.*
 
 ### The repeat-until game (5 min)
 
@@ -154,7 +154,7 @@ Draw the loop with your child: a circle arrow with two steps inside, "Read a car
 
 **You need:** the 12 pairs cards (go, can, we, my, the, see, each written twice)
 
-Two or three players. Deal 4 cards each and spread the rest face down: that's the pond. On your turn, ask one player for a word you hold: "Do you have my?" You have to read your own card to ask. If they have it, they hand it over. If not, they say "Go!" and you take a card from the pond. Lay down each pair you make and read it aloud. When the pond is empty, the player with the most pairs wins. The choice is who to ask and for which word: listen to what the others asked for.
+Two or three players. Deal 4 cards each (3 each if there are three of you) and spread the rest face down: that's the pond. On your turn, ask one player for a word you hold: "Do you have my?" You have to read your own card to ask. If they have it, they hand it over. If not, they say "Go!" and you take a card from the pond. Lay down each pair you make and read it aloud. When the pond is empty, the player with the most pairs wins. The choice is who to ask and for which word: listen to what the others asked for.
 
 ### Heart Word Lookout (5 min)
 

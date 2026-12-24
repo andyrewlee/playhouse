@@ -12,7 +12,7 @@ This is where the unit's pieces meet. An equation finds y for any x, a table sho
 
 About 15 minutes.
 
-- Two tall clear glasses or vases of the same shape, at least 15 centimeters tall. Stick masking tape up the side of each and mark it every centimeter from the bottom.
+- Two tall clear glasses or vases of the same shape, at least 16 centimeters tall. Stick masking tape up the side of each and mark it every centimeter from the bottom.
 - A pitcher of water, a tray or the sink, and a towel.
 - For the game, make four sets of four index cards (a story, a table, an equation and a graph sketch):
   - Set 1: "Pens cost $2 each." / x: 1, 2, 3 and y: 2, 4, 6 / y = 2x / a line from (0, 0) through (3, 6)

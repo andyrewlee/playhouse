@@ -12,7 +12,7 @@ This check covers: **RF.K.3b** (Associate the long and short sounds with the com
 ## Unit check: How to run it
 
 - Throw a little 'word party': each word your child reads is a guest arriving. Everything they read themselves uses only short a words and I, a, the, see.
-- This check has 10 short parts. If your child fades, stop after part 5 and do the rest the next day.
+- This check has 10 short parts. If your child fades, stop where you are in the play order and do the rest the next day.
 - Pick a time when your child is rested and fed, such as mid-morning. Sit side by side, not across a table, so it feels like playing together.
 - Call it a game, never a test. Say: 'I want to see all the things you've learned. Let's play!'
 - Read your lines in the 'Say' parts in your own natural voice. You can repeat any question once.
@@ -52,7 +52,6 @@ Tick the score as you go.
 - *Your child reads (show them these words):* **cat map van**
 - *Your child:* Reads each word by blending its sounds.
 - *Answer:* cat, map, van.
-- *App option:* a `read-word` activity ('Read the word. Tap its picture.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Reads all 3, blending on their own (saying the sounds first is fine).
   - ☐ **1**: Reads 2 of 3, or needs one 'say the sounds' hint.
@@ -63,7 +62,6 @@ Tick the score as you go.
 - *Your child reads (show them these words):* **jam nap ham**
 - *Your child:* Reads each word by blending its sounds.
 - *Answer:* jam, nap, ham.
-- *App option:* a `read-word` activity ('Read the word. Tap its picture.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Reads all 3, blending on their own (saying the sounds first is fine).
   - ☐ **1**: Reads 2 of 3, or needs one 'say the sounds' hint.
@@ -83,7 +81,6 @@ Tick the score as you go.
 **04.** 'What's the middle sound in ham? What's the last sound in cap?'
 - *Your child:* Isolates middle and last sounds.
 - *Answer:* /a/; /p/.
-- *App option:* a `blend-word` activity ('Listen to the sounds. Tap the picture.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Both.
   - ☐ **1**: One.
@@ -96,7 +93,6 @@ Tick the score as you go.
 - *You need:* letter tiles m, a, p, t, s
 - *Your child:* Picks the letters for each sound.
 - *Answer:* m-a-p.
-- *App option:* a `build-word` activity ('Build the word map.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Builds map on their own.
   - ☐ **1**: Builds it after you say the sounds slowly with your child.
@@ -129,7 +125,6 @@ Tick the score as you go.
 - *You need:* sight word cards
 - *Your child:* Finds the sight word you say.
 - *Answer:* the.
-- *App option:* a `sight-word` activity ('Tap the word the.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **1**: Points to 'the' right away.
   - ☐ **0**: Not yet, or only with your help.
@@ -162,7 +157,6 @@ Tick the score as you go.
 - *You need:* sound boxes, paper and pencil
 - *Your child:* Spells cat by sounds.
 - *Answer:* cat. A sensible sound spelling (such as k for c) earns 1.
-- *App option:* a `build-word` activity ('Build the word cat.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Writes cat correctly.
   - ☐ **1**: Writes 2 of the 3 sounds, or a sensible sound spelling (k for c).
@@ -172,7 +166,6 @@ Tick the score as you go.
 - *You need:* sound boxes, paper and pencil
 - *Your child:* Spells map by sounds.
 - *Answer:* map. A sensible sound spelling (such as k for c) earns 1.
-- *App option:* a `build-word` activity ('Build the word map.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Writes map correctly.
   - ☐ **1**: Writes 2 of the 3 sounds, or a sensible sound spelling (k for c).
@@ -217,7 +210,6 @@ Tick the score as you go.
 - *Your child reads (show them these words):* **The cat ran. Sam ran.**
 - *Your child:* Reads decodable text with understanding.
 - *Answer:* Reads it; 'the cat and Sam'.
-- *App option:* a `read-book` activity ('Read the book.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Reads it and answers.
   - ☐ **1**: Reads with one or two hints, or misses the question.

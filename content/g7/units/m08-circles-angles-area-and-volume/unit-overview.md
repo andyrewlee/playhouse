@@ -33,7 +33,11 @@ Everything is household or paper. Keep the paper plate wedges, the angle cards a
 - Grid paper with large squares, or plain paper with a grid drawn on it
 - Scissors, tape and colored pencils
 - Index cards
-- An empty cardboard box
+- An empty cereal box or other thin cardboard box to cut open
+- A small box with straight sides, and a loaf pan or food storage box that holds water
+- A measuring jug marked in milliliters
+- A block of cheese, a stick of butter or a kitchen sponge, with a knife and cutting board for you to use
+- Something with legs that cross in an X: an ironing board, a folding chair or a pair of scissors
 - About 30 dice, sugar cubes or building blocks of the same size
 - Paper, a pencil and a calculator
 

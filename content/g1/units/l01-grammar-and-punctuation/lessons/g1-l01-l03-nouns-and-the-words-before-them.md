@@ -59,6 +59,8 @@ About 5 minutes.
 
 **Your child:** "When there's only one, or we both know which one." If they say "a fridge", ask, "How many fridges do we have?" Then they ask you for two things, one with a and one with the.
 
+**Tip:** Before a word that starts with a vowel sound, a turns into an: a spoon, an apple, an egg. Say "a apple" and let your child hear why.
+
 ### Step 5. Point: this and that (4 min)
 
 **Do:** Your child holds one labeled thing and says a sentence with this ("This mug is Dad's."). Then they point across the room at another label and use that ("That chair is Grandma Lin's."). They write one this sentence and one that sentence.
@@ -67,7 +69,7 @@ About 5 minutes.
 
 **Your child:** May say "that" for the thing in their hand. Ask, "Can you touch it right now? Then which word?"
 
-**Tip:** These and those work the same way for more than one: these socks, those shoes. Use them if your child is ready.
+**Tip:** These and those work the same way for more than one: these socks, those shoes. Have your child say one sentence with each.
 
 ## Day 2: Practice
 

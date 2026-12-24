@@ -1,6 +1,6 @@
-# The K3 story world
+# The Kindergarten story world
 
-All eight K3 decodable books happen in one place with the same few friends, so each new book is the next episode of one story. A child who wants to know what Pat and Nat do next has a reason to read that no sticker can give, and familiar names and places leave more attention for sounding out the words.
+All eight Kindergarten decodable books happen in one place with the same few friends, so each new book is the next episode of one story. A child who wants to know what Pat and Nat do next has a reason to read that no sticker can give, and familiar names and places leave more attention for sounding out the words.
 
 Use this page when you write or change a book, a story screen or a sentence about the books.
 

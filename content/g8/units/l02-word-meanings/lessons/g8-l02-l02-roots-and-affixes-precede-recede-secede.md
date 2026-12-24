@@ -66,13 +66,13 @@ About 12 minutes.
 
 **Say:** "Parts give you a first guess, not the last word. Does 'a not believable cheer' make sense?"
 
-**Your child:** "Philanthropy is love of people, giving to help them. Metamorphosis is a change of shape. The goalie cheer was amazing, not unbelievable, so the sentence wins." The count usually lands near fifteen. Say, "And that's only one root."
+**Your child:** "Philanthropy is love of people, giving to help them. Metamorphosis is a change of shape. The goalie cheer was amazing, not unbelievable, so the sentence wins." The count lands near eight. Say, "Success, access, recession and procession belong up there too. All from one root."
 
 ## Day 2: Practice
 
 Your child works the page, saying the parts aloud ("apart plus go") before writing a meaning and checking it in the sentence.
 
-1. Pre- means before. The storm clouds that precede a tornado often turn green. What does precede mean?
+1. Pre- means before. The storm clouds that precede a tornado sometimes turn green. What does precede mean?
 2. Re- means back. As the glacier receded over thousands of years, it left a valley full of lakes. What does recede mean?
 3. Con- means with or together. Even after the tests, the scientist would not concede that her first idea was wrong. What does concede mean?
 4. Ex- means out or beyond. Do not exceed two pills a day. What does exceed mean, and how many -ceed words are there?

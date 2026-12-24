@@ -27,9 +27,9 @@
   "checks": [
     {
       "id": "g4-m09-l04-c1",
-      "prompt": "Write 6 × 2/3 on paper. Say: 'Find the product. Is it a whole number? How do you know?'",
-      "lookFor": "6 × 2/3 = 12/3, which is 4, because every 3 thirds make 1 whole and 12 is 4 groups of 3.",
-      "ifNotYet": "Draw 6 groups of 2 thirds and circle every 3 thirds to make wholes. Write (6 × 2)/3 beside the drawing. Ask again on a new day with 4 × 3/4.",
+      "prompt": "Write 10 × 2/5 on paper. Say: 'Find the product. Is it a whole number? How do you know?'",
+      "lookFor": "10 × 2/5 = 20/5, which is 4, because every 5 fifths make 1 whole and 20 is 4 groups of 5.",
+      "ifNotYet": "Draw 10 groups of 2 fifths and circle every 5 fifths to make wholes. Write (10 × 2)/5 beside the drawing. Ask again on a new day with 4 × 3/4.",
       "standards": ["4.NF.B.4.b"],
       "milestone": "All checks right on one day, each with a reason."
     },

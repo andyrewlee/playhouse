@@ -10,7 +10,7 @@ The first game is made for waiting rooms and car rides, any time after lesson 2.
 
 **Standards:** D2.Geo.4.K-2, D2.Geo.8.K-2, D2.Geo.9.K-2
 
-**You need:** nothing, or 20 beans to keep score
+**You need:** nothing, or 25 beans to keep score
 
 One player secretly thinks of a kind of place: a hot desert, a snowy mountain, a city, a farm, a rainy forest, an island. They give up to five clues, one at a time, and never say what the land looks like. They may tell only what people *do* there, *wear* there or *eat* there: "My mail comes by boat."
 

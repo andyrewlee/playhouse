@@ -122,7 +122,7 @@ Hands-on games for Day 3 of each lesson, the week 4 review days, and any time yo
 5. Switch: you write a numeral label, and your child fills the jar with that many bugs. Fill one jar wrong on purpose for your child to catch.
 6. **Team page turn (Day 3 of k2-u07-l09).** Bring out the Bug Research Team page. **Say:** "Our page needs labels too! What is this bug? Say it slowly. What sound do you hear first?" Your child writes a first-sound label on each drawing (b for bee) and a numeral for how many legs or wings you counted. Then your child shows the page to the family and tells the question and what the team found.
 **Make it easier:** Your child copies the numeral from a numeral card held next to the sticky note.
-**Make it harder:** Use jars with 6 to 10 bugs; your child finds the numeral card and copies it (writing 6 to 10 is a K3 goal).
+**Make it harder:** Use jars with 6 to 10 bugs; your child finds the numeral card and copies it (writing 6 to 10 is a Kindergarten goal).
 **Why it works:** Writing the numeral right after counting links the written symbol to a real amount, which is what the Kindergarten standard asks for [Frye et al. 2013].
 
 ## Ocean Number Battle

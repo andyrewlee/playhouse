@@ -23,7 +23,7 @@ This lesson is about jobs, not about who is good at them. Use titles, and keep y
 About 10 minutes.
 
 - A bowl, 5 slips of paper with names on them (family, a pet, a neighbor's baby).
-- 12 slips for the problems in Step 3, or read them aloud.
+- 9 slips for the problems in Step 3, or read them aloud.
 - 3 sheets of paper labeled **Town or county**, **State** and **Country**.
 - Look up who leads your own town or county (a mayor, a council, a board) and one phone number or web page. If you live on a Native nation's land, look up its council or chair as well.
 
@@ -135,7 +135,7 @@ Put the rings and the table away. In 3, one level goes with each problem.
 
 1. What are the three levels of government that look after your street, your state and your whole country called?
 2. Match each job with its branch: *makes laws*, *carries out laws*, *decides what a law means*. The branches are judicial, legislative and executive.
-3. Write town, state or country for each: a broken swing in the town park; new coins; a driver's license.
+3. Write town, state or country for each: your street needs plowing after a snowfall; a passport for a trip to another country; a license plate for a car.
 4. What is a veto? Who can use one on a law that Congress has passed?
 5. Why is the power split between branches? What could go wrong if it weren't?
 6. How is a Haudenosaunee chief chosen, and who can take the title away?

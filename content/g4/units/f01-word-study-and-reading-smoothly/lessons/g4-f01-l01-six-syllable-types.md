@@ -93,11 +93,11 @@ Your child works the printed page. They draw lines between the syllables, write 
 7. Weather report: **tornado**
 8. Tomasz's science poster: **volcano**
 9. Nature show about bears: **hibernate**
-10. unbuckle
+10. unstable
 
-**Answer key:** 1. sun | set: C, C 2. mu | sic: O, C 3. cup | cake: C, VE 4. sail | boat: VT, VT 5. gar | den: R, C 6. can | dle: C, LE 7. tor | na | do: R, O, O 8. vol | ca | no: C, O, O 9. hi | ber | nate: O, R, VE 10. un | buck | le: C, C, LE
+**Answer key:** 1. sun | set: C, C 2. mu | sic: O, C 3. cup | cake: C, VE 4. sail | boat: VT, VT 5. gar | den: R, C 6. can | dle: C, LE 7. tor | na | do: R, O, O 8. vol | ca | no: C, O, O 9. hi | ber | nate: O, R, VE 10. un | sta | ble: C, O, LE
 
-In unbuckle, ck stays together, so the last syllable is le after buck, just as in pickle. Count an item right if the word is read correctly and the types match the parts your child drew. Some words split more than one sensible way; ask "Why did you split it there?" before marking it wrong. The app's game asks the same questions as the plates: before tapping, your child says which plate each syllable would go on.
+Count an item right if the word is read correctly and the types match the parts your child drew. Some words split more than one sensible way; ask "Why did you split it there?" before marking it wrong. The app's game asks the same questions as the plates: before tapping, your child says which plate each syllable would go on.
 
 ## If your child needs more support
 

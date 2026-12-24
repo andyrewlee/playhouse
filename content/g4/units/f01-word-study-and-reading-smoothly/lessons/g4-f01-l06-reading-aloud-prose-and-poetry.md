@@ -13,7 +13,7 @@ When words come easily, attention is free for meaning, and expression shows the 
 About 10 minutes.
 
 - Copy The Last Lap and The Thunderstorm (below) in large print, or read them from this page.
-- Make a reading chart on paper: three bars labeled Reading 1, Reading 2 and Reading 3, with a side scale counting up by 10 from 0 to 200.
+- Make a reading chart on paper: room for six bars labeled Reading 1 to Reading 6 (three for today, three for Day 2), with a side scale counting up by 10 from 0 to 200.
 - Lightly number the words of The Last Lap in pencil every 10 words, so you can find the one-minute total fast.
 - About 20 LEGO bricks, blocks or coins for stacking.
 - A timer, a pencil and, if you have one, a recording app.
@@ -114,7 +114,7 @@ they mumble off and go.
 
 ### Step 5. Perform: the poem's beat and mood (8 min)
 
-**Do:** Your child reads The Thunderstorm silently. Clap the beat of the first line together: first COMES a HUSH, the BIRDS go STILL. Draw an arrow at the end of "and lightning draws a line," where the sentence keeps going. Your child reads the poem aloud twice, the second time as a performance for the family.
+**Do:** Your child reads The Thunderstorm silently. Clap the beat of the first line together: first COMES a HUSH, the BIRDS go STILL. Draw an arrow after the line that ends "lightning draws a line". It has no comma or period, so the sentence keeps going. Your child reads the poem aloud twice, the second time as a performance for the family.
 
 **Say:** "A poem has a beat, but we don't read it like a robot. Where a line has no punctuation, keep going to the next line. How does the poem feel at the start, in the middle and at the end? Let your voice show it."
 

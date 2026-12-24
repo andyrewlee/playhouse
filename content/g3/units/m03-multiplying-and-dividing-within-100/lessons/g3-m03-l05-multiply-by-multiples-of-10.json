@@ -37,17 +37,17 @@
     },
     {
       "id": "g3-m03-l05-c2",
-      "prompt": "Say: 'What is 9 × 80? Explain it using tens.'",
-      "lookFor": "720. 80 is 8 tens, 9 × 8 is 72, so the product is 72 tens, which is 720.",
+      "prompt": "Say: 'What is 7 × 80? Explain it using tens.'",
+      "lookFor": "560. 80 is 8 tens, 7 × 8 is 56, so the product is 56 tens, which is 560.",
       "ifNotYet": "Play Tens Builder from this unit's activities for a week, saying how many tens before saying the product. Then ask again.",
       "standards": ["3.NBT.A.3"],
       "milestone": "All checks right on one day, each explained in tens."
     },
     {
       "id": "g3-m03-l05-c3",
-      "prompt": "Write 5 × 60. Say: 'Find the product. Why does it have two zeros?'",
-      "lookFor": "300. 5 × 6 is 30, so 5 × 6 tens is 30 tens, which is 300. One zero is in 30 and the other comes from the tens.",
-      "ifNotYet": "Practice products whose fact ends in 0 (5 × 40, 5 × 80, 4 × 50) with tens strips for a week. Then ask again.",
+      "prompt": "Write 5 × 40. Say: 'Find the product. Why does it have two zeros?'",
+      "lookFor": "200. 5 × 4 is 20, so 5 × 4 tens is 20 tens, which is 200. One zero is in 20 and the other comes from the tens.",
+      "ifNotYet": "Practice products whose fact ends in 0 (5 × 60, 5 × 80, 4 × 50) with tens strips for a week. Then ask again.",
       "standards": ["3.NBT.A.3"],
       "milestone": "All checks right on one day, each explained in tens."
     }

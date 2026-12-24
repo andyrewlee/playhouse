@@ -15,7 +15,7 @@ Two Kindergarten standards meet here: comparing two groups of up to 10 objects b
 
 ## Materials
 
-- **numeral-cards** 1 to 10
+- **numeral-cards** 1 to 10, 2 sets (the ties need two cards the same; or write a second 4 and 5 on slips of paper)
 - About 20 **counters** (or cereal, buttons, pasta pieces)
 - 2 **ten-frame** mats
 - The 1 to 20 **number-path** (glued into one straight strip)
@@ -69,7 +69,7 @@ Two Kindergarten standards meet here: comparing two groups of up to 10 objects b
 - **Warm-up:** Show the 6 and 9 cards: "Which is more? How do you know?" Right with a reason? Go to the paper path game. Picks the bigger-looking numeral? Start by building both in ten frames.
 - **Ask, don't tell:** "Before we build them, what do you think: is 4 or 7 more?" Then the toy bug says "6 is more than 9, because 6 has a big round belly. Is the bug right? Show me how to check."
 - **If your child is stuck:** "Match them one and one. Which side has extras?" Then "Which comes later when we count?" Build the first pair with your child, then let them build the second pair alone.
-- **When they get it right:** "Why did the long line of fish trick us at first?" Then compare real things: "You have 3 grapes, I have 5. Who has fewer?" or house numbers on a walk.
+- **When they get it right:** "Why did the long line of fish trick us at first?" Then compare real things: "You have 3 crackers, I have 5. Who has fewer?" or house numbers on a walk.
 - **Come back to it:** In a day or two, during a board game, roll two dice and ask "Which number is more?" Later in the week, ask in the car: "Is 8 more or fewer than 10?"
 
 ## Day 2: practice in a new format

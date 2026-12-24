@@ -36,8 +36,8 @@
     },
     {
       "id": "g4-m04-check-04",
-      "prompt": "Say: 'Subtract 50,000 - 23,684. Show me how you renamed 50,000.'",
-      "lookFor": "26,316, with 50,000 renamed as 4 ten thousands, 9 thousands, 9 hundreds, 9 tens and 10 ones, or found with the shortcut (49,999 - 23,684) + 1.",
+      "prompt": "Say: 'Subtract 60,000 - 27,415. Show me how you renamed 60,000.'",
+      "lookFor": "32,585, with 60,000 renamed as 5 ten thousands, 9 thousands, 9 hundreds, 9 tens and 10 ones, or found with the shortcut (59,999 - 27,415) + 1.",
       "ifNotYet": "Revisit g4-m04-l04. Play Zero Hero from that lesson for a week, renaming the round number before every problem, then ask again.",
       "standards": ["4.NBT.B.4", "MP8"],
       "lessons": ["g4-m04-l04"]

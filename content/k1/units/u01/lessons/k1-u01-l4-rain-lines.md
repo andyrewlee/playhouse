@@ -30,7 +30,7 @@ Session A (day 1): parts 1, 2, 3, a 3-minute first round of 4, and 5. Session B 
 
 ### 1. Warm-up (1-2 min)
 
-**Sessions A and B.** Freeze dance: play a song, pause it, freeze together like a raindrop hanging on a leaf. **Say: When the music stops, freeze!** The the unit guide has the next freeze step; wait for about 4 on-time freezes in 5 before you use it.
+**Sessions A and B.** Freeze dance: play a song, pause it, freeze together like a raindrop hanging on a leaf. **Say: When the music stops, freeze!** The unit guide has the next freeze step; wait for about 4 on-time freezes in 5 before you use it.
 
 Feelings check-in, 10 seconds, with 4 faces (happy, sad, mad, scared). **Say: How do you feel?** Every answer is fine. **Say: You're smiling. You look happy!** If your child picks sad or mad, smell the flower and blow out the candle together.
 
@@ -96,7 +96,7 @@ End by counting your child's raindrops together on the wall: "One, two, three, l
 ## Extend
 
 - Ask for "big rain" (long lines) and "little rain" (short lines).
-- Draw a row of clouds with a thirsty flower under each, and let your child's rain on every one.
+- Draw a row of clouds with a thirsty flower under each, and let your child rain on every one.
 - Make "heavy rain": lines close together, side by side, each starting at the top.
 
 ## Computer science twist

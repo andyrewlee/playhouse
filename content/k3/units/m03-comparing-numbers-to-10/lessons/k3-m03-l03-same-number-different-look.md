@@ -23,7 +23,7 @@ Set out four small plates. On them put: 6 buttons in a straight line, 6 buttons 
 ## Questions to ask
 
 - **Warm-up:** "Which plate doesn't belong? Why?" Any answer with a reason is a good start. Listen for whether anyone notices the ring has only 5.
-- **Ask, don't tell:** "I'm spreading these out. What do you think will happen to how many there are?" "Did I add any or take any away? Then why did the number stay the same?" Then tell your child Teddy wants the long row of crackers because it's more. "Is Teddy right? Which row should he pick?" Then a mistake to catch: "Teddy says now there's more juice. Is Teddy right?"
+- **Ask, don't tell:** "I'm spreading these out. What do you think will happen to how many there are?" "Did I add any or take any away? Then why did the number stay the same?" Then tell your child Teddy wants the long row of crackers because it's more. "Is Teddy right? Which row should he pick?" Then a mistake to catch: push one row into a little pile. "Teddy says now there are fewer. Is Teddy right?"
 - **If your child is stuck:** Push the spread row back under the other one: "Does every cracker still have a partner?" Then count both rows together, touching each cracker. Show them, then let them do the next one themselves.
 - **When they get it right:** "How did you know before you counted?" Then try it somewhere new: spread your child's grapes across the plate and ask "Did you get more?"
 - **Come back to it:** Two days later, put crackers in a pile, then in a line, and ask if there are more now. Next week, rearrange the toys at clean-up and ask how many before counting.

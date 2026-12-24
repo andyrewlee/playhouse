@@ -61,7 +61,7 @@
     },
     {
       "id": "k3-m08-l02-c5",
-      "prompt": "Clap and say 'ten, twenty, thirty' for three claps. Ask: 'If I repeat that clap 5 times, what number do I stop on?'",
+      "prompt": "Clap once for each ten: 'ten, twenty, thirty' is three claps. Ask: 'If I clap 5 times, what number do I stop on?'",
       "lookFor": "Your child counts by tens to 50, one ten for each clap.",
       "ifNotYet": "Count by tens every day as part of a routine (10 claps, then 10 more). Most children need a week or two before 'fifty, sixty' comes automatically.",
       "standards": ["PK.CS", "K.CC.A.1"],

@@ -91,7 +91,7 @@ On day 2, play One or More Store (below). Then your child reads the word cards a
 
 **What is on the page (with answers):**
 
-1. Read the word. Glue it under one or more than one. (groups: one / more than one; cards: cat, cats, pig, pigs, ship, ships)
+1. Read the word. Glue it under one or more than one. (groups: one / more than one; cards: cat, cats, pig, pigs, ship, ships) Answer: One: cat, pig, ship. More than one: cats, pigs, ships.
 2. Your child reads “I see two cats.” Read it. Draw it.
 3. Your child reads “Three pigs sat.” Read it. Draw it.
 4. Your child reads “The dogs dig.” Read it. Draw it.
@@ -136,7 +136,7 @@ Write the store's list with your child, one line per thing, and they read it: th
 - **How:** At the end of day 2, show four cards: cat, cats, ship, ships. Your child reads each one and says whether it means one or more than one. Then ask them out loud: 'One box, two...?' and 'One dog, two...?'
 - **Look for:** Your child reads the s ending, says the -s is why it means more than one, and makes the oral plurals boxes and dogs.
 - **Mastery:** 4 cards read with the right meaning, and both oral plurals correct.
-- **If not yet:** Play One or More Store for a few minutes each day with real objects. Your child can go on to the book, which has -s words (sits, chips, ships) for more practice.
+- **If not yet:** Play One or More Store for a few minutes each day with real objects. Your child can go on to the book, which has -s words (chips, ships) for more practice.
 
 ## Quick check
 

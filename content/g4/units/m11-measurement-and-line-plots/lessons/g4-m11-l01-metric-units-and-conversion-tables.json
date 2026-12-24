@@ -41,8 +41,8 @@
     },
     {
       "id": "g4-m11-l01-c2",
-      "prompt": "Say: 'Make a two-column table with meters on the left and centimeters on the right, for 1 to 5 meters.'",
-      "lookFor": "1 and 100, 2 and 200, 3 and 300, 4 and 400, 5 and 500, with the columns labeled m and cm.",
+      "prompt": "Say: 'Make a two-column table with meters on the left and centimeters on the right, for 6 to 10 meters.'",
+      "lookFor": "6 and 600, 7 and 700, 8 and 800, 9 and 900, 10 and 1,000, with the columns labeled m and cm.",
       "ifNotYet": "Lay the meter stick down and mark each meter with a sock. Count the centimeters by 100s as you walk. Fill in one row at a time, then try the table again on a new day.",
       "standards": ["4.MD.A.1", "MP7"],
       "milestone": "All checks right on one day."

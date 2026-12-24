@@ -117,9 +117,9 @@ The cards named like `this` are on the unit page, under the cards to print.
 
 **Game: Make one like mine.**
 
-1. Make a row: cracker, grape, cracker, grape, cracker, grape. **Say: "Can you make one just like mine, right under it?"**
-2. Chant it together: **"Cracker, grape, cracker, grape!"**
-3. **Say: "Yours goes cracker, grape, just like mine!"**
+1. Make a row: cracker, cheese, cracker, cheese, cracker, cheese. **Say: "Can you make one just like mine, right under it?"**
+2. Chant it together: **"Cracker, cheese, cracker, cheese!"**
+3. **Say: "Yours goes cracker, cheese, just like mine!"**
 
 - **On their own:** the copy matches all the way (fixes they make themselves count).
 - **A little help:** matches after you point to the next piece in your row ("What's next in mine?").
@@ -218,7 +218,7 @@ These two games put two of this unit's skills together in one task. Play each on
 - **Skill:** Names M and S, then tells which plate has more letter cards.
 - **Builds toward:** RF.K.1.d, K.CC.C.6 · **Skill ids:** abc-letter-names-upper, cc-compare-groups
 - **Draws on:** `k1-u04-l2` Meet M and S, `k1-u04-m2` More or Fewer?
-- **Materials:** `letter-tiles` or cards: 5 M cards and 1 S card; 2 plates.
+- **Materials:** 5 M cards and 1 S card (write the letters big on scraps of paper); 2 plates.
 - **One try:** 2 letter names and 1 "which has more?"
 
 **Game: Letter lunch.** Put 5 M cards on one plate and 1 S card on the other.

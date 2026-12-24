@@ -75,7 +75,7 @@ Kindergarten asks children to use drawing, dictating and writing to tell about a
 ## Questions to ask
 
 - **Warm-up:** Hold up a book and ask "Who wrote the words? Who drew the pictures?" Knows author and illustrator? Go to labelling a drawing. Not yet? Start with the cover and the title.
-- **Ask, don't tell:** "What do you think the illustrator will draw on the next page?" and "Why do we write f next to the fire truck?" Then Teddy says "The author drew all the pictures. Is Teddy right?"
+- **Ask, don't tell:** "What do you think the illustrator will draw on the next page?" and "Why do we write f next to the fire truck?" Then Teddy says "The author drew all the pictures." Ask "Is Teddy right?"
 - **If your child is stuck:** "Point to the words. Who made those? Now point to a picture. Who made that?" For a label: "Stretch the word. What sound comes first?" Write one label together, then hand them the crayon for the next.
 - **When they get it right:** "How do you know one person did both jobs on this cover?" Then try it somewhere new: label sticky notes on things in the kitchen (c for cup, f for fork).
 - **Come back to it:** In a day or two, at bedtime, ask "Who is the author of this book? What did they do?" with no warm-up. Later in the week, ask your child to label a drawing on their own.

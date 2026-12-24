@@ -18,7 +18,7 @@ Your child is the family word detective for one day. At story time, they stop at
 
 **You need:** a die with sticky labels on its faces (s, ed, ing, un, re, ful), root word cards (look, help, play, kind, tie, read, fill, care, pack, lock, jump, safe)
 
-Deal each player four root cards, face up in front of them. On your turn, roll the die and pick one of your roots to join with the part you rolled, at the start or the end. If it makes a real word, read it, say what it means and use it in a sentence: "Un plus tie is untie. I untie my shoes at night." Then turn that root card over; it's done. If none of your roots makes a real word with that part (ful with jump?), you pass. The first player to turn over all four roots wins. The choice matters: use kind on un now, or save it because few other roots work with ful?
+Deal each player four root cards, face up in front of them. On your turn, roll the die and pick one of your roots to join with the part you rolled, at the start or the end. If it makes a real word, read it, say what it means and use it in a sentence: "Un plus tie is untie. I untie my shoes at night." Then turn that root card over; it's done. If none of your roots makes a real word with that part (ful with jump?), you pass. The first player to turn over all four roots wins. The choice matters: when you roll un, use it on kind, which fits almost nothing else, or on lock, which fits re, s, ed and ing too?
 
 ## Group grab
 

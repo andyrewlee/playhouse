@@ -18,9 +18,10 @@
     "a toy rabbit or any small toy",
     "a carrot or a paper \"carrot\"",
     "masking tape or 9 sheets of paper for a floor grid",
-    "a cushion to be a rock"
+    "a cushion to be a rock",
+    "3 step cards from this lesson's page, or 3 quick drawings, for Day 2"
   ],
-  "manipulatives": ["position-cards", "story-cards"],
+  "manipulatives": ["position-cards"],
   "vocabulary": ["step", "plan", "first, next, last", "robot", "forward, down, up, around, next to"],
   "review": ["k2-u03-l08", "k2-u03-l09", "k2-u04-l04"],
   "checks": [
@@ -51,7 +52,7 @@
       },
       {
         "type": "picture_choice_row",
-        "prompt": "Getting dressed: circle what goes on first.",
+        "prompt": "Dressing your feet: circle what goes on your feet first.",
         "pictures": ["sock", "shoe", "hat"],
         "answer": ["sock"]
       },

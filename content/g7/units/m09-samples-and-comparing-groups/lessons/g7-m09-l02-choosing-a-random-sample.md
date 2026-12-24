@@ -153,7 +153,7 @@ Your child draws boxes for actions and diamonds for questions: Start, "Roll the 
 ## Quick check
 
 1. "To pick one of the 36 grid words fairly with two dice, what does each die tell you?" **Answer:** One die gives the row and the other gives the column
-2. "Students are numbered 01 to 30. Read 52 60 18 15 90 83 01. Which students are picked?" **Answer:** 18, 15 and 01
+2. "Students are numbered 01 to 30. Read 47 08 31 22 08 96 17. Which students are picked?" **Answer:** 08, 22 and 17 (skip 47, 31, 96 and the second 08)
 3. "While picking a sample, you get the same student's number twice. What do you do?" **Answer:** Skip it and pick again
 4. "Why does a sample of words picked by eye usually have too long a mean word length?" **Answer:** Long words stand out, so they get picked more often than they should
 5. Bonus: "How many random digits would you read at a time to pick from 1,000 people numbered 000 to 999?" **Answer:** Three

@@ -94,7 +94,7 @@ Priya laughed. That night she read her new library book at the kitchen table, wi
 
 **Say:** "Each answer is sitting right there in one sentence. Find it and light it up."
 
-**Your child:** Highlights "due on Thursday", "stopped beside Biscuit's bed" and "We have special tape for this." A common slip is highlighting a sentence nearby, such as "They led into the laundry room." Read it aloud and ask, "Does this say where the book was? Which word would?"
+**Your child:** Highlights "due on Thursday", "Something blue was poking out from under his chin" and "We have special tape for this." A common slip is highlighting the sentence about the paw prints, "They led into the laundry room and stopped beside Biscuit's bed." Read it aloud and ask, "Does this say where the book was? Which word would?"
 
 ### Step 4. Tie the clues: the yarn trick (7 min)
 

@@ -87,7 +87,7 @@ Back in her room, the window still faced the brick wall. But someone across the 
 
 ### Step 4. Decode: what the comparisons really say (9 min)
 
-**Do:** Your child finds four comparisons and, for each, says what two things are compared and what it means here: "groaned all the way up like an old man climbing stairs" (simile), "One narrow window stared at the brick wall" (personification), "the noise never stopped, not even for a second" (exaggeration), and "I'm drowning here" with "Then learn to swim" (metaphor).
+**Do:** Your child finds four figurative phrases and, for each, says what it really means here and, if it compares, which two things: "groaned all the way up like an old man climbing stairs" (simile), "One narrow window stared at the brick wall" (personification), "the noise never stopped, not even for a second" (exaggeration), and "I'm drowning here" with "Then learn to swim" (metaphor).
 
 **Say:** "Naming the type is the easy part. What is Lucia really saying when she says she's drowning?"
 

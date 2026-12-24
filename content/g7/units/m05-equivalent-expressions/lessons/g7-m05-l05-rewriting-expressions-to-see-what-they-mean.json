@@ -45,9 +45,9 @@
     },
     {
       "id": "g7-m05-l05-c3",
-      "prompt": "Say: 'Take three numbers in a row: n, n + 1 and n + 2. Write their sum, then rewrite it to show what it always equals.'",
-      "lookFor": "3n + 3, and then 3(n + 1). The sum is always 3 times the middle number, so it is always a multiple of 3. A check: 7 + 8 + 9 = 24 = 3 × 8.",
-      "ifNotYet": "Add a few sets of three numbers in a row first (4, 5, 6 and 10, 11, 12) and ask 'What do you notice about the total and the middle number?' Then write the algebra. Try one pattern a day for a week, then ask again.",
+      "prompt": "Say: 'Count by fives three times: n, n + 5 and n + 10. Write their sum, then rewrite it to show what it always equals.'",
+      "lookFor": "3n + 15, and then 3(n + 5). The sum is always 3 times the middle number, so it is always a multiple of 3. A check: 7 + 12 + 17 = 36 = 3 × 12.",
+      "ifNotYet": "Add a few sets of three numbers first (5, 10, 15 and 7, 12, 17) and ask 'What do you notice about the total and the middle number?' Then write the algebra. Try one pattern a day for a week, then ask again.",
       "standards": ["7.EE.A.2", "MP2"],
       "milestone": "All checks right on one day, with what each form means said in words."
     }

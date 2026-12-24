@@ -46,7 +46,7 @@
   "checks": [
     {
       "id": "k2-u03-l08-check",
-      "prompt": "In play, ask your child to put Bear (or any toy) under, next to, behind, in front of and between (2 cups). Then put Bear somewhere yourself and Say: \"Where is Bear?\" Do this for on and behind.",
+      "prompt": "In play, ask your child to put Bear (or any toy) on, under, next to, behind and in front of a box, and between 2 cups. Then put Bear somewhere yourself and Say: \"Where is Bear?\" Do this for on, behind and next to.",
       "lookFor": "Places the toy correctly for at least 5 of 6 words, and says at least 3 different where-words to describe placements.",
       "ifNotYet": "Almost: Places the toy correctly but describes by pointing or \"there,\" or mixes up in front of and behind.\nNot yet: Gets on and under but not the others, even with a choice of two.",
       "standards": ["K.G.A.1", "L.K.1.e"],

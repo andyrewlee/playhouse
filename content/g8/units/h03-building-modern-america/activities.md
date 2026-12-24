@@ -10,7 +10,7 @@ The first activity is a trading game for after lesson 1 or 2. The second gets yo
 
 **Standards:** D2.Eco.4.6-8, D2.Eco.11.6-8, D2.Eco.12.6-8
 
-**You need:** 40 coins, 2 dice, 10 slips, paper
+**You need:** 40 coins, a die, 10 slips, paper
 
 You each own a workshop and start with 10 coins. There are 10 rounds. At the start of each round roll one die for the town's mood: 1 or 2 is *slump*, 3 or 4 is *steady*, 5 or 6 is *boom*. Then both of you secretly write how many workers you'll hire, from 0 to 3. Reveal. If the two of you together hire 4 or more, workers are scarce and each costs 2 coins. Otherwise each costs 1. Every worker makes one chair. In a slump a chair sells for 1 coin, in steady times for 2, and in a boom for 4. Pay your workers, then collect for your chairs. If the pile runs out, keep score on paper. Keep a record of the mood, the wage and the number of workers hired. Most coins after ten rounds wins.
 

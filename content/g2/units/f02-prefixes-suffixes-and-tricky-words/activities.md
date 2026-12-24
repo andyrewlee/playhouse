@@ -8,7 +8,7 @@
 
 **You need:** the prefix cards (un-, re-, dis-, mis-, pre-), the suffix cards (-ful, -less, -ly, -er), 15 base word cards (help, care, kind, lock, pack, play, read, like, agree, heat, paint, slow, thank, fill, spell), a timer, paper and a pencil
 
-Lay the cards out in three rows: prefixes, base words and suffixes. On your turn, set the timer for two minutes and build as many words as you can by putting a prefix, a suffix or both on a base word, reading each one aloud as you build it: unkind, kindly, unkindly, replay, playful, misspell. The other player writes your words down. You may slip in one made-up word as a bluff, such as "dislock" or "helpless-ly". If the other player calls "Bluff!" on it, they score 2 points; if it gets past them, you score 2. Every real word scores 1, and a real word wrongly called a bluff scores you 1 more. At the end of each turn, the builder says what one of the words means. After two turns each, the most points wins.
+Lay the cards out in three rows: prefixes, base words and suffixes. On your turn, set the timer for two minutes and build as many words as you can by putting a prefix, a suffix or both on a base word, reading each one aloud as you build it: unkind, kindly, unkindly, replay, playful, misspell. The other player writes your words down. You may slip in one made-up word as a bluff, such as "dislock" or "readful". If the other player calls "Bluff!" on it, they score 2 points; if it gets past them, you score 2. Every real word scores 1, and a real word wrongly called a bluff scores you 1 more. At the end of each turn, the builder says what one of the words means. After two turns each, the most points wins.
 
 ## Flex it!
 

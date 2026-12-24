@@ -1,20 +1,20 @@
 # Unit 9 activities: Thinking Like a Computer
 
-Hands-on games for Day 3 of each lesson, for the Unit 9 check and for any time. Each one takes 10 to 15 minutes and uses household things plus the K2 printables. No screen needed. In most of them you play the robot: follow your child's steps exactly, even the silly ones, and sometimes make a mistake on purpose so your child can catch it. Say "the robot guessed," never "the robot thinks" or "the robot wants": a robot is a machine, and it can be wrong.
+Hands-on games for Day 3 of each lesson, for the Unit 9 check and for any time. Each one takes 10 to 15 minutes and uses household things plus the Pre-K 4 printables. No screen needed. In most of them you play the robot: follow your child's steps exactly, even the silly ones, and sometimes make a mistake on purpose so your child can catch it. Say "the robot guessed," never "the robot thinks" or "the robot wants": a robot is a machine, and it can be wrong.
 
 ## Robot Chef
 
 **Skill:** step-by-step plans in order (k2-u09-l01)
 **Standards:** PK.CS
 **Time:** 10 minutes
-**You need:** a simple snack to make (crackers and cheese, a jam sandwich, or yogurt with fruit), two plates, a paper chef's hat or a dish towel, story-cards (optional)
+**You need:** a simple snack to make (crackers and cheese, a jam sandwich, or yogurt with fruit), two plates, a paper chef's hat or a dish towel, paper and a crayon (optional)
 **How to play:**
 1. **Say:** "Two robot chefs, two snacks. The chef in the hat gives the steps. The robot does exactly each step, nothing more."
 2. Your child wears the hat first and gives the steps out loud. You do each step exactly. If they say "make the snack," freeze: "Beep! What is the first step?"
 3. If a step is missing (no "open the jar"), act it out funny: try to spread jam with the lid on. **Say:** "Did your plan work? What step should we add?" They add it and you carry on.
 4. Swap the hat: you give the steps and they are the robot. Leave out one step on purpose and see if they catch it.
 5. Each finished snack goes on the chef's plate. A snack made with no "Beep!" earns the chef a cheer and the first bite.
-**Make it easier:** Use a 2-step snack (cracker, then cheese). Lay out story-cards in order first.
+**Make it easier:** Use a 2-step snack (cracker, then cheese). Draw each step on its own scrap of paper and lay them in order first.
 **Make it harder:** Your child draws the steps as pictures, then you follow the drawings without talking.
 **Why it works:** Following a child's exact words shows them why order and detail matter, and guided play with a grown-up teaches better than telling [Weisberg et al. 2016].
 

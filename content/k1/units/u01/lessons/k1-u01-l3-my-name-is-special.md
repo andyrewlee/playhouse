@@ -102,7 +102,7 @@ End by naming real things: find your child's name on their cup, door or drawings
 
 **You need:** your child's name card, 2 decoy cards (one that starts with the same letter as theirs), a shoebox with a small toy inside for a pretend tablet, a hat for your sneaky disguise
 
-Lay the three cards in a row. To log in, your child finds their name card and puts it on the box: "This says me!" Then they whisper a secret word into your ear (pick a silly one together, like "pickle"). Open the box and let them play for a minute. When they are done, they log off: their card goes back in the row and the lid goes on. Now put on the hat and use a sneaky voice. Put the decoy that starts with their letter on the box: "This is her name. Let me in!" They check the letters and stop you. Then ask, "What's the secret word?" They say, "No! Only my grown-up knows." Take off the hat and cheer.
+Lay the three cards in a row. To log in, your child finds their name card and puts it on the box: "This says me!" Then they whisper a secret word into your ear (pick a silly one together, like "pickle"). Open the box and let them play for a minute. When they are done, they log off: their card goes back in the row and the lid goes on. Now put on the hat and use a sneaky voice. Put the decoy that starts with their letter on the box: "This is my name. Let me in!" They check the letters and stop you. Then ask, "What's the secret word?" They say, "No! Only my grown-up knows." Take off the hat and cheer.
 
 > **Say:** “Your name says who you are. The secret word is only for you and me. The sneaky one put a card on the box. Is it your name? Now the sneaky one wants the secret word. What do you say? You're all done. How do you log off?”
 

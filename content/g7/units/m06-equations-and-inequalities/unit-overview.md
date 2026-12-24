@@ -25,13 +25,17 @@ Everything is household or paper. Keep the envelopes, cards and number line in a
 
 - Index cards, sticky notes and a marker
 - Four envelopes
-- About 40 paper clips or dry beans
+- About 50 paper clips or dry beans
 - Long paper strips for tape diagrams
 - Masking tape or a long paper strip for a number line from −10 to 10 on the floor
 - A paper number line from −20 to 30
 - A coin and a paper ring for closed and open circles
 - Small round stickers
-- A ruler or tape measure
+- A ruler and a tape measure
+- A poster, picture frame or large flat book, and a door or stretch of wall to center it on (lesson 1)
+- Scissors
+- A kitchen scale, a basket or tote bag, and 7 cans or jars of the same size (lesson 6)
+- A die and a deck of playing cards, for the games
 - String or yarn
 - Paper and a pencil
 - A calculator, for checking answers only

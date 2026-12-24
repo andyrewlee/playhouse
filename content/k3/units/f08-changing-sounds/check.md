@@ -49,7 +49,6 @@ Tick the score as you go.
 - *Your child reads (show them these words):* **hop bed rug fix cap**
 - *Your child:* Reads each word by blending its sounds.
 - *Answer:* hop, bed, rug, fix, cap.
-- *App option:* a `read-word` activity ('Read the word. Tap its picture.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Reads all 5, blending on their own (saying the sounds first is fine).
   - ☐ **1**: Reads 4 of 5, or needs one 'say the sounds' hint.
@@ -60,7 +59,6 @@ Tick the score as you go.
 - *Your child reads (show them these words):* **jet sun pig mop van**
 - *Your child:* Reads each word by blending its sounds.
 - *Answer:* jet, sun, pig, mop, van.
-- *App option:* a `read-word` activity ('Read the word. Tap its picture.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Reads all 5, blending on their own (saying the sounds first is fine).
   - ☐ **1**: Reads 4 of 5, or needs one 'say the sounds' hint.
@@ -134,7 +132,6 @@ Tick the score as you go.
 - *You need:* sight word cards
 - *Your child:* Finds the sight word you say.
 - *Answer:* was.
-- *App option:* a `sight-word` activity ('Tap the word was.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **1**: Points to 'was' right away.
   - ☐ **0**: Not yet, or only with your help.
@@ -157,7 +154,6 @@ Tick the score as you go.
 - *Your child reads (show them these words):* **The fox ran up and down. Can the fox get the hen?**
 - *Your child:* Reads and responds.
 - *Answer:* Reads it; 'ran up and down'; any sensible prediction.
-- *App option:* a `read-book` activity ('Read the book.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Reads it and answers both questions.
   - ☐ **1**: Needs hints, or answers one.

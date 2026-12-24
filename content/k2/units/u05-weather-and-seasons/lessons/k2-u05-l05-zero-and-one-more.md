@@ -11,7 +11,7 @@ Two big number ideas, with an empty cup and some "raindrops." First: zero means 
 
 ## Why it matters
 
-Kindergarten asks children to write numbers 0 to 20, "with 0 representing a count of no objects" (K.CC.3), and to understand "that each successive number name refers to a quantity that is one larger" (K.CC.4c). Many children can say numbers in order long before they understand that the next number means exactly one more [Sarnecka & Carey 2008], so this lesson makes that link on purpose, one object at a time. Adding one more and saying the next number is the first step toward counting on, which K3 builds into addition [CCSS Progressions 2011]. Number sense like this at school entry strongly predicts later math [Jordan et al. 2009]. Ten frames make "one more" easy to see, because each new counter fills the next box [Clements & Sarama 2014].
+Kindergarten asks children to write numbers 0 to 20, "with 0 representing a count of no objects" (K.CC.3), and to understand "that each successive number name refers to a quantity that is one larger" (K.CC.4c). Many children can say numbers in order long before they understand that the next number means exactly one more [Sarnecka & Carey 2008], so this lesson makes that link on purpose, one object at a time. Adding one more and saying the next number is the first step toward counting on, which Kindergarten builds into addition [CCSS Progressions 2011]. Number sense like this at school entry strongly predicts later math [Jordan et al. 2009]. Ten frames make "one more" easy to see, because each new counter fills the next box [Clements & Sarama 2014].
 
 ## Materials
 

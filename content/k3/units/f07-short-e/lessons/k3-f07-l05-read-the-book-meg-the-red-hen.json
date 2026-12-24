@@ -6,7 +6,7 @@
   "domain": "Phonics and Word Reading",
   "week": 22,
   "standards": ["RF.K.4"],
-  "objective": "Your child reads the decodable book Meg the Red Hen themselves, pointing under each word, sounding out short-vowel words and reading their sight words by heart. They read it a second time more smoothly, answers questions about it, and retells the story in order (Bud cannot find Meg the hen, looks in the tub, the van, the box and the pit, and finds Meg in the hut, sitting in a tan hat).",
+  "objective": "Your child reads the decodable book Meg the Red Hen themselves, pointing under each word, sounding out short-vowel words and reading their sight words by heart. They read it a second time more smoothly, answer questions about it, and retell the story in order (Bud cannot find Meg the hen, looks in the tub, the van, the box and the pit, and finds Meg in the hut, sitting in a tan hat).",
   "objectiveChild": "I can read the book Meg the Red Hen and tell what happened.",
   "durationMin": 15,
   "sessions": 2,
@@ -165,8 +165,8 @@
       {
         "type": "read-word",
         "say": "Read the word from the book. Tap its picture.",
-        "word": "pen",
-        "options": [{"picture": "pin"}, {"picture": "pen"}, {"picture": "hen"}],
+        "word": "hen",
+        "options": [{"picture": "pin"}, {"picture": "hen"}, {"picture": "pen"}],
         "answer": 1,
         "hints": [
           "Find the vowel in the word. What sound does it make?",

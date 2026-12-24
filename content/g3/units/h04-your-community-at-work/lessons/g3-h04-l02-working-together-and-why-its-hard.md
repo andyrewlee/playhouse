@@ -87,7 +87,7 @@ About 10 minutes.
 
 High in the mountains of Peru, the Apurímac River runs fast at the bottom of a deep canyon. Across it hangs a bridge. It has no steel, no wooden posts and no nails. It is made of grass. People call it the Q'eswachaka (kes-wa-CHA-ka).
 
-You can walk over it. It holds. But grass doesn't last, so nearly every June the people who live nearby take it down and make a new one. People have been doing this for more than 500 years. In 2020, when there was a pandemic, they had to skip it, and the next spring the old bridge fell. They built it again.
+You can walk over it. It holds. But grass doesn't last, so nearly every June the people who live nearby take it down and make a new one. People have been doing this for more than 500 years. In 2020, when there was a pandemic, they had to skip it, and the next March the old bridge fell. They built it again.
 
 It takes four communities, on the two sides of the canyon. The people there are Quechua, and they speak a language that was used long ago in the Inka Empire. First every family cuts grass and twists it into thin cord. Women and girls do much of this work, and their hands move very fast. One cord is no thicker than a finger. You could never trust your life to it.
 

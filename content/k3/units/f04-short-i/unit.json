@@ -33,7 +33,7 @@
       "id": "k3-f04-check-05",
       "prompt": "Show pan and pin side by side. 'Read both words. Which letter is different? What sound does it make in each?'",
       "lookFor": "pan, pin; the middle letter: a says /a/, i says /i/.",
-      "ifNotYet": "Revisit k3-f04-l02. Play: Word pairs: build cap, then change one tile to make cup; 'What letter changed? What sound?' Sort word cards (k3-pr-word-cards) that differ by one letter (pin, pan, pen). Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "ifNotYet": "Revisit k3-f04-l02. Play: Word pairs: build pan, then change one tile to make pin; 'What letter changed? What sound?' Sort word cards (k3-pr-word-cards) that differ by one letter (pin and pan, bat and bit, hat and hit). Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
       "standards": ["RF.K.3.d"],
       "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
       "lessons": ["k3-f04-l02"]
@@ -114,7 +114,7 @@
       "id": "k3-f04-check-06",
       "prompt": "Show hat and hit. 'Point to hit. How did you know?'",
       "lookFor": "Points to hit: 'it has i, /i/.'",
-      "ifNotYet": "Revisit k3-f04-l02. Play: Word pairs: build cap, then change one tile to make cup; 'What letter changed? What sound?' Sort word cards (k3-pr-word-cards) that differ by one letter (pin, pan, pen). Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
+      "ifNotYet": "Revisit k3-f04-l02. Play: Word pairs: build pan, then change one tile to make pin; 'What letter changed? What sound?' Sort word cards (k3-pr-word-cards) that differ by one letter (pin and pan, bat and bit, hat and hit). Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
       "standards": ["RF.K.3.d"],
       "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",
       "lessons": ["k3-f04-l02"]
@@ -130,8 +130,8 @@
     },
     {
       "id": "k3-f04-check-10",
-      "prompt": "'Write this sentence: I sit.' (Say it twice.)",
-      "lookFor": "I sit. (Score only the capital I.)",
+      "prompt": "'Write this sentence: The pig sat.' (Say it twice. Your child may look at the card for the.)",
+      "lookFor": "The pig sat. (Score only the capital T.)",
       "ifNotYet": "Revisit k3-f04-l04. Play: Capital detective: find capital letters at the start of sentences in a book. Your child writes one sentence a day starting with a capital, including 'I'. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
       "standards": ["L.K.2.a"],
       "milestone": "Secure (mastered): 2 or more of 2 points, with no item at 0 (about 80%). Developing: 1 to 1 points, or any item at 0. Not yet: fewer than 1 points.",
@@ -175,8 +175,8 @@
     },
     {
       "id": "k3-f04-check-m1",
-      "prompt": "Write 'I like the pig. I like the bag.' 'Read both. Which words are different?'",
-      "lookFor": "Reads both; pig and bag are different (the middle letter). Does your child read like and the by sight both times?",
+      "prompt": "Write 'I like the pin. I like the pan.' 'Read both. Which words are different? Which letter?'",
+      "lookFor": "Reads both; pin and pan are different (the middle letter: i, then a). Does your child read like and the by sight both times?",
       "ifNotYet": "Revisit k3-f04-l02, k3-f04-l03. Play: Twin sentences: write two sentences that differ in one short vowel word; your child reads them and finds the difference. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
       "standards": ["RF.K.3.d", "RF.K.3.c"],
       "lessons": ["k3-f04-l02", "k3-f04-l03"]

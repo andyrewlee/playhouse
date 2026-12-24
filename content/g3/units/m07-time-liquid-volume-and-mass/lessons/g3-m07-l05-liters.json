@@ -32,15 +32,15 @@
   "checks": [
     {
       "id": "g3-m07-l05-c1",
-      "prompt": "Hand your child a mug. Say: 'Does this hold more than 1 liter or less than 1 liter? How could you find out?'",
-      "lookFor": "Less than 1 liter, with a way to check: fill the 1-liter bottle and pour it into the mug to see it overflow, or pour full mugs into the bottle.",
-      "ifNotYet": "Pour a full 1-liter bottle into the mug over the sink together and watch it overflow. Try one more container a day for a week, guessing first, then ask again.",
+      "prompt": "Hand your child a cereal bowl. Say: 'Does this hold more than 1 liter or less than 1 liter? How could you find out?'",
+      "lookFor": "Less than 1 liter for most cereal bowls, with a way to check: fill the 1-liter bottle and pour it into the bowl to see it overflow, or pour full bowls into the bottle.",
+      "ifNotYet": "Pour a full 1-liter bottle into the bowl over the sink together and watch it overflow. Try one more container a day for a week, guessing first, then ask again.",
       "standards": ["3.MD.A.2"],
       "milestone": "All checks right on one day, each with its unit."
     },
     {
       "id": "g3-m07-l05-c2",
-      "prompt": "Point to the cooking pot. Say: 'Estimate how many liters it holds. Then measure it with the 1-liter bottle.'",
+      "prompt": "Point to a container your child has not measured yet, such as another pot or a pitcher. Say: 'Estimate how many liters it holds. Then measure it with the 1-liter bottle.'",
       "lookFor": "A sensible estimate (more than 1 and fewer than about 10 liters), then a count of full bottles poured in, said with the unit, such as 'about 4 liters'.",
       "ifNotYet": "Pour together, making a tally mark on paper for each full bottle, and count the marks at the end. Measure one container a day for a week, then ask again.",
       "standards": ["3.MD.A.2"],

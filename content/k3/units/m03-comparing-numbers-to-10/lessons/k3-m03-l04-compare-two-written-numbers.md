@@ -24,7 +24,7 @@ On a sheet of paper, write a huge 2 that fills half the page and a tiny 9 in the
 - **Warm-up:** Show the giant 2 and the tiny 9 and say, confidently, that 2 is greater because it's so big. Does your child agree, or do they argue?
 - **Ask, don't tell:** "Which tower do you think will be taller, 5 or 7? Why?" "How do you know 9 is greater than 6 when there aren't any blocks?" Then a mistake to catch: "Teddy says 6 is greater because it looks curly. Is Teddy right?"
 - **If your child is stuck:** Build both numbers as towers side by side: "Which tower has more?" Then put a finger on each number on the number line: "Which one is farther from 0?" Show them, then let them do the next one themselves.
-- **When they get it right:** "Prove it another way." Then try it somewhere new: "Which is greater, the 4 on this dice or the 6 on that one?"
+- **When they get it right:** "Prove it another way." Then try it somewhere new: "Which is greater, the 4 on this die or the 6 on that one?"
 - **Come back to it:** A day or two later, ask "You're 5 and your cousin is 8. Who is older?" Next week, flip two number cards at breakfast and ask whose is less.
 
 ## Day 1: Teach, step by step (about 15 minutes)

@@ -126,7 +126,7 @@ Write Teddy's steps for comparing 2/3 and 3/4: "1. Multiply the top and the bott
 
 1. "2/5 ___ 3/10" **Answer:** > (4/10 > 3/10)
 2. "5/6 ___ 2/3" **Answer:** > (5/6 > 4/6)
-3. "1/4 ___ 3/12" **Answer:** = (3/12 = 3/12)
+3. "3/5 ___ 6/10" **Answer:** = (6/10 = 6/10)
 4. "Two same-size garden boxes. One is 1/4 planted, the other 1/6. Which has more planted? Show the renamed fractions." **Answer:** The 1/4 box (3/12 > 2/12, so 1/4 > 1/6)
 
 **Mastery:** 3 of 4 correct with the renamed fractions written, including item 4. If not yet, play Foot Race for a few days and try again.

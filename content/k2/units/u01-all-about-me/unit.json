@@ -2,7 +2,7 @@
   "id": "k2-u01",
   "number": 1,
   "title": "All About Me",
-  "theme": "Me, my name, my body and my things: the first unit of K2",
+  "theme": "Me, my name, my body and my things: the first unit of Pre-K 4",
   "weeks": [1, 2, 3, 4],
   "lessons": [
     "k2-u01-l01",
@@ -133,7 +133,7 @@
     },
     {
       "id": "k2-u01-m1",
-      "prompt": "Lay out 7 letter cards in a row: m, s, m, a, m, t, s. Say: Tell me the name of each letter. Now count just the m's. Touch each one. So how many m's?\n\nYou need: letter cards m (3), s (2), a, t",
+      "prompt": "Write the letters m, s, m, a, m, t, s on 7 slips of paper and lay them in a row. Say: Tell me the name of each letter. Now count just the m's. Touch each one. So how many m's?\n\nYou need: 7 slips of paper with one letter on each: m, s, m, a, m, t, s",
       "lookFor": "Names the letters, touches each m once, and says \"three\" without counting again.",
       "ifNotYet": "Play Letter Grab one day and Touch and Count the next, then put them back together in a week.",
       "standards": ["RF.K.1.d", "K.CC.B.4.a", "K.CC.B.4.b"],
@@ -143,8 +143,8 @@
     },
     {
       "id": "k2-u01-m2",
-      "prompt": "Mix 5 picture cards: cat, hat, mat, bee, tree. Say: These pictures belong to two rhyme families. Put the ones that rhyme together. How many are in each family?\n\nYou need: picture cards cat, hat, mat, bee, tree",
-      "lookFor": "Makes the cat-hat-mat family and the bee-tree family, and counts 3 and 2.",
+      "prompt": "Mix 5 rhyme cards: cat, hat, bat, bee, tree. Say: These pictures belong to two rhyme families. Put the ones that rhyme together. How many are in each family?\n\nYou need: rhyme cards cat, hat, bat, bee, tree",
+      "lookFor": "Makes the cat-hat-bat family and the bee-tree family, and counts 3 and 2.",
       "ifNotYet": "Play Rhyme Basket with 2 choices, then sort-and-count with toys. Try the families again next week.",
       "standards": ["RF.K.2.a", "K.MD.B.3"],
       "milestone": "sorts picture cards into rhyme families and counts each family",
@@ -160,7 +160,7 @@
     "manipulatives/name-card.pdf",
     "manipulatives/handwriting-paper.pdf",
     "manipulatives/number-path.pdf",
-    "manipulatives/counters.pdf",
+    "manipulatives/race-board.pdf", "manipulatives/counters.pdf",
     "manipulatives/dot-cards.pdf",
     "manipulatives/sort-mats.pdf",
     "manipulatives/story-cards.pdf"

@@ -94,7 +94,7 @@ Blend three quick words in the sound boxes (hen, bed, jet), then play Egg Hunt (
 1. Trace and write e. Say /e/ each time. e e e e
 2. Picture: hen, 3 sound boxes (h-e-n)
 3. Picture: bed, 3 sound boxes (b-e-d)
-4. Circle the pictures with /e/ in the middle. (pictures: net, pig, jet, cup, leg)
+4. Circle the pictures with /e/ in the middle. (pictures: net, pig, jet, cup, leg) Answer: net, jet, leg.
 5. Read the word. Draw a line to its picture. (left: pen, web, ten; right: ten (picture), pen (picture), web (picture))
 6. Your child reads "The hen is in a red bed." Read it. Draw it.
 
@@ -106,7 +106,7 @@ Blend three quick words in the sound boxes (hen, bed, jet), then play Egg Hunt (
 
 ## If your child is ready for more
 
-- Read made-up words: fep, zet, ved, mep. A reader can read a word your child has never seen.
+- Read made-up words: fep, zet, ved, mep. A reader can read a word they have never seen.
 - Your child builds a short e word with the tiles to stump you. Read it wrong once ("bid" for bed) and see if they catch you.
 - Read short phrases: a red hen, a wet net, a big jet.
 

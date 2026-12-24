@@ -11,7 +11,7 @@ Two new letters. K says /k/ (kite, key) and J says /j/ (jar, jet). K makes the s
 
 ## Why it matters
 
-Kindergarten asks children to name all the letters (RF.K.1d) and give each consonant's most common sound (RF.K.3a). K and J both hold their sound at the start of their names ("kay," "jay"), which makes them easier sounds to learn [Treiman et al. 1998], and teaching name and sound together is what helps [Piasta & Wagner 2010b]. Saying plainly that c and k can make the same sound now prevents confusion in K3, when your child starts spelling (cat with c, kid with k). Letter knowledge and sound knowledge together are what reading is built on [Ehri 2014; NELP 2008]. We keep it simple: no spelling rules yet, only "both can say /k/."
+Kindergarten asks children to name all the letters (RF.K.1d) and give each consonant's most common sound (RF.K.3a). K and J both hold their sound at the start of their names ("kay," "jay"), which makes them easier sounds to learn [Treiman et al. 1998], and teaching name and sound together is what helps [Piasta & Wagner 2010b]. Saying plainly that c and k can make the same sound now prevents confusion in Kindergarten, when your child starts spelling (cat with c, kid with k). Letter knowledge and sound knowledge together are what reading is built on [Ehri 2014; NELP 2008]. We keep it simple: no spelling rules yet, only "both can say /k/."
 
 ## Materials
 

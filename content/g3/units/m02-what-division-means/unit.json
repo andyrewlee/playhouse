@@ -20,8 +20,8 @@
     },
     {
       "id": "g3-m02-check-02",
-      "prompt": "Write 32 ÷ 8 = ?. Say: 'Write a multiplication with a missing factor that asks the same question. What is the answer?'",
-      "lookFor": "8 × ? = 32 (or ? × 8 = 32), and 32 ÷ 8 = 4 because 8 × 4 = 32.",
+      "prompt": "Write 24 ÷ 8 = ?. Say: 'Write a multiplication with a missing factor that asks the same question. What is the answer?'",
+      "lookFor": "8 × ? = 24 (or ? × 8 = 24), and 24 ÷ 8 = 3 because 8 × 3 = 24.",
       "ifNotYet": "Revisit g3-m02-l04. Play Hidden Rows for a week, writing the division and the multiplication under every array, then ask again on a new day.",
       "standards": ["3.OA.B.6"],
       "lessons": ["g3-m02-l04"]

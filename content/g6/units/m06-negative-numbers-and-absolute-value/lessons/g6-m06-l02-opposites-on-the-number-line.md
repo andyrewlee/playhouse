@@ -12,7 +12,7 @@ In the last lesson your child used signs to show direction. Now the number line 
 
 About 10 minutes.
 
-- Make a paper number line about 1 meter long from a strip of paper (tape two sheets end to end if you need to). Mark 0 in the middle with a bold line, then 1 to 10 to the right and −1 to −10 to the left, each 5 cm apart, using a ruler.
+- Make a paper number line about 1 meter long from a strip of paper (or tape four sheets of printer paper end to end, short sides together). Mark 0 in the middle with a bold line, then 1 to 10 to the right and −1 to −10 to the left, each 5 cm apart, using a ruler.
 - Find a small hand mirror or a compact mirror that can stand on its edge (lean it against a mug).
 - Have 2 coins, a pencil and paper.
 - Write on index cards: −6, −(−6), −(−(−2)), the opposite of −10, 2.5, −(−5).

@@ -136,7 +136,7 @@ Two players: the Planter and the Catcher. Together, lay a 3 or 4 card program th
 
 **You need:** 4 blocks in different colors, paper and crayons, a pot lid or pillow to slap
 
-Draw a tower plan on paper: blue on the bottom, red above it, yellow next to the red, green on top. Two players. On your turn, build the tower from the plan while the other player looks away, and put in one bug (yellow behind the red instead of next to it). The finder compares the tower with the plan, slaps the lid and says the fix with a position word: "Yellow goes next to the red, not behind!" Right fix: 1 point to the finder. Wrong guess: 1 point to the builder. First to 3 points wins.
+Draw a tower plan on paper: blue on the bottom, red above it, yellow next to the blue, green on top of the red. Two players. On your turn, build the tower from the plan while the other player looks away, and put in one bug (yellow behind the blue instead of next to it). The finder compares the tower with the plan, slaps the lid and says the fix with a position word: "Yellow goes next to the blue, not behind!" Right fix: 1 point to the finder. Wrong guess: 1 point to the builder. First to 3 points wins.
 
 ## Connect to life
 

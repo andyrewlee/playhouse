@@ -84,7 +84,7 @@ Ten minutes, the night before. Print the Meg the Red Hen mini-book, fold and sta
 
 ## Day 2: Practice
 
-Your child rereads the book (a third read) to you or a stuffed animal, then illustrates each page, looking back at the words to decide what to draw. Play Where Is Meg? Hide and Seek (below), then do the After Reading page. Keep the book in a "books I can read" basket all week.
+Your child rereads the book (a third read) to you or a stuffed animal, then illustrates each page, looking back at the words to decide what to draw. Read them the small gray "Draw" line in each box too, above all the one on page 9: someone is hiding behind a log. Play Where Is Meg? Hide and Seek (below), then do the After Reading page. Keep the book in a "books I can read" basket all week.
 
 ### Worksheet: Meg the Red Hen: After Reading
 
@@ -95,7 +95,7 @@ Your child rereads the book (a third read) to you or a stuffed animal, then illu
 1. Your child reads "Is Meg in the big tub?" Read it. Draw it.
 2. Your child reads "Mom got a bun for me!" Read it. Draw it.
 3. Read the word. Draw a line to the picture. (left: van, box, hut, hen; right: hut (picture), hen (picture), van (picture), box (picture))
-4. Where was Meg? Draw it.
+4. Where was Meg? Draw it. Answer: A drawing of Meg in the hut, sitting in the tan hat.
 5. Draw your favorite part of the story.
 
 ## If your child needs more support

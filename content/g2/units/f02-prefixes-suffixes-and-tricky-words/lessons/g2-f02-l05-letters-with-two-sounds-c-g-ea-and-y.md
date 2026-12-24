@@ -53,7 +53,7 @@ About 10 minutes.
 
 **Say:** "G works like c most of the time. Girl has an i after the g. Read it with /j/. Jirl. Is that a word? What should you do?"
 
-**Your child:** "Try the other sound. Girl!" Say, "That's called flexing. The clue tells you which sound to try first, and your ear checks it." Try gift and get the same way.
+**Your child:** "Try the other sound. Girl!" Say, "That's called flexing. The clue tells you which sound to try first, and your ear checks it." Try gift the same way. Get is sneaky, because jet is a word too. Say, "I jet a gift. Does that make sense?" There the sentence decides.
 
 ### Step 4. Flip: two ways to read ea (4 min)
 
@@ -107,9 +107,9 @@ The app game asks your child to sort soft and hard sounds. Before each tap, have
 
 ### The rule-following robot (6 min)
 
-**You need:** paper and a pencil, word cards: city, cat, gem, gum, girl, get, gift, cent
+**You need:** paper and a pencil, word cards: city, cat, gem, gum, girl, gift, cent
 
-Your child writes the robot's rule: "If c or g comes before e, i or y, say the soft sound. If not, say the hard sound." You play the robot and read each card using only the rule. It reads city, cat, gem, gum and cent just right. Then it reads girl as "jirl", get as "jet" and gift as "jift". Your child gives the robot the backup plan from Step 3: "If the word you read isn't a real word, try the other sound."
+Your child writes the robot's rule: "If c or g comes before e, i or y, say the soft sound. If not, say the hard sound." You play the robot and read each card using only the rule. It reads city, cat, gem, gum and cent just right. Then it reads girl as "jirl" and gift as "jift". Your child gives the robot the backup plan from Step 3: "If the word you read isn't a real word, try the other sound."
 
 > **Say:** "Beep. My rule says g before i is soft, so this word is jirl. I followed the rule. Am I right? What should I do when the rule gives me a word that isn't real?"
 

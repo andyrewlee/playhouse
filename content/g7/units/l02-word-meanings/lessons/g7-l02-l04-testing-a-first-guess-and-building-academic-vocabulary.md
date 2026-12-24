@@ -58,7 +58,7 @@ By the early 1940s, the rains had returned, and the dust storms faded. Ultimatel
 
 ### Step 2. Blow: a tabletop dust storm (5 min)
 
-**Do:** Outside or over the sink, each of you takes a straw. Your child blows across the bare plate, then across the covered plate, with the same breath.
+**Do:** Outside or over the sink, each of you takes a straw. Your child blows across the bare plate, then across the covered plate, with the same breath. Blow away from each other's faces, and don't breathe in through the straw.
 
 **Say:** "Which plate lost its dirt? What was the lettuce doing for the dirt underneath?"
 
@@ -136,7 +136,7 @@ In the app game (about 9 minutes), the testing screens work like Step 5: your ch
 
 **You need:** the passage, paper and a pencil
 
-Your child tallies every word of four or more letters that appears at least twice in the passage. Then they clean the data in two steps: cross out words that carry little meaning (their, that, with), and merge families into one row (soil and soils, conservation and conserve). They circle the three highest rows.
+Your child tallies every word of four or more letters that appears at least twice in the last two paragraphs of the passage. Then they clean the data in two steps: cross out words that carry little meaning (that, this, with), and merge families into one row (farmers and farming, plowed and plowing). They circle the three highest rows.
 
 > **Say:** "Your raw tally and your cleaned tally gave different top words. Which list is more useful for choosing words to study? What would a computer counting words miss?"
 

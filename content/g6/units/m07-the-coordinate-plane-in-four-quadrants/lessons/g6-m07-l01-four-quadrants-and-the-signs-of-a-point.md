@@ -12,9 +12,9 @@ In grade 5 your child plotted points in the first quadrant only, where both numb
 
 About 15 minutes, mostly the tape.
 
-- Clear a patch of floor about 4 big steps across. Lay two strips of masking tape that cross at a right angle. Mark the crossing 0, then put small tape tabs one big step apart along each strip and write −3, −2, −1, 1, 2, 3 on them. Write "x" at the right end and "y" at the far end.
+- Clear a patch of floor about 3 meters across. Lay two strips of masking tape that cross at a right angle. Mark the crossing 0, then put small tape tabs one small step (about 40 cm) apart along each strip and write −3, −2, −1, 1, 2, 3 on them. Write "x" at the right end and "y" at the far end.
 - Write each of these points on its own index card: (3, 4), (−3, −4), (0, −4), (−3, 4), (0, 2), (−2.5, 0), (1/2, −2), (−2, 1), (1, −3), (−1, −2), (2, 3). Keep 8 blank cards for the game.
-- Graph paper with axes from −6 to 6 (a sheet for each of you), four colored pencils, a ruler, and four small toys or coins for each player.
+- Graph paper with axes from −6 to 6 (a sheet for each of you), four colored pencils, a ruler, and five small toys or coins for each player.
 
 ## Questions to ask
 
@@ -148,7 +148,7 @@ Start your child off with one line: "IF x > 0 AND y > 0 THEN say 'quadrant I'." 
 
 ### Floor Grid Walk (10 min)
 
-**You need:** the tape floor grid, the point cards plus 8 new ones you write together (put a few on an axis), four small toys or coins for each player
+**You need:** the tape floor grid, the point cards plus 8 new ones you write together (put a few on an axis), five small toys or coins for each player
 
 Shuffle the cards face down. On your turn, draw two cards, keep one, and call out where it lands before you step: "quadrant II" or "on the y-axis". Then walk it. If your call was right, leave one of your toys on that spot to claim that quadrant or that axis. The other card goes to the bottom of the pile. You can claim each quadrant only once. The first player to claim all four quadrants and one axis wins. The real choice is which card to keep: the one that fills a quadrant you still need, or the one your opponent is waiting for.
 

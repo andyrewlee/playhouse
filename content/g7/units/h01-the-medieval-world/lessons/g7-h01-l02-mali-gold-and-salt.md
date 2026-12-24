@@ -186,9 +186,9 @@ Clear away the map, beans and passage. Your child writes alone first; talk about
 
 ### Caravan (20 min)
 
-**You need:** 24 slips of paper, 20 beans, a die
+**You need:** 24 slips of paper, a die, paper to keep score
 
-Make 12 salt slips and 12 gold slips. One player trades from the desert and starts with 6 salt; the other trades from the goldfields and starts with 6 gold. The rest is a shared stock. Take turns. On your turn, roll the die: that is how many days until the next caravan. On 1 to 3, add one slip of your own kind to your pile from the stock. On 4 to 6, the caravan is late, and you add nothing. Then offer a trade: say how many of yours for how many of theirs. The other player may accept, refuse, or make one counteroffer. After 8 turns each, score. Your own kind of slip is worth 1 bean, the other kind is worth 3, but only up to your sixth. After that each is worth nothing, because nobody needs a seventh. Most beans wins. When do you push for a better price, and when do you take what you can get?
+Make 12 salt slips and 12 gold slips. One player trades from the desert and starts with 6 salt; the other trades from the goldfields and starts with 6 gold. The rest is a shared stock. Take turns. On your turn, roll the die: that is how many days until the next caravan. On 1 to 3, add one slip of your own kind to your pile from the stock. On 4 to 6, the caravan is late, and you add nothing. Then offer a trade: say how many of yours for how many of theirs. The other player may accept, refuse, or make one counteroffer. After 8 turns each, score. Each slip of your own kind is worth 1 point. Each of the other kind is worth 3, but only up to your sixth. After that each is worth nothing, because nobody needs a seventh. Most points wins. When do you push for a better price, and when do you take what you can get?
 
 ### Price Detective (10 min)
 

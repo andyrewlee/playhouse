@@ -227,12 +227,12 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 1. Stick foam letters o, p, t, h and m on the tub wall.
 2. Your child builds 'pot' and reads it.
 3. Say: 'Change pot to hot. Which letter needs to change?' Your child swaps the first letter.
-4. Keep changing: hot, top, mop, hop. Your child reads each new word.
+4. Keep changing one letter at a time: hot, hop, top, mop. Your child reads each new word.
 5. Then your child makes a chain for you: they change one letter, and you read it, sometimes wrongly, so they can fix you.
 
 **What your child learns:** They build and read short o words. (RF.K.3b)
 
-**Words your child reads themselves:** pot, hot, top, mop, hop
+**Words your child reads themselves:** pot, hot, hop, top, mop
 
 **Make it easier:** Use only 4 letters (o, p, t, h).
 

@@ -5,13 +5,13 @@ Child's name: ______________________   Date: ____________   Done in one sitting?
 
 ## Unit check: What this is for
 
-R05 taught informative writing and early research: naming a topic and telling facts about it, doing a shared research project, remembering and gathering information, writing an all-about book, and presenting what your child learned. This check uses them all-about book from the unit plus a short new task.
+R05 taught informative writing and early research: naming a topic and telling facts about it, doing a shared research project, remembering and gathering information, writing an all-about book, and presenting what your child learned. This check uses the all-about book from the unit plus a short new task.
 
 This check covers: **W.K.2** (Use drawing, dictating and writing to compose informative/explanatory texts that name the topic and supply some information about it.), **SL.K.4** (Describe familiar people, places, things and events and, with prompting and support, provide additional detail.), **W.K.7** (Participate in shared research and writing projects.), **RI.K.1** (With prompting and support, ask and answer questions about key details in a text.), **W.K.8** (With guidance and support, recall information from experiences or gather information from provided sources to answer a question.), **L.K.2c** (Write a letter or letters for most consonant and short-vowel sounds.), **SL.K.5** (Add drawings or other visual displays to descriptions as desired to provide additional detail.), **SL.K.6** (Speak audibly and express thoughts, feelings and ideas clearly.).
 
 ## Unit check: How to run it
 
-- Have your child all-about book from lesson k3-r05-l04 nearby. If they didn't finish one, they can make a one-page version today.
+- Have your child's all-about book from lesson k3-r05-l04 nearby. If they didn't finish one, they can make a one-page version today.
 - Your child is the 'expert' on today's show. You are the curious interviewer.
 - Pick a time when your child is rested and fed, such as mid-morning. Sit side by side, not across a table, so it feels like playing together.
 - Call it a game, never a test. Say: 'I want to see all the things you've learned. Let's play!'
@@ -266,7 +266,7 @@ Tick the score as you go.
 
 **W.K.2** (Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%).)
 - Revisit: k3-r05-l01, k3-r05-l04
-- All-about page (k3-pr-writing-frames): your child picks a topic they know (their cat, the park) and draw and label one fact.
+- All-about page (k3-pr-writing-frames): your child picks a topic they know (their cat, the park) and draws and labels one fact.
 - Teach-me game: your child tells you three things about a topic and you write them down.
 - Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.
 

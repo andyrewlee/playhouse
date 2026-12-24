@@ -143,7 +143,7 @@ Each player secretly writes three story cards with numbers within 100: one about
 
 **You need:** paper, a pencil, a ruler
 
-Your child plans a pretend party for 8 guests and writes one equation for each job: chairs in 2 equal rows (2 × ? = 8), a 40-inch streamer cut into 8 equal pieces (40 ÷ 8 = ?), cupcakes in a tray of 4 rows of 6 (4 × 6 = ?). They draw each one, solve it and write the answer with its unit on a party checklist. Then change the guest list to 6 and redo the jobs.
+Your child plans a pretend party for 8 guests and writes one equation for each job: chairs in 2 equal rows (2 × ? = 8), a 48-inch streamer cut into 8 equal pieces, one for each guest (48 ÷ 8 = ?), cupcakes in a tray of 4 rows of 6 (4 × 6 = ?). They draw each one, solve it and write the answer with its unit on a party checklist. Then change the guest list to 6 and redo the jobs.
 
 ## Connect to life
 

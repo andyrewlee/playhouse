@@ -53,7 +53,7 @@ About 15 minutes, most of it drawing the big grid.
 
 **Say:** "Halfway between two columns, at x = 1 1/2, how tall should a column be?"
 
-**Your child:** "3 coins." They build it and it fits under the ruler. If they say "2 1/2", have them build 2 and 3 and see which reaches the ruler.
+**Your child:** "3 coins." They slide the columns at 1 and 2 out of the way (a coin is wider than the gap), build it, and it fits under the ruler. If they say "2 1/2", have them build 2 and 3 and see which reaches the ruler.
 
 **Do:** Copy the picture onto grid paper: dots, then a ruled line from (0, 0). Ask "At x = 1, what is y? What does it mean?" (2 cups of water per cup of rice, the unit rate.)
 

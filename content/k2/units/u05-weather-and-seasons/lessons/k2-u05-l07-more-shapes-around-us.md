@@ -41,7 +41,7 @@ Kindergarten asks children to name shapes "regardless of their orientations or o
 **Say:** "6 sides, 6 corners. A shape with 6 sides and 6 corners is a hexagon. Just like the pencil end!"
 **Do:** Pull an oval. Hold it next to the circle card and the egg. **Say:** "No straight sides and no corners, like a circle. But it's stretched long, like this egg. It's an oval."
 **Do:** Pull a rhombus. Count: "1, 2, 3, 4 sides. 4 corners. All 4 sides the same length." **Say:** "What does it look like to you?"
-**Listen for:** "A square that fell over!" or "a kite!" **Say:** "Yes! It's a rhombus. Some people call it a diamond. Lots of kites are this shape."
+**Listen for:** "A square that fell over!" or "a kite!" **Say:** "Yes! It's a rhombus. Some people call it a diamond. Some kites are this shape."
 
 ### We do: together (4 min)
 **Do:** Take turns pulling cards from the bag. The puller counts the sides out loud, and the other player says the name.

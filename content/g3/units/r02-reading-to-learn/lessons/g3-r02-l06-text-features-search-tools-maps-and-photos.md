@@ -14,7 +14,7 @@ About 20 minutes, most of it drawing.
 
 - Copy the web page onto two sheets of paper drawn like a computer screen: a search box and menu across the top, the three headings with their parts, and the Fast Facts sidebar in a box down the right side. Write bold words darker and each hyperlink (and milkweed) underlined in blue.
 - Draw the map on its own sheet, as described below the page. Where the page says Photo, sketch it in a box or write the description, with the caption under it.
-- Find a cookbook, a field guide or any thick nonfiction book with headings and an index.
+- Find a cookbook, a field guide or any thick nonfiction book with headings and an index. Pick one fact in it for your child to hunt for, such as how long to bake banana bread, and use that in the warm-up.
 - Write 10 question cards for Feature Dash (see Hands-on activities). Have sticky notes, an orange crayon and a timer ready.
 
 ## Questions to ask

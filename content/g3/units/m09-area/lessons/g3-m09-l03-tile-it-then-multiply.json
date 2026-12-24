@@ -32,16 +32,16 @@
   "checks": [
     {
       "id": "g3-m09-l03-c1",
-      "prompt": "Draw a rectangle 4 squares by 6 squares on grid paper. Say: 'Find the area by counting. Then find it with a times fact. Are they the same?'",
-      "lookFor": "24 square units both ways, with 4 × 6 = 24 and 'there are 4 rows of 6 squares'.",
-      "ifNotYet": "Color the rows in two colors, one row at a time, and count each row out loud: '6, 12, 18, 24.' Ask 'How many rows? How many in each row? What times fact is that?' Do one rectangle a day for a week.",
+      "prompt": "Draw a rectangle 5 squares by 6 squares on grid paper. Say: 'Find the area by counting. Then find it with a times fact. Are they the same?'",
+      "lookFor": "30 square units both ways, with 5 × 6 = 30 and 'there are 5 rows of 6 squares'.",
+      "ifNotYet": "Color the rows in two colors, one row at a time, and count each row out loud: '6, 12, 18, 24, 30.' Ask 'How many rows? How many in each row? What times fact is that?' Do one rectangle a day for a week.",
       "standards": ["3.MD.C.7.a"],
       "milestone": "2 of 3 checks right on one day."
     },
     {
       "id": "g3-m09-l03-c2",
-      "prompt": "Give your child the index card and a ruler. Say: 'Measure the sides. Use them to find the area without tiling. Then tile it to check.'",
-      "lookFor": "Sides of 3 inches and 5 inches, 3 × 5 = 15 square inches, and 15 tiles when checked.",
+      "prompt": "Cut a piece of paper 4 inches by 5 inches. Give it to your child with a ruler and the paper squares, and don't say the sizes. Say: 'Measure the sides. Use them to find the area without tiling. Then tile it to check.'",
+      "lookFor": "Sides of 4 inches and 5 inches, 4 × 5 = 20 square inches, and 20 tiles when checked.",
       "ifNotYet": "Lay one row of tiles along the long side first: 'How many in this row? How many inches is this side?' Then one column along the short side. Measure and tile one small rectangle a day for a week.",
       "standards": ["3.MD.C.7.a"],
       "milestone": "2 of 3 checks right on one day."
@@ -69,7 +69,7 @@
           {"type": "equation", "expression": "___ × ___ = ___ square units", "text": "A square 6 units by 6 units", "visual": {"kind": "grid", "rows": 6, "cols": 10, "cell": 0.2}},
           {"type": "equation", "expression": "___ × ___ = ___ square units", "text": "Amara's sheet of square stickers, 4 rows of 7", "visual": {"kind": "grid", "rows": 4, "cols": 10, "cell": 0.2}},
           {"type": "equation", "expression": "___ × ___ = ___ square units", "text": "Dmitri's patio of square stones, 3 rows of 9", "visual": {"kind": "grid", "rows": 3, "cols": 10, "cell": 0.2}},
-          {"type": "problem", "text": "Teddy counted the squares in a 4 by 6 rectangle and got 23. What went wrong? What is the area?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Teddy counted the squares in a 4 by 8 rectangle and got 31. What went wrong? What is the area?", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Measure the sides of the index card in centimeters. Are they whole numbers of centimeters? Could whole square centimeters tile it exactly, with nothing left over?", "answer": "lines", "lines": 2}
         ]
       }
@@ -95,17 +95,14 @@
       },
       {
         "type": "equation",
-        "say": "A rectangle has sides of 4 units and 6 units. Tile it with 4 rows of 6. What is its area in square units?",
+        "say": "A rectangle has sides of 4 units and 9 units. Tile it with 4 rows of 9. What is its area in square units?",
         "a": 4,
-        "b": 6,
+        "b": 9,
         "op": "×",
-        "options": [10, 20, 24],
-        "answer": 24,
+        "options": [13, 27, 36],
+        "answer": 36,
         "picture": "block",
-        "hints": [
-          "How many rows of squares are there? How many squares are in each row?",
-          "Skip count by 6s, once for each row."
-        ]
+        "hints": ["How many rows of squares are there? How many squares are in each row?", "Skip count by 9s, once for each row."]
       },
       {
         "type": "choose",

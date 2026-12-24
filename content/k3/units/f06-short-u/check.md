@@ -12,7 +12,7 @@ This check covers: **RF.K.3b** (Associate the long and short sounds with the com
 ## Unit check: How to run it
 
 - Hide paper 'bugs' with a part number on each; your child finds a bug to start each part. They read only short a, i, o, u words and the sight words taught so far.
-- If your child fades, stop after part 5 and do the rest the next day.
+- If your child fades, stop where you are in the play order and do the rest the next day.
 - Pick a time when your child is rested and fed, such as mid-morning. Sit side by side, not across a table, so it feels like playing together.
 - Call it a game, never a test. Say: 'I want to see all the things you've learned. Let's play!'
 - Read your lines in the 'Say' parts in your own natural voice. You can repeat any question once.
@@ -52,7 +52,6 @@ Tick the score as you go.
 - *Your child reads (show them these words):* **bug sun cup**
 - *Your child:* Reads each word by blending its sounds.
 - *Answer:* bug, sun, cup.
-- *App option:* a `read-word` activity ('Read the word. Tap its picture.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Reads all 3, blending on their own (saying the sounds first is fine).
   - ☐ **1**: Reads 2 of 3, or needs one 'say the sounds' hint.
@@ -63,7 +62,6 @@ Tick the score as you go.
 - *Your child reads (show them these words):* **tub nut run**
 - *Your child:* Reads each word by blending its sounds.
 - *Answer:* tub, nut, run.
-- *App option:* a `read-word` activity ('Read the word. Tap its picture.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Reads all 3, blending on their own (saying the sounds first is fine).
   - ☐ **1**: Reads 2 of 3, or needs one 'say the sounds' hint.
@@ -84,7 +82,6 @@ Tick the score as you go.
 - *You need:* sound boxes
 - *Your child:* Segments.
 - *Answer:* /b/ /u/ /s/.
-- *App option:* a `blend-word` activity ('Listen. Tap the picture.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **1**: All 3 in order.
   - ☐ **0**: Not yet, or only with your help.
@@ -130,7 +127,6 @@ Tick the score as you go.
 - *You need:* sight word cards
 - *Your child:* Finds the sight word you say.
 - *Answer:* said.
-- *App option:* a `sight-word` activity ('Tap the word said.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **1**: Points to 'said' right away.
   - ☐ **0**: Not yet, or only with your help.
@@ -163,7 +159,6 @@ Tick the score as you go.
 - *You need:* sound boxes, paper and pencil
 - *Your child:* Spells bug by sounds.
 - *Answer:* bug. A sensible sound spelling (such as k for c) earns 1.
-- *App option:* a `build-word` activity ('Build the word bug.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Writes bug correctly.
   - ☐ **1**: Writes 2 of the 3 sounds, or a sensible sound spelling (k for c).
@@ -173,7 +168,6 @@ Tick the score as you go.
 - *You need:* sound boxes, paper and pencil
 - *Your child:* Spells run by sounds.
 - *Answer:* run. A sensible sound spelling (such as k for c) earns 1.
-- *App option:* a `build-word` activity ('Build the word run.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Writes run correctly.
   - ☐ **1**: Writes 2 of the 3 sounds, or a sensible sound spelling (k for c).
@@ -218,7 +212,6 @@ Tick the score as you go.
 - *Your child reads (show them these words):* **Bud said, I have a pup.**
 - *Your child:* Reads and answers.
 - *Answer:* Reads it; 'a pup'.
-- *App option:* a `read-book` activity ('Read the book.'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Reads it and answers.
   - ☐ **1**: Needs hints, or misses the question.
@@ -327,7 +320,7 @@ Tick the score as you go.
 **RF.K.3d** (Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%).)
 - Revisit: k3-f06-l02, k3-f04-l02, k3-f05-l02
 - Word pairs: build cap, then change one tile to make cup; 'What letter changed? What sound?'
-- Sort word cards (k3-pr-word-cards) that differ by one letter (pin, pan, pen).
+- Sort word cards (k3-pr-word-cards) that differ by one letter (cut, cat, cot).
 - Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.
 
 **RF.K.3c** (Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%).)

@@ -143,7 +143,7 @@ First, measure how much each cup or mug holds by filling it from the measuring c
 
 **You need:** the 4:00 to 7:00 time line strip, a coin or button for each player, 8 index cards
 
-Write one after-school job on each card with how long it takes: soccer 1 hr 15 min, piano 30 min, homework 45 min, dinner 30 min, bath 15 min, a movie 1 hr 30 min, walking the dog 15 min, a board game 1 hr. Shuffle. Both tokens start at 4:00. On your turn, flip a card and either take it, jumping your token that far and saying the new time, or pass. You can't go past 7:00. If the cards run out, shuffle the passed ones and keep going. The first player to land exactly on 7:00 wins.
+Write one after-school job on each card with how long it takes: soccer 1 hr 15 min, piano 30 min, homework 45 min, dinner 30 min, bath 15 min, a movie 1 hr 30 min, walking the dog 15 min, a board game 1 hr. Shuffle. Both tokens start at 4:00. On your turn, flip a card and either take it, jumping your token that far and saying the new time, or pass. You can't go past 7:00. If the cards run out, shuffle all 8 and keep going. The first player to land exactly on 7:00 wins.
 
 ## Connect to life
 

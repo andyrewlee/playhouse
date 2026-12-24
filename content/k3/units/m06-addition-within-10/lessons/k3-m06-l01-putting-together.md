@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Before your child sits down, put 3 buttons (or coins) in your left pocket and 2 in your right. Set out two paper lunch bags or clean socks as them "pockets", a baking tray to spill onto, about 10 toys of two kinds (cars and blocks), the ten frame mat, 10 two-color counters, a pencil and paper.
+Before your child sits down, put 3 buttons (or coins) in your left pocket and 2 in your right. Set out two paper lunch bags or clean socks as the "pockets", a baking tray to spill onto, about 10 toys of two kinds (cars and blocks), the ten frame mat, 10 two-color counters, a pencil and paper.
 
 ## Questions to ask
 
@@ -37,7 +37,7 @@ Before your child sits down, put 3 buttons (or coins) in your left pocket and 2 
 
 > **Say:** "This pocket has 3 buttons. That pocket has 2. How many buttons am I carrying in all? Guess first."
 
-**Your child says or does:** A guess. Many children say "2", the last number they heard. Write them guess down without comment: "We'll check."
+**Your child says or does:** A guess. Many children say "2", the last number they heard. Write their guess down without comment: "We'll check."
 
 ### Step 2. Spill: empty both pockets (3 min)
 
@@ -45,7 +45,7 @@ Before your child sits down, put 3 buttons (or coins) in your left pocket and 2 
 
 > **Say:** "3 here, 2 there. Now I push them together. Did any new buttons come? Did any fall on the floor? Count them all."
 
-**Your child says or does:** "1, 2, 3, 4, 5. Five!" Check them guess together, then say the sentence slowly with them: "3 and 2 make 5." If they counted a button twice, line them up and count again, sliding each one aside.
+**Your child says or does:** "1, 2, 3, 4, 5. Five!" Check their guess together, then say the sentence slowly with them: "3 and 2 make 5." If they counted a button twice, line them up and count again, sliding each one aside.
 
 ### Step 3. Fill: your child packs two pockets (4 min)
 
@@ -144,7 +144,7 @@ Pack 5 cars in one bag and 4 blocks in the other. Your child shows the same stor
 
 **You need:** a bowl of dry pasta or dried beans, two napkins for each player, number cards 1, 2 and 3
 
-Two players. On your turn, grab one small handful of pasta, drop it on your first napkin and count it out loud. Now you choose: stop, or pick one of the number cards and put exactly that many pieces on your second napkin. Push the two piles together and count all. The player closest to 7 without going over gets a point; a tie gives both a point. First to 3 points wins. The choice is the fun part: with 5 in your cup, is a 1 or a 2 safer?
+Two players. On your turn, take a pinch of pasta, 6 pieces at most, drop it on your first napkin and count it out loud. Now you choose: stop, or pick one of the number cards and put exactly that many pieces on your second napkin. Push the two piles together and count all. The player closest to 7 without going over gets a point; a tie gives both a point. First to 3 points wins. The choice is the fun part: with 5 on your napkin, is a 1 or a 2 safer?
 
 ### Robot Adds, You Check (4 min)
 

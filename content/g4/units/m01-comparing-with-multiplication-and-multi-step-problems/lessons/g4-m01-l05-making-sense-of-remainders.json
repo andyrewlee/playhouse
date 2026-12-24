@@ -28,25 +28,25 @@
   "checks": [
     {
       "id": "g4-m01-l05-c1",
-      "prompt": "Say: '29 kids are going on a trip. Each van holds 6 kids. How many vans are needed? Why?'",
-      "lookFor": "5 vans. Your child finds 29 ÷ 6 = 4 R5 and says the 5 extra kids need a van too, so they round up.",
-      "ifNotYet": "Act it out with 29 beans and cups that hold 6. Ask 'Can the 5 kids stay home?' Do one round-up story with beans each day for a week.",
+      "prompt": "Say: '37 people want to cross a lake. Each boat holds 7 people. How many boats are needed? Why?'",
+      "lookFor": "6 boats. Your child finds 37 ÷ 7 = 5 R2 and says the 2 extra people need a boat too, so they round up.",
+      "ifNotYet": "Act it out with 37 beans and cups that hold 7. Ask 'Can the 2 people stay behind?' Do one round-up story with beans each day for a week.",
       "standards": ["4.OA.A.3"],
       "milestone": "3 of 3 checks right on one day."
     },
     {
       "id": "g4-m01-l05-c2",
-      "prompt": "Say: 'You have 50 inches of ribbon. Each bow takes 8 inches. How many bows can you make? How much ribbon is left over?'",
-      "lookFor": "6 bows, with 2 inches left over. 50 ÷ 8 = 6 R2, and the 2 inches can't make another bow.",
-      "ifNotYet": "Mark a strip of paper in 8-inch pieces with a ruler and count the pieces. Ask 'Is the last piece long enough for a bow?' Do one drop-the-remainder story a day for a week.",
+      "prompt": "Say: 'You have 60 inches of string. Each bracelet takes 8 inches. How many bracelets can you make? How much string is left over?'",
+      "lookFor": "7 bracelets, with 4 inches left over. 60 ÷ 8 = 7 R4, and the 4 inches can't make another bracelet.",
+      "ifNotYet": "Mark a strip of paper in 8-inch pieces with a ruler and count the pieces. Ask 'Is the last piece long enough for a bracelet?' Do one drop-the-remainder story a day for a week.",
       "standards": ["4.OA.A.3"],
       "milestone": "3 of 3 checks right on one day."
     },
     {
       "id": "g4-m01-l05-c3",
-      "prompt": "Say: 'Dad puts 45 cookies in bags of 6. He eats the cookies that don't fill a bag. How many cookies does Dad eat?'",
-      "lookFor": "3 cookies. 45 ÷ 6 = 7 R3, and the question asks about the leftovers, so the remainder is the answer.",
-      "ifNotYet": "Act it out with 45 beans. Point to the leftovers: 'Which beans is the question asking about?' Do one leftover story a day for a week.",
+      "prompt": "Say: 'Dad puts 41 rolls in bags of 9. He eats the rolls that don't fill a bag. How many rolls does Dad eat?'",
+      "lookFor": "5 rolls. 41 ÷ 9 = 4 R5, and the question asks about the leftovers, so the remainder is the answer.",
+      "ifNotYet": "Act it out with 41 beans. Point to the leftovers: 'Which beans is the question asking about?' Do one leftover story a day for a week.",
       "standards": ["4.OA.A.3"],
       "milestone": "3 of 3 checks right on one day."
     }

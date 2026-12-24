@@ -29,9 +29,9 @@
   "checks": [
     {
       "id": "g3-m06-l05-c1",
-      "prompt": "Show a number line from 0 to 1 split into fourths, labeled 1/4, 2/4 and 3/4. Say: 'What fraction goes at the same point as 1? Why?'",
-      "lookFor": "4/4, because four lengths of 1/4 from 0 land on 1, so 4/4 and 1 are the same point.",
-      "ifNotYet": "Hop a toy from 0, one fourth at a time, counting '1/4, 2/4, 3/4, 4/4'. 'Where did you land?' Do the same with thirds and sixths for a week, then ask again.",
+      "prompt": "Show a number line from 0 to 1 split into sixths, labeled 1/6 up to 5/6. Say: 'What fraction goes at the same point as 1? Why?'",
+      "lookFor": "6/6, because six lengths of 1/6 from 0 land on 1, so 6/6 and 1 are the same point.",
+      "ifNotYet": "Hop a toy from 0, one sixth at a time, counting '1/6, 2/6, 3/6' and on to 6/6. 'Where did you land?' Do the same with thirds and eighths for a week, then ask again.",
       "standards": ["3.NF.A.3.c"],
       "milestone": "All checks right on one day, with a model or number line as the reason."
     },
@@ -45,9 +45,9 @@
     },
     {
       "id": "g3-m06-l05-c3",
-      "prompt": "Show a number line from 0 to 2 split into fourths. Say: 'Start at 0 and mark off 8 lengths of 1/4. Where do you land? What whole number is that?'",
-      "lookFor": "8/4, at the point 2, so 8/4 = 2.",
-      "ifNotYet": "Hop the toy and say each fourth out loud, pausing at 4/4: 'This is 1.' Keep going to 8/4. Hop one fraction past 1 a day for a week, then ask again.",
+      "prompt": "Show a number line from 0 to 2 split into thirds. Say: 'Start at 0 and mark off 6 lengths of 1/3. Where do you land? What whole number is that?'",
+      "lookFor": "6/3, at the point 2, so 6/3 = 2.",
+      "ifNotYet": "Hop the toy and say each third out loud, pausing at 3/3: 'This is 1.' Keep going to 6/3. Hop one fraction past 1 a day for a week, then ask again.",
       "standards": ["3.NF.A.2.b", "3.NF.A.3.c"],
       "milestone": "All checks right on one day, with a model or number line as the reason."
     }
@@ -89,13 +89,10 @@
       },
       {
         "type": "choose",
-        "say": "On a number line, which number is at the same point as 4/4?",
-        "options": [{"text": "1"}, {"text": "4"}, {"text": "0"}],
+        "say": "On a number line, which number is at the same point as 8/8?",
+        "options": [{"text": "1"}, {"text": "8"}, {"text": "0"}],
         "answer": 0,
-        "hints": [
-          "Start at 0 and mark off four lengths of a fourth. Where do you land?",
-          "How many fourths fill the space from 0 to the next whole number?"
-        ]
+        "hints": ["Start at 0 and mark off eight lengths of an eighth. Where do you land?", "How many eighths fill the space from 0 to the next whole number?"]
       },
       {
         "type": "choose",
@@ -109,16 +106,13 @@
       },
       {
         "type": "equation",
-        "say": "Each whole has 4 fourths. How many fourths are in 3 wholes?",
-        "a": 3,
-        "b": 4,
+        "say": "Each whole has 3 thirds. How many thirds are in 4 wholes?",
+        "a": 4,
+        "b": 3,
         "op": "×",
-        "options": [7, 12, 16],
+        "options": [7, 12, 15],
         "answer": 12,
-        "hints": [
-          "How many fourths are in the first whole?",
-          "Count by 4s, once for each whole."
-        ]
+        "hints": ["How many thirds are in the first whole?", "Count by 3s, once for each whole."]
       },
       {
         "type": "choose",
@@ -132,16 +126,13 @@
       },
       {
         "type": "equation",
-        "say": "There are 12 fourths. Every 4 fourths make a whole. How many wholes is that?",
-        "a": 12,
-        "b": 4,
+        "say": "There are 10 halves. Every 2 halves make a whole. How many wholes is that?",
+        "a": 10,
+        "b": 2,
         "op": "÷",
-        "options": [3, 4, 8],
-        "answer": 3,
-        "hints": [
-          "Put the fourths into groups, with 4 fourths in each whole.",
-          "Count by 4s up to 12. How many groups did you make?"
-        ]
+        "options": [5, 8, 12],
+        "answer": 5,
+        "hints": ["Put the halves into groups, with 2 halves in each whole.", "Count by 2s up to 10. How many groups did you make?"]
       },
       {
         "type": "sort",

@@ -18,7 +18,7 @@ Conditionals, "if this happens, then do that," are one of the basic ideas in the
 - An umbrella and a mitten or glove
 - A basket and a box (or a **sort-mat**)
 - 3 or 4 pieces of fruit and 3 or 4 small toys
-- **picture-cards** of weather (sun, rain, snow) if you have them
+- 3 quick drawings of weather (sun, rain, snow), and boots and a sun hat, for Day 2
 - **counters** for counting each group
 - A stuffed animal to be Teddy
 
@@ -72,7 +72,7 @@ Conditionals, "if this happens, then do that," are one of the basic ideas in the
 ## Day 2: practice in a new format
 
 **If-Then around the house.**
-1. **Weather rules (4 min).** Show a weather picture card. They say the rule ("If it's snowy, then I wear boots") and runs to get the real item: boots, umbrella or sun hat.
+1. **Weather rules (4 min).** Show a weather drawing. They say the rule ("If it's snowy, then I wear boots") and run to get the real item: boots, umbrella or sun hat.
 2. **Laundry rule (4 min).** "If it's a sock, then it goes in the basket. If it's not a sock, then it goes in the box." Sort the clean laundry and count each group.
 3. **Two rules at once (4 min).** "If I clap once, then you jump. If I clap two times, then you sit." Swap roles, and let them try to catch you.
 

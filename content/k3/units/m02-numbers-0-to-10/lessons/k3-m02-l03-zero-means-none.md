@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Three minutes. Find a cookie jar or any jar with a lid, and put 3 crackers or cookies in it. Set out 4 small bowls, 4 small toys, number cards 0 to 5, the 0 to 10 number line, sticky notes and a pencil.
+Three minutes. Find a cookie jar or any jar with a lid, and put 3 crackers or cookies in it. Set out 4 small bowls, 6 small toys, number cards 0 to 5, the 0 to 10 number line, sticky notes and a pencil.
 
 ## Questions to ask
 
@@ -84,7 +84,7 @@ On day 2, play Empty or Not and Rocket Countdown (below), then the page. The app
 1. Trace, then write. Start at the top and curve around. 0 0 0 0
 2. Count the 0 cats and circle 0 (choices 0, 1, 2)
 3. Count the 3 apples and write 3
-4. Count the 0 fishes and write 0
+4. Count the 0 fish and write 0
 5. Count down. Write the missing number. 3, 2, 1, \_\_ (answer 0)
 6. Draw a fish bowl with 0 fish in it.
 
@@ -120,7 +120,7 @@ Put 0 or 1 toy in each bowl. Your child writes 0 or 1 below each, so the row rea
 |---|---|
 | Says zero isn't a number, or that you can't write "nothing". | Put the 0 card beside an empty bowl: "How many? None. The number for none is zero, and this is how we write it." |
 | Says "zero" when your child touches the first object. | Hold up the first one: "Is this nothing? It's one. The first one gets one." Count again together, sliding each toy as you go. |
-| Writes 0 as a small dot or a little letter o. | Lay your child 0 next to the 0 card: "Zero is tall, like an egg, as tall as the other numbers." Write a few big ones in salt. |
+| Writes 0 as a small dot or a little letter o. | Lay your child's 0 next to the 0 card: "Zero is tall, like an egg, as tall as the other numbers." Write a few big ones in salt. |
 
 ## Check for understanding
 

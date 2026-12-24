@@ -15,7 +15,7 @@ About 12 minutes.
 - Read The Coffee Can Garden and What the Gardener Knows yourself once. (5 min)
 - Print both in large type. (2 min)
 - Find one dry bean or seed from the kitchen for Step 1. (1 min)
-- Lay two four-foot pieces of string on the floor as overlapping circles, with cards that say Story only, Poem only and, in the overlap, Both. Have ten blank index cards and a pencil ready. (3 min)
+- Lay two pieces of string, each about eight feet long, on the floor as overlapping circles, with cards that say Story only, Poem only and, in the overlap, Both. Have twelve blank index cards and a pencil ready. (3 min)
 
 ## Questions to ask
 

@@ -71,14 +71,14 @@ About 10 minutes.
 
 ## Day 2: Practice
 
-Copy these onto paper. For each problem, your child writes a short plan first, then solves and answers in a sentence with units.
+Your child works the printed page. For each problem, they write a short plan first, then solve and answer in a sentence with units.
 
 1. A board 2 m long is cut into pieces 40 cm long. How many pieces?
 2. Tomás drinks 4 glasses of water, each 250 mL. How many liters is that?
 3. One batch of pancakes needs 1 1/2 cups of milk. You make 4 batches for a sleepover. How many quarts of milk do you need?
 4. Noor has 5 ft of ribbon. Each bookmark uses 8 inches. How many bookmarks can Noor make? How much ribbon is left?
 5. Three packages weigh 1.2 kg, 850 g and 0.45 kg. What is their total weight in grams?
-6. A trail is 4.5 km long. There is a sign every 500 m, with the last sign at the end. How many signs are there?
+6. A trail is 4.5 km long. There is a sign every 500 m, with the first sign 500 m from the start and the last sign at the end. How many signs are there?
 7. Hana walks 1.2 km to school and 1.2 km back home each day. How many kilometers does Hana walk in 5 school days? How many meters?
 8. A fish tank holds 10 gallons. A pitcher holds 2 quarts. How many pitchers fill the tank?
 9. A suitcase may weigh 50 lb at most. It weighs 47 lb 10 oz. How many more ounces can you pack?

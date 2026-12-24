@@ -16,7 +16,7 @@ About 10 minutes.
 - A paper plate, and a pencil to divide it into three parts.
 - A chart on paper: three rows, with a drawing of each snack at the start of its row and a line of same-size boxes after it. Leave room at the side for tally marks.
 - A crayon and a pencil.
-- For the game: a bowl with small things in three kinds, such as buttons, dried beans and pasta, about 15 of each.
+- For the game: a bowl with small things in three kinds, such as buttons, dried beans and pasta. Put in different amounts, such as 20 beans, 12 buttons and 8 pasta pieces.
 
 ## Questions to ask
 

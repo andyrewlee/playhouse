@@ -23,7 +23,7 @@ About 10 minutes.
 ## Questions to ask
 
 - **Warm-up:** "Both towns have a mean high of 70. Is it safe to pack the same suitcase for both?"
-- **Ask, don't tell:** "Our means came out close. Does that make us the same kind of thrower?" "How could one number tell how different your throws are from each other?" "Why does subtracting the shortest throw from the longest tell us anything about the other throws?" "What if your next throw goes backward over your shoulder? What will happen to the range?"
+- **Ask, don't tell:** "Our means came out close. Does that make us the same kind of thrower?" "How could one number tell how different your throws are from each other?" "Why does subtracting the shortest throw from the longest tell us anything about the other throws?" "What if you turn your back and throw over your shoulder? What will happen to the range?"
 - **If your child is stuck:** Put one finger on the leftmost coin and one on the rightmost coin of a single color. "How far apart are your fingers? Count by 5s along the line." Then write the subtraction under it: greatest minus least.
 - **When they get it right:** "Can a range be 0? What would those throws look like?" "Make two sets of throws with the same range but different means." "Why is one wild throw a problem for the range but not for the median?"
 - **Come back to it:** Two days later, ask "A class's test scores had a mean of 85 and a range of 5. What do you picture? What if the range was 50?" Next week, ask "What's the difference between a measure of center and a measure of variation?"
@@ -72,7 +72,7 @@ About 10 minutes.
 
 ### Step 5. Stretch: one wild throw (6 min)
 
-**Do:** Your child makes one more throw, backward over their shoulder, and adds it to their list (it usually lands short, around 40 to 60 inches).
+**Do:** Your child turns their back to the target, makes one more throw over their shoulder, and adds it to their list (it usually lands short, around 40 to 60 inches).
 
 **Say:** "Find your new range. Does that number describe how much your throws usually vary?"
 

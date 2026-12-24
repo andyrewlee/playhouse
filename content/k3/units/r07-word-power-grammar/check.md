@@ -5,7 +5,7 @@ Child's name: ______________________   Date: ____________   Done in one sitting?
 
 ## Unit check: What this is for
 
-R07 taught grammar through talk and play: naming words and action words, plurals with -s and -es, question words, position words, and speaking in complete sentences. It ended with printing big and small letters. These make your child speaking and writing clearer and prepare them for 1st grade grammar.
+R07 taught grammar through talk and play: naming words and action words, plurals with -s and -es, question words, position words, and speaking in complete sentences. It ended with printing big and small letters. These make your child's speaking and writing clearer and prepare them for 1st grade grammar.
 
 This check covers: **L.K.1b** (Use frequently occurring nouns and verbs.), **L.K.1c** (Form regular plural nouns orally by adding /s/ or /es/.), **L.K.4b** (Use the most frequently occurring inflections and affixes (-ed, -s, re-, un-, pre-, -ful, -less) as a clue to the meaning of an unknown word.), **L.K.1d** (Understand and use question words (who, what, where, when, why, how).), **SL.K.3** (Ask and answer questions to seek help, get information or clarify something not understood.), **L.K.1e** (Use the most frequently occurring prepositions (to, from, in, out, on, off, for, of, by, with).), **L.K.1f** (Produce and expand complete sentences in shared language activities.), **SL.K.6** (Speak audibly and express thoughts, feelings and ideas clearly.), **L.K.1a** (Print many upper- and lowercase letters.).
 
@@ -45,7 +45,6 @@ Tick the score as you go.
 - *You need:* noun and verb cards
 - *Your child:* Sorts nouns and verbs.
 - *Answer:* Things: dog, ball, apple. Actions: jump, run, swim.
-- *App option:* a `sort` activity ('Is it a thing or an action?'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: All 6.
   - ☐ **1**: 4 or 5.
@@ -148,7 +147,7 @@ Tick the score as you go.
   - ☐ **1**: 3.
   - ☐ **0**: 2 or fewer.
 
-**12.** Place the spoon by the cup, then give the teddy to your child from you. 'Where is the spoon? Who did the teddy come from?'
+**12.** Place the spoon by the cup, then hand the teddy to your child. 'Where is the spoon? Who did the teddy come from?'
 - *You need:* spoon, cup, teddy
 - *Your child:* Uses prepositions.
 - *Answer:* By (next to) the cup; from you.
@@ -211,8 +210,7 @@ Tick the score as you go.
 **18.** Say 6 small letters, one at a time: small b, small a, small y, small h, small e, small g. Your child writes each one on lined paper.
 - *You need:* primary writing paper, a pencil
 - *Your child:* Prints lowercase letters at the right size.
-- *Answer:* b a y h e g, each started at the top: b and h tall, a and e under the dashed line, y and g with tails below the bottom line.
-- *App option:* a `sort` activity ('Where does each small letter live? Tall, small or tail?'). You still score it yourself.
+- *Answer:* b a y h e g, each started at its top (only e starts in its middle, with the line across): b and h tall, a and e under the dashed line, y and g with tails below the bottom line.
 - *Score (tick one):*
   - ☐ **2**: 6 readable letters, each the right size.
   - ☐ **1**: 4 or 5 readable, or all readable with sizes mixed up.
@@ -234,11 +232,11 @@ Tick the score as you go.
 
 **M2.** 'Ask me a question that starts with when.' Answer it. 'Now tell me something you did today in a whole sentence.'
 - *Your child:* Asks a question with a question word, then speaks in a whole sentence.
-- *Answer:* A real when question; a complete sentence about your child's day.
+- *Answer:* A real when question; a complete sentence about their day.
 - *Watch for:* Is your child's question a real question, not a statement?
 - *Puts together:* L.K.1d and L.K.1f (from k3-r07-l03, k3-r07-l05)
 - *Score (tick one):*
-  - ☐ **2**: Asks a when question and tells about your child's day in a whole sentence.
+  - ☐ **2**: Asks a when question and tells about their day in a whole sentence.
   - ☐ **1**: Gets one of the two parts on their own, or both with one hint.
   - ☐ **0**: Not yet, even with a hint.
 

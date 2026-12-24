@@ -38,27 +38,27 @@
       {
         "title": "Little Duck's Walk",
         "skill_ids": ["rc-ask-answer-details", "rc-story-elements"],
-        "instruction_for_parent": "Cut and staple into a 4-page book with no words. On each page ask who and where, then expand your child's answer. On page 2 ask: How does Duck feel?",
+        "instruction_for_parent": "Cut out the 4 boxes and staple them into a book with no words. The small print under each box is the story for you to tell. On each page ask who and where, then expand your child's answer.",
         "layout": "sequence",
         "items": [
           {
-            "pictures": ["duck"],
-            "scene": "Duck swims in a round blue pond",
+            "pictures": ["duck", "water"],
+            "scene": "Duck swims in the water.",
             "task": "Who is this? Where is the duck?"
           },
           {
             "pictures": ["duck", "frog", "log"],
-            "scene": "Frog jumps off a log and splashes Duck; Duck has a mad face",
+            "scene": "Frog jumps off a log and splashes Duck. Make a mad face.",
             "task": "Who is with Duck? How does she feel?"
           },
           {
-            "pictures": ["owl", "tree", "duck"],
-            "scene": "Owl sits in a tree above Duck",
+            "pictures": ["owl", "tree"],
+            "scene": "Owl sits up in the tree.",
             "task": "Who is up high? Where is the owl?"
           },
           {
             "pictures": ["duck", "nest", "moon"],
-            "scene": "Duck sleeps in a nest under the moon",
+            "scene": "Duck sleeps in a nest under the moon.",
             "task": "Where does Duck sleep?"
           }
         ]
@@ -74,9 +74,14 @@
         "say": "This is Duck. Duck swims in the pond.",
         "praise": "You watched Duck swim.",
         "parentCard": "Ask: Who is this? Where is Duck?",
-        "show": {"picture": "duck"}
+        "show": {"picture": "duck-in-lake"}
       },
-      {"type": "show", "say": "Look.", "show": {"picture": "frog"}},
+      {
+        "type": "show",
+        "say": "Look! Somebody is on the log.",
+        "show": {"picture": "frog-on-log"},
+        "parentCard": "Ask: Who is it? Where is he?"
+      },
       {
         "type": "choose",
         "say": "Who is on the log?",
@@ -90,10 +95,15 @@
         "options": [{"picture": "frog"}, {"picture": "cat"}],
         "answer": 0
       },
-      {"type": "show", "say": "Where is the owl?", "show": {"picture": "owl"}},
+      {
+        "type": "show",
+        "say": "Look up high. Where is the owl?",
+        "show": {"picture": "owl-on-tree"},
+        "parentCard": "Let your child answer first. Pointing counts."
+      },
       {
         "type": "choose",
-        "say": "Tap the place.",
+        "say": "Where was the owl? Tap the place.",
         "hints": [
           "Hmm, let's look again.",
           "Look up high. Where is the owl?",
@@ -113,8 +123,8 @@
           "Duck sleeps in a nest. Can you say nest?"
         ],
         "praise": "You told where Duck sleeps.",
-        "parentCard": "Tap thumbs-up for any where answer, like nest or bed.",
-        "show": {"picture": "duck"}
+        "parentCard": "Any where answer counts, like nest or bed.",
+        "show": {"picture": "duck-in-nest"}
       },
       {
         "type": "choose",

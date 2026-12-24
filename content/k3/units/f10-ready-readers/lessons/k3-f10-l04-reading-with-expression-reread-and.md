@@ -33,7 +33,7 @@ Gather the Jake and the Kite mini-book and two or three of your child's favorite
 
 ### Step 1. Review sounds: robot or talking? (2 min)
 
-**Do:** Read page 2 of Jake and the Kite two ways. First like a robot: one flat word at a time, with stiff robot arms. Then smoothly, like you are telling your child's news.
+**Do:** Read page 2 of Jake and the Kite two ways. First like a robot: one flat word at a time, with stiff robot arms. Then smoothly, like you are telling someone good news.
 
 > **Say:** “'Jake... and... Bud... go... to... the... lake.' Now: 'Jake and Bud go to the lake!' Which one sounds like a real person? Which one was easier to understand?”
 
@@ -81,7 +81,7 @@ Gather the Jake and the Kite mini-book and two or three of your child's favorite
 
 ## Day 2: Practice
 
-On day 2, your child picks two favorite earlier mini-books and reads each one twice. For one, read together at the same time (choral reading). Play Voice Grab Bag (below), then record their reading a page on a phone and listen together for the smoothest part. Finish with the app and the practice page.
+On day 2, your child picks two favorite earlier mini-books and reads each one twice. For one, read together at the same time (choral reading). Play Voice Grab Bag (below), then record them reading a page on a phone and listen together for the smoothest part. Finish with the app and the practice page.
 
 ### Worksheet: Reread and Smooth
 

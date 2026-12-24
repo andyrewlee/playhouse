@@ -1,6 +1,6 @@
 # Unit 6 activities: People Who Help
 
-Hands-on games for Day 3 of each lesson, the review days in week 24, and any time you want more. Each one takes household things plus the K2 printables. Your child does the doing; you set up the goal, ask questions, and step back as your child succeeds (guided play) [Weisberg et al. 2016]. Stop while it's still fun.
+Hands-on games for Day 3 of each lesson, the review days in week 24, and any time you want more. Each one takes household things plus the Pre-K 4 printables. Your child does the doing; you set up the goal, ask questions, and step back as your child succeeds (guided play) [Weisberg et al. 2016]. Stop while it's still fun.
 
 | Activity | Skill | Lessons |
 |---|---|---|
@@ -109,7 +109,7 @@ Hands-on games for Day 3 of each lesson, the review days in week 24, and any tim
 
 **Make it harder:** The mover holds all 4 letter cards and has to hold up the right one, with no buzzing or tiptoeing as a hint.
 
-**Why it works:** Noticing how a sound feels in the throat helps children tell similar sounds apart and link them to the right letter [Ehri 2014], and being the caller makes your child pick the tricky words herself.
+**Why it works:** Noticing how a sound feels in the throat helps children tell similar sounds apart and link them to the right letter [Ehri 2014], and being the caller makes your child pick the tricky words.
 
 ## Make a Helper Book
 

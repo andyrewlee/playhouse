@@ -167,7 +167,7 @@ The compass map, the nail and the reading all go away first. Your child may draw
 ## Quick check
 
 1. "How could you find out where a hidden magnet is under this table, without looking?" **Answer:** Move a compass around and watch where the needle turns most
-2. "Name two ways to make an electromagnet stronger." **Answer:** More turns of wire, more current (another battery), or an iron core
+2. "Name two ways to make an electromagnet stronger." **Answer:** More turns of wire, more current (a fresher or bigger battery), or an iron core
 3. "Turn this into a question we can test: 'I wonder about distance and magnets.'" **Answer:** Such as "What happens to the number of clips if I put cards between the magnet and the clips?"
 4. "We got 7 clips once. Why isn't that enough?" **Answer:** One try could be luck; repeat it and see whether it stays about the same
 

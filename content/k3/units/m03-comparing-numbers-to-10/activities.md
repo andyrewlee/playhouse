@@ -177,7 +177,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 4. Say the sentence wrong and you stay put this turn.
 5. The first to cross the finish line wins. The choice: big number, or small number plus a bonus?
 
-**What your child learns:** They compare written numbers 1 to 10, say which is greater or less, and then acts out the amount. (K.CC.C.7)
+**What your child learns:** They compare written numbers 1 to 10, say which is greater or less, and then act out the amount. (K.CC.C.7)
 
 **Make it easier:** Use numbers 1 to 5 with a big gap between them (1 and 5).
 

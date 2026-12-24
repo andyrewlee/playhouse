@@ -131,7 +131,7 @@
       {
         "type": "done",
         "say": "You worked out the parentheses first every time. The same numbers can make different values when the grouping changes.",
-        "offscreen": "Roll three dice and write the numbers with + and ×. Where do the parentheses go to make the biggest value?"
+        "offscreen": "Roll a die three times and write the numbers with + and ×. Where do the parentheses go to make the biggest value?"
       }
     ]
   }

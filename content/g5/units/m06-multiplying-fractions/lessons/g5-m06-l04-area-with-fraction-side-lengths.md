@@ -145,7 +145,7 @@ The program: "1. Look in LENGTH and WIDTH. 2. Multiply them. 3. Put the answer i
 
 **You need:** grid paper, colored pencils, 3 dice
 
-Each player outlines a thick unit square 3 grid squares by 3. On your turn, roll 3 dice and pick 2 of them: one is the length in thirds and one is the width in thirds (a 4 means 4/3). Draw that rectangle next to your unit square, count the tiles, write the area in ninths and check by multiplying. The area closest to exactly 1 square unit, over or under, scores a point, and hitting 9/9 exactly scores 2. First to 5 wins. The choice: rolling 2, 4 and 5, do you take 2 and 4 (8/9) or 2 and 5 (10/9)? Then play with halves on a 2-by-2 unit square.
+Each player outlines a thick unit square 3 grid squares by 3. On your turn, roll 3 dice and pick 2 of them: one is the length in thirds and one is the width in thirds (a 4 means 4/3). Draw that rectangle next to your unit square, count the tiles, write the area in ninths and check by multiplying. The area closest to exactly 1 square unit, over or under, scores a point, and hitting 9/9 exactly scores 2. First to 5 wins. The choice: rolling 2, 3 and 5, do you take 2 and 3 (6/9) or 2 and 5 (10/9)? Then play with halves on a 2-by-2 unit square.
 
 ### Paper Rug Shop (6 min)
 

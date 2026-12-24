@@ -68,7 +68,7 @@ In Kindergarten, children count to 100 (K.CC.1) and count objects by saying one 
 - **Ask, don't tell:** Ask "What do you think will happen if I count a cracker twice?" and "Why do I move each one to the other plate?" Then let Counting Bear count 5 crackers fast, touching one twice, and shout "Six!" Ask "Is Counting Bear right? Show me how we can check."
 - **If your child is stuck:** "Let's move just one. Say one number. Now the next." Then count three together with your hand on theirs, and let your child do the fourth and fifth alone.
 - **When they get it right:** Ask "How do you know there are 8?" Then try it somewhere new: "How many spoons in the drawer? How many steps up to bed?"
-- **Come back to it:** Next day, at snack time, put out 7 grapes and ask "How many?" without saying "count carefully." A few days later, sing the counting song in the car and stop at 13 for your child to go on.
+- **Come back to it:** Next day, at snack time, put out 7 crackers and ask "How many?" without saying "count carefully." A few days later, sing the counting song in the car and stop at 13 for your child to go on.
 
 ## Day 2: practice in a new format
 

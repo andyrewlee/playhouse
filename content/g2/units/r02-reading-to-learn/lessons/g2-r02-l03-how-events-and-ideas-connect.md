@@ -43,7 +43,7 @@ The water runs into rivers, lakes and oceans, or soaks into the ground. Then the
 
 In 1860, there were no telephones, and mail could take weeks to cross the United States by stagecoach. People in California wanted news from the East faster, so a company started the Pony Express.
 
-Riders carried the mail on fast horses from Missouri to California, about 1,900 miles. Every 10 to 15 miles, a rider stopped at a station, jumped onto a fresh horse and raced on. Riders took turns, so the mail kept moving day and night. As a result, a letter could cross the country in about ten days.
+Riders carried the mail on fast horses from Missouri to California, about 1,900 miles. Every 10 to 15 miles, a rider stopped at a station, jumped onto a fresh horse and raced on. Riders took turns, so the mail kept moving day and night. As a result, a letter could get from Missouri to California in about ten days.
 
 Then, in 1861, workers finished a telegraph line across the country. A telegraph sent messages along a wire as clicks of electricity, in minutes instead of days. Because the telegraph was so much faster, people stopped needing the Pony Express. It closed after only about a year and a half.
 
@@ -51,11 +51,11 @@ Then, in 1861, workers finished a telegraph line across the country. A telegraph
 
 ### Step 1. Puzzle: the sweaty glass (3 min)
 
-**Do:** Point to the drops on the outside of the glass. Ask the warm-up questions and let your child feel the dry towel under the glass.
+**Do:** Point to the drops on the outside of the glass. Ask the warm-up questions. Your child wipes one spot dry with a finger and watches it for a minute.
 
-**Say:** "The towel's dry, so it didn't leak. Hold on to your guess. The text has the answer."
+**Say:** "The drops come back, and there's no hole in the glass. Hold on to your guess. The text has the answer."
 
-**Your child:** Very often "It leaked through" or "the ice melted out". Say "Let's test that. Is the water inside cold or colored? Is the outside cold or colored?" Leave it open.
+**Your child:** Very often "It leaked through" or "the ice melted out". Say "The ice is inside and the drops are outside. How could they get through glass?" Leave it open.
 
 ### Step 2. Read: a card for each step (4 min)
 
@@ -156,7 +156,7 @@ Your child writes "Repeat forever:" on the paper and lays the five cards under i
 
 1. "What does the sun do to start the water cycle?" **Answer:** It warms water, and some evaporates into water vapor.
 2. "How is cold air connected to clouds?" **Answer:** Cold air makes water vapor condense into tiny drops, and the drops make a cloud.
-3. "What made riders able to carry mail across the country in about ten days?" **Answer:** They changed to fresh horses every 10 to 15 miles and took turns, so the mail kept moving day and night.
+3. "What made riders able to carry mail to California in about ten days?" **Answer:** They changed to fresh horses every 10 to 15 miles and took turns, so the mail kept moving day and night.
 4. "A town gets a new bridge, so the old ferry boat stops running. How is that like the Pony Express?" **Answer:** Something faster or easier came along, so people stopped needing the old way.
 
 **Mastery:** 3 of 4 correct, with a connecting word such as because or so in each answer. If not yet, play So-Then Snap with only the six cards from the texts.
@@ -173,7 +173,7 @@ Make 8 pairs, a cause on one card and its result on another: The sun warms a pud
 
 **You need:** a clear jar, very warm (not boiling) tap water, a small plate, three or four ice cubes
 
-A grown-up pours about 2 inches of very warm water into the jar. Set the plate on top and pile the ice on the plate. In a few minutes, a mist forms and drops run down the inside. Your child narrates each step with a so: "The water is warm, so some evaporates. The vapor hits the cold plate, so it condenses." Then ask "What will happen with cold water?" Try it.
+A grown-up pours about 2 inches of very warm water into the jar. Set the plate on top and pile the ice on the plate. In a few minutes, drops form under the plate and run down the inside. You may see a thin mist, too. Your child narrates each step with a so: "The water is warm, so some evaporates. The vapor hits the cold plate, so it condenses." Then ask "What will happen with cold water?" Try it.
 
 ## Connect to life
 

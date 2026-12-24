@@ -140,7 +140,7 @@ Start the robot at the origin with x = 0 and y = 0. Read: "Change x by 3. Change
 
 **You need:** the masking tape axes, 8 small tokens such as raisins or coins, two dice, a toy for each player
 
-Put the tokens at spots the dice can reach, such as (3, 5), (5, 3), (1, 6) and (4, 4). On your turn, roll both dice. You choose which die is the x-coordinate and which is the y-coordinate, say the ordered pair out loud, and walk it from the origin. If a token sits there, keep it. If you say the pair in one order but walk the other, the token stays put and your turn ends. When the tokens are gone, the most tokens wins. A roll of 2 and 5 can reach (2, 5) or (5, 2), so look before you pick.
+Put the tokens at spots the dice can reach, such as (3, 5), (5, 3), (1, 6) and (4, 4). On your turn, roll both dice. You choose which die is the x-coordinate and which is the y-coordinate, say the ordered pair out loud, and walk it from the origin. If a token sits there, keep it. If you say the pair in one order but walk the other, the token stays put and your turn ends. When the tokens are gone, or after 10 turns each, the most tokens wins. A roll of 2 and 5 can reach (2, 5) or (5, 2), so look before you pick.
 
 ### Secret Picture Dots (8 min)
 

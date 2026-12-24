@@ -55,7 +55,7 @@ About 10 minutes.
 
 **Say:** "Before you solve, will n be more or less than 30? Why?"
 
-**Your child:** "Less, 4 groups make 30. 30 ÷ 4 = 7.5." For the loop card: "0.4y = 2. Each lap is less than 1 kilometer, so y is more than 2." 2 ÷ 0.4 is easier as 20 ÷ 4 = 5 laps. A common answer is 0.5, from 2 × 0.4 or a lost decimal point; ask "Would half a lap get you 2 kilometers?"
+**Your child:** "Less, 4 groups make 30. 30 ÷ 4 = 7.5." For the loop card: "0.4y = 2. Each lap is less than 1 kilometer, so y is more than 2." 2 ÷ 0.4 is easier as 20 ÷ 4 = 5 laps. A common answer is 0.5, from a lost decimal point; ask "Would half a lap get you 2 kilometers?"
 
 **Say:** "Check both by substitution."
 

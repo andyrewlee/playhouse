@@ -24,7 +24,7 @@ When you mix warm and cool water, energy flows from the warm to the cool until t
 
 About 10 minutes.
 
-- 3 foam cups or mugs, a measuring cup or a kitchen scale, a thermometer and a spoon.
+- 3 big foam cups or mugs that hold 2 cups (about 475 milliliters) each, a measuring cup or a kitchen scale, a thermometer and a spoon.
 - Warm tap water at about 45 °C, and cool tap water at about 15 to 20 °C.
 - About 200 grams of clean steel, such as bolts, nails or a set of metal spoons, tied together with string. (Coins aren't steel, but they work about as well.)
 - 200 milliliters of water has a mass of 200 grams, so you can measure it either way.

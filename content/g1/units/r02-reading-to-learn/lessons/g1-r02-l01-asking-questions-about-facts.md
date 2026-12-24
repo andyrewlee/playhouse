@@ -95,7 +95,7 @@ A squirrel's big, bushy tail helps, too. The squirrel can wrap its tail around i
 Reread the text together, taking turns by paragraph or by sentence. Then read each question aloud. Your child answers out loud or writes a word or two, and shows you the proof for at least three of them.
 
 1. What season is it when squirrels are very busy?
-2. Kofi sees a squirrel in the park in the fall with its cheeks puffed out. What does the text say squirrels gather?
+2. Kofi sees a squirrel in the park in the fall with something in its mouth. What does the text say squirrels gather?
 3. Where does a squirrel put a nut?
 4. Why do squirrels save food in the fall?
 5. In January, Yuki sees a squirrel digging in the snow. What is it probably doing? How do you know?

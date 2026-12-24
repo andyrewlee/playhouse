@@ -10,7 +10,7 @@
   "durationMin": 30,
   "sessions": 2,
   "materials": [
-    "40 index cards or paper squares",
+    "45 index cards or paper squares",
     "Markers in five colors",
     "A strip of paper",
     "Scissors",
@@ -68,7 +68,7 @@
           {"type": "problem", "text": "Underline the verb: Tariq's little sister painted a rainbow on the sidewalk.", "answer": "none"},
           {"type": "problem", "text": "What does the pronoun they stand for? The twins finished their pancakes, and then they raced to the bus.", "answer": "box", "box_width": 2.0},
           {"type": "oral", "text": "Underline the adverb and say what it tells: The soccer game will start soon."},
-          {"type": "problem", "text": "Name the job of every word that is not small: The sleepy baby giggled loudly.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name the job of each word after The: The sleepy baby giggled loudly.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Is run a noun or a verb in each sentence? Grandpa Dmitri went for a long run. We run to the park every Saturday.", "answer": "lines", "lines": 1},
           {"type": "choice", "text": "Which nouns are abstract? Circle them.", "choices": ["honesty", "ladder", "curiosity", "sandwich", "fear"]},
           {"type": "problem", "text": "Make an abstract noun from each word: kind, free, friend, child.", "answer": "lines", "lines": 1},

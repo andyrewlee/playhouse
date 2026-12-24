@@ -83,8 +83,8 @@ On day 2, play Mystery Topic (below), then do the printable page and the app act
 
 **What is on the page (with answers):**
 
-1. Listen: It has feathers. It has wings. It lays eggs. Circle the topic. (pictures: bird, dog, fish)
-2. Listen: It is round. You kick it. You play games with it. Circle the topic. (pictures: apple, ball, sun)
+1. Listen: It has feathers. It has wings. It lays eggs. Circle the topic. (pictures: bird, dog, fish) Answer: bird.
+2. Listen: It is round. You kick it. You play games with it. Circle the topic. (pictures: apple, ball, sun) Answer: ball.
 3. Draw your expert topic. Write the first letter of its name.
 4. Draw one fact about your topic. Tell your grown-up the words to write.
 5. Draw a bird you have seen. What do you wonder about birds?
@@ -167,7 +167,7 @@ You are a robot who does exactly what you're told. Your child tells you how to m
 >
 > Pancakes can be small like a coin or big like a plate. Some pancakes have blueberries inside. Some have chocolate chips. In some places, people make very thin pancakes and roll them up around fruit.
 >
-> People all over the world eat pancakes. They can be sweet with syrup or salty with cheese. They are warm and soft and yummy.
+> People all over the world eat pancakes. They can be sweet with syrup or salty with cheese. Most people eat them warm.
 >
 > Pancakes are a fun food to make and a fun food to eat. Now you know all about pancakes!
 

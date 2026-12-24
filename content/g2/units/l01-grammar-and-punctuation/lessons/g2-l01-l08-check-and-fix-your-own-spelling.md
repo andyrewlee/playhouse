@@ -105,7 +105,7 @@ In the app game (about 7 minutes), have your child say "before", "after" or "bet
 
 **You need:** the dictionary, paper and a pencil
 
-Write this sentence: "The dog wagged its tale and ran to the parck." Your child is the spell checker and must follow only these steps, word by word: "Find the word in the dictionary. If it is there, go on. If it is not there, underline it." They should underline parck and nothing else, because tale is a real word. Then ask what the checker missed. Together, add a new step that would catch it ("Read the meaning. Does it fit the sentence?") and run the new steps on a second sentence: "I can see the see from my window."
+Write this sentence: "I see a dog tale by the parck." Your child is the spell checker and must follow only these steps, word by word: "Find the word in the dictionary. If it is there, go on. If it is not there, underline it." They should underline parck and nothing else, because tale is a real word. Then ask what the checker missed. Together, add a new step that would catch it ("Read the meaning. Does it fit the sentence?") and run the new steps on a second sentence: "I can see the see from my window."
 
 > **Say:** "A spell checker only does what its steps say. It found parck. Did it find every mistake? What step would you add?"
 
@@ -133,7 +133,7 @@ Write this sentence: "The dog wagged its tale and ran to the parck." Your child 
 
 **You need:** a dictionary, paper and a pencil for each player, a timer
 
-Two players each write two sentences about the same thing, like what you had for breakfast, and circle the one word they're least sure of. Swap papers. On your turn, start the timer and look up the other player's circled word. If the word was spelled wrong and you fix it, you score 2 points; if it was already right and you prove it in the dictionary, you score 1. The fastest check of each round earns a bonus point. First to 7 points wins. The choice that matters: circle a word you're truly unsure of, because a hard word you got right gives your partner only 1 point.
+Two players each write two sentences about the same thing, like what you had for breakfast, and circle the one word they're least sure of. Swap papers. On your turn, start the timer and look up the other player's circled word. If the word was spelled wrong and you fix it, you score 2 points; if it was already right and you prove it in the dictionary, you score 1. The fastest check of each round earns a bonus point. First to 4 points wins. The choice that matters: circle a word you're truly unsure of, because a hard word you got right gives your partner only 1 point.
 
 ### Spelling scrapbook (5 min)
 

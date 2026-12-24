@@ -45,13 +45,17 @@
       {
         "title": "Copy the Snack Train",
         "skill_ids": ["pat-recognize-copy"],
-        "instruction_for_parent": "Cut out the snack pieces. Point to the top train and say it: apple, banana, apple, banana. Your child glues each piece in the empty car right under its match.",
-        "layout": "cut-out",
+        "instruction_for_parent": "Cut out the 4 pieces. Point to the top train and say it: apple, banana, apple, banana. Your child glues each piece in the empty car right under its match.",
+        "layout": "pairs",
         "items": [
-          {"pictures": ["apple"], "position": 1, "task": "glue apple under apple"},
-          {"pictures": ["banana"], "position": 2, "task": "glue banana under banana"},
-          {"pictures": ["apple"], "position": 3, "task": "glue apple under apple"},
-          {"pictures": ["banana"], "position": 4, "task": "glue banana under banana"}
+          {"pattern": ["apple", "banana", "apple", "banana"], "task": "say the train"},
+          {"boxes": 4, "task": "glue each piece under its match"}
+        ],
+        "cut_outs": [
+          {"pictures": ["apple"]},
+          {"pictures": ["banana"]},
+          {"pictures": ["apple"]},
+          {"pictures": ["banana"]}
         ]
       }
     ]
@@ -66,7 +70,7 @@
         "hints": ["Watch again.", "Watch the train.", "Apple, star, apple, star."],
         "praise": "You watched the pattern. Apple, star, again and again!",
         "parentCard": "Say the pattern with your child as it plays.",
-        "show": [{"picture": "apple"}, {"shape": "star"}]
+        "show": [{"picture": "apple"}, {"shape": "star"}, {"picture": "apple"}, {"shape": "star"}]
       },
       {
         "type": "place",
@@ -88,11 +92,11 @@
       },
       {
         "type": "choose",
-        "say": "What goes under the star?",
+        "say": "Apple goes under apple. What goes under the star?",
         "hints": [
           "Hmm, let's look again.",
-          "Look at the top. What is it?",
-          "It's a star. Drag the star."
+          "Under a star goes the same thing. Which one is it?",
+          "It's a star. Tap the star."
         ],
         "praise": "Star under star. Your train matches!",
         "parentCard": "Say: apple, star.",
@@ -101,11 +105,11 @@
       },
       {
         "type": "choose",
-        "say": "What goes under this apple?",
+        "say": "What goes under an apple?",
         "hints": [
           "Hmm, let's look again.",
-          "Look at the top. What is it?",
-          "It's an apple. Drag the apple."
+          "Under an apple goes the same thing. Which one is it?",
+          "It's an apple. Tap the apple."
         ],
         "praise": "Apple, star, apple. Your train matches so far!",
         "parentCard": "Say: apple, star, apple. What finishes it? Star!",

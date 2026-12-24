@@ -52,7 +52,7 @@ About 10 minutes.
 
 ### Step 3. Take away: someone grabs a snack (6 min)
 
-**Do:** Put all 8 pieces back in the pan. Write 8/8 and say "a full pan". Your child takes away 3 pieces for "Grandpa" and writes 8/8 - 3/8 = 5/8. Then remove 1 more piece for yourself so 7 are left, and your child works 7/8 - 3/8 with the pieces.
+**Do:** Put all 8 pieces back in the pan. Write 8/8 and say "a full pan". Your child takes away 3 pieces for "Grandpa" and writes 8/8 - 3/8 = 5/8. Then put all 8 back and take 1 piece out for yourself, so 7 are left, and your child works 7/8 - 3/8 with the pieces.
 
 **Say:** "When you take pieces away, what happens to the size of the ones left?"
 

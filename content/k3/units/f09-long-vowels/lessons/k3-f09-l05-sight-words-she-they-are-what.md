@@ -117,15 +117,15 @@ Play Flashlight Words (below), then the practice page and the app. Add the four 
 
 *An optional harder version for a day your child reads she, they, are and what quickly. No screen needed. A computer that talks with people has to work out what little words like she and they point to, and that is hard for machines. Here they read two-sentence stories and help a pretend talking machine figure out who she and they mean. It builds toward the AI4K12 big idea "computers need many kinds of knowledge to talk with people."*
 
-### Who is your child? (5 min)
+### Who is she? (5 min)
 
 **You need:** paper and a pencil
 
-Write a two-sentence story your child can read: Meg is a red hen. They can dig. Ask the machine (you), "Who can dig?" The machine answers, "Jake can dig." They reread and explain that they mean Meg. Next: Jake and Bud ran. They are at the lake. "Who is at the lake?" The machine says, "The lake," and they explain who they are. Then they write a story for the machine.
+Write a two-sentence story your child can read: Meg is a red hen. She can dig. Ask the machine (you), "Who can dig?" The machine answers, "Jake can dig." Your child rereads and explains that "she" means Meg. Next: Jake and Bud ran. They are at the lake. "Who is at the lake?" The machine says, "The lake," and your child explains who "they" are. Then they write a story for the machine.
 
 > **Say:** “Beep. Meg is a red hen. She can dig. Who can dig? I think... Jake! Am I right? How do you know who she is?”
 
-**Look for:** Your child points back to the word that she or they stands for and explain it in their own words.
+**Look for:** Your child points back to the word that she or they stands for and explains it in their own words.
 
 ## Common mistakes and fixes
 
@@ -144,7 +144,7 @@ Write a two-sentence story your child can read: Meg is a red hen. They can dig. 
 
 ## Quick check
 
-1. Show your child. 'Read it.' **Answer:** they
+1. Show she. 'Read it.' **Answer:** she
 2. Show they. 'Read it.' **Answer:** they
 3. Show are. 'Read it.' **Answer:** are
 4. Show what. 'Read it.' **Answer:** what

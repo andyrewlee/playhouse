@@ -2,12 +2,12 @@
 
 ## How to run the check
 
-Do the check after lesson 8, over two sittings of about 20 minutes and a short third sitting for items 21 to 24. Sit side by side and call it a reading game, not a test.
+Do the check after lesson 8, over two sittings of about 30 minutes and a third of about 45 minutes for items 21 to 24. Sit side by side and call it a reading game, not a test.
 
 - **Before you start:** read Penguins: Birds of the Southern Seas and Penguins in Warm Places (below) yourself. Copy the first text onto paper drawn like a computer screen, the way you made the monarch page: search box, menu, headings, bold words, hyperlinks underlined in blue, and the Fast Facts sidebar in a box down the side. Sketch the photo in a box with its caption under it. Draw the check map on its own sheet, as described after the texts. Stick figures and rough shapes are fine.
 - **Sitting 1 (items 1 to 10):** read Penguins: Birds of the Southern Seas aloud together, taking turns by part, with the map and the photo beside it. Read Penguins in Warm Places aloud before item 6. Your child reads alone in item 10.
 - **Sitting 2 (items 11 to 20 and the mixed items):** reread both texts together first. Your child reads alone in item 20.
-- **Items 21 to 24 (after lesson 8):** these use a book from home your child hasn't read, the check poem, a 15-minute writing sitting and your child's writing calendar, so give them a third short sitting of their own.
+- **Items 21 to 24 (after lesson 8):** these use a book from home your child hasn't read, the check poem, a 15-minute writing sitting and your child's writing calendar, so give them a sitting of their own. Your child reads alone for 15 minutes of it and writes for 15. Split it over two days if you like.
 - **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
 - **Don't say "wrong".** Say "Thanks!" or "Nice thinking!" after each answer.
 - **Scoring:** each item is Got it (right without help), With help, or Not yet. A standard is secure when both its items are Got it. The two mixed items at the end (M1 and M2) put two skills together; they show whether your child can use the skills at once, and they don't count toward any one standard.
@@ -38,7 +38,7 @@ Emperor penguins live in Antarctica, the coldest place on Earth. Several things 
 
 #### An Egg on Dad's Feet
 
-Emperor penguins lay their eggs in the middle of the Antarctic winter. First, the mother lays one egg. She carefully passes it to the father and walks back to the sea to eat. The father balances the egg on his feet and covers it with a warm fold of skin. For about two months, he keeps the egg warm and eats nothing at all. Finally, the chick hatches, and the mother returns with food to feed it.
+Emperor penguins lay their eggs just as the long, dark Antarctic winter begins. First, the mother lays one egg. She carefully passes it to the father and walks back to the sea to eat. The father balances the egg on his feet and covers it with a warm fold of skin. For about two months, he keeps the egg warm and eats nothing at all. Finally, the chick hatches, and the mother returns with food to feed it.
 
 **Sidebar: Fast Facts**
 
@@ -60,7 +60,7 @@ I used to picture every penguin standing on ice. Then I learned that many pengui
 
 African penguins live on the rocky coasts and sandy beaches of southern Africa. Galápagos penguins live on the Galápagos Islands, right by the equator, where the sun is hot. These penguins have to stay cool, not warm. They swim in the cool ocean water, rest in shady caves and cracks in the rocks, and hold their flippers out to let heat escape from their bodies.
 
-Warm-weather penguins face dangers, too. People catch many of the small fish that African penguins eat. As a result, the penguins have less food, and there are far fewer African penguins than there used to be. Today they are endangered. Scientists and volunteers are working to protect their nesting beaches and their food.
+Warm-weather penguins face dangers, too. People catch many of the small fish that African penguins eat. As a result, the penguins have less food, and there are far fewer African penguins than there used to be. Today they are critically endangered, which means they are in great danger of dying out. Scientists and volunteers are working to protect their nesting beaches and their food.
 
 ### The check map
 

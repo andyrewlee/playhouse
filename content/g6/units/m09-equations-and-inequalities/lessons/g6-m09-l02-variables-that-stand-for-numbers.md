@@ -148,7 +148,7 @@ Write one name per card: x, basePrice, toppingCount, totalPrice, extraCheese, cu
 
 **You need:** 16 index cards, a marker
 
-Make 8 story cards and 8 expression cards that match: "3 more than n" (n + 3), "3 less than n" (n - 3), "n less than 3" (3 - n), "n split among 3 friends" (n ÷ 3), "3 bags with n apples each" (3n), "twice n, then 5 more" (2n + 5), "5 less than twice n" (2n - 5), "half of n" ((1/2)n). Lay the stories face down on the left and the expressions face down on the right. On your turn, flip one card from each side. If you say they match, prove it with n = 10; a right claim lets you keep the pair and go again. A wrong claim, or no match, means both cards flip back. Most pairs wins. The look-alikes (n - 3 and 3 - n) are where games are won.
+Make 8 story cards and 8 expression cards that match: "3 more than n" (n + 3), "3 less than n" (n - 3), "n less than 3" (3 - n), "n split among 3 friends" (n ÷ 3), "3 bags with n apples each" (3n), "twice n, then 5 more" (2n + 5), "5 less than twice n" (2n - 5), "half of n" ((1/2)n). Lay the stories face down on the left and the expressions face down on the right. On your turn, flip one card from each side. If you say they match, prove it with a number (n = 10 is handy, and n = 2 for "n less than 3"); a right claim lets you keep the pair and go again. A wrong claim, or no match, means both cards flip back. Most pairs wins. The look-alikes (n - 3 and 3 - n) are where games are won.
 
 ### Rate Tag Hunt (8 min)
 

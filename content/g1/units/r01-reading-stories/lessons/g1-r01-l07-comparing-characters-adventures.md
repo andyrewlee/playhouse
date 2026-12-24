@@ -15,7 +15,7 @@ About 10 minutes.
 - Copy or print both stories in large type.
 - On a large sheet of paper, draw a same and different chart: three columns labeled Lily, Both, Jack, and five rows labeled Where, What they built, What happened, How they felt, How it ended.
 - Have sticky notes and a pencil ready.
-- For the opening: an ice cube on a small plate, a spoonful of sugar or salt, a cup and a spoon of water.
+- For the opening: an ice cube on a small plate, a second plate, and a small cup with about 3 spoonfuls of sugar or salt. Stir in a few drops of water until it packs like damp sand (dry sugar won't hold a shape). Keep a spoonful of water beside it.
 - For the game: 12 index cards.
 
 ## Questions to ask
@@ -56,7 +56,7 @@ Jack smiled.
 
 ### Step 1. Disappearing act: an ice cube and a sugar castle (3 min)
 
-**Do:** Put the ice cube on its plate in the sunniest spot you have. Pack the sugar into the cup, flip it onto a second plate to make a tiny castle, then pour a spoon of water over it.
+**Do:** Put the ice cube on its plate in the sunniest spot you have. Press the damp sugar down in the cup, flip it onto the second plate to make a tiny castle, then pour the spoonful of water over it.
 
 **Say:** "I made two things. What happened to my castle? What do you think will happen to the ice cube while we read?"
 

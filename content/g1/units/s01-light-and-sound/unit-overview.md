@@ -27,7 +27,7 @@ Plan on one lesson a week, with three short days each. The unit takes about four
 - A shoebox with a lid, tape and scissors
 - A flashlight and a small mirror
 - Clear plastic, wax paper, tissue paper, foil and cardboard
-- 10 dried beans for keeping score (keep them away from children under four), sticky notes, paper and pencils
+- 20 dried beans for keeping score (keep them away from children under four), sticky notes, paper and pencils
 
 ## How you'll know it's working
 

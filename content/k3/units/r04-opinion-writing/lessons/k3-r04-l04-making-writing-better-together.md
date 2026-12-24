@@ -69,7 +69,7 @@ Five minutes. Make Teddy (any stuffed animal) a skinny sign: 'I like bugs.' with
 
 ## Day 2: Practice
 
-On day 2, play Grow a Sentence (below), then your child picks a different page from their folder and makes it better, choosing the reader question themselves from three you write on cards (What kind? Where? Why?). In the app they hear 'I see a cat. What kind of cat?' and says it longer. Then do the printable page.
+On day 2, play Grow a Sentence (below), then your child picks a different page from their folder and makes it better, choosing the reader question themselves from three you write on cards (What kind? Where? Why?). In the app they hear 'I see a cat. What kind of cat?' and say it longer. Then do the printable page.
 
 ### Worksheet: Make It Better
 

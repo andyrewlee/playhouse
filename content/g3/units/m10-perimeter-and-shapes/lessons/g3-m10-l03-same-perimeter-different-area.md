@@ -72,7 +72,7 @@ About 5 minutes.
 
 ## Day 2: Practice
 
-Your child works the printed page, drawing on the grids for 2, 3, 6 and 7 (each square is one unit) and writing both measures with their units. Toothpicks or crackers are handy for building too.
+Your child works the printed page, drawing on the grids for 2, 3 and 6 (each square is one unit) and writing both measures with their units. Toothpicks or crackers are handy for building too.
 
 1. A rectangle is 4 units by 2 units. What is its perimeter? What is its area?
 2. Draw two different rectangles that both have a perimeter of 10 units. Find the area of each.
@@ -125,7 +125,7 @@ Your child lists every rectangle with a perimeter of 20 units, in order: 1 by 9,
 1. "A rectangle is 3 by 5. What is its perimeter? What is its area?" **Answer:** Perimeter 16 units, area 15 square units
 2. "A 2 by 6 rectangle and a 3 by 5 rectangle have the same perimeter. Do they have the same area?" **Answer:** No; both have a perimeter of 16, but the areas are 12 and 15 square units
 3. "Draw two rectangles with an area of 10 square units. What is the perimeter of each?" **Answer:** 1 by 10 (perimeter 22) and 2 by 5 (perimeter 14)
-4. "Which rectangle with a perimeter of 12 units has the biggest area?" **Answer:** 3 by 3, with an area of 9 square units
+4. "Which rectangle with a perimeter of 20 units has the biggest area?" **Answer:** 5 by 5, with an area of 25 square units
 
 **Mastery:** 3 of 4 correct, with each perimeter and area labeled with its unit. If not yet, play Toothpick Pens this week and fill every pen with crackers.
 

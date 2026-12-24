@@ -18,7 +18,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Lay out all your child's mini-books from F03 to F10 like a library shelf. Have the 34 heart word cards, a strip of paper for a ticket and a pencil ready. Invite a guest for day 2 (in person, by video call, or a row of stuffed animals) and set up a reading chair. After this lesson and the F10 unit check, turn to the end-of-K readiness check in the assessments/ folder. It is the last step of K3 and shows whether they are ready for 1st grade in reading and math.
+Lay out all your child's mini-books from F03 to F10 like a library shelf. Have the 34 heart word cards, a strip of paper for a ticket and a pencil ready. Invite a guest for day 2 (in person, by video call, or a row of stuffed animals) and set up a reading chair. After this lesson and the F10 unit check, turn to the year-end check (the Kindergarten readiness check). It is the last step of Kindergarten and shows whether they are ready for 1st grade in reading and math.
 
 ## Questions to ask
 
@@ -34,7 +34,7 @@ Lay out all your child's mini-books from F03 to F10 like a library shelf. Have t
 
 ### Step 1. Review sounds: guess, then parade (3 min)
 
-**Do:** Hold up the stack of 34 heart word cards and ask for a guess first. Write your child guess down. Then flash the cards in mixed order. Each one they read joins a parade line across the floor; misses go in a small pile to try again at the end.
+**Do:** Hold up the stack of 34 heart word cards and ask for a guess first. Write your child's guess down. Then flash the cards in mixed order. Each one they read joins a parade line across the floor; misses go in a small pile to try again at the end.
 
 > **Say:** “There are 34 heart words in this stack. How many do you think you can read? Guess! Now let's find out. Read it and put it in the parade.”
 
@@ -50,7 +50,7 @@ Lay out all your child's mini-books from F03 to F10 like a library shelf. Have t
 
 ### Step 3. Blend: once-tricky words (1 min)
 
-**Do:** In each book your child chose, they find one word that was hard the first time and sounds it out again.
+**Do:** In each book your child chose, they find one word that was hard the first time and sound it out again.
 
 > **Say:** “Find a word that was tricky before. Can you read it now?”
 
@@ -74,7 +74,7 @@ Lay out all your child's mini-books from F03 to F10 like a library shelf. Have t
 
 ### Step 6. Quick check: look at what your child can do (1 min)
 
-**Do:** Look at your child 'I can' record page together. Color any reading circle they have now shown on two different days, and name the strategy behind it.
+**Do:** Look at your child's 'I can' record page together. Color any reading circle they have now shown on two different days, and name the strategy behind it.
 
 > **Say:** “You worked so hard this year: sounding out, rereading, learning your heart words. What do you think made you a reader?”
 
@@ -82,7 +82,7 @@ Lay out all your child's mini-books from F03 to F10 like a library shelf. Have t
 
 ## Day 2: Practice
 
-Day 2 is the celebration. Your child hands the guest the ticket, sits in the reading chair (a paper crown is a nice touch), and introduces and reads each chosen book. The guest asks one question about each book; they ask the guest which part they liked. Finish with a special snack. Do the app and the practice page on another day this week if you like. The readiness check is in assessments/readiness/k3-readiness-check.md, with a keep-it checklist in k3-readiness-quick-checklist.md.
+Day 2 is the celebration. Your child hands the guest the ticket, sits in the reading chair (a paper crown is a nice touch), and introduces and reads each chosen book. The guest asks one question about each book; they ask the guest which part they liked. Finish with a special snack. Do the app and the practice page on another day this week if you like. The app shows all eight books, one after another: your child reads the favorites and taps Next page through the rest, or you save some for later in the week.
 
 ### Worksheet: I Am a Reader!
 
@@ -100,7 +100,7 @@ Day 2 is the celebration. Your child hands the guest the ticket, sits in the rea
 
 - Let your child read only one book if they are shy, or read the first page together and then let them continue.
 - Rehearse with stuffed animals first, then a real person.
-- If a live audience is too much, record your child's reading on a phone and send it to a grandparent instead.
+- If a live audience is too much, record your child reading on a phone and send it to a grandparent instead.
 
 ## If your child is ready for more
 
@@ -135,7 +135,7 @@ For each book, write a card with two lines your child can read and fill in: I di
 - **How:** During the celebration, listen as your child reads their chosen books. During the parade, note which of the 34 heart words they read within about 3 seconds.
 - **Look for:** Your child reads their chosen books accurately and smoothly, with some expression, and can say what each book is about. They read most heart words quickly without sounding them out.
 - **Mastery:** Chosen books read with few errors and a sensible answer about each, and at least 30 of the 34 heart words read quickly.
-- **If not yet:** Keep the missed heart words in a small daily pile and keep rereading favorite books together a few times a week. Then use the end-of-K readiness check in assessments/ to see exactly which skills to keep practicing before 1st grade.
+- **If not yet:** Keep the missed heart words in a small daily pile and keep rereading favorite books together a few times a week. Then use the year-end check to see exactly which skills to keep practicing before 1st grade.
 
 ## Quick check
 
@@ -143,7 +143,7 @@ For each book, write a card with two lines your child can read and fill in: I di
 2. 'What is this book about?' **Answer:** A sensible retell or main idea of the book.
 3. Heart word parade: count how many of the 34 cards your child reads quickly. **Answer:** 30 or more of 34.
 
-**Mastery:** All 3 met. If not, note the missed heart words for summer practice and use the end-of-K readiness check in assessments/ to plan next steps.
+**Mastery:** All 3 met. If not, note the missed heart words for summer practice and use the year-end check to plan next steps.
 
 ## Hands-on activities
 
@@ -161,4 +161,4 @@ Draw a 3 by 3 grid and write a heart word in each square, using the slowest word
 
 ## Connect to life
 
-Make reading a summer habit: your child reads a familiar book to you every night before you read to them. Get them a library card and let them pick their own books. When a grandparent calls, let them read them one page over the phone.
+Make reading a summer habit: your child reads a familiar book to you every night before you read to them. Get them a library card and let them pick their own books. When a grandparent calls, let your child read them one page over the phone.

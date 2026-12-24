@@ -38,11 +38,11 @@ The solution came from a French scientist who was not trying to build lighthouse
 
 Fresnel knew that a curved glass lens could bend light and gather it into a strong beam. There was a problem, though. A lens large enough to light a coast would have to be enormously thick, which would make it too heavy to build well and too dim, since thick glass absorbs light. Fresnel's answer was clever. He realized that only the curved surface of a lens does the bending, so the thick middle could be cut away. He designed a lens made of many thin rings of glass prisms, each one shaped to bend light at exactly the right angle. Arranged around the lamp, the rings worked together like one giant lens, but they were far thinner and lighter.
 
-In 1823, the first Fresnel lens was installed in the Cordouan Lighthouse, which stands on a small island near the mouth of the Gironde River in France. The difference was remarkable. Instead of a faint glow, the lighthouse now sent a powerful beam across the water, visible from miles out at sea. Other countries soon took notice. Lens makers produced the lenses in several sizes, called orders, from small harbor lights to first-order lenses taller than a grown adult. During the 1850s, the newly formed United States Lighthouse Board began replacing old reflector lamps with Fresnel lenses along American coasts.
+In 1823, the first Fresnel lens was installed in the Cordouan Lighthouse, which stands in the sea about four miles off the coast of France, near the mouth of the Gironde. The difference was remarkable. Instead of a faint glow, the lighthouse now sent a powerful beam across the water, visible from miles out at sea. Other countries soon took notice. Lens makers produced the lenses in several sizes, called orders, from small harbor lights to first-order lenses taller than a grown adult. During the 1850s, the newly formed United States Lighthouse Board began replacing old reflector lamps with Fresnel lenses along American coasts.
 
 The lenses did more than shine brighter. Some were built to rotate, which turned the steady beam into a series of flashes. By giving each lighthouse its own pattern of flashes, officials let sailors identify exactly which light they were seeing, and therefore where they were.
 
-Fresnel did not live to see most of this. He died in 1827, at the age of thirty-nine. His idea, however, outlasted him by two centuries. Many lighthouses today use modern electric beacons, and some of the old glass lenses now glow in museums. Yet the same design still appears in stage spotlights, flat plastic magnifying sheets and some solar power systems. Each one uses rings instead of a solid curve.
+Fresnel did not live to see most of this. He died in 1827, at the age of thirty-nine. His idea, however, outlasted him by nearly two centuries. Many lighthouses today use modern electric beacons, and some of the old glass lenses now glow in museums. Yet the same design still appears in stage spotlights, flat plastic magnifying sheets and some solar power systems. Each one uses rings instead of a solid curve.
 
 It was a simple idea. It saved countless lives.
 
@@ -58,7 +58,7 @@ It was a simple idea. It saved countless lives.
 
 ### Step 2. Measure: a bar for every sentence (7 min)
 
-**Do:** Your child counts the words in each sentence of the draft and draws a bar for each with the ruler, half a centimeter per word, side by side. Then they do the same for the last three paragraphs of the article.
+**Do:** Your child counts the words in each sentence of the draft and draws a bar for each with the ruler, half a centimeter per word, side by side. Then they do the same for the last two paragraphs of the article.
 
 **Say:** "Look at the two sets of bars. What do you notice? Where are the shortest bars in the article?"
 

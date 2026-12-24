@@ -12,7 +12,7 @@ Parentheses show up whenever the same thing happens to every member of a group: 
 
 About 10 minutes.
 
-- Cut a piece of string or yarn exactly 60 cm long and tie or tape the ends so it makes a loop with no overlap.
+- Cut a piece of string or yarn about 70 cm long, make two pen marks exactly 60 cm apart, and tie it so the marks meet. The loop is now 60 cm around.
 - Have a ruler, a few pieces of tape for corners, and a clear patch of table.
 - Write on index cards: 4(y − 2.5) = 18; −5(k + 3) = 20; (2/3)(x + 9) = 10.
 - Write a pretend receipt on paper: "Pizza party, 4 kids. Each kid: slice combo + drink ($1.75). Total: $27.00."

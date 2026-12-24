@@ -31,7 +31,7 @@
       "id": "g7-r01-l07-c1",
       "prompt": "Ask: 'Compare Snow on Grand Street with The Blizzard of 1888. What did the author keep from history, what did the author change, what did the author invent, and why?'",
       "lookFor": "Kept: the date, Monday, March 12, 1888; the stalled elevated train with passengers stuck inside; people with ladders helping them down; the snapped wires; deep drifts. Changed: the story has the snow begin Monday morning while Nell dresses for school, but in the account Sunday's rain turned to snow overnight. Invented: Nell, Tom, the family, the kind ladder man and the rescue. Reasons: real details make the story believable; the change and inventions build suspense and show what it felt like to live through the storm.",
-      "ifNotYet": "Read the account one paragraph at a time. After each one, ask 'Is anything like this in the story? Is it the same or different?' Fill the chart together, then ask 'Why would an author make up Nell instead of using a real person?'",
+      "ifNotYet": "Read the account one paragraph at a time. After each one, ask 'Is anything like this in the story? Is it the same or different?' Sort the slips into the three bowls together, then ask 'Why would an author make up Nell instead of using a real person?'",
       "standards": ["RL.7.9"],
       "milestone": "Compares a fictional portrayal of a time and place with a historical account, explaining how the author uses or alters history."
     },
@@ -68,7 +68,7 @@
   },
   "interactive": {
     "screenMin": 8,
-    "parentIntro": "Read Snow on Grand Street and The Blizzard of 1888 together and fill the three-column chart before this game.",
+    "parentIntro": "Read Snow on Grand Street and The Blizzard of 1888 together and sort the slips into the three bowls before this game.",
     "screens": [
       {
         "type": "show",
@@ -98,7 +98,7 @@
           {"text": "Elevated trains stopped with passengers stuck inside.", "bin": 0},
           {"text": "People with ladders helped passengers climb down.", "bin": 0},
           {"text": "The snow starts suddenly on Monday morning.", "bin": 1},
-          {"text": "Nine strangers sleep on the Brennans' floor.", "bin": 1}
+          {"text": "Nine people sleep on the Brennans' floor.", "bin": 1}
         ],
         "hints": [
           "For each one, check the account. Does it agree, disagree or say nothing?",

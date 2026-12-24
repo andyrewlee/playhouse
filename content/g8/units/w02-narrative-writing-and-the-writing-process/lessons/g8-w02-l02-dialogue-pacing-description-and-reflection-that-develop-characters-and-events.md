@@ -179,7 +179,7 @@ Your child works the printed page. For items 3, 6 and 8, have them act the momen
 
 ## Computer science twist
 
-*An optional harder version for a day your child finds dialogue and subtext easy. No screen needed. A program that talks with people has to work out what they mean, not just what they say, It builds toward the AI4K12 big idea that computers need many kinds of knowledge to talk with people.*
+*An optional harder version for a day your child finds dialogue and subtext easy. No screen needed. A program that talks with people has to work out what they mean, not just what they say. It builds toward the AI4K12 big idea that computers need many kinds of knowledge to talk with people.*
 
 ### Literal Lou (6 min)
 

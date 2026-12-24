@@ -36,16 +36,16 @@
     },
     {
       "id": "g4-m05-l02-c2",
-      "prompt": "Say: 'What is 7 × 86? Tell me your parts.'",
-      "lookFor": "602, from 7 × 80 = 560 and 7 × 6 = 42. Your child adds 560 + 42 across the hundred correctly.",
+      "prompt": "Say: 'What is 6 × 87? Tell me your parts.'",
+      "lookFor": "522, from 6 × 80 = 480 and 6 × 7 = 42. Your child adds 480 + 42 across the hundred correctly.",
       "ifNotYet": "Write the two partial products on two lines before adding them. Practice with 6 × 74, 8 × 57 and 9 × 45 for a week.",
       "standards": ["4.NBT.B.5"],
       "milestone": "All checks right on one day, each with a model or equation."
     },
     {
       "id": "g4-m05-l02-c3",
-      "prompt": "Say: 'Jo says 5 × 46 = 206, because 5 × 40 = 200 and then you add 6. Is Jo right?'",
-      "lookFor": "No. The 6 must be multiplied by 5 too: 200 + 30 = 230. Your child points to the small part of the area model, which is 5 by 6.",
+      "prompt": "Say: 'Jo says 4 × 57 = 207, because 4 × 50 = 200 and then you add 7. Is Jo right?'",
+      "lookFor": "No. The 7 must be multiplied by 4 too: 200 + 28 = 228. Your child points to the small part of the area model, which is 4 by 7.",
       "ifNotYet": "Draw the area model with both side lengths labeled, then have your child name the length and width of each part before multiplying it.",
       "standards": ["4.NBT.B.5", "MP4"],
       "milestone": "All checks right on one day, each with a model or equation."

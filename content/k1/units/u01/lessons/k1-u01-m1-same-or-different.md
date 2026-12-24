@@ -56,7 +56,7 @@ Then do the screens together. Your child taps or drags the picture that matches.
 
 **Sock twins.** Back to the basket. Your child pairs up all the socks, and each pair they find gets rolled into a ball and tossed into the basket. **Say: You looked at the stripes to find the twin.**
 
-**Find the Twin page.** Each row has one picture on the left and two on the right. Your child points to the one that is the same and colors it.
+**Find the Twin page.** Each box has one picture on the left and two on the right. Your child points to the one that is the same and colors it.
 
 End by counting the sock pairs together: "One pair, two pairs, three pairs!"
 

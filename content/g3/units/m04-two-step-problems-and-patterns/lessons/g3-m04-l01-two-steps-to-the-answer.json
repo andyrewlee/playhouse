@@ -30,17 +30,17 @@
   "checks": [
     {
       "id": "g3-m04-l01-c1",
-      "prompt": "Say: 'A bakery made 64 muffins. It sold 25 in the morning and 18 in the afternoon. How many muffins are left?' Ask your child to show both steps.",
-      "lookFor": "21, with two clear steps: 25 + 18 = 43 and 64 - 43 = 21, or 64 - 25 = 39 and 39 - 18 = 21. An answer sentence such as 'There are 21 muffins left.'",
-      "ifNotYet": "Draw the bar model together: one long bar for 64, with parts for 25 and 18 and a part marked '?'. Ask 'What do we need to know first?' Solve one two-step story a day this way for a week, then try again.",
+      "prompt": "Say: 'A farmer picked 84 pears. She sold 27 in the morning and 35 in the afternoon. How many pears are left?' Ask your child to show both steps.",
+      "lookFor": "22, with two clear steps: 27 + 35 = 62 and 84 - 62 = 22, or 84 - 27 = 57 and 57 - 35 = 22. An answer sentence such as 'There are 22 pears left.'",
+      "ifNotYet": "Draw the bar model together: one long bar for 84, with parts for 27 and 35 and a part marked '?'. Ask 'What do we need to know first?' Solve one two-step story a day this way for a week, then try again.",
       "standards": ["3.OA.D.8"],
       "milestone": "2 of 2 checks right on one day."
     },
     {
       "id": "g3-m04-l01-c2",
-      "prompt": "Say: 'Leo has 36 cards. Ana has 15 more cards than Leo. How many cards do they have together?' Ask 'What is the hidden question?'",
-      "lookFor": "Your child names the hidden question (how many cards does Ana have?), finds 51, then adds 36 + 51 = 87.",
-      "ifNotYet": "Cover the last sentence of the story with a sticky note and ask only 'How many does Ana have?' Then uncover it and ask the real question. Practice with one 'more than' story a day.",
+      "prompt": "Say: 'Priya has 35 shells. Ben has 17 more shells than Priya. How many shells do they have together?' Ask 'What is the hidden question?'",
+      "lookFor": "Your child names the hidden question (how many shells does Ben have?), finds 52, then adds 35 + 52 = 87.",
+      "ifNotYet": "Cover the last sentence of the story with a sticky note and ask only 'How many does Ben have?' Then uncover it and ask the real question. Practice with one 'more than' story a day.",
       "standards": ["3.OA.D.8"],
       "milestone": "2 of 2 checks right on one day."
     }
@@ -74,33 +74,27 @@
       },
       {
         "type": "equation",
-        "say": "Mia has 45 stickers. She gets 18 more. How many stickers does Mia have now?",
-        "a": 45,
-        "b": 18,
+        "say": "Mia has 36 stickers. She gets 27 more. How many stickers does Mia have now?",
+        "a": 36,
+        "b": 27,
         "op": "+",
-        "options": [53, 63, 27],
+        "options": [53, 63, 9],
         "answer": 63,
-        "hints": [
-          "Add the tens first. What is 40 and 10?",
-          "Now the ones: 5 and 8 make 13. What is 50 and 13?"
-        ]
+        "hints": ["Add the tens first. What is 30 and 20?", "Now the ones: 6 and 7 make 13. What is 50 and 13?"]
       },
       {
         "type": "equation",
-        "say": "Now Mia has 63 stickers. She gives 20 to her brother. How many stickers are left?",
+        "say": "Now Mia has 63 stickers. She gives 30 to her brother. How many stickers are left?",
         "a": 63,
-        "b": 20,
+        "b": 30,
         "op": "-",
-        "options": [43, 83, 33],
-        "answer": 43,
-        "hints": [
-          "Giving away makes the number smaller. Which answers are smaller than 63?",
-          "Take away 2 tens from 6 tens. How many tens are left?"
-        ]
+        "options": [33, 93, 43],
+        "answer": 33,
+        "hints": ["Giving away makes the number smaller. Which answers are smaller than 63?", "Take away 3 tens from 6 tens. How many tens are left?"]
       },
       {
         "type": "choose",
-        "say": "Leo has 36 cards. Ana has 15 more cards than Leo. How many cards do they have together? What is the hidden question?",
+        "say": "Leo has 28 cards. Ana has 14 more cards than Leo. How many cards do they have together? What is the hidden question?",
         "options": [{"text": "How many cards come in a pack?"}, {"text": "How many fewer cards does Leo have?"}, {"text": "How many cards does Ana have?"}],
         "answer": 2,
         "hints": [
@@ -110,39 +104,30 @@
       },
       {
         "type": "equation",
-        "say": "Leo has 36 cards. Ana has 15 more cards than Leo. How many cards does Ana have?",
-        "a": 36,
-        "b": 15,
+        "say": "Leo has 28 cards. Ana has 14 more cards than Leo. How many cards does Ana have?",
+        "a": 28,
+        "b": 14,
         "op": "+",
-        "options": [51, 21, 41],
-        "answer": 51,
-        "hints": [
-          "Ana has more than Leo. Should Ana's number be bigger or smaller than 36?",
-          "Add 36 and 15: 30 and 10 is 40, 6 and 5 is 11. What is 40 and 11?"
-        ]
+        "options": [42, 14, 32],
+        "answer": 42,
+        "hints": ["Ana has more than Leo. Should Ana's number be bigger or smaller than 28?", "Add 28 and 14: 20 and 10 is 30, 8 and 4 is 12. What is 30 and 12?"]
       },
       {
         "type": "equation",
-        "say": "Leo has 36 cards and Ana has 51 cards. How many cards do they have together?",
-        "a": 36,
-        "b": 51,
+        "say": "Leo has 28 cards and Ana has 42 cards. How many cards do they have together?",
+        "a": 28,
+        "b": 42,
         "op": "+",
-        "options": [77, 87, 15],
-        "answer": 87,
-        "hints": [
-          "Together means add. What is 30 and 50?",
-          "Now add the ones: 6 and 1 make 7. What is 80 and 7?"
-        ]
+        "options": [60, 70, 14],
+        "answer": 70,
+        "hints": ["Together means add. What is 20 and 40?", "Now add the ones: 8 and 2 make 10. What is 60 and 10?"]
       },
       {
         "type": "choose",
-        "say": "A bakery made 64 muffins. It sold 25 in the morning and 18 in the afternoon. How many muffins are left?",
-        "options": [{"numeral": 21}, {"numeral": 39}, {"numeral": 43}],
+        "say": "A shop had 75 balloons. It sold 28 in the morning and 16 in the afternoon. How many balloons are left?",
+        "options": [{"numeral": 31}, {"numeral": 47}, {"numeral": 44}],
         "answer": 0,
-        "hints": [
-          "First find all the muffins sold. What is 25 and 18?",
-          "43 muffins were sold. Take 43 away from 64. What is left?"
-        ]
+        "hints": ["First find all the balloons sold. What is 28 and 16?", "44 balloons were sold. Take 44 away from 75. What is left?"]
       },
       {
         "type": "choose",

@@ -70,7 +70,7 @@ Kindergarten's Common Core asks children to count to 100 (K.CC.1) and, given a n
 - **Warm-up:** Count to 30 together, then say "Please give me 4 crackers." Counts to 30 and stops at 4? Order bigger numbers in Hungry Bear. Grabs a handful or keeps going? Stay with orders of 5 or less.
 - **Ask, don't tell:** "What comes after twenty-nine? How do you know?" Then "What will happen if Bear asks for 3 and I keep going to 5?" Then give Bear 5 when Bear ordered 4: "Is my plate right?"
 - **If your child is stuck:** Hold up fingers for the order. "Bear wants 4. Hold up 4 fingers. Put down one finger for each cracker you move. No fingers left? Stop." Then give the next order with no fingers.
-- **When they get it right:** "How do you know Bear has 6? Show me." Then move it to a real job: "Give everyone 3 grapes" at snack, or "Put 5 spoons on the table."
+- **When they get it right:** "How do you know Bear has 6? Show me." Then move it to a real job: "Give everyone 3 crackers" at snack, or "Put 5 spoons on the table."
 - **Come back to it:** In a day or two, at dinner: "Can you get me 4 forks?" with no lesson around it. Later in the week, count the stairs or the steps to the car past 20 and stop at 27 for your child to go on.
 
 ## Day 2: practice in a new format

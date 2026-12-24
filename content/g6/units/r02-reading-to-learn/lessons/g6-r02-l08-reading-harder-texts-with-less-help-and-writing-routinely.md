@@ -33,7 +33,7 @@ About 12 minutes.
 
 Every evening at seven, the cello started up in the room next to Mara's, and every evening at seven, Mara turned her music up.
 
-It had not always been this way. Two winters ago, the cello had been hers. She could still feel the ridges it had left on her fingertips, though they had softened now, the way footprints soften in sand after a tide. When she quit, she told everyone it was because of the hours. Practice had swallowed her afternoons whole, and she wanted them back. That was true. It was also not the whole truth, which is the kind of true that is easiest to say out loud.
+It had not always been this way. Three winters ago, the cello had been hers. She could still feel the ridges it had left on her fingertips, though they had softened now, the way footprints soften in sand after a tide. When she quit, she told everyone it was because of the hours. Practice had swallowed her afternoons whole, and she wanted them back. That was true. It was also not the whole truth, which is the kind of true that is easiest to say out loud.
 
 Her brother Tomas found the cello in the hall closet the following summer, still zipped in its case like something hibernating. He was nine. He could barely reach around it. Their mother laughed and said, "Well, it's paid for," and that was that.
 
@@ -77,7 +77,7 @@ I have thought about that night many times since. Some things can't be seen in a
 
 **Say:** "Keep those numbers. After you read, you'll rate them again and see if your prediction held."
 
-**Your child:** Often predicts the essay is harder ("it's about science") and the story easier ("it's about a brother and sister"). That's the prediction this lesson tests.
+**Your child:** Often predicts the essay is harder ("it sounds like science") and the story easier ("it's just a story"). That's the prediction this lesson tests.
 
 ### Step 2. Name it: three things that make a text complex (6 min)
 

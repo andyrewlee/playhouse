@@ -57,7 +57,7 @@
     "worksheets": [
       {
         "title": "Write the Equation",
-        "instructions_parent": "Read each line to your child. For each picture or story, they fill in the blanks to make the equation. Let them use counters on the table to check. For the last box, they draw a picture for the equation shown.",
+        "instructions_parent": "Read each line to your child. They fill in the blanks to make each equation true. Let them use counters on the table to check. For the last box, they draw a picture for the equation shown.",
         "items": [
           {"type": "equation-blanks", "expression": "__ + __ = 5", "picture": "duck"},
           {"type": "equation-blanks", "expression": "4 + 3 = __", "picture": "apple"},
@@ -144,7 +144,7 @@
         "answer": 5,
         "picture": "fish",
         "hints": [
-          "Count the pictures. How many are in the first group? Hold up 1 fingers.",
+          "Count the pictures. How many are in the first group? Hold up 1 finger.",
           "Now put up 4 more and count on from 1. How many fingers are up?"
         ]
       },

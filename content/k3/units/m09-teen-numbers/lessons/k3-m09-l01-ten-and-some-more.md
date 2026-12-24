@@ -6,7 +6,7 @@ This lesson introduces the most important idea in Kindergarten number: a teen nu
 
 ## Why it matters
 
-This is the Kindergarten start of place value, the foundation of 1st and 2nd grade math (adding two-digit numbers, regrouping, "ten more"). A child who sees 16 as "ten and 6" can later think of 26 as "two tens and 6" and add 16 + 10 in your child's head. Skipping this idea is a common reason children struggle with bigger numbers later.
+This is the Kindergarten start of place value, the foundation of 1st and 2nd grade math (adding two-digit numbers, regrouping, "ten more"). A child who sees 16 as "ten and 6" can later think of 26 as "two tens and 6" and add 16 + 10 in their head. Skipping this idea is a common reason children struggle with bigger numbers later.
 
 ## The evidence
 
@@ -79,7 +79,7 @@ On day 2, play Grab a Teen (below), then do the worksheet. The app shows one ful
 
 ### Worksheet: Ten and Some More
 
-**How to run it:** Read your child's one line at a time. For the frames, they color the top ten frame all one color and the extra another color, then write how many extra. For the counting boxes, they loop a group of 10 first, the way they looped their drawn bundle, then count on.
+**How to run it:** Read to your child one line at a time. For the frames, they color the top ten frame all one color and the extra another color, then write how many extra. For the counting boxes, they loop a group of 10 first, the way they looped their drawn bundle, then count on.
 
 **What is on the page (with answers):**
 
@@ -143,7 +143,7 @@ Give your child a pile of 15 sticks. They plan the robot's steps, and you draw a
 
 **You need:** about 40 dried beans in a bowl, a ten frame for each player, 10 pennies or buttons as points
 
-Two players. On your turn, grab a small handful of beans. Fill your ten frame first, one bean per box, and put the extras beside it. Say your number: "Ten and 4 more is fourteen." Then choose: stop, or grab one more pinch and add it to your extras. You want to get as close to 19 as you can, but if your extras make 20 or more, you bust and score nothing this round. Whoever stops closer to 19 wins a point. If a first grab doesn't fill the frame, grab again. First to 5 points wins.
+Two players. On your turn, grab a small handful of beans. Fill your ten frame first, one bean per box, and put the extras beside it. Say your number: "Ten and 4 more is fourteen." Then choose: stop, or grab one more pinch and add it to your extras. You want to get as close to 19 as you can, but if your number comes to 20 or more, you bust and score nothing this round. Whoever stops closer to 19 wins a point. If a first grab doesn't fill the frame, grab again. First to 5 points wins.
 
 ### Toes Up, Fingers Up (3 min)
 

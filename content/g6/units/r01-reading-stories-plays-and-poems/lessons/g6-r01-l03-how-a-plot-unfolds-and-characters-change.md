@@ -95,7 +95,7 @@ That evening, Ruth climbed a stepladder with a small can of paint. On the staff 
 
 ### Step 3. Build: a book mountain for the plot (10 min)
 
-**Do:** Your child writes eight events on sticky notes: the canoe memory and the job; Caleb staying on the dock; the lesson in the shallows and tipping over; the wind and the drifting girl; the radio static; Caleb paddling out; towing her back; his name on the board. Then they stack books into a mountain on the floor, higher where the tension is higher, and stick each note on its spot. Name the parts as they build: setup, rising action, climax, falling action, resolution.
+**Do:** Your child writes eight events on sticky notes: the canoe memory and the job; Caleb staying on the dock; the lesson in the shallows and tipping over; the wind and the drifting girl; the radio static; Caleb paddling out; towing her back; his name on the board. Then they stack books into a mountain on the floor, higher where the tension is higher, and stick each note on its spot. Name the parts as they build: the setup (who, where and the problem), the rising action (the tension climbs), the climax (the moment of greatest tension, when the story turns), the falling action (the tension drops) and the resolution (how the problem is settled).
 
 **Say:** "Make the mountain as high as the tension. Where does it peak? Where does it drop?"
 
@@ -107,7 +107,7 @@ That evening, Ruth climbed a stepladder with a small can of paint. On the staff 
 
 **Say:** "Thursday's gone. Does that sentence still make sense? What else on Saturday breaks?"
 
-**Your child:** "He never practiced, so he couldn't keep it straight. And he wouldn't know falling in is okay." Point out the planted clues too: the red buoy rule from Thursday matters on Saturday, and "four seconds" comes back right before he decides. Then put the books and notes back.
+**Your child:** "He never practiced, so he couldn't keep it straight. And he wouldn't know falling in is okay." Point out the planted clues too: the red buoy rule from Thursday matters on Saturday, and "four seconds" comes back right before he decides. A hint early on about something that will matter later is called foreshadowing. Then put the books and notes back.
 
 ### Step 5. Chart: Caleb then and now (10 min)
 

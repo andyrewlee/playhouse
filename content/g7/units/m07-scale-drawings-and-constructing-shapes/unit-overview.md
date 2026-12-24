@@ -36,6 +36,11 @@ Everything is household or paper. Keep the straws, the cardboard strips and the 
 - A paper map or a printed map with a scale bar
 - Modeling clay or play dough, and dental floss or a plastic knife
 - A small cardboard box such as a tea box
+- Card stock or an empty cereal box, and a few sticks of uncooked spaghetti
+- A piece of string about 30 cm long
+- About 30 square tiles of one size: square crackers, sticky notes or paper squares (lesson 3)
+- A deck of playing cards, for a game
+- A block of cheese, a stick of butter or a kitchen sponge, and a kitchen knife for you to use (lesson 6)
 - Index cards, a marker, a die, paper and a pencil
 - A calculator for checking
 - A free geometry app on a computer or tablet, if you have one (optional)

@@ -30,8 +30,8 @@
   "checks": [
     {
       "id": "g4-m12-l05-c1",
-      "prompt": "Draw a 110° angle with a ray inside it that splits it into 40° and 70°. Say: 'Measure each small angle. Then measure the whole angle. What do you notice?'",
-      "lookFor": "About 40° and 70°, and about 110° for the whole, with 'the two parts add up to the whole: 40 + 70 = 110'.",
+      "prompt": "Draw a 130° angle with a ray inside it that splits it into 55° and 75°. Say: 'Measure each small angle. Then measure the whole angle. What do you notice?'",
+      "lookFor": "About 55° and 75°, and about 130° for the whole, with 'the two parts add up to the whole: 55 + 75 = 130'.",
       "ifNotYet": "Color each part a different color, then cut the angle out and cut along the middle ray. Stack the two pieces back together edge to edge. 'Did any part disappear or get added?' Measure one split angle a day for a week, then ask again.",
       "standards": ["4.MD.C.7"],
       "milestone": "2 of 2 checks right on one day."

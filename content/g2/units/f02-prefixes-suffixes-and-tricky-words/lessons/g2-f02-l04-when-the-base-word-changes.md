@@ -108,9 +108,9 @@ In the app game your child sorts changed words by their base words. Before each 
 
 ### Fix the -ing robot (6 min)
 
-**You need:** paper and a pencil, the letter tiles
+**You need:** paper and a pencil
 
-Write the robot's steps: 1. Take the base word. 2. Add -ing. You play the robot and build each word with the tiles. It does jump (jumping) and play (playing) just right. Then it builds "hoping" from hop and "bakeing" from bake. Your child reads what the robot built and finds the bug: the steps never say what to do with a short vowel or a silent e. Your child adds steps, such as "If it ends with a silent e, take the e out" and "If it has a short vowel and one last consonant, double it." Run the fixed steps on sit, ride and run.
+Write the robot's steps: 1. Take the base word. 2. Add -ing. You play the robot and write each word it makes. It does jump (jumping) and play (playing) just right. Then it writes "hoping" from hop and "bakeing" from bake. Your child reads what the robot wrote and finds the bug: the steps never say what to do with a short vowel or a silent e. Your child adds steps, such as "If it ends with a silent e, take the e out" and "If it has a short vowel and one last consonant, double it." Run the fixed steps on sit, ride and run.
 
 > **Say:** "Beep. I followed the steps. Hop plus -ing is hoping. Is that right? Which step is missing?"
 
@@ -139,7 +139,7 @@ Write the robot's steps: 1. Take the base word. 2. Add -ing. You play the robot 
 
 **You need:** 16 changed-word cards (running, hoping, hopping, baked, cried, babies, happily, bigger, rider, sitting, tapped, taped, smiling, tried, hopped, hoped), paper with a track of 15 boxes drawn on it, a small toy or coin for each player
 
-Shuffle the cards face down. On your turn, flip two cards and choose one to read. Read it and name its base word, then move by the change: 1 box for a doubled letter, 2 boxes for a dropped e, 3 boxes for a y that changed to i. If you read it wrong or name the wrong base word, you stay put. The other card goes back under the pile. The hard ones move you farther, so choose: the safe card or the big jump? First to the last box wins.
+Shuffle the cards face down. On your turn, flip two cards and choose one to read. Read it and name its base word, then move by the change: 1 box for a doubled letter, 2 boxes for a dropped e, 3 boxes for a y that changed to i. If you read it wrong or name the wrong base word, you stay put. The other card goes back under the pile. If the pile runs out, shuffle the read cards and use them again. The hard ones move you farther, so choose: the safe card or the big jump? First to the last box wins.
 
 ### Hop or hope (6 min)
 

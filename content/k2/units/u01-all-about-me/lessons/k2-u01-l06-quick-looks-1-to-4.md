@@ -73,8 +73,8 @@ Seeing a small amount instantly, without counting, is called subitizing, and chi
 
 1. **Peekaboo Cup.** Hide 3 beans under a cup while your child closes their eyes. **Say:** "Peekaboo!" Lift the cup for 2 seconds, then cover it. **Say:** "How many beans?" Lift to check. Do 1, 2, 3 and 4 in a mixed order, scattering the beans differently each time.
 2. **Same number, new shape.** Put 4 beans in a square. **Say:** "How many?" (4) Push them into a long line. **Say:** "How many now?" Many 4-year-olds think the line has more. Count together: "Still 4! Moving them doesn't change how many."
-3. **Party Plates.** Draw 1, 2, 3 and 4 dots (or put stickers) on 4 paper plates, in different arrangements: 3 in a line on one, 3 in a triangle on another. Flash each plate like a dot card.
-4. **Your child makes a plate.** **Say:** "Make a plate with 3 dots. Put them any way you like. Then flash it to me!" If you get it right, your child makes a trickier one.
+3. **Party Plates.** Draw 2, 3, 3 and 4 dots (or put stickers) on 4 paper plates. Put one 3 in a line and the other 3 in a triangle. Flash each plate like a dot card.
+4. **Your child makes a plate.** Turn one plate over. **Say:** "Make a plate with 3 dots. Put them any way you like. Then flash it to me!" If you get it right, your child makes a trickier one.
 
 **Listen for:** Quick, sure answers for 1 to 4 with beans and plates, without pointing and counting. This is the second format for the mastery check.
 

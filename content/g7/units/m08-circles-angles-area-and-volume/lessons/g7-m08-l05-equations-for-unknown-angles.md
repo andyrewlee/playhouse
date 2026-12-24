@@ -14,7 +14,7 @@ About 10 minutes.
 
 - Set up an ironing board, folding chair or drying rack whose legs cross in an X. Open scissors work too.
 - On paper, sketch that X large, as two crossing lines. Label one angle (2x + 10)° and the angle right next to it 110°.
-- On three sticky notes (or scraps), write "(3x + 15)°", "(5x − 12)°" and "68°".
+- On three sticky notes (or scraps), write "(3x + 15)°", "(4x − 10)°" and "74°".
 - On a card, write the five steps: Name it. Write it. Solve it. Find the angle. Check it.
 - Have a protractor, a ruler, colored pencils, paper and a pencil.
 
@@ -24,7 +24,7 @@ About 10 minutes.
 - **Ask, don't tell:** "Which relationship do these two angles have? How do you know from the picture?" "Should they add to something, or be equal?" "What does x stand for here: an angle, or a number inside an angle?" "What will happen if you put x = 30 back into both labels?" "What would you say to someone who sets vertical angles adding to 180?"
 - **If your child is stuck:** Start with the sentence before the symbols. "Say what's true in words: 'These two angles make a straight line, so together they are 180.' Now write that with the labels." If the equation still won't come, write it together and let your child solve it and find the angles alone.
 - **When they get it right:** "Convince me your answer is right without solving again." "Could you have written a different equation for the same figure?" "Make up a figure whose x is 12. Make sure all its angles are positive."
-- **Come back to it:** Two days later, ask "Two supplementary angles: one is 30 degrees more than twice the other. How big is each?" (50 and 130 degrees.) Next week, ask "An angle's supplement is 5 times the angle. How big is the angle?" (30 degrees, with a supplement of 150.)
+- **Come back to it:** Two days later, ask "Two supplementary angles: one is 15 degrees more than twice the other. How big is each?" (55 and 125 degrees.) Next week, ask "An angle's supplement is 8 times the angle. How big is the angle?" (20 degrees, with a supplement of 160.)
 
 ## Day 1: Teach
 
@@ -62,11 +62,11 @@ About 10 minutes.
 
 **Your child:** Many children say yes and stop. Point back at the label: "x is 30. What's 2x + 10?" Then: "2(30) + 10 = 70. The angle is 70 degrees." Check: 70 + 110 = 180.
 
-**Do:** Stick the "(5x − 12)°" and "68°" notes on two angles across from each other on the sketch.
+**Do:** Stick the "(4x − 10)°" and "74°" notes on two angles across from each other on the sketch.
 
 **Say:** "Same five steps. Go."
 
-**Your child:** A common wrong start is "5x − 12 + 68 = 180." Ask "Are they on one straight line, or across from each other?" Then: "Vertical, so equal: 5x − 12 = 68, 5x = 80, x = 16. The angle is 5(16) − 12 = 68. It matches."
+**Your child:** A common wrong start is "4x − 10 + 74 = 180." Ask "Are they on one straight line, or across from each other?" Then: "Vertical, so equal: 4x − 10 = 74, 4x = 84, x = 21. The angle is 4(21) − 10 = 74. It matches."
 
 ### Step 4. Build it: check with the protractor (9 min)
 

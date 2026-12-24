@@ -24,7 +24,7 @@ Grandma's house has always had a heartbeat. It comes from the tall clock in the 
 
 This summer, when my brother Leo and I arrived for our two weeks, the house was silent.
 
-"The clock stopped," Leo announced, as if he'd discovered a dinosaur. "At 3:15. I bet it's haunted."
+"The clock stopped, Maya," Leo announced, as if he'd discovered a dinosaur. "At 3:15. I bet it's haunted."
 
 "Clocks aren't haunted," I said. But I looked anyway. The hands pointed to 3:15. The pendulum hung perfectly still, like a held breath. Dust covered the little glass door, so thick I could have written my name in it.
 

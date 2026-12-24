@@ -83,10 +83,10 @@ Your child works the printed page. For 1 to 7, draw each rectangle on its grid, 
 5. A square 6 units by 6 units
 6. Amara's sheet of square stickers, 4 rows of 7
 7. Dmitri's patio of square stones, 3 rows of 9
-8. Teddy counted the squares in a 4 by 6 rectangle and got 23. What went wrong? What is the area?
+8. Teddy counted the squares in a 4 by 8 rectangle and got 31. What went wrong? What is the area?
 9. Measure the sides of the index card in centimeters. Are they whole numbers of centimeters? Could whole square centimeters tile it exactly, with nothing left over?
 
-**Answer key:** 1. 2 × 7 = 14 square units. 2. 3 × 6 = 18 square units. 3. 4 × 5 = 20 square units (20 squares of chocolate). 4. 5 × 8 = 40 square units. 5. 6 × 6 = 36 square units. 6. 4 × 7 = 28 square units (28 stickers). 7. 3 × 9 = 27 square units (27 stones). 8. Teddy missed a square; 4 × 6 = 24 square units. 9. No; the sides are a bit more than 7 centimeters and a bit more than 12 centimeters, so whole square centimeters leave thin strips uncovered. That's why today's rectangles have whole-number sides.
+**Answer key:** 1. 2 × 7 = 14 square units. 2. 3 × 6 = 18 square units. 3. 4 × 5 = 20 square units (20 squares of chocolate). 4. 5 × 8 = 40 square units. 5. 6 × 6 = 36 square units. 6. 4 × 7 = 28 square units (28 stickers). 7. 3 × 9 = 27 square units (27 stones). 8. Teddy missed a square; 4 × 8 = 32 square units. 9. No; the sides are a bit more than 7 centimeters and a bit more than 12 centimeters, so whole square centimeters leave thin strips uncovered. That's why today's rectangles have whole-number sides.
 
 The app game shows tiled rectangles and asks for the area. Before each tap, ask "How many rows? How many in each row?"
 
@@ -128,7 +128,7 @@ Draw a 6 by 8 rectangle. Algorithm A: "Count every square." Algorithm B: "Count 
 1. Draw a 3 by 7 rectangle on grid paper. "Find the area by counting, then with a times fact." **Answer:** 21 square units; 3 × 7 = 21
 2. "A rectangle has sides of 5 inches and 4 inches. What is its area?" **Answer:** 20 square inches
 3. "Why does 2 × 6 give the area of a 2 by 6 rectangle?" **Answer:** There are 2 rows with 6 unit squares in each row, so 12 squares in all.
-4. "Teddy says a 3 by 5 rectangle has an area of 8 square units. Is Teddy right?" **Answer:** No; Teddy added. 3 × 5 = 15 square units.
+4. "Teddy says a 2 by 8 rectangle has an area of 10 square units. Is Teddy right?" **Answer:** No; Teddy added. 2 × 8 = 16 square units.
 
 **Mastery:** 3 of 4 correct, including item 3. If not yet, play Tile and Check this week, saying the times fact out loud before every tiling.
 

@@ -21,8 +21,8 @@ In 1913 the Ford Motor Company began to build cars on a moving line, with better
 About 15 minutes.
 
 - 60 or more pieces of scrap paper, about a quarter of a sheet each.
-- Two pairs of scissors, two rulers, two pencils, and a card template of a bookmark, 5 cm by 15 cm. Keep these hidden until Step 3.
-- A timer, and a coin or a button.
+- Two pairs of scissors, two rulers, two pencils, and a card template of a bookmark, 5 cm by 15 cm. Keep these hidden until Step 2.
+- A timer, and some coins if your child would like to count out the accounts.
 - Paper for the accounts, and a calculator.
 - Make one bookmark yourself: 5 cm by 15 cm, with a neat stripe along one long side. This is the model.
 
@@ -106,7 +106,7 @@ She liked to tell women not to sit and wait for a chance to come along. They sho
 
 **Say:** "What do you think it was? If you had a factory, what would you need next?"
 
-**Your child:** Guesses. Afterward, find one capital good and one kind of human capital in her story.
+**Your child:** Guesses. Afterward, find one capital good and one kind of human capital in her story. If they ask what *lynching* means, a true answer is, "When a mob killed someone, often a Black person, to frighten everybody else."
 
 ### Step 3. Work out: is the course worth it? (10 min)
 
@@ -147,7 +147,7 @@ Clear the workshop away. A calculator is fine for checking.
 
 ## If your child is ready for more
 
-- What price between $2 and $3 might do even better for the bookmarks? Guess how many you'd sell at $2.50, and work it out.
+- What price between $2 and $3 might do even better for the bookmarks? Guess how many you'd sell at $2.50, and work it out. (You'd keep $2 on each, so you'd need to sell more than 9 to beat $18.)
 - Who gains when a machine does the job of four people? Who may lose? What could be done with the time saved?
 - Run the business for real, one afternoon, with a parent's help. Keep honest accounts, including what you used from home.
 
@@ -170,9 +170,9 @@ Clear the workshop away. A calculator is fine for checking.
 
 ### Market Morning (15 min)
 
-**You need:** a die, paper, 20 coins each (each worth $1)
+**You need:** a die, paper and a pencil for the accounts
 
-Each morning, both players secretly choose what to make: *umbrellas, lemonade* or *bread.* Making a batch costs 3 coins. Roll for the weather. On 1 or 2 it rains, and umbrellas sell for 12. On 3 or 4 it's hot, and lemonade sells for 12. On 5 or 6 it's mild. In the wrong weather, umbrellas and lemonade sell for only 1. Bread always sells for 5. But if both players bring the same thing, they split its price, rounding down. After the first four mornings, either player may pay 4 coins for a training course, after which their batches cost 1 coin. Play ten mornings. Who has the most coins? When was the course worth it?
+Each player starts with $20 and keeps accounts on paper. Each morning, both players secretly choose what to make: *umbrellas, lemonade* or *bread.* Making a batch costs $3. Roll for the weather. On 1 or 2 it rains, and umbrellas sell for $12. On 3 or 4 it's hot, and lemonade sells for $12. On 5 or 6 it's mild. In the wrong weather, umbrellas and lemonade sell for only $1. Bread always sells for $5. But if both players bring the same thing, they split its price, rounding down. After any morning, a player may pay $8 for a training course, after which their batches cost $1. Play ten mornings. Who has the most money? When was the course worth it?
 
 ### Tool or Talent? (8 min)
 

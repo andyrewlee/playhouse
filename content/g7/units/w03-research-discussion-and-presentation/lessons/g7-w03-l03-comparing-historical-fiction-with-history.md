@@ -84,7 +84,7 @@ That same month, Congress created the Soil Conservation Service to help farmers 
 
 **Do:** Deal the ten detail cards. Your child places each on the mat after finding the matching words in the history, and reads the history's words aloud for every card in "Matches history" or "Changed". Then they go back to the four hook cards and sort those too.
 
-**Say:** "Matches means the history says the same. Changed means the history says something different. If the history is silent, it goes on the fourth sheet."
+**Say:** "Matches means the history says the same. Changed means the history says something different. Invented means a private moment in one made-up family's day, which no record would hold. If the history is silent about something you could look up elsewhere, it goes on the fourth sheet."
 
 **Your child:** Matches: the date, the clear morning, the cold (the history's cold front), the sudden dark, wet sheets on windows, California. Invented: the Hendersons' calf, and hook card B, Della. Changed: the radio, since the history traces the name to a report written the next day. The most common slip is putting the birds and the spark in "Invented" because the history doesn't mention them. Ask "Does the history say there were no birds?" They belong on "History doesn't say". Real witnesses did report fleeing birds and sparks; a second source would be the place to check.
 

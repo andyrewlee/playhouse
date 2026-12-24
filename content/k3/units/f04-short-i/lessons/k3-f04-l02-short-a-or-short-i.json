@@ -205,8 +205,8 @@
         "type": "read-word",
         "say": "Look at the middle letter. Read the word and tap its picture.",
         "word": "fin",
-        "options": [{"picture": "fan"}, {"picture": "fin"}, {"picture": "fish"}],
-        "answer": 1,
+        "options": [{"picture": "fin"}, {"picture": "fan"}, {"picture": "fish"}],
+        "answer": 0,
         "hints": [
           "Find the vowel in the word. What sound does it make?",
           "Now start at the first letter and slide all the sounds together. Which picture is it?"
@@ -266,8 +266,8 @@
         "type": "read-word",
         "say": "Quick check: look at the middle letter. Read the word and tap its picture.",
         "word": "bat",
-        "options": [{"picture": "bib"}, {"picture": "bat"}, {"picture": "bag"}],
-        "answer": 1,
+        "options": [{"picture": "bib"}, {"picture": "bag"}, {"picture": "bat"}],
+        "answer": 2,
         "hints": [
           "Find the vowel in the word. What sound does it make?",
           "Now start at the first letter and slide all the sounds together. Which picture is it?"

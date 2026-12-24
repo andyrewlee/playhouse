@@ -55,7 +55,7 @@ About 5 minutes.
 
 ### Step 3. Predict and share: the five teaspoons (9 min)
 
-**Do:** Ask your child to guess how the 5 teaspoons should be split among ice, underground, and everything else. Then do it for real. Put 3 1/2 teaspoons in the ice tray, labeled *ice*. Pour 1 1/2 teaspoons into the jar of sand, labeled *groundwater*. Save about 6 drops on a plate for *everything else*.
+**Do:** Ask your child to guess how the 5 teaspoons should be split among ice, underground, and everything else. Then do it for real. First take out about 6 drops and put them on a plate for *everything else*. Put 3 1/2 teaspoons in the ice tray, labeled *ice*. Pour what's left, about 1 1/2 teaspoons, into the jar of sand, labeled *groundwater*.
 
 **Say:** "Where did the groundwater go? Can you still see it?"
 

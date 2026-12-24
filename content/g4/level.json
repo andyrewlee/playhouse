@@ -1216,7 +1216,7 @@
     {
       "id": "g4-ready-131",
       "prompt": "'Look at the page you typed. Which words did the spell checker mark? Fix the ones that are really wrong. Did it mark any word that is right? Did it miss any mistake?'",
-      "lookFor": "Fixes the real misspellings, checking a dictionary when unsure, and knows that names such as Willow Creek or Okafor may be marked but are right. Notices a mistake the spell checker missed, if there is one (such as their for there).",
+      "lookFor": "Fixes the real misspellings, checking a dictionary when unsure, and knows that names such as Okafor may be marked but are right. Notices a mistake the spell checker missed, if there is one (such as their for there).",
       "ifNotYet": "Go back to unit W02, lesson 7 and unit L01, lesson 6. After typing, read the page once for spelling yourself before trusting the spell checker.",
       "standards": [
         "W.4.6",

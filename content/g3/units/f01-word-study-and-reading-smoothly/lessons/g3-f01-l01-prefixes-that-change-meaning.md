@@ -52,7 +52,7 @@ About 10 minutes.
 
 **Your child:** Often builds unpatient or uncorrect. Say "People say impatient and incorrect. Im is the not prefix that comes before p, b and m, like impossible."
 
-**Tip:** Have your child say each meaning as a short phrase that uses both parts: not safe, spell wrongly, cook too much. The phrase shows how the parts fit.
+**Tip:** In front of a doing word, un means undo: unlock, untie and unpack all take back something that was done. If your child says "unlock means not lock", ask, "Does the key keep it shut, or open it again?" Have your child say each meaning as a short phrase that uses both parts: not safe, spell wrongly, cook too much. The phrase shows how the parts fit.
 
 ### Step 4. Act: over, under and mid with a toy (5 min)
 

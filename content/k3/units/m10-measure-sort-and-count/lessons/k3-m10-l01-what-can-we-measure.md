@@ -61,7 +61,7 @@ Five minutes. Find one of your child's boots. Fill a pillowcase with a spoon, a 
 
 ### Step 4. Sort: measure or describe? (3 min)
 
-**Do:** Lay out 6 measure cards face up. For each one your child says which thing you could measure about the picture and does its move. Then read their four things about the book and ask thumbs up (we can measure it) or thumbs down (we only describe it): how heavy it is, its color, its name, how long it is.
+**Do:** Lay out 6 measure cards face up. For each one your child says which thing you could measure about the picture and does its move. Then read them four things about the book and ask thumbs up (we can measure it) or thumbs down (we only describe it): how heavy it is, its color, its name, how long it is.
 
 > **Say:** "Thumbs up if we could check it and find more or less. Thumbs down if it's just how it looks or what it's called."
 
@@ -153,7 +153,7 @@ Two players. Put one object from the bag in the middle. On your turn, say one th
 
 **You need:** a sheet of paper folded into 4 boxes, a crayon
 
-Draw a sign in each box: an up arrow (tall), a side arrow (long), a down arrow (heavy) and a cup (holds). Walk the house together. Your child hunts for the tallest thing they can find, the longest, the heaviest they can lift, and the thing that holds the most, and draw each one in its box. Ask them for one sentence about each, like "The fridge holds a lot."
+Draw a sign in each box: an up arrow (tall), a side arrow (long), a down arrow (heavy) and a cup (holds). Walk the house together. Your child hunts for the tallest thing they can find, the longest, the heaviest they can lift, and the thing that holds the most, and draws each one in its box. Ask them for one sentence about each, like "The fridge holds a lot."
 
 ## Connect to life
 

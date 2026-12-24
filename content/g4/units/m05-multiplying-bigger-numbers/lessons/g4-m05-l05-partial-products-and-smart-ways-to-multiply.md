@@ -34,7 +34,7 @@ About 5 minutes.
 
 **Say:** "Which one doesn't belong? There's more than one right answer. Tell me why."
 
-**Your child:** Many answers work. "19 × 6, it's the only one with a one-digit number." "50 × 14, it has a zero." "34 × 26, it has no 5 or 0 in it." Write each reason down. If your child says 25 × 16 "has a quarter in it", say "Hold on to that. Let's look."
+**Your child:** Many answers work. "19 × 6, it's the only one with a one-digit number." "50 × 14, it has a zero." "34 × 26, it's the only one without a 1 in it." Write each reason down. If your child says 25 × 16 "has a quarter in it", say "Hold on to that. Let's look."
 
 ### Step 2. Stack: quarters in rows of four (7 min)
 
@@ -55,6 +55,8 @@ About 5 minutes.
 **Say:** "20 cartons of 6 eggs is how many? The store only has 19. How many eggs now?"
 
 **Your child:** "20 × 6 is 120. Take away one carton, so 114." The common slip is 120 - 1 = 119. Point to the crossed-out carton: "How many eggs were in the carton we took away?"
+
+**Tip:** This is the distributive property from lesson 2 again, with a minus sign: 19 × 6 = 20 × 6 - 1 × 6.
 
 ### Step 4. Split: keep one factor whole (7 min)
 
@@ -91,7 +93,7 @@ Your child works the printed page. For 1 to 4, split one factor and write the eq
 9. Stickers cost 25 cents a pack. Ayaan buys 24 packs. How much does Ayaan spend, in cents?
 10. Rosa says 47 × 23 and 23 × 47 have different products because the order changed. Is Rosa right? Explain.
 
-**Answer key:** 1. 322 cards. 2. 756. 3. 1,440 crayons. 4. 2,881. 5. 300 cents (25 × 4 × 3 = 100 × 3). 6. 245 minutes (50 × 5 - 5). 7. 270 (for example 15 × 2 × 9 = 30 × 9). 8. 2,300 clips (50 × 2 × 23 = 100 × 23). 9. 600 cents. 10. No. You can multiply in any order and get the same product. Both are 1,081, and turning the area model on its side doesn't change its area.
+**Answer key:** 1. 322 cards. 2. 756. 3. 1,440 crayons. 4. 2,881. 5. 300 cents (25 × 4 × 3 = 100 × 3). 6. 245 minutes (50 × 5 - 5). 7. 270 (for example 15 × 2 × 9 = 30 × 9). 8. 2,300 clips (50 × 2 × 23 = 100 × 23). (In 5, 7 and 8 your child regroups the factors, the associative property. In 6 they take away one group, the distributive property. "I made a hundred" or "I took one group away" is a fine name for it too.) 9. 600 cents. 10. No. You can multiply in any order and get the same product. Both are 1,081, and turning the area model on its side doesn't change its area.
 
 The app game mixes splits and smart ways. Before each tap, ask "Is there a smart way, or should you split?"
 

@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Your child's third book, with all four short vowels they know and the new snap words look, said, you and have. This story has characters talking, so they read speech marks for the first time in their own book and change their voice for the talking parts. The little plot (the bug hides, Bud searches, the bug lands on Pat the cat) gives them something to retell.
+Your child's fourth book, with all four short vowels they know and the new snap words look, said, you and have. This story has characters talking, so they read speech marks for the first time in their own book and change their voice for the talking parts. The little plot (the bug hides, Bud searches, the bug lands on Pat the cat) gives them something to retell.
 
 ## Why it matters
 
@@ -34,13 +34,13 @@ Print, fold and staple 'Bud and the Bug', and read it once yourself. The picture
 
 ### Step 1. Review sounds: the bug from last time, and snap words (3 min)
 
-**Do:** Open Hop, Dog, Hop to its last page, where a green bug sits on a cup. Ask what your child notices and wonders, and write down one wonder. Then flash the snap words that are in the new book: a, see, the, is, to, and, can, look, said, you, have.
+**Do:** Open Hop, Dog, Hop to its last page, where a green bug sits on a cup. (If your child hasn't drawn it yet, read them the small gray "Draw" line in the box.) Ask what your child notices and wonders, and write down one wonder. Then flash the snap words that are in the new book: a, see, the, is, to, and, can, look, said, you, have.
 
 > **Say:** "Look at this last page again. What do you notice? What do you wonder? ... I'll write that down. Now snap these words fast."
 
 **Your child says or does:** "There's a bug on the cup!" A wonder might be "Where will the bug go?" or "Is the bug a friend?" Any wonder is good. Write it on a sticky note and put it on the new book's cover.
 
-### Step 2. New today: who is in this book? (2 min)
+### Step 2. New today: who is in this book? (1 min)
 
 **Do:** Show the new cover and point under each word of the title as you read it together. Then flip to page 5 and point to the talking marks.
 
@@ -52,7 +52,7 @@ Print, fold and staple 'Bud and the Bug', and read it once yourself. The picture
 
 **Do:** Your child blends kid, Dot, Pat, sun, mug, rug, hid, dug, up, nap and Mom from the word cards. Explain kid and dug in a few words. Then put Bud and bug side by side; they read both and tell you which letter is different.
 
-> **Say:** "A kid is a child, like you. Dug means digging. Now these two: sound and slide both. What's different?"
+> **Say:** "A kid is a child, like you. Dug means did some digging. Now these two: sound and slide both. What's different?"
 
 **Your child says or does:** "Bud. Bug. The last letter!" If they read both as bug, cover the first two letters: "d or g?"
 
@@ -76,15 +76,15 @@ Print, fold and staple 'Bud and the Bug', and read it once yourself. The picture
 
 ### Step 6. Quick check: talk about it (2 min)
 
-**Do:** Close the book. Ask the after-reading questions, then your child retells it with first, next, then, last. Last, read the wonder on the sticky note together: did the book answer it?
+**Do:** Close the book. Ask the after-reading questions, then your child retells it with first, next, then, last. Read them the small gray "Draw" line on the last page and ask who is peeking out. Last, read the wonder on the sticky note together: did the book answer it?
 
 > **Say:** "Where did the bug hide? Where did it land at the end? What did Mom say? ... Remember your wonder? Did we find out?"
 
-**Your child says or does:** "In the rug. On Pat! 'Pat, you have a bug!'" For the last page they may spot the red hen by the hut. Ask "What in the picture makes you think so?"
+**Your child says or does:** "In the rug. On Pat! 'Pat, you have a bug!'" For the last page: "A red hen, by the hut!" Ask "What do you think she is up to?"
 
 ## Day 2: Practice
 
-On day 2, your child rereads the book, smoother this time, and draws a picture in each page's box. Then play Find the Hiding Bug, which turns the story's chase into a game. After that, the printable page and the app's story screens, which read the same eight pages and ask where the bug hid.
+On day 2, your child rereads the book, smoother this time, and draws a picture in each page's box, with the gray "Draw" line for an idea. Then play Find the Hiding Bug, which turns the story's chase into a game. After that, the printable page and the app's story screens, which read the same eight pages and ask where the bug hid.
 
 ### Worksheet: Bud and the Bug: After Reading
 
@@ -93,7 +93,7 @@ On day 2, your child rereads the book, smoother this time, and draws a picture i
 **What is on the page (with answers):**
 
 1. Your child reads “The bug sat on a mug.” Read it. Draw it.
-2. Your child reads "Pat, you have a bug!" said Mom.. Read it. Draw it.
+2. Your child reads "Pat, you have a bug!" said Mom. Read it. Draw it.
 3. Read the word. Draw a line to the picture. (left: kid, rug, sun; right: sun (picture), kid (picture), rug (picture))
 4. Where will the bug go next? Draw it. Write a word.
 
@@ -107,7 +107,7 @@ On day 2, your child rereads the book, smoother this time, and draws a picture i
 
 - Read it as a play: you read Mom's words, your child reads everything else.
 - Your child rereads one page three times and listens for how much smoother the third time sounds.
-- Compare all three books: "Which one was the funniest? Why?"
+- Compare all four books: "Which one was the funniest? Why?"
 
 ## Computer science twist
 
@@ -133,7 +133,7 @@ In the three boxes your child draws a quick plan: first, where the bug goes now 
 
 ## Check for understanding
 
-- **How:** On day 2, listen to your child's reread the book. Note words they misread and don't fix. Then they retell the story with first, next, then, last.
+- **How:** On day 2, listen to your child reread the book. Note words they misread and don't fix. Then they retell the story with first, next, then, last.
 - **Look for:** Few uncorrected errors, Bud and bug read correctly, expression on the talking parts, and a retell with the bug on the mug, hiding in the rug, and landing on Pat.
 - **Mastery:** About 9 of 10 words read correctly (no more than 5 uncorrected errors in the book) and a retell with at least three events in order.
 - **If not yet:** Echo read for two more days and practice missed words on cards, then recheck.

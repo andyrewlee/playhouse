@@ -12,8 +12,8 @@
   "checks": [
     {
       "id": "g4-m12-check-01",
-      "prompt": "Hold two pencils with their ends touching, opened about a quarter turn. Say: 'Show me the vertex. Where would you put a circle to measure this angle? What fraction of a full turn does it turn through?'",
-      "lookFor": "The touching ends as the vertex, the circle centered on the vertex, and 'a quarter turn' or '1/4 of a circle'.",
+      "prompt": "Hold two pencils with their ends touching, opened to about half of a square corner. Say: 'Show me the vertex. Where would you put a circle to measure this angle? What fraction of a full turn does it turn through?'",
+      "lookFor": "The touching ends as the vertex, the circle centered on the vertex, and 'an eighth of a turn' or '1/8 of a circle' (half of a quarter turn).",
       "ifNotYet": "Revisit g4-m12-l01. Play Turn and Freeze (in lesson 1) for a week, naming each turn as a fraction of a circle, then ask again on a new day.",
       "standards": ["4.MD.C.5.a"],
       "lessons": ["g4-m12-l01"]
@@ -36,8 +36,8 @@
     },
     {
       "id": "g4-m12-check-04",
-      "prompt": "Draw a 120° angle with a ray inside it, splitting it into 50° and 70°. Label the parts. Say: 'What does the whole angle measure? Why?'",
-      "lookFor": "120°, because the parts don't overlap, so the whole is the sum: 50 + 70 = 120.",
+      "prompt": "Draw a 145° angle with a ray inside it, splitting it into 65° and 80°. Label the parts. Say: 'What does the whole angle measure? Why?'",
+      "lookFor": "145°, because the parts don't overlap, so the whole is the sum: 65 + 80 = 145.",
       "ifNotYet": "Revisit g4-m12-l05. Play Wedge Target (in lesson 5) for a week, saying the addition sentence for every angle built, then ask again.",
       "standards": ["4.MD.C.7"],
       "lessons": ["g4-m12-l05"]
@@ -52,16 +52,16 @@
     },
     {
       "id": "g4-m12-check-06",
-      "prompt": "Say: 'Use the protractor and ruler to draw an angle of 145°. Then, without the protractor, sketch an angle of about 30°.'",
-      "lookFor": "A 145° angle within 2°, wider than a square corner, and a sketch of about a third of a square corner.",
+      "prompt": "Say: 'Use the protractor and ruler to draw an angle of 115°. Then, without the protractor, sketch an angle of about 60°.'",
+      "lookFor": "A 115° angle within 2°, wider than a square corner, and a sketch of about two thirds of a square corner.",
       "ifNotYet": "Revisit g4-m12-l04. Play Angle Card Draw (in lesson 4) for a week, estimating before each drawing, then ask again.",
       "standards": ["4.MD.C.6"],
       "lessons": ["g4-m12-l04"]
     },
     {
       "id": "g4-m12-check-07",
-      "prompt": "Show a clock at 5:00, or set the paper plate clock to 5:00. Say: 'How many degrees apart are the hands? How do you know?'",
-      "lookFor": "150°, because each hour mark is 30° and there are 5 marks from the 12 to the 5, so 5 × 30 = 150.",
+      "prompt": "Show a clock face or the paper plate clock. Say: 'The minute hand moves from 12 to 8. How many degrees does it turn? How do you know?'",
+      "lookFor": "240°, because each hour mark is 30° and there are 8 jumps from the 12 to the 8, so 8 × 30 = 240.",
       "ifNotYet": "Revisit g4-m12-l02. Count around the plate clock by 30s every day for a week, stopping at a different hour each time, then ask again.",
       "standards": ["4.MD.C.5.b"],
       "lessons": ["g4-m12-l02"]
@@ -84,8 +84,8 @@
     },
     {
       "id": "g4-m12-check-m2",
-      "prompt": "Draw a right angle with a ray inside it, making a 25° part and an unlabeled part. Say: 'Find the unlabeled part with an equation. Then measure it with the protractor to check.'",
-      "lookFor": "25 + x = 90, x = 65°, and a measure of about 65° that matches.",
+      "prompt": "Draw a right angle with a ray inside it, making a 33° part and an unlabeled part. Say: 'Find the unlabeled part with an equation. Then measure it with the protractor to check.'",
+      "lookFor": "33 + x = 90, x = 57°, and a measure of about 57° that matches.",
       "ifNotYet": "Revisit g4-m12-l03 and g4-m12-l06. Solve one right-angle diagram a day for a week, first with an equation and then by measuring. Try the item again in a week.",
       "standards": ["4.MD.C.6", "4.MD.C.7"],
       "lessons": ["g4-m12-l03", "g4-m12-l06"]

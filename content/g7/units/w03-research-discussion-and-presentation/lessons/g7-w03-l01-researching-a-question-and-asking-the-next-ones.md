@@ -101,7 +101,7 @@ Many experts were not convinced, and the miasma idea lasted for years. In fact, 
 
 ## Day 2: Practice
 
-Your child answers on the printed page, which repeats the three sources. Items 7 and 8 start your child's own project, which carries on in lessons 2 and 7; sit beside them for any online search.
+Your child answers on the printed page, which repeats the three sources. Items 7 and 8 start your child's own project, which carries on in lessons 2 and 7. Finding three sources takes time, so give those two items a day or two of their own, and sit beside your child for any online search.
 
 1. Kofi's class is choosing questions for a two-week library project. Is each one ready for a short research project? Why or why not? (a) "What is the history of cities?" (b) "In what year did Bazalgette's main system open?" (c) "How did London end the Great Stink of 1858?"
 2. Write one sentence about the Great Stink that synthesizes facts from Source 1 and Source 2, with the source numbers in brackets.

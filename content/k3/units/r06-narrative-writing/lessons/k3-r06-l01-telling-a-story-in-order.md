@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This unit teaches narrative writing: telling a true story from their own life, in order, with a feeling at the end. Every lesson builds on the same story. Today they only tell it. Telling first matters because a 5-year-old can say far more than they can write; once the story is clear out loud, drawing and writing it is much easier.
+This unit teaches narrative writing: telling a true story from your child's own life, in order, with a feeling at the end. Every lesson builds on the same story. Today they only tell it. Telling first matters because a 5-year-old can say far more than they can write; once the story is clear out loud, drawing and writing it is much easier.
 
 ## Why it matters
 
@@ -77,9 +77,9 @@ Start day 2 with a round of Mixed-Up Morning (below). Then your child tells thei
 
 **What is on the page (with answers):**
 
-1. In The Big Snow Hill, what happened FIRST? Circle it. (pictures: jacket, sled, mug)
-2. What happened LAST? Circle it. (pictures: sled, jacket, mug)
-3. How did the storyteller feel at the end? (pictures: happy, sad, angry)
+1. In The Big Snow Hill, what happened FIRST? Circle it. (pictures: jacket, sled, mug) Answer: jacket.
+2. What happened LAST? Circle it. (pictures: sled, jacket, mug) Answer: mug.
+3. How did the storyteller feel at the end? (pictures: happy, sad, angry) Answer: happy.
 4. Story idea 1: draw a small moment from your life.
 5. Story idea 2: draw another small moment.
 
@@ -139,7 +139,7 @@ Reread the sled part, where they go down again and again. Draw a circle arrow an
 
 **You need:** 9 index cards with quick pictures of three things you do in order at home, three cards each: getting dressed (underwear, pants, shoes), making toast (bread, toaster, butter), brushing teeth (toothpaste, brushing, spitting)
 
-Two or three players. Shuffle the cards and spread them face down. On your turn, flip one card. Keep it, or turn it back face down in a new spot. You may hold only four cards, so sometimes you must give one up: which one? When you hold a whole set, lay it out in order and tell it as a tiny story with a feeling ("First I put on toothpaste. Next I brushed. Last I spit. I felt minty!"). If the order is right and the story ends with a feeling, you keep the set. The first player with two sets wins.
+Two or three players. Shuffle the cards and spread them face down. On your turn, flip one card. Keep it, or turn it back face down in a new spot. You may hold only four cards, so sometimes you must give one up: which one? When you hold a whole set, lay it out in order and tell it as a tiny story with a feeling ("First I put on toothpaste. Next I brushed. Last I spit. I felt minty!"). If the order is right and the story ends with a feeling, you keep the set. The first player with two sets wins. If every set is made and nobody has two, everybody wins.
 
 ### Photo Lineup Call (5 min)
 

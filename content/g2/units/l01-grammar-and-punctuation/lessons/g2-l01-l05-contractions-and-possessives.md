@@ -12,7 +12,7 @@ Contractions are in every book your child reads and in the way we all talk, so w
 
 About 8 minutes.
 
-- Cut about 30 small paper squares and write one letter on each, so you can spell: do not, can not, is not, I am, we are, it is, will not. Cut two or three tiny apostrophe shapes, or use a raisin or a bean as the apostrophe.
+- Cut about 35 small paper squares and write one letter on each, so you can spell: do not, can not, is not, I am, we are, it is, will not. Cut two or three tiny apostrophe shapes, or use a raisin or a bean as the apostrophe.
 - Line up one shoe from each person in the family by the door.
 - Find a cereal box or a page of a picture book with a few apostrophes on it.
 - Sticky notes or paper slips, a pencil and paper.

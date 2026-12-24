@@ -26,7 +26,7 @@ Hide six known sight word cards (me, here, for, come, said, look) under three up
 
 ## Questions to ask
 
-- **Warm-up:** Lift a cup and show come and said. If your child reads both in a snap, move quickly to the new words. If they sound them out, do all six cups before you start.
+- **Warm-up:** Lift a cup and show come and said. If your child reads both in a snap, move quickly to the new words. If they sound them out, do all six cards before you start.
 - **Ask, don't tell:** Ask "Which part of was do you think is tricky?" Ask "Why does little get hearts on the extra t and the e?" Spot the mistake: Teddy reads was as "saw". Is Teddy right? Which letter comes first?
 - **If your child is stuck:** First ask "What sound does the first letter make?" Then point to the heart: "What does this part say in this word?" Show them, then let them do the next one themselves.
 - **When they get it right:** Ask "How do you know that's down and not dog?" Then try it somewhere new: "Find was in a favorite story."
@@ -90,7 +90,7 @@ On day 2, flash the 4 new words mixed with 6 old ones. Play Pond Pairs (below), 
 
 ### Worksheet: Heart Words: play, little, down, was
 
-**How to run it:** You read each direction aloud. For each trace row, your child says the letter names while they trace, then read the word, and can draw a small heart over the tricky part. For the sentences, they read them themselves, pointing under each word, then draw a picture.
+**How to run it:** You read each direction aloud. For each trace row, your child says the letter names while they trace, then reads the word, and can draw a small heart over the tricky part. For the sentences, they read them themselves, pointing under each word, then draw a picture.
 
 **What is on the page (with answers):**
 

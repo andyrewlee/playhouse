@@ -47,7 +47,7 @@
     },
     {
       "id": "g6-l01-l01-c3",
-      "prompt": "Say: 'Finish each sentence for formal writing. My brother runs faster than ___. The principal thanked ___ volunteers. ___ volunteers stayed late.'",
+      "prompt": "Say: 'Finish each sentence for formal writing. My brother runs faster than (I, me). The principal thanked (we, us) volunteers. (We, Us) volunteers stayed late.'",
       "lookFor": "than I (finish the thought: than I run, or than I do); thanked us volunteers; We volunteers stayed late.",
       "ifNotYet": "For a few days, say one comparison a day and finish the thought out loud (taller than I am), and drop the noun from one we or us sentence a day.",
       "standards": ["L.6.1.a"],

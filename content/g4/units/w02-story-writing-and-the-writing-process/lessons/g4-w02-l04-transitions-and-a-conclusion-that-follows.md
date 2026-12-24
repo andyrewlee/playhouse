@@ -76,7 +76,7 @@ On the bus ride home, Omar was surprised that he didn't feel disappointed. He pr
 
 **Say:** "How much time passes in this story? Which transitions skip ahead? Which one warns us something bad is coming? Where does the story switch places?"
 
-**Your child:** Finds the time jumps (That evening, For the next three days, By Wednesday, The next morning), the sudden one (Without warning) and the switch (Meanwhile, upstairs). A common slip is putting "Meanwhile" in Time. Ask "Did time move, or did we move to a different room?" Point out "For the next three days": the writer skipped three nights of gluing in six words.
+**Your child:** Finds the time jumps (That evening, For the next three days, By Wednesday, The next morning), the sudden one (Without warning) and the switch (Meanwhile, upstairs). A common slip is putting "Meanwhile" in Time. Ask "Did time move, or did we move to a different room?" Point out "For the next three days": the writer skipped three nights of gluing in five words.
 
 ### Step 3. Rank: four endings for Omar (6 min)
 
@@ -148,7 +148,7 @@ Your child works the printed page. Read any item aloud. Item 8 is read aloud fro
 
 **You need:** paper, a pencil, the transition cards
 
-Read this in a robot voice: "Finally, Ms. Patel held up a craft stick. That evening, Omar glued sticks into rows. Meanwhile, in the kitchen, Omar kept gluing. Two years later, the bridge cracked on Wednesday. The next morning, he carried his new bridge to school." Your child marks each transition Pass or Fail and fixes the failures (Finally becomes On Monday afternoon; meanwhile needs another place and person, like upstairs with Lena; Two years later becomes Without warning).
+Read this in a robot voice: "Finally, Ms. Patel held up a craft stick. That evening, Omar glued sticks into rows. Meanwhile, in the kitchen, Omar kept gluing. Two years later, the bridge cracked on Wednesday. On Friday morning, he carried his new bridge to school." Your child marks each transition Pass or Fail and fixes the failures (Finally becomes On Monday afternoon; meanwhile needs another place and person, like upstairs with Lena; Two years later becomes Without warning).
 
 > **Say:** "Beep. Which transitions pass? Which send the reader to the wrong time or place?"
 
@@ -176,7 +176,7 @@ Read this in a robot voice: "Finally, Ms. Patel held up a craft stick. That even
 
 **You need:** the 12 transition cards, face down, the buttons
 
-For 2 to 4 players. Deal two cards to each player. Start a story with one sentence: "The class hamster was missing." On your turn, choose one of your two cards, add a sentence that starts with it, then draw. A sentence that fits earns a button. A Somewhere else card that really moves the story to a new place earns two, but if the other players say it doesn't fit (a meanwhile with no other place), you earn nothing. After everyone has played four cards, each player writes a one-sentence ending that follows from the story; the others vote, and the best ending earns three buttons. Most buttons wins.
+For 2 to 4 players. Deal two cards to each player. Start a story with one sentence: "The class hamster was missing." On your turn, choose one of your two cards, add a sentence that starts with it, slide the card under the pile and draw a new one. A sentence that fits earns a button. A Somewhere else card that really moves the story to a new place earns two, but if the other players say it doesn't fit (a meanwhile with no other place), you earn nothing. After everyone has played four cards, each player writes a one-sentence ending that follows from the story; the others vote, and the best ending earns three buttons. Most buttons wins.
 
 ### Ending court (6 min)
 

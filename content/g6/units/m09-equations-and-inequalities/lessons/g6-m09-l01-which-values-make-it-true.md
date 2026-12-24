@@ -156,7 +156,7 @@ Write on the card: "Score checker. Rule: a player with n coins wins a prize when
 
 ### Pick the Lock (10 min)
 
-**You need:** about 22 small number cards (0 to 12, plus 1/2, 1 1/2, 2.5 and two cards of 4.5), eight lock cards (x + 4 = 11; 3x = 7.5; 2x - 1 = 8; x + 1/2 = 2; 4x = 18; y > 6; 2y < 5; 10 - x > 4), paper and a pencil
+**You need:** 18 small number cards (0 to 12, plus 1/2, 1 1/2, 2.5 and two cards of 4.5), eight lock cards (x + 4 = 11; 3x = 7.5; 2x - 1 = 8; x + 1/2 = 2; 4x = 18; y > 6; 2y < 5; 10 - x > 4), paper and a pencil
 
 Deal each player 5 number cards and stack the rest face down. Flip a lock. On your turn, play one card you think opens it and prove it out loud by substitution. If it opens, keep the card as a point and draw a new one. If it doesn't, your opponent takes the card as their point. Instead of playing, you may pass and swap one card with the pile. An equation lock closes as soon as someone opens it, so flip a new lock. An inequality lock stays open until both players pass in a row. First to 6 points wins. The choice that matters: play a card now, or save your 4.5 for the lock it fits.
 

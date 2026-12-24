@@ -84,6 +84,8 @@ That night, I fell asleep with my goggles still around my neck. The deep end was
 
 **Your child:** Usually cuts the snack bar strip right away. Many want to fix "your" and "couldnt" first. Say "Hold that for CUPS. Why fix the spelling on a strip you might throw away?" In the revision they find the plink, the counting practice and the cold dark water that answers Leah's wish. Jada didn't use every idea: the writer decides.
 
+**Tip:** If your child wants to try what Jada did, say the pool rule out loud: we only dive down or hold our breath underwater when a grown-up or lifeguard is watching.
+
 ### Step 3. Conference: two stars and a wish (6 min)
 
 **Do:** Your child reads the unit story aloud to the partner. The partner listens to the end, then gives two stars and one wish. Your child writes the wish on a sticky note.

@@ -15,11 +15,11 @@ Do the check a few days after lesson 4, so that you see what has stayed. It take
 ## The check
 
 1. **Forces on a still thing (3-PS2-1).** Rest a book on your child's open hand. "The book isn't moving. What forces are on it? Are they balanced?" **Answer:** Gravity pulls it down, the hand pushes it up; balanced
-2. **Predict from a table (3-PS2-2).** Show the table: 20 cm, 17 swings; 40 cm, 12 swings; 60 cm, 10 swings. "Each count took the same amount of time. What would you predict for 30 cm? For 80 cm? Why?" **Answer:** Between 12 and 17; fewer than 10; longer strings make fewer swings
+2. **Predict from a table (3-PS2-2).** Show the table: 15 cm, 19 swings; 35 cm, 13 swings; 70 cm, 9 swings. "Each count took the same amount of time. What would you predict for 50 cm? For 100 cm? Why?" **Answer:** Between 9 and 13; fewer than 9; longer strings make fewer swings
 3. **Ask a question you can test (3-PS2-3).** Put out a magnet, paper clips and paper. "Write a question about the magnet that starts with 'What happens if'. Make it one we could test right here." **Answer:** Any question with one thing to change and one thing to watch
 4. **A job for a magnet (3-PS2-4).** "A shop owner drops steel screws on the floor all day, and picking them up hurts her back. What is the problem? How could a magnet help?" **Answer:** Getting screws up without bending; a magnet on a stick pulls steel screws
 5. **Balanced, then not (3-PS2-1).** "A sled is standing still on flat snow. One child pulls it left, and another pulls it right just as hard. What happens? Then one lets go. What happens now?" **Answer:** It stays still; then it moves toward the child who is still pulling
-6. **What must it do? (3-5-ETS1-1)** "A lunch box latch keeps popping open. Tell me two things a new latch must do, and one limit there could be." **Answer:** Two things you could test, such as staying shut when shaken and opening with one hand; a limit such as cost, size or time
+6. **What must it do? (3-5-ETS1-1)** "A birdhouse has a little door for cleaning it, and the wind keeps blowing the door open. Tell me two things a new latch must do, and one limit there could be." **Answer:** Two things you could test, such as staying shut in the wind and opening by hand; a limit such as cost, size or time
 7. **Does weight matter? (3-PS2-2)** Set a washer swinging. "I'm going to hang two more washers on the same hook. What will happen to the number of swings in 15 seconds? Show me how to find out." **Answer:** About the same; count before and after with the same string length
 8. **Cause and effect (3-PS2-3).** "Nia rubs a balloon 5 times and 3 bits of tissue jump to it. She rubs it 25 times and 11 bits jump. What did she change? What did it cause? Did the balloon have to touch the bits?" **Answer:** The number of rubs; more charge, so a stronger pull; no
 9. **Mixed: the hanging clip (3-PS2-1, 3-PS2-3).** Hang a paper clip from a magnet. "The clip isn't falling. What forces are on it? Are they balanced? Now ask me a question about what would make it fall." **Answer:** The magnet pulls up, gravity pulls down; balanced; any question you could test
@@ -32,7 +32,7 @@ Date: ____________
 | Item | Code | Answer | Got it, Almost or Not yet | Notes |
 | --- | --- | --- | --- | --- |
 | 1 | 3-PS2-1 | Gravity down, hand up; balanced | | |
-| 2 | 3-PS2-2 | Between 12 and 17; fewer than 10 | | |
+| 2 | 3-PS2-2 | Between 9 and 13; fewer than 9 | | |
 | 3 | 3-PS2-3 | A question you can test | | |
 | 4 | 3-PS2-4 | Magnet on a stick for steel screws | | |
 | 5 | 3-PS2-1 | Still, then toward the puller | | |

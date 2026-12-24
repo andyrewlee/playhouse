@@ -25,12 +25,12 @@
   "checks": [
     {
       "id": "k2-u08-l03-check",
-      "prompt": "On Day 2 or in Week 4, ask your child to build \"at\" and then \"sat\" with the four tiles and the mat, and to touch and read each one.",
+      "prompt": "On Day 2 or in Week 32, ask your child to build \"at\" and then \"sat\" with the four tiles and the mat, and to touch and read each one.",
       "lookFor": "picks the right tile for each sound (any order of tries is fine) and touches and blends each word, with no more than one hint.",
       "ifNotYet": "Almost: builds the words with help on one or two tiles, or builds them but needs you to blend with them.\nNot yet: cannot yet choose the tile for a sound. That is fine; this is a preview. Keep playing token splitting (k2-u08-l01) and letter-sound games (k2-u08-l02).",
       "standards": ["RF.K.2.d", "RF.K.3.a", "L.K.2.d"],
       "ifEasy": "Add a fifth tile, p: build \"map\", \"tap\", \"pat\", \"sap\". Keep the letter set small; the goal is joy, not a long word list.",
-      "milestone": "With your modeling, builds at, am and sat with letter tiles by choosing a tile for each sound, then touches each tile and blends the word, on 2 different days in 2 formats (sound box mat and sticky-note labels). This is a preview: success with help is the goal; reading and spelling words alone is a K3 goal."
+      "milestone": "With your modeling, builds at, am and sat with letter tiles by choosing a tile for each sound, then touches each tile and blends the word, on 2 different days in 2 formats (sound box mat and sticky-note labels). This is a preview: success with help is the goal; reading and spelling words alone is a Kindergarten goal."
     }
   ],
   "printablePdfs": ["printables/u08/k2-u08-l03.pdf"],

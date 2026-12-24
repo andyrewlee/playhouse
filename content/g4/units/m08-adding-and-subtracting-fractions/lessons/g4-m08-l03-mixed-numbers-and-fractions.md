@@ -126,7 +126,7 @@ Write the program: "1. Set Dollars to 0. Set Quarters to the numerator. 2. If Qu
 
 1. "3 1/6 = ?/6. Show the steps." **Answer:** 6/6 + 6/6 + 6/6 + 1/6 = 19/6
 2. "1 4/5 = ?/5" **Answer:** 9/5
-3. "Write 11/4 as a mixed number." **Answer:** 2 3/4
+3. "Write 15/4 as a mixed number." **Answer:** 3 3/4
 4. "Write 10/3 as a mixed number." **Answer:** 3 1/3
 
 **Mastery:** 3 of 4 correct, with the steps written for item 1. If not yet, play Scoop It for a few days, then ask again.

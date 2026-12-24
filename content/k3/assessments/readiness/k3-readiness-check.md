@@ -1,12 +1,14 @@
 # End-of-Kindergarten readiness check
-*K3 · all 88 Common Core Kindergarten standards · 4 days · one-on-one*
+*Kindergarten · all 88 Common Core standards · 4 days · one-on-one*
 
 Child's name: ______________________   Dates: Math day 1 ______  Math day 2 ______  English day 1 ______  English day 2 ______
 
 ## What this is for
-This check looks at every one of the 88 Common Core Kindergarten standards (ELA and Math) in one friendly round of games at the end of K3. It answers one question: are they ready for 1st grade, and if a few things are still wobbly, what should you play over the summer? It is not a test and there is no pass or fail. Most children are secure on most standards and developing on a few, and that is completely normal.
+This check looks at every one of the 88 Common Core Kindergarten standards (ELA and Math) in one friendly round of games at the end of Kindergarten. It answers one question: are they ready for 1st grade, and if a few things are still wobbly, what should you play over the summer? It is not a test and there is no pass or fail. Most children are secure on most standards and developing on a few, and that is completely normal.
 
-**When:** After the last units (around weeks 33 to 34), or whenever they have finished K3. Spread the 4 days over 1 to 2 weeks, one day of the check at a time.
+Science, history and Thinking Like a Computer are not in it. Each of those units ends with its own check. If one of them was a while ago, ask two or three of its unit check items again now and see what stuck.
+
+**When:** After the last units (around weeks 33 to 34), or whenever they have finished Kindergarten. Spread the 4 days over 1 to 2 weeks, one day of the check at a time.
 
 ## How to split it
 
@@ -161,7 +163,6 @@ Make a group of 9 and a scattered group of 7. 'Which has more?' Then two groups 
 - *You need:* 28 counters
 - *Your child:* Compares groups by matching or counting.
 - *Answer:* The 9; the same.
-- *App option:* a `compare-groups` activity. You still score it.
 - *Score (tick one):*
   - ☐ **2**: Both.
   - ☐ **1**: One.
@@ -172,7 +173,6 @@ Show cards 6 and 9: 'Which is greater?' Then 4 and 3: 'Which is less?'
 - *You need:* number cards
 - *Your child:* Compares written numerals.
 - *Answer:* 9; 3.
-- *App option:* a `compare-numbers` activity. You still score it.
 - *Score (tick one):*
   - ☐ **2**: Both.
   - ☐ **1**: One.
@@ -193,7 +193,6 @@ Show cards 6 and 9: 'Which is greater?' Then 4 and 3: 'Which is less?'
 - *You need:* counters or story mat
 - *Your child:* Solves an add-to problem.
 - *Answer:* 8.
-- *App option:* a `word-problem` activity. You still score it.
 - *Score (tick one):*
   - ☐ **2**: Gets 8 with any tool.
   - ☐ **1**: Gets 8 after a retell.
@@ -244,7 +243,6 @@ Write 10 = 2 + __. 'What goes in the blank?'
 - *You need:* paper
 - *Your child:* Records a make-10 equation.
 - *Answer:* 8.
-- *App option:* a `equation` activity. You still score it.
 - *Score (tick one):*
   - ☐ **1**: Says or writes 8.
   - ☐ **0**: Not yet, or only with your help.
@@ -272,7 +270,6 @@ Quick subtraction: '5 - 1? 4 - 2? 3 - 1? 5 - 3? 2 - 2? 4 - 3?'
 - *You need:* double ten frame, 20 counters, paper
 - *Your child:* Composes a teen number from ten and ones and records it.
 - *Answer:* One full ten and 6 more; 6.
-- *App option:* a `build-on-frame` activity. You still score it.
 - *Score (tick one):*
   - ☐ **2**: Fills a ten then 6 more, and writes 6.
   - ☐ **1**: Shows 16 by ones, or needs help with the equation.
@@ -320,6 +317,7 @@ Put 20 counters in a pile. 'Count out 9 counters. Write how many. Now finish my 
 - ☐ 2D shape cards (printable `k3-pr-shape-cards`)
 - ☐ Solid shapes: block, cone, can, ball (or the nets) (printable `k3-pr-shape-nets`)
 - ☐ Paper pattern blocks and hexagon outline (printable `k3-pr-pattern-blocks`)
+- ☐ A paper square cut from corner to corner into 2 triangles (two pattern block triangles won't make a square)
 - ☐ Sticks or straws and playdough
 - ☐ Sorting mat (printable `k3-pr-sorting-mats`)
 - ☐ Category picture cards and word meaning cards (printable `k3-pr-word-meaning-cards`)
@@ -349,7 +347,6 @@ Show shape cards one at a time, turned in unusual ways and in different sizes: u
 - *You need:* shape cards
 - *Your child:* Names 2D shapes in any orientation and size.
 - *Answer:* Triangle, square, rectangle, hexagon, circle.
-- *App option:* a `tap-shape` activity. You still score it.
 - *Score (tick one):*
   - ☐ **2**: All 5.
   - ☐ **1**: 3 or 4.
@@ -396,8 +393,8 @@ Show a square and a long rectangle. 'How are they the same? How are they differe
   - ☐ **0**: One or none.
 
 **2.08** `K.G.B.6`  
-'Put 2 triangles together to make a square. Now fill this hexagon outline with smaller shapes.'
-- *You need:* paper pattern blocks and hexagon outline
+Cut a paper square from corner to corner. 'Put these 2 triangles together to make a square. Now fill this hexagon outline with smaller shapes.'
+- *You need:* a paper square cut into 2 triangles, paper pattern blocks and hexagon outline
 - *Your child:* Composes shapes.
 - *Answer:* Two triangles make a square; the hexagon is filled with no gaps.
 - *Score (tick one):*
@@ -440,7 +437,6 @@ Mix picture cards of foods, animals and clothes. 'Sort them into groups and tell
 - *You need:* category picture cards
 - *Your child:* Sorts into categories and understands the concept.
 - *Answer:* Food, animals, clothes; sock (not a food).
-- *App option:* a `sort` activity. You still score it.
 - *Score (tick one):*
   - ☐ **2**: Both parts.
   - ☐ **1**: One part.
@@ -563,7 +559,7 @@ Hide a triangle card behind your back. 'Ask me questions to find out my secret s
 - ☐ All 34 sight word cards (printable `k3-pr-sight-word-cards`)
 - ☐ A decodable mini-book (printable `k3-pr-decodable-books`)
 - ☐ Primary writing paper and pencil (printable `k3-pr-writing-paper`)
-- ☐ Sentence builder strips with. ? ! (printable `k3-pr-sentence-builder`)
+- ☐ Sentence builder strips with . ? ! (printable `k3-pr-sentence-builder`)
 
 **3.01** `RF.K.1d`  
 Lay out all 26 uppercase letter cards in mixed order. 'Name each letter.' Tick the ones they know in the tally below.
@@ -611,7 +607,6 @@ Show word cards map, pin, hot, bug, net. 'Read these words.'
 - *Your child reads:* **map pin hot bug net**
 - *Your child:* Reads CVC words with each short vowel.
 - *Answer:* map, pin, hot, bug, net.
-- *App option:* a `read-word` activity. You still score it.
 - *Score (tick one):*
   - ☐ **2**: All 5.
   - ☐ **1**: 3 or 4.
@@ -643,7 +638,7 @@ Show pairs: cap and cape, pin and pen, hop and hot. 'Read each pair. What's diff
 Show all 34 sight word cards, one at a time, quickly. Tick the ones they read within about 3 seconds.
 - *You need:* sight word cards
 - *Your child reads:* **I a the see like is to and go can we my you said look have me here for come play little down was she they are what where do one two three with**
-- *Your child:* Reads the 34 K3 high-frequency words by sight.
+- *Your child:* Reads the 34 Kindergarten high-frequency words by sight.
 - *Answer:* I, a, the, see, like, is, to, and, go, can, we, my, you, said, look, have, me, here, for, come, play, little, down, was, she, they, are, what, where, do, one, two, three, with.
 - *Watch for:* Write down the words they miss for summer practice.
 - *Score (tick one):*
@@ -682,7 +677,6 @@ Show all 34 sight word cards, one at a time, quickly. Tick the ones they read wi
 'First sound in moon? Last sound in cup? Middle sound in pet?' Then: 'Tell me all three sounds in fog.'
 - *Your child:* Isolates initial, medial and final sounds.
 - *Answer:* /m/, /p/, /e/; /f/ /o/ /g/.
-- *App option:* a `blend-word` activity. You still score it.
 - *Score (tick one):*
   - ☐ **2**: All 4.
   - ☐ **1**: 3.
@@ -793,7 +787,7 @@ Write the passage in big letters. 'Read this story to me.' Then: 'Where did Jake
   - ☐ **0**: No capital.
 
 **3.23** `L.K.2b`  
-Show a page with. ? and !. 'What are these marks called?' Then: 'Is this asking or telling: Where is my hat. Which mark goes at the end?'
+Show a page with a . and a ? and a ! 'What are these marks called?' Then: 'Is this asking or telling: Where is my hat. Which mark goes at the end?'
 - *You need:* a book page or sentence strips
 - *Your child:* Recognizes and names end punctuation.
 - *Answer:* Period, question mark, exclamation mark; asking, question mark.
@@ -893,7 +887,7 @@ Sea turtles need our help. Plastic bags floating in the ocean look like jellyfis
 ### Read-aloud: Turtles on Land and in the Sea
 *Nonfiction. Second short text on the same topic, for Section 4, Part B.*
 
-Some turtles live in the sea, and some live on land or in ponds. Turtles that live only on land are called tortoises. Tortoises live in dry places like deserts and grasslands. They have round, heavy shells and thick legs with claws instead of flippers.
+Some turtles live in the sea, and some live on land or in ponds. Tortoises are turtles that live only on land. Many tortoises live in dry places like deserts and grasslands. They have round, heavy shells and thick legs with claws instead of flippers.
 
 All turtles have a shell, and all turtles lay eggs. A turtle can never climb out of its shell, because the shell is part of its body. Some tortoises live more than 100 years!
 
@@ -902,7 +896,7 @@ All turtles have a shell, and all turtles lay eggs. A turtle can never climb out
 **4.01** `RL.K.10` *(observe)*  
 Before reading Benny and the Red Scarf: 'Let's find out what happened to Benny's scarf.' While you read, notice how they listen. After: 'So what happened to the scarf?'
 - *Your child:* Engages with a story with purpose and understanding.
-- *Answer:* Listens and reacts; 'A bird used it for their nest.'
+- *Answer:* Listens and reacts; 'A bird used it for her nest.'
 - *Score (tick one):*
   - ☐ **2**: Engaged and answers the purpose question.
   - ☐ **1**: Engaged with reminders, or answers after a page is shown.
@@ -1073,7 +1067,7 @@ Before reading Sea Turtles: 'Let's find out where baby sea turtles hatch.' After
 **4.18** `RI.K.3`  
 'What happens after the mother turtle lays her eggs? And then?'
 - *Your child:* Describes the connection between events.
-- *Answer:* They cover them and go back to the sea; about two months later they hatch; the hatchlings crawl to the water.
+- *Answer:* She covers them and goes back to the sea; about two months later they hatch; the hatchlings crawl to the water.
 - *Score (tick one):*
   - ☐ **2**: Two or more connected steps in order.
   - ☐ **1**: One step.
@@ -1238,7 +1232,7 @@ Shared research: 'Our question: where do tortoises live? Let's find out in the s
   - ☐ **0**: Neither.
 
 **4.36** `W.K.6` *(portfolio)*  
-Portfolio: did they publish writing with a digital tool this year (in R04 or later)? If not, do it now: they type 'Sea Turtles' or records a voice note reading their fact page, and sends it to a relative with you.
+Portfolio: did they publish writing with a digital tool this year (in R04 or later)? If not, do it now: they type 'Sea Turtles' or record a voice note reading their fact page, and send it to a relative with you.
 - *Your child:* Explores digital tools to produce and publish writing, with support.
 - *Answer:* Typed or recorded and shared, with your guidance.
 - *Score (tick one):*
@@ -1785,7 +1779,7 @@ Ready for 1st grade: every domain meets its 'ready' rule. If one or two domains 
 **RF.K.1a**: Follow words from left to right, top to bottom, and page by page.
 - Revisit: k3-f02-l01
 - Finger-point reading: you read a big-print page while they move their finger under the words, left to right, then back to the next line.
-- They 'reads' a familiar book to a stuffed animal, turning pages one at a time.
+- They 'read' a familiar book to a stuffed animal, turning pages one at a time.
 
 **RF.K.1b**: Recognize that spoken words are represented in written language by specific sequences of letters.
 - Revisit: k3-f02-l02, k3-f03-l05, k3-f10-l01, k3-f10-l02
@@ -1874,7 +1868,7 @@ Ready for 1st grade: every domain meets its 'ready' rule. If one or two domains 
 
 **W.K.6**: With guidance and support, explore a variety of digital tools to produce and publish writing.
 - Revisit: k3-r04-l05
-- With you, they type their name and a short sentence on a tablet or computer, or records a voice note about their drawing.
+- With you, they type their name and a short sentence on a tablet or computer, or record a voice note about their drawing.
 - Take a photo of their writing and send it to a relative together.
 
 **W.K.7**: Participate in shared research and writing projects.

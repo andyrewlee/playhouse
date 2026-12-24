@@ -86,7 +86,7 @@ Your child works the printed page, which has two empty ten frames at the top for
 
 **Answer key:** 1. 3. 2. 6. 3. 9. 4. 12. 5. 14. 6. 11. 7. 14. 8. 11. 9. 11. 10. 13 (7 needs 3 from the 6, so only 3 are left: 10 + 3).
 
-The lessons app shows only the numbers, so keep the carton and beans beside it. Ask your child to say the move ("8 needs 2...") before tapping.
+The lessons app shows only the numbers, so keep the carton and pasta beside it. Ask your child to say the move ("8 needs 2...") before tapping.
 
 ## If your child needs more support
 

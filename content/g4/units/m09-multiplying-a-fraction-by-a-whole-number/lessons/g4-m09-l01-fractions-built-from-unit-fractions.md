@@ -127,7 +127,7 @@ Write the program on paper: "1. Set pieces to 0. 2. Lay down one 1/4 piece. 3. A
 1. "Write 5/8 as a whole number times a unit fraction." **Answer:** 5 × 1/8
 2. "What is 1/6 + 1/6 + 1/6 + 1/6 as a fraction?" **Answer:** 4/6
 3. "A ribbon is cut into tenths. 6 × 1/10 = ?" **Answer:** 6/10
-4. "Write 7/4 as a multiple of 1/4. Is it more or less than 1?" **Answer:** 7 × 1/4; more than 1
+4. "Write 8/5 as a multiple of 1/5. Is it more or less than 1?" **Answer:** 8 × 1/5; more than 1
 
 **Mastery:** 3 of 4 correct, including item 4. If not yet, play Fraction Train and count the pieces aloud for a few days, then check again.
 

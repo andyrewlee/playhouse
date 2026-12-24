@@ -114,7 +114,7 @@
       },
       {
         "type": "choose",
-        "say": "Your data goes up to 40 and your graph paper has 10 grid lines going up from 0. What should each grid line count by so the y-axis reaches 40?",
+        "say": "Your data goes up to 40 and your graph paper has 10 grid lines going up from 0. What should each grid line count by so the top line is exactly 40?",
         "options": [{"text": "2"}, {"text": "4"}, {"text": "10"}],
         "answer": 1,
         "hints": [

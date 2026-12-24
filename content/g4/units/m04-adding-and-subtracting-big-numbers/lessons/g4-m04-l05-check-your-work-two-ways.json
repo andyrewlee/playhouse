@@ -27,8 +27,8 @@
   "checks": [
     {
       "id": "g4-m04-l05-c1",
-      "prompt": "Write 71,046 - 28,379 = 52,667. Say: 'Eva says this is right. Check it with addition and with an estimate. If Eva is wrong, find the right answer.'",
-      "lookFor": "Your child adds 52,667 + 28,379 = 81,046, which is not 71,046, and estimates 71,000 - 28,000 = 43,000, which is far from 52,667. Eva is wrong; the right answer is 42,667. Eva regrouped 1 ten thousand but didn't take it away from the 7.",
+      "prompt": "Write 53,218 - 17,645 = 45,573. Say: 'Eva says this is right. Check it with addition and with an estimate. If Eva is wrong, find the right answer.'",
+      "lookFor": "Your child adds 45,573 + 17,645 = 63,218, which is not 53,218, and estimates 53,000 - 18,000 = 35,000, which is far from 45,573. Eva is wrong; the right answer is 35,573. Eva regrouped 1 ten thousand but didn't take it away from the 5.",
       "ifNotYet": "Practice the addition check alone for a few days: solve one subtraction a day and add the answer to the number taken away. Then add the estimate as a second check.",
       "standards": ["4.NBT.B.4", "MP3"],
       "milestone": "2 of 2 checks right on one day."

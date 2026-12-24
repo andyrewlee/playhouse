@@ -15,18 +15,18 @@
     "two baskets or bowls",
     "4 pieces of fruit",
     "4 small toys (one round and red, like a red ball)",
-    "toy animals or animal picture cards",
+    "7 or more toy animals or animal picture cards, with a whale and an elephant",
     "a towel to be \"water\"",
     "a box or cardboard to be a robot mask (optional)"
   ],
-  "manipulatives": ["sort-mats", "picture-cards", "counters"],
+  "manipulatives": ["sort-mats", "picture-cards", "rhyme-cards", "counters"],
   "vocabulary": ["example", "group", "guess", "check", "machine"],
   "review": ["k2-u01-l08", "k2-u08-l07", "k2-u09-l02"],
   "checks": [
     {
       "id": "k2-u09-l04-check",
       "prompt": "\"Teach the robot with 2 examples in each group. Now watch its guesses. Is each one right?\"",
-      "lookFor": "sorts the examples correctly, judges each guess, fixes the wrong one and gives a reason (\"It's gray like the whale, but it walks on land\").",
+      "lookFor": "sorts the examples correctly, judges each guess, fixes the wrong one and gives a reason (\"It's big like the whale, but it walks on land\").",
       "ifNotYet": "Almost: judges the guesses and fixes them but can't say why yet.\nNot yet: agrees with every guess or can't sort the examples. Go back to sorting by one rule.",
       "standards": ["PK.CS", "K.MD.B.3"],
       "ifEasy": "Tricky examples: pick a test item that looks like the other group (a green toy frog with real green grapes). Can your child predict the robot's mistake before it happens?",

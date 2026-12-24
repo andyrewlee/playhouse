@@ -13,7 +13,7 @@ A ratio table is the main tool of this unit. It turns "2 drops of color for ever
 About 10 minutes.
 
 - Food coloring (any dark color; a powdered drink mix also works), a 1/4-cup measure to use as the "scoop", water, and a pitcher or large jar.
-- Four clear drinking glasses of the same size, and a sheet of white paper to hold behind them.
+- Four clear drinking glasses of the same size, each holding at least 1 1/2 cups, and a sheet of white paper to hold behind them.
 - Before your child sits down, make Glass A: 2 drops of coloring in 3 scoops of water, and Glass B: 4 drops in 6 scoops. Stir both.
 - Two empty tables on paper, each with a "drops" row and a "scoops of water" row.
 - A ruler, index cards, a marker and a pencil.
@@ -84,7 +84,7 @@ About 10 minutes.
 
 **Say:** "A or D: which is darker? The numbers are different, so how can we compare fairly?"
 
-**Your child:** "Make the water match. At 15 scoops, A has 10 drops and D has 9. A is darker." Check by looking, then let them answer their own question from Step 1.
+**Your child:** "Make the water match. At 15 scoops, A has 10 drops and D has 9. A is darker." Check by looking. A and D are close, so if your eyes can't tell, that's what the table is for. Then let them answer their own question from Step 1.
 
 ## Day 2: Practice
 

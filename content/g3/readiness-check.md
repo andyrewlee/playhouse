@@ -2,13 +2,13 @@
 
 ## What this is for
 
-At the end of Grade 3, this check answers one question: is your child ready for 4th grade, and if a few things are still wobbly, what should you go back to? It looks at all 112 Common Core Grade 3 standards (33 math and 79 English language arts) in 136 short items, played one-on-one over 7 days. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
+At the end of Grade 3, this check answers one question: is your child ready for 4th grade, and if a few things are still wobbly, what should you go back to? It looks at all 112 Common Core Grade 3 standards (33 math and 79 English language arts) in 136 short items, played one-on-one over 7 days. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal. Science and history aren't in it: each of those units ends with its own check.
 
 **When:** after the last units, or whenever your child has finished Grade 3. Spread the 7 days over two weeks or so, one day of the check at a time.
 
 ## How to split it
 
-Today gives this check 7 days: 3 for the math, after the last math unit, and 4 for the English, after the last English unit. Each day below takes about 40 minutes or less.
+Today gives this check 7 days: 3 for the math, after the last math unit, and 4 for the English, after the last English unit. Most days take about 40 minutes. English day 4 takes about twice that, so do items 96 to 116 in one sitting and 117 to 136 in another, later that day or the next day.
 
 - **Math day 1:** items 1 to 16 (multiplying and dividing, two-step problems, rounding and adding to 1,000).
 - **Math day 2:** items 17 to 30 (fractions, time, mass, liquid volume and graphs).
@@ -20,7 +20,7 @@ Today gives this check 7 days: 3 for the math, after the last math unit, and 4 f
 
 Do the English days in order, because later days use texts and writing from earlier ones.
 
-The writing for English day 3 (items 82, 84, 87, 91 and 94: an opinion piece, a piece that teaches about bees, a story, a sign and a note, and a short research answer) can be written ahead of time, during your usual writing time, and scored afterward. The piece about bees is meant to take two days. Keep the Garden Harvest bar graph from the math days for item 133.
+The writing for English day 3 (items 82, 84, 87, 91 and 94: an opinion piece, a piece that teaches about bees, a story, a sign and a note, and a short research answer) should be written ahead of time, during your usual writing time, over the week or so before. On the day, you only look at them together. The piece about bees is meant to take two days. Keep the Garden Harvest bar graph from the math days for item 133.
 
 Some items are mixed (41 to 47, 75 to 81 and 130 to 136). They put skills from different lessons together, such as using a fraction to read a map or listening to a story problem and then solving it, the way 4th grade will ask your child to.
 
@@ -28,7 +28,7 @@ Some items are mixed (41 to 47, 75 to 81 and 130 to 136). They put skills from d
 
 - **Math days:** paper and a pencil, about 25 counters (beans, buttons or coins) and 4 small plates, a few paper strips, a clock with hands (a real one or a paper plate clock), a kitchen scale, an apple, a paper clip, a ruler marked in quarter inches, six paper strips cut ahead of time (2 1/2, 3, 3 1/4, 3 1/4, 3 3/4 and 4 1/2 inches long), a paper rectangle 3 inches by 5 inches, at least 24 paper squares 1 inch on each side, centimeter grid paper (or squared paper), two paper squares of the same size, crayons and scissors.
 - **English, reading:** the texts at the end of this page, copied out or printed (the web page and the map drawn as described); one picture storybook your child knows; paper and a pencil.
-- **English, writing, speaking and language:** paper, a pencil and crayons; a computer or tablet with a writing app that doesn't need the internet; a voice recorder on a phone or tablet that works without the internet; a beginning dictionary for children; the texts from English day 2; the Garden Harvest bar graph from sitting 1.
+- **English, writing, speaking and language:** paper, a pencil and crayons; a computer or tablet with a writing app that doesn't need the internet; a voice recorder on a phone or tablet that works without the internet; a beginning dictionary for children; the texts from English day 2; the Garden Harvest bar graph from math day 2 (item 29).
 
 ## How to run it
 
@@ -73,7 +73,7 @@ Ms. Reyes just smiled. "Then we won't plant in the ground," she said. "We'll bui
 
 #### Chapter 2: Something Grows
 
-The next weekend, we built four wooden boxes and filled them with soil from the garden store. Pip pushed bean seeds into the dirt with her thumb. I planted tomatoes, squash and a row of sunflowers. Ms. Reyes planted pumpkin seeds along the fence.
+The next weekend, we built four wooden boxes and filled them with soil from the garden store. Pip pushed bean seeds into the dirt with her thumb. I planted tomatoes, squash and a row of sunflowers. Ms. Reyes planted pumpkins in the last box.
 
 For two weeks, nothing happened. Then tiny green leaves poked up, and I checked on them every day after school.
 

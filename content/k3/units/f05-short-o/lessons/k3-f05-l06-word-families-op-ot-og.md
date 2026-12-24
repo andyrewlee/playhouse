@@ -65,7 +65,7 @@ Five minutes. Label three paper cups -op, -ot and -og: these are the family hous
 
 **Your child says or does:** "/h/... ot, the -ot house. /l/... og, the -og house." The common slip is chopping after the vowel: "/ho/... /t/". Show your two hands again: the first sound alone in one, everything else in the other.
 
-### Step 5. Read: the family house sort (4 min)
+### Step 5. Read: the family house sort (3 min)
 
 **Do:** Mix the -op, -ot and -og cards with the pig and cat surprises. Your child reads each card and drops it into the right family cup. Then they pour out each cup and read its words in a row.
 
@@ -89,12 +89,12 @@ On day 2, play Three Houses Tile Race with the bag of first letters, then do the
 
 ### Worksheet: Word Family Houses: -op, -ot, -og
 
-**How to run it:** Read each direction to your child's aloud. For the cut-and-sort, they read each word card themselves before gluing it under its family. For the circle row, say each picture's name; they circle the ones in the -ot family. In the last box they write one more word in any family and draw it.
+**How to run it:** Read each direction to your child aloud. For the cut-and-sort, they read each word card themselves before gluing it under its family. For the circle row, say each picture's name; they circle the ones in the -ot family. In the last box they write one more word in any family and draw it.
 
 **What is on the page (with answers):**
 
-1. Cut out the words. Read each one. Glue it in its family house. (groups: -op / -ot / -og; cards: top, cop, dot, lot, hog, log)
-2. Circle the pictures in the -ot family. (pictures: pot, mop, cot, dog, hot)
+1. Cut out the words. Read each one. Glue it in its family house. (groups: -op / -ot / -og; cards: top, cop, dot, lot, hog, log) Answer: -op: top, cop. -ot: dot, lot. -og: hog, log.
+2. Circle the pictures in the -ot family. (pictures: pot, mop, cot, dog, hot) Answer: pot, cot, hot.
 3. Read the word. Draw a line to its picture. (left: mop, log, top; right: top (picture), mop (picture), log (picture))
 4. Picture: pot, 3 sound boxes (p-o-t)
 5. Write a new word for one family. Draw it.
@@ -155,7 +155,7 @@ You are a sorting machine. Sort the cards with three mistakes on purpose (dot in
 
 **You need:** the bag of first-letter tiles (b, c, d, f, h, j, l, m, n, p, t, z), three chunk cards (-op, -ot, -og) for each player, paper for the score
 
-Each player lays out their own three chunk cards. On your turn, pull a tile from the bag and choose which of your chunks to slide it onto. If it makes a real word, read it and leave the tile there. If it only makes silly words (z makes zop, zot, zog), read one and put the tile back. Each house holds two tiles. The first player with two real words in all three houses wins; if the bag runs out, the most real words wins. The choice is real: h makes hop, hot and hog, so save it for the house you still need, but m only makes mop.
+Each player lays out their own three chunk cards. On your turn, pull a tile from the bag and choose which of your chunks to slide it onto. If it makes a real word, read it and leave the tile there. If it only makes silly words (z makes zop, zot, zog), read one and put the tile back. Each house holds two tiles. The first player with two real words in all three houses wins; if only the z is left in the bag, the most real words wins. The choice is real: h makes hop, hot and hog, so save it for the house you still need, but m only makes mop.
 
 ### Pop Up for -op (3 min)
 

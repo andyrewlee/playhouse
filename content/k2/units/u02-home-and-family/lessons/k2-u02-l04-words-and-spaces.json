@@ -17,7 +17,7 @@
     "a green crayon or sticker for the start dot",
     "a craft stick or clean spoon (the space stick)",
     "6 small blocks or toy cars",
-    "safety scissors for you",
+    "scissors for you, and tape",
     "a picture book with large print",
     "your child's name card"
   ],
@@ -93,7 +93,7 @@
       },
       {
         "type": "choose",
-        "say": "Tap the word. A word has many letters.",
+        "say": "Tap the word cat. Its letters stand close together.",
         "hints": ["Which one has letters stuck together?"],
         "options": [{"text": "cat"}, {"letter": "c"}],
         "answer": 0

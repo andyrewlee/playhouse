@@ -22,7 +22,7 @@ A change in the letters is a **mutation**. Many do nothing at all, because sever
 
 About 10 minutes.
 
-- Beads, dry pasta or paper squares in 8 colors, and string or a pipe cleaner. Paper squares taped in a row work well.
+- Beads, dry pasta or paper squares in 9 colors, and string or a pipe cleaner. Paper squares taped in a row work well.
 - The code table in Step 2, copied out.
 - 12 coins and some sticky tape.
 
@@ -46,7 +46,7 @@ About 10 minutes.
 
 ### Step 2. Build: the start of a real protein (13 min)
 
-**Do:** This is how the instructions for one part of human **hemoglobin** begin. It's the protein that carries oxygen in red blood cells. Your child copies out the letters, marks off the threes, and builds the chain, one color for each amino acid.
+**Do:** This is how the instructions for one part of human **hemoglobin** begin. It's the protein that carries oxygen in red blood cells. Your child copies out the letters, marks off the threes, and builds the chain, one color for each amino acid. (A gene is one short stretch of a **chromosome**, a very long thread of DNA. Nearly every cell in your body has 46 of them.)
 
 GTG CAT CTG ACT CCT GAG GAG AAG
 

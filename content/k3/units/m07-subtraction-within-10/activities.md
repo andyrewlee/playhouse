@@ -47,7 +47,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 **How to play**
 
 1. Line up the 5 frogs on the pillow log and count them together.
-2. Sing the traditional song 'Five Green and Speckled Frogs'. At the end of each verse, your child makes one frog leap into the towel pool with a big splash.
+2. Sing the song 'Five Green and Speckled Frogs'. At the end of each verse, your child makes one frog leap into the towel pool with a big splash.
 3. Before the next verse, stop: 'There were 5 frogs. 1 jumped in. How many are still on the log?' Your child answers, then counts to check.
 4. Your child says it like a math sentence: '5 take away 1 is 4.'
 5. Sing it again, and this time your child decides how many frogs jump at once. You say how many are left, and they check you.
@@ -153,8 +153,8 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 **How to play**
 
 1. Both players count the 5 snacks on the plate out loud.
-2. The guesser closes your child's eyes. The eater quietly eats any number of pieces, from 0 to 5.
-3. The guesser opens your child's eyes, counts what is left and says how many were eaten and how they know: '3 are left. 3 and 2 make 5, so you ate 2.'
+2. The guesser closes their eyes. The eater quietly eats any number of pieces, from 0 to 5.
+3. The guesser opens their eyes, counts what is left and says how many were eaten and how they know: '3 are left. 3 and 2 make 5, so you ate 2.'
 4. A right answer wins a score square. Put out 5 new snacks.
 5. Swap roles each round. The first to 3 squares wins. The eater's choice is the fun: eating none is the sneakiest trick.
 

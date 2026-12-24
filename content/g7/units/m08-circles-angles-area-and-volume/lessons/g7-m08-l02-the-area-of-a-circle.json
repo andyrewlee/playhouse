@@ -47,8 +47,8 @@
     },
     {
       "id": "g7-m08-l02-c3",
-      "prompt": "Say: 'A circle has a circumference of 31.4 cm and a radius of 5 cm. Find its area using the circumference, without using A = πr².'",
-      "lookFor": "1/2 × 31.4 × 5 = 78.5 square cm. Your child explains that the wedges make a parallelogram with base half the circumference and height the radius, and checks with 3.14 × 25 = 78.5.",
+      "prompt": "Say: 'A circle has a circumference of 37.68 cm and a radius of 6 cm. Find its area using the circumference, without using A = πr².'",
+      "lookFor": "1/2 × 37.68 × 6 = 113.04 square cm. Your child explains that the wedges make a parallelogram with base half the circumference and height the radius, and checks with 3.14 × 36 = 113.04.",
       "ifNotYet": "Lay the wedge parallelogram from Day 1 on the table and point to its base and its height. Write 'base = half of C, height = r.' Try it with a new circle each day for a week, then ask again.",
       "standards": ["7.G.B.4", "MP3"],
       "milestone": "All checks right on one day, with square units and a wedge drawing for the explanation."

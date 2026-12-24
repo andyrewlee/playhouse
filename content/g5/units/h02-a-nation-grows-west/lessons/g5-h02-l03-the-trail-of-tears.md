@@ -97,7 +97,7 @@ Ayoka was about six when her father asked her to help him with an experiment. He
 
 Soon thousands of Cherokee could do it. In 1828 their nation began to print a newspaper, the *Cherokee Phoenix*, with columns in Cherokee and in English. That was no accident. The Cherokee had something to tell each other, and something to tell the United States.
 
-Georgia wanted their land. White farmers wanted it for cotton. Then gold was found there, and the pressure grew worse. President Andrew Jackson told Congress that moving Native nations west would be good for everyone. The Cherokee read his words, and they answered. They wrote petitions. They sent leaders to Washington. They went to the Supreme Court, and in 1832 they won.
+Georgia wanted their land. White farmers wanted it for cotton. Then gold was found there, and the pressure grew worse. President Andrew Jackson told Congress that moving Native nations west would be good for everyone. In 1830 Congress passed the Indian Removal Act, which let him make treaties to send them west of the Mississippi River. The Cherokee read his words, and they answered. They wrote petitions. They sent leaders to Washington. They went to the Supreme Court, and in 1832 they won.
 
 The land was taken anyway. A few Cherokee had come to believe that nothing would stop it, and that the nation could survive only by leaving. In 1835 about twenty of them signed a treaty that gave up the homeland. They had no right to sign for everyone. More than 15,000 people protested. In Washington, the Senate approved the treaty by a single vote.
 
@@ -115,7 +115,7 @@ Those who reached Indian Territory began again. By the end of 1839 they had a co
 
 **Say:** "Who said that? How can you tell?"
 
-**Your child:** Usually knows Ross. "What about the women? Why did they call the chiefs their children?" (Mothers had authority in Cherokee life, and they were using it.)
+**Your child:** Usually knows Ross. "What about the women? Why did they remind the chiefs that they were their mothers and sisters?" (Mothers had authority in Cherokee life, and they were using it.)
 
 ### Step 2. Read: A Nation That Could Read (12 min)
 
@@ -171,7 +171,7 @@ Put the sources and the timeline away. Read the questions together first.
 
 - **"They just gave up."** Count the ways they resisted on your fingers: letters, leaders, newspaper, court.
 - **"That's how everybody thought in those days."** Lay out Sources 1 and 3: "Were these people in those days?"
-- **"It's over, and there are no Cherokee now."** The story is often told only up to 1838. Look at Tahlequah on a map
+- **"It's over, and there are no Cherokee now."** The story is often told only up to 1838. Look at Tahlequah on a map.
 
 ## Quick check
 

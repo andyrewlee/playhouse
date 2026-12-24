@@ -14,7 +14,7 @@ About 10 minutes.
 
 - Sit Teddy (any stuffed animal) at the table holding a quarter coin.
 - Draw a clock face on a paper plate with 12, 3, 6 and 9 marked, ready to fold.
-- On a long paper strip, draw a number line from 0 to 1 hour, with 0, 15, 30, 45 and 60 minutes marked below and 0, 1/4, 1/2, 3/4 and 1 marked above. Leave the minute marks blank for your child to fill in.
+- On a long paper strip, draw a number line from 0 to 1 hour with 0, 1/4, 1/2, 3/4 and 1 written above it, evenly spaced. Leave the space below the line empty: your child writes the minutes there in Step 2.
 - Set out the measuring cup, a 1-liter bottle of water and a takeout menu or a grocery receipt.
 - Have play money or real coins and bills ready: at least a $10 bill, some $1 bills, quarters, dimes and nickels.
 

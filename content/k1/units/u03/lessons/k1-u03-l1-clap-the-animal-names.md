@@ -15,7 +15,7 @@ Hearing sounds inside words is one of the two best early predictors of reading, 
 
 ## Materials
 
-- Syllable cards (to print): only 1- and 2-beat animals (fish, cow, frog, monkey, tiger, turtle). Save butterfly and elephant for Unit 6.
+- Syllable cards (to print): only 1- and 2-beat animals (fish, cow, duck, monkey, turtle, zebra). Save butterfly and elephant for Unit 6.
 - Printable (to print; a one-clap and two-clap mat, plus 4 animal cards to cut out).
 - 3 or 4 toy animals, and a drum or an upside-down pot and spoon.
 - Red and green paper circles; 4 feelings faces (happy, sad, mad, scared) drawn on a card.
@@ -24,7 +24,7 @@ Hearing sounds inside words is one of the two best early predictors of reading, 
 
 - Practice the "robot voice": say the word slowly, clap each beat. Hand under your chin: your jaw drops once per beat.
 - Learn the Turtle steps (Daily routines in the level guide): notice the feeling, stop, tuck into your shell and take 3 breaths, come out and think. Teach it only while your child is calm.
-- Session B: cut out the 4 animal cards.
+- Before you play: cut out the 4 animal cards.
 
 ## Teach it
 
@@ -50,7 +50,7 @@ Hide the toy fish and the toy monkey behind your back. Knock on the table.
 
 Sit beside your child and clap along. The app plays fish (one clap) and monkey (two).
 
-On the tap screen, say both names slowly before your child taps: *Cow. Tur-tle.* On the say screen, clap tiger with them and tap thumbs-up.
+On the tap screen, say both names slowly before your child taps: *Cow. Tur-tle.* On the tiger screen, clap it with them.
 
 No screen today? Do the same with the syllable cards.
 
@@ -58,15 +58,15 @@ No screen today? Do the same with the syllable cards.
 
 **Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
 
-- **Knock-Knock Zoo (the game).** Put the animal cards face down in a pile, with the one-clap and two-clap mat beside it. Take turns. On your turn, knock twice and flip the top card. The flipper says the name in robot voice and claps it; the other player claps it too, to check. Same claps? The card goes into its house on the mat. Different claps? Say it slowly together and try again. On one of your turns, clap wrong on purpose ("Tiger: one clap!") so your child can catch you. Whoever flips the last card drums the whole zoo on the pot: every animal on the mat, one name at a time.
-- **Animal stomp.** Your child picks a card and chooses how its name moves: claps, drum beats or elephant stomps across the room, one per part. "Ti-ger": stomp, stomp.
+- **Knock-Knock Zoo (the game).** Put the animal cards face down in a pile, with the one-clap and two-clap mat beside it. Take turns. On your turn, knock twice and flip the top card. The flipper says the name in robot voice and claps it; the other player claps it too, to check. Same claps? The card goes into its house on the mat. Different claps? Say it slowly together and try again. On one of your turns, clap wrong on purpose ("Turtle: one clap!") so your child can catch you. Whoever flips the last card drums the whole zoo on the pot: every animal on the mat, one name at a time.
+- **Animal stomp.** Your child picks a card and chooses how its name moves: claps, drum beats or elephant stomps across the room, one per part. "Tur-tle": stomp, stomp.
 - End by clapping the real toys' names.
 
 Past 10 minutes? Play one minute of Red Light, Green Light.
 
 ### 5. Talk about it (1-2 min): sessions A and B
 
-**Say: Who lives in the two-clap house?** Your child points to the mat. *Monkey! Tiger!*
+**Say: Who lives in the two-clap house?** Your child points to the mat. *Monkey! Turtle!*
 
 **Say: Now the best name of all. {{child_name}}!** Clap it together, slowly.
 
@@ -90,7 +90,7 @@ Past 10 minutes? Play one minute of Red Light, Green Light.
 
 - Clap with your hands around your child's, or tap the beats on their knees while you say the name.
 - Stretch the gap: "mon...... key." A long pause makes two parts easy to hear.
-- Play Knock-Knock Zoo with only the fish and monkey cards until your child sorts them themselves, then add cow and tiger.
+- Play Knock-Knock Zoo with only the fish and monkey cards until your child sorts them themselves, then add cow and turtle.
 - Do the chin trick together. Still hard after a few days? Go back to Clap the Words for a week.
 
 ## Extend
@@ -107,11 +107,11 @@ Past 10 minutes? Play one minute of Red Light, Green Light.
 
 **You need:** the drum or pot and spoon, the syllable cards or toy animals
 
-Put a fish and a monkey in front of your child. Without saying a word, drum one name: boom boom. They say each name and clap it to work out which animal the drum code means: "Mon-key! Two!" Try new pairs: cow and tiger, frog and turtle. Then they drum a code for you, and once you pick the wrong animal so they can drum it again and fix it.
+Put a fish and a monkey in front of your child. Without saying a word, drum one name: boom boom. They say each name and clap it to work out which animal the drum code means: "Mon-key! Two!" Try new pairs: cow and turtle, duck and zebra. Then they drum a code for you, and once you pick the wrong animal so they can drum it again and fix it.
 
 > **Say:** “Shh, no words. Listen to my drum code. Boom boom. Is it the fish or the monkey? How do you know?”
 
-**Look for:** Your child claps or says both names to compare, picks the animal with the same number of beats as the drum, and drums a code you can follow (one boom for fish, two for tiger).
+**Look for:** Your child claps or says both names to compare, picks the animal with the same number of beats as the drum, and drums a code you can follow (one boom for fish, two for turtle).
 
 ## Common mistakes
 

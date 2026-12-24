@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Yesterday's lesson showed your child that s and h can team up to make /sh/. Today they learn the two other most common teams, ch and th. Once they know all three, they can read many more real words, including the words this, that, then and with, which show up in almost every book.
+The last lesson showed your child that s and h can team up to make /sh/. Today they learn the two other most common teams, ch and th. Once they know all three, they can read many more real words, including the words this, that, then and with, which show up in almost every book.
 
 ## Why it matters
 
@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Pull the sh, ch and th tiles plus c, h, t, i, n, p, o, a, u, m and b. Find a small hand mirror, a toy dog, a mixing bowl and three pennies. Have yesterday's ship and fish cards and today's word cards ready. Note for you: th has two sounds. In this and then it buzzes; in bath and thin it is just air. Accept both.
+Pull the sh, ch and th tiles plus c, h, t, i, n, p, o, a, u, m and b. Find a small hand mirror, a toy dog, a mixing bowl and three pennies. Have last lesson's ship and fish cards and today's word cards ready. Note for you: th has two sounds. In this and then it buzzes; in bath and thin it is just air. Accept both.
 
 ## Questions to ask
 
@@ -92,9 +92,9 @@ On day 2, play Train, Shh or Tongue (below). Your child maps chin and bath in so
 **What is on the page (with answers):**
 
 1. Trace and write. Say /ch/ and /th/. ch ch th th
-2. Picture: chin, 3 sound boxes
-3. Picture: bath, 3 sound boxes
-4. Say the picture's name. Glue it under the team you hear. (groups: sh / ch / th; cards: ship picture, fish picture, chin picture, cheese picture, thumb picture, moth picture)
+2. Picture: chin, 3 sound boxes Answer: ch, i, n (ch goes in one box).
+3. Picture: bath, 3 sound boxes Answer: b, a, th.
+4. Say the picture's name. Glue it under the team you hear. (groups: sh / ch / th; cards: ship picture, fish picture, chin picture, cheese picture, thumb picture, moth picture) Answer: sh: ship, fish. ch: chin, cheese. th: thumb, moth.
 5. Your child reads “Chip had a bath.” Read it. Draw it.
 
 ## If your child needs more support

@@ -26,7 +26,7 @@ Cut straws or strips to a mix of lengths in centimeters, some from triples (6, 8
 
 **You need:** grid paper with a coordinate plane, colored pencils, a ruler, a calculator
 
-Draw a park map on the coordinate plane with five places in it (a gate, a pond, a playground, a snack stand, a bench), some in each quadrant, with 1 unit = 10 meters. On your turn, pick two places that haven't been paired yet. The other player finds the walk along the grid paths (across plus up) and the straight shortcut, and you both agree on how many meters the shortcut saves. You score those meters, rounded to the nearest meter, so the choice is which pair saves the most. First to 300 wins.
+Draw a park map on the coordinate plane with five places in it (a gate, a pond, a playground, a snack stand, a bench), some in each quadrant, with 1 unit = 10 meters. On your turn, pick two places that haven't been paired yet. The other player finds the walk along the grid paths (across plus up) and the straight shortcut, and you both agree on how many meters the shortcut saves. You score those meters, rounded to the nearest meter, so the choice is which pair saves the most. When all ten pairs are used, the most meters saved wins.
 
 **Make it easier:** Put all five places in the first quadrant and choose places whose legs make a triple, such as 30 and 40 meters.
 

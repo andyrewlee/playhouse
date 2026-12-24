@@ -75,7 +75,7 @@ Kindergarten asks children to count to 100 (K.CC.1) and to count up to 20 things
 - **Warm-up:** Count along the number path from 25 and ask your child to keep going. Then ask for 12 pasta pieces. Counts to 50 and touches each one? Count 20 into the ten frames. Says "twenty-ten" or counts again? Start with the change-over numbers.
 - **Ask, don't tell:** "After 39, what do you think comes next?" and "How do you know there are 20 without counting again?" Then count the full trays yourself and keep going into the air, "...20, 21, 22!" Ask "Is my count right? How many cookies are really there?"
 - **If your child is stuck:** "We're at 29. What family comes after twenty?" Then "Slide one cookie. Say one number." Slide three together, then let them slide the rest alone.
-- **When they get it right:** "Show me another way to check 20" (two full ten frames). Then try it somewhere new: count 20 steps to the corner, or 20 grapes into an egg carton.
+- **When they get it right:** "Show me another way to check 20" (two full ten frames). Then try it somewhere new: count 20 steps to the corner, or 20 crackers into two rows of 10.
 - **Come back to it:** In a day or two, start counting at 35 during the bath and see if your child goes to 50. Later in the week, pour out 15 cereal pieces and ask "How many?" with no ten frame.
 
 ## Day 2: practice in a new format
@@ -96,7 +96,7 @@ In the app, your child counts muffins and fills a plate with 12 cookies and an e
 
 ## If it's easy (extend)
 
-- Start counting from a number that is not 1: "Start at 23 and count to 31." (This is K3's "count on" skill, so keep it playful.)
+- Start counting from a number that is not 1: "Start at 23 and count to 31." (This is Kindergarten's "count on" skill, so keep it playful.)
 - Count 20 things arranged in a circle: "Where did you start? Put a sticker there so you know when to stop."
 - Count by tens with fingers flashing both hands: "10, 20, 30, 40, 50!" Just for fun, by ear.
 
@@ -119,7 +119,7 @@ First the long-ago way: your child counts the 20 cookies into the trays and you 
 | What you might see | Why it happens | What to do |
 |---|---|---|
 | Says "twenty-nine, twenty-ten" | Your child knows the "next" pattern but not the new decade word | Celebrate the thinking, then teach the change-over: "After twenty-nine comes a new family: thirty." Jump at each change-over. |
-| Skips a number or says one twice (in 13 to 19) | The teen numbers don't follow the pattern ("eleven," "twelve") | Count teens slowly along the number path, pointing to each box. Sing them in a counting song daily. |
+| Skips a number or says one twice (in 11 to 19) | The teen numbers don't follow the pattern ("eleven," "twelve") | Count teens slowly along the number path, pointing to each box. Sing them in a counting song daily. |
 | Touches one cookie but says two numbers, or skips a cookie | Hand and voice are not yet in step | Slide each cookie into the tray as you say its number. One cookie, one word, one slide. |
 | Counts correctly, then answers "How many?" by counting again | Your child doesn't yet trust that the last number is the total | Model it: "...19, 20. Twenty! The last number tells how many." Ask "How many?" again right away. |
 | Counts out 20 but keeps going past 20 | Stopping at a target is harder than counting | Say the target number out loud before starting, and say "Stop at 20!" Use the two ten frames: when both are full, you're done. |
@@ -139,4 +139,4 @@ count, number, how many, the last number, touch, each one, twenty, thirty, forty
 ## Off-screen and everyday
 
 - **On the calendar:** count the days in the month every morning, pointing to each one, and say "today is number ___."
-- **In the kitchen:** count out 20 crackers, raisins or grapes into rows of 5 before a snack: "Chef, how many?"
+- **In the kitchen:** count out 20 crackers or cereal pieces into rows of 5 before a snack: "Chef, how many?"

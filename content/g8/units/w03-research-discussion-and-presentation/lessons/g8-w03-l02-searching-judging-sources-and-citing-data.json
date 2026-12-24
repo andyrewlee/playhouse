@@ -75,7 +75,7 @@
   },
   "interactive": {
     "screenMin": 8,
-    "parentIntro": "Read the four sources about the 1989 Quebec blackout together before this game. Your child picks the sharpest search terms, sorts details into credible and not credible, catches an inaccurate claim by checking sources against each other, picks a true paraphrase, picks a correct MLA entry and sorts examples into plagiarism and fair use with credit.",
+    "parentIntro": "Read the four sources about the 1989 Quebec blackout together before this game. Your child picks the sharpest search terms, sorts details into credible and not credible, catches an inaccurate claim by checking sources against each other, picks a true paraphrase, picks a correct MLA entry and sorts examples into plagiarism and honest use with credit.",
     "screens": [
       {
         "type": "show",
@@ -161,8 +161,8 @@
       },
       {
         "type": "sort",
-        "say": "Plagiarism, or fair use with credit?",
-        "bins": [{"text": "Plagiarism"}, {"text": "Fair use with credit"}],
+        "say": "Plagiarism, or honest use with credit?",
+        "bins": [{"text": "Plagiarism"}, {"text": "Honest use with credit"}],
         "items": [
           {"text": "Using Source A's number of six million people with no citation", "bin": 0},
           {"text": "Copying a sentence and changing two words, with no quotation marks", "bin": 0},

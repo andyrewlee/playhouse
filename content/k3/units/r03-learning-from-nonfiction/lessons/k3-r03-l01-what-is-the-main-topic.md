@@ -78,10 +78,10 @@ On day 2, play Guess It Early (below). Then your child guesses the topic of your
 
 **What is on the page (with answers):**
 
-1. Clues: It has a very long neck. It eats leaves from tall trees. It has brown spots. Circle the main topic. (pictures: giraffe, tree, leaf)
-2. Clues: It is cold and white. It falls from the clouds in winter. Every one has six points. Circle the main topic. (pictures: cloud, snowflake, snowman)
-3. Clues: It has eight legs. It spins a web. It catches bugs in the web. Circle the main topic. (pictures: spider, web, bug)
-4. Draw a line from each topic to a picture that belongs in its book. (left: penguin (picture), bee (picture), tree (picture); right: flower (picture), leaf (picture), fish (picture))
+1. Clues: It has a very long neck. It eats leaves from tall trees. It has brown spots. Circle the main topic. (pictures: giraffe, tree, leaf) Answer: giraffe.
+2. Clues: It is cold and white. It falls from the clouds in winter. Every one has six points. Circle the main topic. (pictures: cloud, snowflake, snowman) Answer: snowflake.
+3. Clues: It has eight legs. It spins a web. It catches bugs in the web. Circle the main topic. (pictures: spider, web, bug) Answer: spider.
+4. Draw a line from each topic to a picture that belongs in its book. (left: penguin (picture), bee (picture), tree (picture); right: flower (picture), leaf (picture), fish (picture)) Answer: penguin to fish, bee to flower, tree to leaf.
 5. Draw the main topic of our book: penguins. Add one fact you learned. Tell me your fact and I will write it.
 
 ## If your child needs more support
@@ -116,7 +116,7 @@ Read the first paragraph of All About Penguins slowly. Your child makes a tally 
 |---|---|
 | Names a detail as the topic, such as 'ice' or 'fish'. | Point to one raindrop: "Fish is one drop. What is the umbrella over all the drops?" A detail is a drop; the topic is the umbrella. |
 | Names something too big, such as 'animals' or 'the ocean'. | "Penguins are animals, you're right. Did the book tell us about lions and dogs? Just one animal. Which one?" |
-| Names your child's favorite part ('sliding!'). | "Sliding was the best drop! What was the book about on every page?" Reread two paragraphs quickly so your child hears the word that repeats. |
+| Names their favorite part ('sliding!'). | "Sliding was the best drop! What was the book about on every page?" Reread two paragraphs quickly so your child hears the word that repeats. |
 
 ## Check for understanding
 
@@ -146,7 +146,7 @@ Two players. Each secretly fills a bag with three things that share a topic (cra
 
 **You need:** 4 or 5 nonfiction books from your shelf or the library
 
-Spread the books face up. Your child looks only at a cover and says, "I think this book is about..." Read a sentence from two middle pages. were they right? Right guesses go in their pile. They pick one to read at bedtime.
+Spread the books face up. Your child looks only at a cover and says, "I think this book is about..." Read a sentence from two middle pages. Were they right? Right guesses go in their pile. They pick one to read at bedtime.
 
 ## Read-aloud
 

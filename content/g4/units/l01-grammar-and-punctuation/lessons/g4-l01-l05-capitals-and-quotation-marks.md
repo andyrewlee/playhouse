@@ -83,7 +83,7 @@ Nia laughed. "You told me they would take forever."
 
 ### Step 3. Bubbles: move the speaker tag around (8 min)
 
-**Do:** Lay out the card "The bus is here," the card "said Grandpa," and the mark squares. Your child builds the sentence three ways with the cards and squares: tag last, tag first, then cut the spoken card between "bus" and "is" and put the tag in the middle. Then they do "Where is my hat" with "asked Thandi." After each build, they copy it onto paper.
+**Do:** Lay out the card "The bus is here," the card "said Grandpa," and the mark squares. Your child builds the sentence three ways with the cards and squares: tag last, tag first (cut the tag card in two so it reads "Grandpa said"), then cut the spoken card between "bus" and "is" and put the tag in the middle. Then they do "Where is my hat" with "asked Thandi." After each build, they copy it onto paper.
 
 **Say:** "The quotation marks hug the spoken words. Where does the comma go when the tag comes last? When it comes first? What happens when you cut the words in two?"
 

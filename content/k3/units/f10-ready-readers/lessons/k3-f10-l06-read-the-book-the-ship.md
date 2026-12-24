@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This is their last new decodable book of K3, and it brings the whole year together. It has the 1st grade preview patterns (sh, ch, th and -s), so it is a real stretch, but every word is one they have been taught. Reading it twice lets them use the smooth rereading from lesson 4 on a brand new book.
+This is their last new decodable book of Kindergarten, and it brings the whole year together. It has the 1st grade preview patterns (sh, ch, th and -s), so it is a real stretch, but every word is one they have been taught. Reading it twice lets them use the smooth rereading from lesson 4 on a brand new book.
 
 ## Why it matters
 
@@ -40,11 +40,11 @@ Print, fold and staple the F10 mini-book (The Ship). Read it yourself once and n
 
 **Your child says or does:** They read each card. Wave often comes out as "wav". Tap the e: "Who is waiting at the end?" For chips and ships, use the cover-the-s trick from lesson 5.
 
-### Step 2. New today: notice and wonder at the cover (2 min)
+### Step 2. New today: notice and wonder before you read (2 min)
 
-**Do:** Show the cover. Read the title together, pointing to each word. Ask what your child notices and what they wonder, and write one of their wonders on a sticky note.
+**Do:** Show the cover. Read the title together, pointing to each word. The cover picture is an empty box your child draws later, so open page 1 and read them the small gray "Draw" line, which says what the picture will show. Ask what your child notices and what they wonder, and write one of their wonders on a sticky note.
 
-> **Say:** “The Ship. Which team is in ship? What do you notice on the cover? What do you wonder about this ship?”
+> **Say:** “The Ship. Which team is in ship? In the first picture it's by the dock on the lake. What do you notice? What do you wonder about this ship?”
 
 **Your child says or does:** "There's water. I wonder if they go fishing." Stick their wonder on the table: "We'll find out."
 
@@ -100,7 +100,7 @@ On day 2, your child rereads the whole book once on their own. Then they retell 
 
 ## If your child needs more support
 
-- Read each page to your child's first (echo reading), then they read it back.
+- Read each page to your child first, then they read it back (echo reading).
 - Split the first read across two sittings: pages 1 to 5, then 6 to 10.
 - Before each page, point to its one team word or -s word and read it together.
 

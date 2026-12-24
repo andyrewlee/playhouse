@@ -61,7 +61,6 @@ Tick the score as you go.
 - *Your child:* Isn't fooled by the longer line.
 - *Answer:* The bunched group of 8.
 - *Watch for:* If your child picks the long line, that's the 'looks bigger' trap. Note it.
-- *App option:* a `compare-groups` activity ('Which side has more?'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **1**: Picks the 8 after counting or matching, not the longer line.
   - ☐ **0**: Not yet, or only with your help.
@@ -94,7 +93,6 @@ Tick the score as you go.
 - *You need:* cards 3 and 8
 - *Your child:* Compares two written numerals.
 - *Answer:* 8.
-- *App option:* a `compare-numbers` activity ('Which number is greater?'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **1**: Picks 8 (your child may check by counting or on a number line).
   - ☐ **0**: Not yet, or only with your help.
@@ -103,7 +101,6 @@ Tick the score as you go.
 - *You need:* cards 6 and 5
 - *Your child:* Finds the smaller numeral.
 - *Answer:* 5.
-- *App option:* a `compare-numbers` activity ('Which number is less?'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **1**: Picks 5.
   - ☐ **0**: Not yet, or only with your help.
@@ -123,10 +120,9 @@ Tick the score as you go.
 - *You need:* number path game board
 - *Your child:* Counts on from 5 without going back to 1.
 - *Answer:* 6, 7, 8, 9, 10 (or 5, 6, ... 10).
-- *App option:* a `number-line` activity ('Start at 5. Hop forward 3. Where do you land?'). You still score it yourself.
 - *Score (tick one):*
   - ☐ **2**: Counts on from 5 to 10 without starting at 1.
-  - ☐ **1**: Starts at 1 under your child's breath, then continues correctly.
+  - ☐ **1**: Starts at 1 under their breath, then continues correctly.
   - ☐ **0**: Can't start from 5.
 
 **10.** 'Start at 3 and keep counting until I say stop.' Say stop at 9.
@@ -155,7 +151,7 @@ Tick the score as you go.
 - *You need:* 9 counters, a cup
 - *Your child:* Counts on from 4 to 9, then says how many without counting again.
 - *Answer:* 5, 6, 7, 8, 9; still 9.
-- *Watch for:* Does your child start at 5 rather than at 1? do they trust the 9 after the spill?
+- *Watch for:* Does your child start at 5 rather than at 1? Do they trust the 9 after the spill?
 - *Puts together:* K.CC.B.4b and K.CC.A.2 (from k3-m03-l03, k3-m03-l05)
 - *Score (tick one):*
   - ☐ **2**: Counts on from 4 and says 9 for the messy pile without recounting.
@@ -192,7 +188,7 @@ Tick the score as you go.
 
 ## Unit check: If not yet
 
-**K.CC.C.6** (Secure (mastered): 3 or more of 3 points, with no item at 0 (about 80%).)
+**K.CC.C.6** (Secure (mastered): all 3 points.)
 - Revisit: k3-m03-l01, k3-m03-l02, k3-m03-l03, k3-m01-l05
 - Match-up: line two groups up one-to-one (forks and spoons, cars and people) and look for leftovers.
 - Snack share: 'Who has more grapes?' Count and check by matching.

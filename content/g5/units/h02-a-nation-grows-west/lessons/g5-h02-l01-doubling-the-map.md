@@ -37,7 +37,7 @@ About 10 minutes.
 
 ### Step 1. Hook: the bargain of the century (7 min)
 
-**Do:** Write *$15,000,000 for 530,000,000 acres*. An acre is most of a football field. Your child works out the price of one acre with the calculator.
+**Do:** Write *$15,000,000 for 530,000,000 acres*. An acre is most of a football field. Your child works out the price of one acre with the calculator. If its screen can't hold numbers that long, drop six zeros from both: $15 for 530 acres.
 
 **Say:** "Guess first. Is it a hundred dollars, ten dollars or less? What do you think is wrong with this deal?"
 
@@ -99,7 +99,7 @@ Everybody they met already had a home, a name for the place and an opinion about
 
 ### Step 1. Remember: tell the bargain (4 min)
 
-**Do:** Cover the bottom of the timeline.
+**Do:** Cover the whole timeline.
 
 **Say:** "Tell me who sold it, who bought it, and why the seller was in a hurry."
 

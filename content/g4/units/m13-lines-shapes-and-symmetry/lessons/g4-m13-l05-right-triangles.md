@@ -12,7 +12,7 @@ Right triangles are one of the most useful shapes in math and in building. A rec
 
 About 5 minutes.
 
-- With a ruler, draw and cut out six triangles from index cards: three right triangles of different sizes and shapes, one acute triangle with 3 equal sides, one tall, narrow acute triangle, and one obtuse triangle with one wide angle.
+- With a ruler, draw and cut out six triangles from index cards: three right triangles of different sizes and shapes, one acute triangle with 3 equal sides (trace the one from lesson 4), one tall, narrow acute triangle, and one obtuse triangle with one wide angle.
 - Keep one more index card whole as the corner tester.
 - Put out two sheets of scrap paper, scissors, a ruler, a pencil and a red colored pencil.
 

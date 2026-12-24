@@ -25,7 +25,7 @@
     "a pillowcase or bag",
     "a large book for a ramp",
     "shape cards circle square triangle",
-    "household objects to sort (orange, cup, dice, tissue box, toilet-paper tube, funnel, marble)",
+    "household objects to sort (orange, cup, dice, tissue box, toilet-paper tube, funnel, tennis ball)",
     "paint or a stamp pad or a crayon for Day 2"
   ],
   "manipulatives": ["solid-shape-nets", "shape-cards", "sort-mats"],
@@ -50,7 +50,7 @@
       {
         "type": "picture_choice_row",
         "prompt": "Which ones can roll? Circle them.",
-        "pictures": ["ball", "dice", "can", "gift"],
+        "pictures": ["ball", "book", "can", "gift"],
         "answer": ["ball", "can"]
       },
       {
@@ -61,7 +61,7 @@
       },
       {
         "type": "picture_choice_row",
-        "prompt": "Circle the cone. It has a point at the top.",
+        "prompt": "Circle the cone. It has a point at one end.",
         "pictures": ["drum", "ice cream", "dice"],
         "answer": ["ice cream"]
       },
@@ -84,7 +84,7 @@
       {
         "type": "choose",
         "say": "Which one can roll?",
-        "options": [{"picture": "ball"}, {"picture": "dice"}],
+        "options": [{"picture": "ball"}, {"picture": "gift"}],
         "answer": 0
       },
       {
@@ -111,7 +111,7 @@
       },
       {
         "type": "show",
-        "say": "This is a cone, like an ice cream cone. A flat circle at the bottom and a point at the top.",
+        "say": "This is a cone, like an ice cream cone. It is round at one end and has a point at the other end.",
         "show": {"picture": "ice cream"}
       },
       {

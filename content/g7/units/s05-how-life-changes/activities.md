@@ -26,7 +26,7 @@ One player draws a simple creature with a body, four limbs and a tail: the ances
 
 **You need:** a path of about 450 steps, 8 small cards, a pencil
 
-Each step is 10 million years. Start at the beginning of the Earth and walk to today. On the way, stop at: step 100 (oldest fossils, 3,500 million years ago), step 396 (animals with hard parts), step 412 (first four-legged animals), step 427 (first dinosaurs), step 443 (last big dinosaurs), step 450 (today). Before each stop, everyone guesses how many more steps there'll be. The closest gets a point. At the end, kneel down: all of written history is thinner than a fingernail. "Which part of the walk felt longest? What was living there?"
+Each step is 10 million years. Start at the beginning of the Earth and walk to today. On the way, stop at: step 100 (oldest fossils, 3,500 million years ago), step 396 (animals with hard parts), step 413 (first four-legged animals), step 427 (first dinosaurs), step 443 (last big dinosaurs), step 450 (today). Before each stop, everyone guesses how many more steps there'll be. The closest gets a point. At the end, kneel down: all of written history is thinner than a fingernail. "Which part of the walk felt longest? What was living there?"
 
 **Make it easier:** Use 45 steps of 100 million years.
 

@@ -181,7 +181,7 @@ Put the slips, the cups and the passage away. Several of these have more than on
 
 ### Dig or Guard (12 min)
 
-**You need:** 8 dried beans for meerkats (4 each), a pile of buttons or cereal for food, a die
+**You need:** 16 dried beans for meerkats (start with 4 each and keep the rest for pups), a pile of buttons or cereal for food, a die
 
 You each have a family of 4 meerkats. On your turn, decide how many will guard and how many will dig, then roll. **1, 2 or 3:** all is quiet. **4, 5 or 6:** a hawk! To spot a 4 you need at least 1 guard, for a 5 at least 2, and for a 6 at least 3. If it was quiet, or you spotted the hawk, take 1 food for every digger. If you didn't spot it, you get no food and lose one meerkat. You may pay 4 food at the start of any turn to add a pup. First to 15 food wins. What did you do when your family got small?
 

@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, over three or four short sittings of about 20 to 30 minutes each. Writing whole pieces is tiring, so spread it out: for example, items 1 to 4 on one day, items 5 to 8 on the next, items 9 and 10 on a third, and items 11, 12, M1 and M2 on a fourth.
+Do the check after lesson 6, over six sittings of about 30 minutes each. Writing whole pieces is tiring, so spread it out: for example, items 1 to 4 on one day, items 5 to 8 on the next, then item 9, item 10 and item 11 on a day each, and items 12, M1 and M2 on the last.
 
 - **Before you start:** have lined paper, a pencil, index cards, colored pencils, a book your child has read, and the model pieces from lessons 2 and 5 (Pip Is the Real Hero and Frogs: Two Lives in One) ready. Read the items below yourself.
 - **Your child writes on their own.** Spelling the best they can is fine; you are checking the parts of each piece and how they fit together. If you can't read a word, ask your child to read it to you.

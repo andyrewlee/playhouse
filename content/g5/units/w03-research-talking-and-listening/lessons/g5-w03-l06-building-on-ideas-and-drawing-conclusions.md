@@ -147,7 +147,7 @@ The app game asks your child to pick a summary that uses all three formats and a
 
 **You need:** the harvest table, paper, a pencil
 
-Give the club's new plan: plant lettuce in April and again in August, and double the tomato plants. Your child makes a new table with the same months, writes a prediction for each crop, and gives a reason from this year's numbers: more lettuce in June because it starts earlier, some again in August because the second planting grows in cooler weather, more tomatoes because there are twice as many plants.
+Give the club's new plan: plant lettuce in April and again in August, and double the tomato plants. Your child makes a new table for June, July, August and October, writes a prediction for each crop, and gives a reason from this year's numbers: more lettuce in June because it starts earlier, some again in October because the August planting grows in cooler weather, more tomatoes because there are twice as many plants.
 
 > **Say:** "Which of this year's numbers back up your guess? What could make you wrong?"
 
@@ -174,7 +174,7 @@ Give the club's new plan: plant lettuce in April and again in August, and double
 
 ### Talk move bingo (10 min)
 
-**You need:** a 3 by 3 grid on paper for each player, a talk move in each square (each player arranges their own), a pencil, a question to discuss such as "What's the best way to spend a rainy Saturday?"
+**You need:** a 3 by 3 grid on paper for each player, a talk move in each square (six moves for nine squares, so use three of them twice; each player arranges their own), a pencil, a question to discuss such as "What's the best way to spend a rainy Saturday?"
 
 Discuss the question. When you use a talk move, say it out loud and mark that square on your own grid. The other player can veto a mark if the move didn't really fit what was just said. First to three in a row wins. Steer the talk so your moves come up.
 

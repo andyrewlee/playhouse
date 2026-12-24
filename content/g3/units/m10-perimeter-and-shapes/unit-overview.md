@@ -25,7 +25,7 @@ Everything is household or paper. Keep these in a box for the unit:
 
 - A ruler with centimeters and inches, and a tape measure if you have one
 - String or yarn, scissors and masking tape
-- 32 toothpicks or cotton swabs that are all the same length
+- 34 toothpicks or cotton swabs that are all the same length
 - About 36 paper squares, or square crackers
 - Centimeter grid paper and dot paper (or plain paper with a grid of squares or dots drawn on it)
 - Paper shapes cut from card stock or cereal boxes: squares, rectangles, rhombuses, other quadrilaterals, a triangle and a hexagon (made in lesson 4)

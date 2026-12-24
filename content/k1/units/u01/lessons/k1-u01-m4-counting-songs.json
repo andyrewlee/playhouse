@@ -63,7 +63,7 @@
         ],
         "praise": "You sang your numbers from 1 to 5!",
         "parentCard": "Hold up fingers one at a time as you sing.",
-        "word": "counting-song-1-to-5"
+        "word": "hand"
       },
       {
         "type": "count",
@@ -78,7 +78,7 @@
         "picture": "duck",
         "count": 3,
         "arrangement": "line",
-        "options": [2, 3, 4],
+        "options": [2, 3],
         "answer": 3
       },
       {
@@ -94,7 +94,7 @@
         "picture": "fish",
         "count": 3,
         "arrangement": "line",
-        "options": [2, 3, 4],
+        "options": [3, 4],
         "answer": 3
       },
       {

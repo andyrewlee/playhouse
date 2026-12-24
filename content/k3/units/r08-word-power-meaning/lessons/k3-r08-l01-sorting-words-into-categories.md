@@ -49,9 +49,9 @@ Five minutes. Fill a laundry basket with a mixed-up pile: 3 pieces of fruit, 3 p
 
 ### Step 4. Cards: the same sort on the mat (2 min)
 
-**Do:** Put the real things away. Your child sorts 9 picture cards onto the three-group mat and says each group word.
+**Do:** Put the real things away. Your child sorts 9 picture cards (3 animals, 3 foods, 3 clothes) onto the three-group mat and says each group word.
 
-> **Say:** “No real bananas this time, just pictures. Same question: what do you do with it?”
+> **Say:** “No real things this time, just pictures. The food group can hold more than fruit now. Same question: what do you do with it?”
 
 **Your child says or does:** They sort quickly now. If they stall on a picture, ask "Would you eat it, wear it or pet it?"
 
@@ -72,10 +72,10 @@ Start day 2 with Sneak One In (below), using the basket pile. Then do the printa
 
 **What is on the page (with answers):**
 
-1. Cut and glue: animals or things that go? (groups: Animals / Things that go; cards: pig, bus, horse, bike, duck, train)
-2. Circle the fruits. Cross out the one that is not a fruit. (pictures: apple, grapes, sock, cherry, orange)
-3. Circle the clothes. Cross out the one that is not clothing. (pictures: shirt, pants, jacket, cake, hat)
-4. Draw three foods you like. What is the group name?
+1. Cut and glue: animals or things that go? (groups: Animals / Things that go; cards: pig, bus, horse, bike, duck, train) Answer: animals: pig, horse, duck. Things that go: bus, bike, train.
+2. Circle the fruits. Cross out the one that is not a fruit. (pictures: apple, grapes, sock, cherry, orange) Answer: circle apple, grapes, cherry, orange. Cross out the sock.
+3. Circle the clothes. Cross out the one that is not clothing. (pictures: shirt, pants, jacket, cake, hat) Answer: circle shirt, pants, jacket, hat. Cross out the cake.
+4. Draw three foods you like. What is the group name? Answer: food.
 
 ## If your child needs more support
 - Use two bowls with groups far apart, animals and clothes. Add the fruit bowl after six right in a row.
@@ -94,7 +94,7 @@ Start day 2 with Sneak One In (below), using the basket pile. Then do the printa
 
 **You need:** 8 paper slips, a crayon, the three bowls, a small box with a lid
 
-Draw a quick picture on each slip: my favorite color, a joke, a picture I drew, my favorite animal, my full name, where I live, my password, the tablet passcode. Mark the bowls with a smiley (fine to share), a grown-up face (ask first) and a lock (secret). Your child sorts each slip with a "because"; their full name and where they live go to "ask first". Then pretend a tablet game asks for their password: which bowl, and what do they do? (Tell a grown-up, don't type it.) Last, the box is the tablet: they "play", shuts the lid and says "Logged off."
+Draw a quick picture on each slip: my favorite color, a joke, a picture I drew, my favorite animal, my full name, where I live, my password, the tablet passcode. Mark the bowls with a smiley (fine to share), a grown-up face (ask first) and a lock (secret). Your child sorts each slip with a "because"; their full name and where they live go to "ask first". Then pretend a tablet game asks for their password: which bowl, and what do they do? (Tell a grown-up, don't type it.) Last, the box is the tablet: they "play", shut the lid and say "Logged off."
 
 > **Say:** “Which bowl does this one go in? Why? A game asks for your password. What do you do?”
 
@@ -108,14 +108,14 @@ Draw a quick picture on each slip: my favorite color, a joke, a picture I drew, 
 | Puts one thing in a group because of one feature (the toy cow with the clothes because it is soft). | Ask the group question, not the feature question: "Do you wear a cow?" Let your child laugh and move it. |
 
 ## Check for understanding
-- **How:** At the end of day 2, give your child 9 picture cards from three groups (for example, 3 fruits, 3 vehicles, 3 clothes). They sort them and name each group. Then show one 'doesn't belong' row and ask them to explain.
-- **Look for:** Your child sorts by kind, names each group with a group word (fruits, vehicles or things that go, clothes), and explains the odd one out with a reason.
+- **How:** At the end of day 2, give your child 9 picture cards from three groups (for example, 3 foods, 3 things that go, 3 clothes). They sort them and name each group. Then show one 'doesn't belong' row and ask them to explain.
+- **Look for:** Your child sorts by kind, names each group with a group word (foods, vehicles or things that go, clothes), and explains the odd one out with a reason.
 - **Mastery:** 8 of 9 cards sorted correctly, all three groups named, and one clear reason.
 - **If not yet:** Spend another session sorting real objects into just two groups, saying 'because' each time, before the next lesson.
 
 ## Quick check
 
-1. Show a toy car, a bus picture and a boat picture. 'What group do these belong in?' **Answer:** Things that go (vehicles).
+1. Show a toy car, the bus card and the airplane card. 'What group do these belong in?' **Answer:** Things that go (vehicles).
 2. 'Name three animals.' **Answer:** Any three animals.
 3. 'Apple, banana, shoe, grapes. Which one doesn't belong? Why?' **Answer:** Shoe; the others are fruits (foods you eat).
 4. 'Is a mitten a food or clothing? How do you know?' **Answer:** Clothing; you wear it.
@@ -133,7 +133,7 @@ Two players. On your turn, while the other player hides their eyes, build a row 
 
 **You need:** a kitchen drawer or shoebox of mixed small things (spoons, rubber bands, a key, crayons, coins, a hair clip), sticky notes, a crayon
 
-Your child empties the drawer onto a towel, sorts it into piles and draws a sign for each pile on a sticky note ("writing things", "hair things", "money"). You write the group word on their sign. Then they give a museum tour: "A clip goes here because it holds your hair." Put the drawer back in their groups for the week.
+First take out anything sharp and any button batteries. Your child empties the drawer onto a towel, sorts it into piles and draws a sign for each pile on a sticky note ("writing things", "hair things", "money"). You write the group word on their sign. Then they give a museum tour: "A clip goes here because it holds your hair." Put everything back in the drawer in its groups for the week.
 
 ## Read-aloud
 
@@ -185,7 +185,7 @@ Your child empties the drawer onto a towel, sorts it into piles and draws a sign
 Unpacking groceries is a sort: your child can be in charge of the fruit bowl and the cold things. Folding laundry is another: socks in one pile, shirts in another, and they name each pile. On Saturday's cleanup, hand them the basket and ask them which three groups the toys should go in this time.
 
 ## Questions to ask
-- **Warm-up:** Ask your child to name three animals and three things to eat. If both come fast, skip ahead and start with the sneaky row in Step 5.
+- **Warm-up:** Ask your child to name three animals and three things to eat. If both come fast, keep Step 3 short and play a round of Sneak One In (below) today.
 - **Ask, don't tell:** While your child holds something over the bowls: "Before you drop it, tell me why it goes there." Then a mistake to catch: drop the toy cow in the clothes bowl and say "It's soft, so it goes with the clothes." Ask "Is that right? What group is it really?"
 - **If your child is stuck:** Make the choice smaller: "Do you eat it, wear it, or is it an animal?" Then hold it next to one bowl: "Does it go with these?"
 - **When they get it right:** Ask "What if I put a strawberry in? Which bowl, and how do you know?" Then let your child pick the group for the next dump of the basket.

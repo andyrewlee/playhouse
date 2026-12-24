@@ -45,7 +45,7 @@
     },
     {
       "id": "g6-s02-check-03",
-      "prompt": "Say: 'A jar with its lid on has 50 grams of stuff reacting in it, and gas is bubbling off. What will the mass be at the end? What if the lid had been off?'",
+      "prompt": "Say: 'A jar with its lid on has 50 grams of stuff reacting in it, and gas is bubbling off. What will the mass be at the end? What if the lid had been off? (This jar is only to think about. We never put a lid on something that is making gas.)'",
       "lookFor": "50 grams with the lid on, because nothing got out. Less with the lid off, because the gas would leave.",
       "ifNotYet": "Revisit g6-s02-l02. Do the open bowl test again, or retell it from its two numbers, and draw a line around everything that was on the scale.",
       "standards": [

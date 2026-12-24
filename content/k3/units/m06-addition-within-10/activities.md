@@ -74,7 +74,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 **How to play**
 
 1. Put a few pieces on each plate, two kinds if you have them: '3 round crackers on this plate and 2 square ones on that plate.'
-2. Your child guesses how many there are in all, then slides everything onto one plate and counts to check. Write them guess and the real total on a napkin: 3 + 2 = 5.
+2. Your child guesses how many there are in all, then slides everything onto one plate and counts to check. Write their guess and the real total on a napkin: 3 + 2 = 5.
 3. Next, a story that moves: 'You have 4 crackers. I give you 2 more.' Your child acts it out with the real pieces.
 4. Then your child is the storyteller. They set up the plates and tell you a story, and you answer. Get one wrong so they can catch it.
 5. After the last story your child eats the plate they made.
@@ -161,7 +161,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 **How to play**
 
-1. Fold two sheets of paper in half and staple them into a little book. This will be your child 'Adding Book'.
+1. Fold two sheets of paper in half and staple them into a little book. This will be your child's 'Adding Book'.
 2. On the first page, tell a story: '4 ladybugs are on a leaf. 3 more fly over.' Your child draws it with quick dots or circles, two colors for the two groups.
 3. Your child counts the drawing and you help them write the equation under it: 4 + 3 = 7. Point to each part: 'Where are the 4 in your drawing? Where are the 3?'
 4. On each new page your child invents their own story, draws it and writes (or dictates) the equation.
@@ -216,7 +216,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 1. Two players. The first player flips two cards, for example 2 and 3.
 2. The other player does that many jumps and keeps counting across the two numbers: 'one, two... three, four, five.'
-3. Before jumping, the jumper says the total. If the jumps prove your child right, they keep the cards.
+3. Before jumping, the jumper says the total. If the jumps prove them right, they keep the cards.
 4. Switch moves to keep it fresh: claps, stomps, spins, frog hops. The flipper picks the move.
 5. Take turns. When the cards run out, the player holding more cards wins.
 
@@ -243,7 +243,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 1. Take turns asking each other one quick fact within 5: 'What is 2 plus 1?'
 2. The answerer can use fingers. Wait without hurrying your child.
 3. Before each question, the answerer chooses: 'easy' (a plus 1 fact) is worth 1 point, 'tricky' (any fact the asker picks) is worth 2.
-4. A right answer scores that many fingers held up. Then the answerer says how your child figured it out.
+4. A right answer scores that many fingers held up. Then the answerer says how they figured it out.
 5. The first to 5 fingers up wins, then start a new round. Stop after two rounds.
 
 **What your child learns:** They build quick recall of addition facts within 5 by practicing in tiny, frequent doses and explaining their thinking. (K.OA.A.5)

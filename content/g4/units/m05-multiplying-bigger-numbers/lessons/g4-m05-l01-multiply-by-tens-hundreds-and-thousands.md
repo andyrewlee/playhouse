@@ -53,7 +53,7 @@ About 10 minutes, most of it cutting slips.
 
 ### Step 3. Spot: the sneaky zero (6 min)
 
-**Do:** Write 5 × 60. Before building, your child predicts how many zeros the product will have. Then they put 6 tens in each of 5 cups and trade.
+**Do:** Write 5 × 60. Before building, your child predicts how many zeros the product will have. Then they put 6 tens in each of 5 cups and trade. (All 30 slips are in use, so to trade 10 tens, keep one slip, flip it to 100 and put the other nine away.)
 
 **Say:** "60 has one zero. Will 5 × 60 have one zero? Let the slips tell you."
 

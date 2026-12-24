@@ -30,7 +30,7 @@ Five minutes. Hide one small toy in a sock; the lesson uses a little green frog 
 
 > **Say:** "I have an animal in here. Draw it! ... Done? Let's see if you got it right."
 
-**Your child says or does:** They have drawn a dog or a cat, and protests: "You didn't tell me!" Ask "What did you need to know?" They say "That it was a frog!" or "The color!" Then: "So what could you ask me next time?"
+**Your child says or does:** They have drawn a dog or a cat, and protest: "You didn't tell me!" Ask "What did you need to know?" They say "That it was a frog!" or "The color!" Then: "So what could you ask me next time?"
 
 ### Step 2. Listen: Ben's Puddle Story, before and after (3 min)
 
@@ -60,13 +60,13 @@ Five minutes. Hide one small toy in a sock; the lesson uses a little green frog 
 
 ### Step 5. Share: the author's chair (2 min)
 
-**Do:** Your child sits in the author's chair and reads their whole story to you and anyone at home. Each listener names one thing they liked and ask one question.
+**Do:** Your child sits in the author's chair and reads their whole story to you and anyone at home. Each listener names one thing they liked and asks one question.
 
 > **Say:** "Please welcome our author! ... I liked the part about the wet socks. My question is: would you use that much bubble bath again?"
 
-**Your child says or does:** They read proudly and answers. Name what they did as a writer: "You told it in order, and you added a detail when I asked."
+**Your child says or does:** They read proudly and answer. Name what they did as a writer: "You told it in order, and you added a detail when I asked."
 
-*Tip:* On your child "I can" record page, color only the skills they have now shown on two different days.
+*Tip:* On your child's "I can" record page, color only the skills they have now shown on two different days.
 
 ## Day 2: Practice
 
@@ -79,8 +79,8 @@ Begin day 2 with Five Questions in a Sock (below). Then your child shares their 
 **What is on the page (with answers):**
 
 1. Reader's questions: Who was there? Where were you? What did you see or hear? How did you feel?
-2. Ben's puddle was as big as a... Circle it. (pictures: tub, cup, egg)
-3. How did Ben feel when he splashed? (pictures: happy, sad, sleepy)
+2. Ben's puddle was as big as a... Circle it. (pictures: tub, cup, egg) Answer: tub.
+3. How did Ben feel when he splashed? (pictures: happy, sad, sleepy) Answer: happy.
 4. Draw the detail you added to your story.
 5. How did you feel at the end of your story? Draw your face. Write the feeling word by sounds.
 
@@ -146,7 +146,7 @@ Two players. The hider secretly puts one thing in the sock. The asker gets five 
 
 **You need:** your child's finished story, a special chair
 
-After dinner, your child reads their story from the author's chair. Each listener says one thing they liked and ask one question, and afterward they can add the best answer with a caret. Take a photo of them holding their story for the front of their folder.
+After dinner, your child reads their story from the author's chair. Each listener says one thing they liked and asks one question, and afterward they can add the best answer with a caret. Take a photo of them holding their story for the front of their folder.
 
 ## Read-aloud
 

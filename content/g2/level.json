@@ -793,7 +793,7 @@
     },
     {
       "id": "g2-ready-85",
-      "prompt": "'Finish these: I made the card all by ___. We cleaned the room by ___. You can do it ___.' Then: 'Today I sit; yesterday I ___. Today I hide; yesterday I ___. Today I tell; yesterday I ___.' Go on with ride, write, catch and feel.",
+      "prompt": "'Finish these: I made the card all by ___. We cleaned the room by ___. You can do it by ___.' Then: 'Today I sit; yesterday I ___. Today I hide; yesterday I ___. Today I tell; yesterday I ___.' Go on with ride, write, catch and feel.",
       "lookFor": "Myself, ourselves, yourself. Sat, hid, told, rode, wrote, caught, felt (not sitted or hided).",
       "ifNotYet": "Go back to unit L01, lesson 2 (Myself, ourselves and irregular past verbs). Keep a short list of tricky past words and use them in a 'yesterday' game, and say what you did 'by myself' at bedtime.",
       "standards": [
@@ -821,7 +821,7 @@
     },
     {
       "id": "g2-ready-88",
-      "prompt": "Write: on thanksgiving we drove to lake michigan and drank fizzy fox lemonade. 'Fix the capitals.'",
+      "prompt": "Write: on thanksgiving we drove to lake michigan and drank fizzy fox lemonade. 'Fix the capitals. The lemonade has a brand name.'",
       "lookFor": "On Thanksgiving we drove to Lake Michigan and drank Fizzy Fox lemonade.",
       "ifNotYet": "Go back to unit L01, lesson 7 (Letters, capitals and formal or informal English). Make a list of holidays, places and product names from your week and check their capitals.",
       "standards": [
@@ -848,8 +848,8 @@
     },
     {
       "id": "g2-ready-91",
-      "prompt": "'Spell these words. You haven't practiced them, so use what you know: bridge, fright, throat, stain, crown, shook.' Then: 'Pick a word you aren't sure of and check it in the dictionary.'",
-      "lookFor": "Uses learned patterns: bridge (dge like badge), fright (igh like night), throat (oa like boat), stain (ai like rain), crown (ow like cow), shook (oo like book). Finds the word in a children's dictionary by its first letters and fixes it if needed.",
+      "prompt": "'Spell these words. You haven't practiced them, so use what you know: dodge, fright, throat, stain, crown, shook.' Then: 'Pick a word you aren't sure of and check it in the dictionary.'",
+      "lookFor": "Uses learned patterns: dodge (dge like badge), fright (igh like night), throat (oa like boat), stain (ai like rain), crown (ow like cow), shook (oo like book). Finds the word in a children's dictionary by its first letters and fixes it if needed.",
       "ifNotYet": "Go back to unit L01, lesson 6 (Spelling patterns and the dictionary). When spelling a new word, ask 'What word do you know that sounds the same?' and check one word a day in the dictionary.",
       "standards": [
         "L.2.2.d",

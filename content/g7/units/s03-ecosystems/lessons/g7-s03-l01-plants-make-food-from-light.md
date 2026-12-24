@@ -186,7 +186,7 @@ No graph, no reading. If your child wants the beans and rice for problem 3, they
 
 **You need:** 12 beans, 24 grains of rice, 36 pasta pieces, a cup, a die, 10 coins for "light"
 
-Put all the pieces in the cup as loose atoms. You're both plants. On your turn, choose one. **Catch light:** take a coin. **Open your leaves:** draw 5 pieces from the cup without looking. Or **build:** hand in 1 light coin to make 1 *sugar unit* from 1 bean, 2 rice and 1 pasta, and say what you'd breathe out. A sugar unit is worth 3 points. You may keep no more than 8 loose pieces, so put extras back. After any turn on which the roller throws a 1, night falls: each plant must break down one sugar unit for energy (pieces go back in the cup), or lose a turn. First to 15 points wins. "When was it smart to stop collecting and build?"
+Put all the pieces in the cup as loose atoms. You're both plants. On your turn, choose one. **Catch light:** take a coin. **Open your leaves:** draw 5 pieces from the cup without looking. Or **build:** hand in 1 light coin to make 1 *sugar unit* from 1 bean, 2 rice and 1 pasta, and say what you'd breathe out. A sugar unit is worth 3 points. You may keep no more than 8 loose pieces, so put extras back. End every turn by rolling the die. On a 1, night falls: each plant must break down one sugar unit for energy (pieces go back in the cup), or lose a turn. First to 15 points wins. "When was it smart to stop collecting and build?"
 
 ## Connect to life
 

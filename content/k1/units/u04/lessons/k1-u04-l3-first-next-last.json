@@ -43,7 +43,7 @@
       {
         "title": "Goldilocks: First, Next, Last",
         "skill_ids": ["rc-retell"],
-        "instruction_for_parent": "Cut the 3 story cards apart on the dashed lines. Mix them up. Your child puts them in order on the strip and tells you what happens on each card.",
+        "instruction_for_parent": "Cut out the 3 boxes and leave the numbers off. Mix them up. Your child puts them in order, left to right, and tells you what happens on each card.",
         "layout": "sequence",
         "items": [
           {
@@ -71,11 +71,11 @@
     "screens": [
       {
         "type": "show",
-        "say": "First, next, last. Watch the story.",
+        "say": "First, she eats porridge. Next, she sleeps. Last, the bears come home!",
         "hints": ["Watch again.", "Watch Goldilocks.", "First porridge, next bed, last bears."],
         "praise": "You watched the whole story in order.",
         "parentCard": "Point to each card on the table as it plays.",
-        "show": [{"picture": "girl"}, {"picture": "bowl"}]
+        "show": [{"picture": "bowl"}, {"picture": "bed"}, {"picture": "bear"}]
       },
       {
         "type": "choose",
@@ -92,7 +92,7 @@
       },
       {
         "type": "place",
-        "say": "Next she sleeps. Drag the bed here.",
+        "say": "Next she sleeps. Drag the bed to the middle.",
         "hints": [
           "Hmm, let's try again. Where does next go?",
           "Next goes in the middle.",
@@ -101,8 +101,12 @@
         "praise": "Next, Goldilocks sleeps. You put it in the middle.",
         "parentCard": "Say: First porridge, next bed.",
         "items": [{"picture": "bed", "name": "the bed"}],
-        "spots": [{"numeral": 2, "empty": true, "name": "spot 2"}],
-        "answer": [0]
+        "spots": [
+          {"picture": "bowl", "name": "the porridge"},
+          {"empty": true, "name": "the middle spot"},
+          {"picture": "bear", "name": "the bear"}
+        ],
+        "answer": [1]
       },
       {
         "type": "choose",

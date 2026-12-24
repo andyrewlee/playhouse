@@ -69,7 +69,7 @@ Learn the stroke chants so you can say them without looking: 1 "Start at the top
 
 ### Step 5. Label: write the number for a plate (2 min)
 
-**Do:** Make a new plate of 3 crackers with no card. Your child counts them, draws 3 dots on a sticky note, writes 3 beside the dots, and sticks the note on the plate. Then they eat their plate.
+**Do:** Slide the crackers back into a pile and put the cards away. Make a new plate of 3 crackers with no card. Your child counts them, draws 3 dots on a sticky note, writes 3 beside the dots, and sticks the note on the plate. Then they eat the 3 crackers.
 
 > **Say:** "This plate has no card. Count it, draw it, then write its number so anyone can read how many."
 
@@ -141,7 +141,7 @@ You are a drawing robot. Your child tells you how to write 4, one stroke at a ti
 3. "Write the number 5." **Answer:** A recognizable 5
 4. Show 4 spoons. "Write how many spoons." **Answer:** 4
 
-**Mastery:** 4 of 4 correct; a reversed numeral counts if your child fixes it when they compare it with a number strip.
+**Mastery:** 4 of 4 correct; a reversed numeral counts if your child fixes it when they compare it with the card.
 
 ## Hands-on activities
 

@@ -16,7 +16,7 @@ The habit that ties these together is treating your idea as a **first guess** an
 
 The second half is about how words relate and what they carry.
 
-An **allusion** is a quick nod to a famous story. Calling something "his Achilles' heel" borrows a whole myth about a hero with one weak spot. An **analogy** sets out a relationship between two pairs: *petal* is to *flower* as *page* is to *book*, because each is a part of the other.
+An **allusion** is a quick nod to a famous story. Calling something "his Achilles' heel" borrows a whole myth about a hero with one weak spot. An **analogy** sets out a relationship between two pairs: *petal* is to *flower* as *page* is to *book*, because the first is a part of the second.
 
 And words have feelings. *Thrifty* and *stingy* both describe someone careful with money. One is a compliment. The dictionary meaning is the **denotation**, and the feeling is the **connotation**. Writers choose by feeling, and a reader who notices can tell what the writer thinks.
 

@@ -1,5 +1,5 @@
-# Beginning of K3 diagnostic (one page)
-*About 20 minutes in two sittings, one-on-one, in the first days of K3. It checks the skills K2 ends with ([entry-skills.md](../../entry-skills.md)) and tells you which warm-up lessons to compress, cut to quick review or stretch.*
+# Beginning of Kindergarten diagnostic (one page)
+*About 20 minutes in two sittings, one-on-one, in the first days of Kindergarten. It checks the skills Pre-K 4 ends with ([entry-skills.md](../../entry-skills.md)) and tells you which warm-up lessons to compress, cut to quick review or stretch.*
 
 Child's name: ____________________   Date: __________
 
@@ -7,7 +7,7 @@ Child's name: ____________________   Date: __________
 
 **Shared tasks save time:** m1 and m2 come from one count; m7 and m8 go back to back; m13 and m14 use the same blocks; l1 to l4 come from one pass through the letter cards (uppercase names, then lowercase names and sounds); l12 to l14 go on one sheet of paper.
 
-**Two kinds of items.** *Secure after K2* (m1, m3, m4, m5, m6, m7, m9, m11, m13, m15; l1, l3, l6, l7, l8, l9, l12, l13, l14): a K2 graduate usually scores 2. *Seen in K2, secured in K3* (m2, m8, m10, m12, m14; l2, l4, l5, l10, l11): these show the gaps K3 fills, so 1s and 0s are normal.
+**Two kinds of items.** *Secure after Pre-K 4* (m1, m3, m4, m5, m6, m7, m9, m11, m13, m15; l1, l3, l6, l7, l8, l9, l12, l13, l14): a Pre-K 4 graduate usually scores 2. *Seen in Pre-K 4, secured in Kindergarten* (m2, m8, m10, m12, m14; l2, l4, l5, l10, l11): these show the gaps Kindergarten fills, so 1s and 0s are normal.
 
 | # | Skill | Say / do | Answer | Score | If 0 or 1, revisit |
 |---|---|---|---|---|---|
@@ -28,7 +28,7 @@ Child's name: ____________________   Date: __________
 | m15 | Compares the length of two things (longer, shorter). | Two pencils of different lengths: 'Which is longer? Show me how you know. Which is shorter?' | Both right; lines up the ends. *Top: Both right, and lines up the ends.* | ☐2 ☐1 ☐0 | k3-m10-l02 |
 | l1 | Names at least 18 uppercase and 15 lowercase letters. | Go through the 26 uppercase cards in mixed order: 'What letter?' Then the 26 lowercase cards in mixed order: 'What letter? What sound does it make?' Tick each name and sound on the record sheet. l2, l3 and l4 are scored from this same pass. | At least 18 uppercase and 15 lowercase names. *Top: At least 18 uppercase and at least 15 lowercase.* | ☐2 ☐1 ☐0 | k3-f01-l01 |
 | l2 | Names all 26 uppercase and lowercase letters. | Same pass as l1: count all the names they gave. | All 52 names. *Top: 50 to 52.* | ☐2 ☐1 ☐0 | k3-f01-l01 |
-| l3 | Gives the sounds of 10 to 15 letters, mostly from K2's first letter groups (m s a t, p i n c, o d g h). | Same lowercase pass as l1: count the sounds they gave. | At least 10 sounds, most from m s a t, p i n c, o d g h. *Top: 10 or more.* | ☐2 ☐1 ☐0 | k3-f01-l02 |
+| l3 | Gives the sounds of 10 to 15 letters, mostly from Pre-K 4's first letter groups (m s a t, p i n c, o d g h). | Same lowercase pass as l1: count the sounds they gave. | At least 10 sounds, most from m s a t, p i n c, o d g h. *Top: 10 or more.* | ☐2 ☐1 ☐0 | k3-f01-l02 |
 | l4 | Gives the most common sound for each consonant and the short sound for each vowel. | Same lowercase pass as l1: count the sounds they gave and check the five vowels. | 21 consonant sounds and short a, e, i, o, u. *Top: 24 to 26, all 5 short vowels right.* | ☐2 ☐1 ☐0 | k3-f01-l02, k3-f01-l03 |
 | l5 | Hears the short vowel in the middle of a spoken word (the /a/ in cat). | 'What sound do you hear in the middle of cat? pig? hot? bug? red?' | /a/, /i/, /o/, /u/, /e/. *Top: 4 or 5.* | ☐2 ☐1 ☐0 | k3-f01-l03, k3-f02-l05 |
 | l6 | Produces rhymes (cat, hat, bat). | 'Tell me a word that rhymes with cat. With bed. With pig.' Made-up words count. | Any rhyme: hat, red, wig. *Top: All 3.* | ☐2 ☐1 ☐0 | k3-f01-l04 |
@@ -41,7 +41,7 @@ Child's name: ____________________   Date: __________
 | l13 | Writes the letter for a word's first sound when they know that sound (s for sun). | On the same paper: 'Write the letter for the first sound in sun.' Then map, then top. | s, m, t (reversals are fine). *Top: All 3.* | ☐2 ☐1 ☐0 | k3-f01-l02 |
 | l14 | Copies a cross and a square. | On the same paper, draw a cross (+) and a square while they watch. 'Make one just like mine.' | A cross with the lines crossing near the middle; a square with 4 corners. *Top: Both.* | ☐2 ☐1 ☐0 | handwriting routine |
 
-**Letter record (tick name and sound, in K2's order):** m s a t | p i n c | o d g h | f l e r | b u k j | w v y z | q x
+**Letter record (tick name and sound, in Pre-K 4's order):** m s a t | p i n c | o d g h | f l e r | b u k j | w v y z | q x
 
 **Scoring:** 2 = on their own, easily. 1 = partly, or with a little help. 0 = not yet.
 
@@ -50,7 +50,7 @@ Child's name: ____________________   Date: __________
 ## Where to start
 
 **Math, M01 (deciding items m1, m3, m5, m6):**
-- ☐ **Compress:** all four 2 (usual after K2). M01 takes about a week: play the M01 check as a game, quick review only what they miss, start M02 in week 2.
+- ☐ **Compress:** all four 2 (usual after Pre-K 4). M01 takes about a week: play the M01 check as a game, quick review only what they miss, start M02 in week 2.
 - ☐ **Mostly review:** some 1s, no 0. Lessons whose item scored 2 are quick review; teach the rest (about 2 weeks).
 - ☐ **Stretch:** any 0, or three or more 1s. M01 takes 4 to 5 weeks, a 5-minute game daily, then the M01 check before M02.
 
@@ -58,13 +58,13 @@ Child's name: ____________________   Date: __________
 
 **Math, later:** ☐ m10 = 2: k3-m05-l02. ☐ m11 = 2: k3-m04-l02. ☐ m12 = 2: k3-m04-l05. ☐ m15 = 2: k3-m10-l02. **k3-m08-l01** (count to 30, week 25) is taught as written for everyone; m1 and m2 only set where the daily counting routine starts. Position words (k3-m04-l01) are taught as written. Patterns (m13, m14) have no lesson: play them, including ABC, on game day.
 
-**Phonics, F01 (deciding items l2, l4, l5, l6).** Most K2 graduates land on "Full": K2 secures only part of the alphabet.
-- ☐ **Compress:** all four 2 (uncommon after K2). F01 takes about a week: play the F01 check as a game, quick review only what they miss, teach k3-f01-l05 (syllables), start F02 in week 2.
-- ☐ **Full:** no 0 on l2 or l4. Teach F01 as written (about 3 weeks), missed letters in K2's order. l6 = 2: k3-f01-l04 is quick review; l5 = 2: k3-f01-l03 is quick review.
-- ☐ **Stretch:** any 0 on l1, l2, l3 or l4. F01 takes 4 to 6 weeks with daily letter and sound games, a few new letters a week in K2's order; F02's listening lessons can run alongside. F01 check before F03. (A 0 on l5 or l6 alone: teach that lesson as written and play its game daily.)
+**Phonics, F01 (deciding items l2, l4, l5, l6).** Most Pre-K 4 graduates land on "Full": Pre-K 4 secures only part of the alphabet.
+- ☐ **Compress:** all four 2 (uncommon after Pre-K 4). F01 takes about a week: play the F01 check as a game, quick review only what they miss, teach k3-f01-l05 (syllables), start F02 in week 2.
+- ☐ **Full:** no 0 on l2 or l4. Teach F01 as written (about 3 weeks), missed letters in Pre-K 4's order. l6 = 2: k3-f01-l04 is quick review; l5 = 2: k3-f01-l03 is quick review.
+- ☐ **Stretch:** any 0 on l1, l2, l3 or l4. F01 takes 4 to 6 weeks with daily letter and sound games, a few new letters a week in Pre-K 4's order; F02's listening lessons can run alongside. F01 check before F03. (A 0 on l5 or l6 alone: teach that lesson as written and play its game daily.)
 
 **Phonics, F02 and F03:** Teach k3-f02-l01 to l03 (print concepts) as written. ☐ l8 = 2: k3-f02-l04 is quick review. ☐ l5 and l7 = 2: k3-f02-l05 in one session. ☐ l9 and l10 = 2: k3-f02-l06 in one session (if l10 is 0 or 1, teach it as written). F01 and F02 normally take 6 weeks; with everything at 2 they shrink to about 4, and F03 can start around week 5. l11 never changes where you start: k3-f03-l02 is where tiles become secure.
 
 **Reading and writing:** R01 starts in week 1 for everyone and is taught as written. l12 and l13 need only the handwriting routine; ☐ l14 = 0: stay on the pre-writing shapes longer.
 
-Missed numbers go straight into the review box ([daily-routines.md](../../daily-routines.md)). Missed letters and sounds join it a few a day, K2's earlier groups first, as F01 teaches them, so the warm-up stays about 8 cards. Look again at the end of week 3. Mastery decides; the calendar is a guide.
+Missed numbers go straight into the review box ([daily-routines.md](../../daily-routines.md)). Missed letters and sounds join it a few a day, Pre-K 4's earlier groups first, as F01 teaches them, so the warm-up stays about 8 cards. Look again at the end of week 3. Mastery decides; the calendar is a guide.

@@ -39,7 +39,7 @@ Five minutes. Read Poppy and the Red Kite once to yourself. Put a ball of string
 
 > **Say:** "This string is in our story. Let's find out what Poppy uses it for. When the toy is in my lap, it's listening time. When I hand it to you, it's talking time."
 
-**Your child says or does:** They listen, maybe calls out "A kite!" Smile, tap the toy in your lap and keep reading.
+**Your child says or does:** They listen, and may call out "A kite!" Smile, tap the toy in your lap and keep reading.
 
 ### Step 3. Stop and ask: three pencil dots (4 min)
 
@@ -77,10 +77,10 @@ On day 2, reread Poppy and the Red Kite (or a suggested book), play Kite Tails, 
 
 **What is on the page (with answers):**
 
-1. Who gave Poppy the kite? (pictures: grandma, owl, dog)
-2. What did Poppy fly? (pictures: ball, kite, balloon)
-3. Where did the kite get stuck? (pictures: car, boat, tree)
-4. Who helped Poppy get the kite? (pictures: owl, pig, frog)
+1. Who gave Poppy the kite? (pictures: grandma, owl, dog) Answer: grandma.
+2. What did Poppy fly? (pictures: ball, kite, balloon) Answer: kite.
+3. Where did the kite get stuck? (pictures: car, boat, tree) Answer: tree.
+4. Who helped Poppy get the kite? (pictures: owl, pig, frog) Answer: owl.
 5. Draw Poppy flying her kite on the hill. Tell a grown-up one question about your picture.
 
 ## If your child needs more support
@@ -114,7 +114,7 @@ You are an answer machine. Your child picks a card and asks a question, and the 
 |---|---|
 | Answers from their own life or imagination ("Her mom gave it, for her birthday"). | Say "That could happen! Let's check what this story said," reread that one sentence and ask again. The habit is going back to the words. |
 | Gives the wrong kind of answer, such as a person for a where question. | Hold up the where card: "Where wants a place. Was it the hill or the beach?" |
-| Tells instead of asks on your child's turn ("Ollie helped"). | Say the question word with your child: "Who... helped Poppy?" and let them finish it. |
+| Tells instead of asks on their turn ("Ollie helped"). | Say the question word with your child: "Who... helped Poppy?" and let them finish it. |
 
 ## Check for understanding
 

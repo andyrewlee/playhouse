@@ -40,7 +40,7 @@ Before counting, your child predicts: "Will the words in the science book be lon
 
 **You need:** about 30 coins or beans, a number line from 0 to 20 on a paper strip, and a die
 
-Roll the die to choose the challenge for the round: 1 or 2 means "same mean, range at least twice as big", 3 or 4 means "same mean, range at most half as big", 5 or 6 means "same median, much bigger mean". One player builds a data set of 5 values by stacking coins above the number line and says its mean, median and range. The other player has one minute to build a new set of 5 values that meets the challenge, then proves it with the numbers. A proven set scores 2 points; a mistake the builder catches gives the builder 1 point instead. Switch roles each round. First to 8 points wins.
+Roll the die to choose the challenge for the round: 1 or 2 means "same mean, range at least twice as big", 3 or 4 means "same mean, range at most half as big", 5 or 6 means "same median, mean at least 1 bigger". One player builds a data set of 5 values by stacking coins above the number line, with a median from 4 to 8 and a range from 4 to 8 so that every challenge can be met, and says its mean, median and range. The other player has one minute to build a new set of 5 values that meets the challenge, then proves it with the numbers. A proven set scores 2 points; a mistake the builder catches gives the builder 1 point instead. Switch roles each round. First to 8 points wins.
 
 **Make it easier:** Use only 3 values and keep the mean a whole number.
 

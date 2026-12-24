@@ -13,7 +13,7 @@ Every polygon, from a kite to a floor plan, can be cut into triangles. In the ne
 About 10 minutes.
 
 - On grid paper, draw a right triangle with legs of 8 squares and 6 squares. Leave the rest of the rectangle around it blank for now.
-- Cut a sheet of plain paper into a rectangle about 8 inches by 6 inches (trim a letter-size sheet), for folding.
+- Cut a sheet of plain paper into a rectangle about 8 inches by 6 inches (trim a letter-size sheet), for cutting in half.
 - On plain paper, draw an acute triangle with a base of 10 cm and a height of 7 cm (put the top corner above a point 3 cm from the left end of the base). Stack two sheets and cut, so you have two copies.
 - Do the same for an obtuse triangle: a base of 6 cm, with the top corner 5 cm above the base line but 3 cm past the right end of the base.
 - An index card for square corners, a ruler, scissors, colored pencils, a pencil.
@@ -21,8 +21,8 @@ About 10 minutes.
 ## Questions to ask
 
 - **Warm-up:** "I say this triangle covers 48 squares, because it is 8 wide and 6 tall. Is my answer right?"
-- **Ask, don't tell:** "What fraction of the paper rectangle is one folded triangle? How do you know without measuring?" "Can these two paper triangles make a shape you already know how to measure?" "This leaning triangle's top corner isn't over its base. Where is its height now?" "Why does the formula have a 1/2 in it, and not a 1/3 or a 2?"
-- **If your child is stuck:** Go back to the folded paper. Unfold it, refold it along the diagonal, and ask "Do the two halves match exactly? So each one is what part of the rectangle?" With the two paper copies, turn one around for them and slide it until a side lines up, then let them finish fitting it.
+- **Ask, don't tell:** "What fraction of the paper rectangle is one cut triangle? How do you know without measuring?" "Can these two paper triangles make a shape you already know how to measure?" "This leaning triangle's top corner isn't over its base. Where is its height now?" "Why does the formula have a 1/2 in it, and not a 1/3 or a 2?"
+- **If your child is stuck:** Go back to the two triangles cut from the paper rectangle. Turn one around, lay it on the other, and ask "Do the two halves match exactly? So each one is what part of the rectangle?" With the two paper copies, turn one around for them and slide it until a side lines up, then let them finish fitting it.
 - **When they get it right:** "Convince me with the paper triangles, without the formula." "Pick a different side to be the base. Will you get the same area? Show me." "Draw two triangles that look nothing alike but have the same area."
 - **Come back to it:** Two days later, ask "A triangle has a base of 14 m and a height of 5 m. What is its area?" (35 square meters.) Next week, ask "A triangle has an area of 27 square inches and a base of 9 inches. How tall is it?" (6 inches, because 9 × 6 = 54 and half is 27.)
 
@@ -36,11 +36,11 @@ About 10 minutes.
 
 **Your child:** Often "No, it's smaller than that," without a number yet. Ask "How much smaller? What shape would really be 48?" If they agree with you, have them draw the 8 by 6 rectangle around the triangle and look at the empty half.
 
-### Step 2. Fold: half a rectangle (7 min)
+### Step 2. Cut: half a rectangle (7 min)
 
-**Do:** Hand over the paper rectangle. Your child folds it corner to corner, creases it, and cuts along the fold.
+**Do:** Hand over the paper rectangle. Your child lays the ruler from one corner to the opposite corner, draws the line, and cuts along it.
 
-**Say:** "Lay one piece on the other. Do they match? So what is each triangle worth, compared with the rectangle?"
+**Say:** "Turn one piece around and lay it on the other. Do they match? So what is each triangle worth, compared with the rectangle?"
 
 **Your child:** "They're the same, so each is half." Back on the grid: "The rectangle is 48, so my triangle is 24." Write 1/2 × 8 × 6 = 24 under the drawing.
 
@@ -52,7 +52,7 @@ About 10 minutes.
 
 **Do:** Give your child the two paper copies of the acute triangle.
 
-**Say:** "This one has no square corner, so folding a rectangle won't make it. Can you fit the two copies together into a shape you know?"
+**Say:** "This one has no square corner, so cutting a rectangle in half won't make it. Can you fit the two copies together into a shape you know?"
 
 **Your child:** Usually tries a few ways first, and that's fine. Turned one copy around and lined up along a slanted side, they make a parallelogram: "Base 10, height 7, so 70. One triangle is half: 35 square centimeters." If they line them up into a kite or a bigger triangle, ask "Can you measure that shape yet? Try a different side."
 

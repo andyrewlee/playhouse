@@ -80,7 +80,7 @@ Grandpa Lee: "My worry is water. We had a dry summer three years ago, and the to
 
 ### Step 3. Pour it: what the numbers really mean (9 min)
 
-**Do:** Take the table to the kitchen. Pour 4 cups of water into the bowl: that is the town on an average day. Your child works out the data center's share (300,000 out of 4,000,000), then scoops that share out: about 5 tablespoons. Then pour in 2 more cups for the hottest day (6 cups for 6 million gallons) and scoop out the data center's peak: 1 full cup.
+**Do:** Take the table to the kitchen. Pour 4 cups of water into the bowl: that is the town on an average day. Your child works out the data center's share (300,000 out of 4,000,000), then scoops that share out: about 5 tablespoons. Pour that back, then add 2 more cups for the hottest day (6 cups for 6 million gallons) and scoop out the data center's peak: 1 full cup.
 
 **Say:** "The flyer says 1 million gallons. The ad says nothing. Now you can see it. Which picture is fair: the 5 tablespoons or the cup?"
 
@@ -122,7 +122,7 @@ Your child answers on the printed page, with the media pieces beside them. Items
 3. The interview gives firsthand, vivid detail about what living near a data center is like (the steady hum, a family sleeping with a fan on). The table gives exact numbers side by side, including both the average and the peak, so you can check claims yourself.
 4. 1,000,000 ÷ 6,000,000 is about 0.167, so about 17 percent.
 5. For example: "Theo, you said these will get built somewhere anyway, and Grandpa Lee, you're worried about water. Would it be better to build here with strict water rules than somewhere with no rules at all?"
-6. It acknowledges the information but doesn't say how his view changed or why. Stronger: "That changes things. If they really use about 50,000 gallons a day instead of up to a million, my water worry is much smaller. I'd support it if the town checks the water use every year."
+6. It acknowledges the information but doesn't say how his view changed or why. Stronger: "That changes things. If they really use about 50,000 gallons on an average day instead of 300,000, my water worry is much smaller. I'd support it if the town checks the water use every year."
 7. Answers vary. Look for a clear purpose and motive for each piece, with a specific detail it shows and a specific thing the other side would want to add.
 8. Answers vary. Look for a question that names two speakers' ideas, responses with relevant evidence, and the new fact acknowledged with a view qualified (a condition or a change in strength) or justified with evidence.
 

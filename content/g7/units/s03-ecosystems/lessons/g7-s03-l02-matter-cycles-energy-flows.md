@@ -75,7 +75,7 @@ Then play 10 more with one change: nothing may ever leave DECOMPOSERS, as if the
 
 **Say:** "Tell me the story of that bean. Where has it been?"
 
-**Your child:** In the first game, the beans keep going around. In the second, more and more get stuck, and the air and plants run low. "What would that forest look like?" Buried in dead leaves, and starving for carbon and minerals.
+**Your child:** In the first game, the beans keep going around. In the second, beans go into DECOMPOSERS and never come out, so there are more there each time you look. Ask, "What if we played 100 rounds?" The air and plants would run low. "What would that forest look like?" Buried in dead leaves, and starving for carbon and minerals.
 
 ### Step 5. Record: two kinds of arrow (8 min)
 

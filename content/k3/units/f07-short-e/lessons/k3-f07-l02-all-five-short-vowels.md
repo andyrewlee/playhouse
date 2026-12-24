@@ -94,7 +94,7 @@ Chant the vowels once, play Vowel Hop (below), then do the Which Vowel? page. Fi
 2. Read the word. Draw a line to the picture. (left: hat, hot, hut; right: hut (picture), hat (picture), hot (picture))
 3. Picture: bug, 3 sound boxes (b-u-g)
 4. Picture: map, 3 sound boxes (m-a-p)
-5. Cut, read and sort by the vowel in the middle. (groups: a / e / i / o / u; cards: bag, bed, big, box, bus)
+5. Cut, read and sort by the vowel in the middle. (groups: a / e / i / o / u; cards: bag, bed, big, box, bus) Answer: a: bag. e: bed. i: big. o: box. u: bus.
 
 ## If your child needs more support
 

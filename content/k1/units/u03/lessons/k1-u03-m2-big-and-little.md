@@ -23,7 +23,7 @@ Children first notice size around 3, then compare two things side by side, then 
 
 - Pick card pairs with a huge size difference first.
 - Keep "big" and "little" about size. Save tall, long and heavy for later units.
-- Session B: cut out the three bears on page 2.
+- Before you play: cut out the three bears on page 2.
 
 ## Teach it
 
@@ -86,7 +86,7 @@ Past 10 minutes? Play one minute of Red Light, Green Light.
 ## Scaffold
 
 - Use real objects your child can hold before cards.
-- Make the difference huge: a beach ball and a marble.
+- Make the difference huge: a beach ball and a tennis ball.
 - Ask only "Which is big?" at first. Add "Which is little?" once your child's sure.
 - For the three bears, place the little and big ones for your child, and they add the middle.
 

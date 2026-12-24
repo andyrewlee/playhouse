@@ -76,13 +76,13 @@ On day 2, play Hexagon Race (below), then do the Shapes Make Shapes page. In the
 
 ### Worksheet: Shapes Make Shapes
 
-**How to run it:** Read your child each direction. Leave the paper pattern blocks on the table so they can lay them on the page to test an idea before they draw lines or color.
+**How to run it:** Read your child each direction. Leave the paper pattern blocks on the table so they can build an idea first (the blocks are bigger than the drawings), then draw it.
 
 **What is on the page (with answers):**
 
 1. Draw a line to cut this square into 2 triangles. (shapes: square)
 2. Draw a line to cut this rectangle into 2 squares. (shapes: rectangle)
-3. Cover this hexagon with green triangles. Draw lines to show them. How many did it take? (shapes: hexagon)
+3. Cover your yellow paper hexagon with green triangles. How many did it take? Draw lines on this hexagon to show them. (shapes: hexagon; answer 6)
 4. Circle the shape that 2 red trapezoids make. (shapes: square, hexagon, circle)
 5. Make a picture from shapes (a house, a robot or a rocket). Tell a grown-up the shapes you used.
 
@@ -106,7 +106,7 @@ On day 2, play Hexagon Race (below), then do the Shapes Make Shapes page. In the
 
 **You need:** pattern blocks, a scrap of paper and a pencil
 
-Your child covers a yellow hexagon their own way, such as 1 red trapezoid and 3 green triangles. You copy their design beside theirs, then remix it: swap 2 green triangles for 1 blue rhombus that covers the same space. Write a credit card: "Idea by (her name). Remix by (your name)." They check that your remix still covers the hexagon exactly. Then they remix yours and give you credit.
+Your child covers a yellow hexagon their own way, such as 1 red trapezoid and 3 green triangles. You copy their design beside theirs, then remix it: swap 2 green triangles for 1 blue rhombus that covers the same space. Write a credit card: "Idea by (your child's name). Remix by (your name)." They check that your remix still covers the hexagon exactly. Then they remix yours and give you credit.
 
 > **Say:** "I love your design, so I'm remixing it. It's still your idea, so I'll write that on our card. Does my remix still fit?"
 

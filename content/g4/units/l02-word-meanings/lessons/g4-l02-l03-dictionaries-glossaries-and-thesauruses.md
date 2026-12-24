@@ -67,7 +67,7 @@ So the next time you see bats at dusk, listen. You won't hear most of their call
 
 **Say:** "Guide words are the first and last words on the page. If your word comes between them, it's here. If not, which way do you flip?"
 
-**Your child:** Reads "pickle, pinch" and says "Pilot comes after pinch." If they stop at "p is right, so it's here", ask "Is i-l before or after i-n?" Point out how much faster the second search was.
+**Your child:** Reads "pickle, pinch" and says "Pilot is here. P-i-l comes after p-i-c and before p-i-n." If they stop at "p is right, so it's here", ask "Is i-l before or after i-n?" Point out how much faster the second search was.
 
 ### Step 3. Say it: the two ways to say record (6 min)
 

@@ -33,7 +33,7 @@ About 12 minutes.
 
 Every kid on Burke Street knew the hill by its name. Goliath started gently, past the laundromat and the corner store, and then, at the third block, it reared up so steeply that the sidewalk needed a railing. Nobody rode up Goliath. You walked your bike and pretended you had meant to.
 
-I was twelve the summer I decided to climb it, and the smallest kid in seventh grade, which my brother Andre said made it "a real David and Goliath situation, except David had a slingshot, and you have that."
+I was twelve the summer I decided to climb it, and the smallest girl in seventh grade, which my brother Andre said made it "a real David and Goliath situation, except David had a slingshot, and you have that."
 
 "That" was Grandpa's bike. Grandpa called it a classic. Andre called it a fossil. It was a heavy green three-speed from 1974 with a bell that rang only when it hit a bump, and it weighed about as much as I did.
 

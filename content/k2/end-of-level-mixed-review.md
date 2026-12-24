@@ -1,13 +1,13 @@
-# End-of-K2 mixed review
+# End-of-Pre-K 4 mixed review
 
-This is the last look at K2, and it comes with the readiness check in Unit 8's check. That check looks at each of the 21 secure skills on its own. This mixed review checks that skills **hold up when they come mixed together and unannounced**, the way they will in K3: each game puts two or more K2 skills into one task, across reading, talking, writing, numbers, shapes, patterns and computing. Together the fifteen games touch every New York pre-K standard that K2 teaches.
+This is the last look at Pre-K 4, and it comes with the readiness check in Unit 8's check. That check looks at each of the 21 secure skills on its own. This mixed review checks that skills **hold up when they come mixed together and unannounced**, the way they will in Kindergarten: each game puts two or more Pre-K 4 skills into one task, across reading, talking, writing, numbers, shapes, patterns and computing. Together the fifteen games touch every New York pre-K standard that Pre-K 4 teaches.
 
 ## How to play it
 
-- **When:** the last two weeks of K2, after the readiness check, in **three short sittings** of about 15 minutes on three different days. Sitting 1 is games 1 to 5 (books, letters and numbers), sitting 2 is games 6 to 10 (shapes, patterns and counting), sitting 3 is games 11 to 15 (finding out, telling and the robot).
+- **When:** the last two weeks of Pre-K 4, after the readiness check, in **three short sittings** of about 15 minutes on three different days. Sitting 1 is games 1 to 5 (books, letters and numbers), sitting 2 is games 6 to 10 (shapes, patterns and counting), sitting 3 is games 11 to 15 (finding out, telling and the robot).
 - **How:** play each game once, as part of normal play. Don't say it is a check, and don't practice the games the day before. Give each prompt once or twice, wait (count to 5 in your head), then help and end on a win.
 - **Marks:** **Got it** (all parts on their own), **Almost** (all parts with a small hint, or one part on its own), **Not yet** (needs a lot of help). Write them in the record table at the end. Your child never sees it.
-- **Reading the results:** this review does not change the K3 decision in the readiness check. A skill that is secure on its own but slips in a mixed game just needs a week or two of mixed play: put two skills side by side in one game, as these do. If one game is "not yet", play its next step for a week, then try it again on a new day.
+- **Reading the results:** this review does not change the Kindergarten decision in the readiness check. A skill that is secure on its own but slips in a mixed game just needs a week or two of mixed play: put two skills side by side in one game, as these do. If one game is "not yet", play its next step for a week, then try it again on a new day.
 
 **Gather for all three sittings:** a new picture book and a familiar one, numeral cards 0 to 10, 10 lowercase letter cards, a towel, about 15 small things to count, paper shapes, paper and crayons, a graph mat or paper, three kinds of snack, toy animals or blocks, a fact book with photos, a bag with a spoon in it and a can, 3 stapled pages, 6 picture cards from this year's books, and a teddy.
 

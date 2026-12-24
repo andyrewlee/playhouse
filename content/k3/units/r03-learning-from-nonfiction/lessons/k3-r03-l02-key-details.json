@@ -188,7 +188,7 @@
       },
       {
         "type": "sort",
-        "say": "Was it in our bee book? Sort the pictures.",
+        "say": "Which plants do bees visit? Sort the pictures.",
         "bins": [{"text": "Bees visit it"}, {"text": "Bees do not visit it"}],
         "items": [
           {"picture": "flower", "bin": 0},
@@ -198,11 +198,11 @@
           {"picture": "pizza", "bin": 1},
           {"picture": "guitar", "bin": 1}
         ],
-        "hints": ["Did our bee book talk about that?", "Is it something a bee uses or visits?"]
+        "hints": ["Does it grow from a flower?", "Would a bee find nectar there?"]
       },
       {
         "type": "sort",
-        "say": "Was it in our bee book? Sort the pictures.",
+        "say": "A bee is an insect. It has six legs. Which ones are insects too? Sort the pictures.",
         "bins": [{"text": "Insect (six legs, like a bee)"}, {"text": "Not an insect"}],
         "items": [
           {"picture": "bee", "bin": 0},
@@ -213,7 +213,7 @@
           {"picture": "fish", "bin": 1},
           {"picture": "bird", "bin": 1}
         ],
-        "hints": ["Did our bee book talk about that?", "Is it something a bee uses or visits?"]
+        "hints": ["How many legs does it have?", "Is it a small animal with six legs, like a bee?"]
       },
       {
         "type": "say-aloud",

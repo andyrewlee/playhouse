@@ -111,7 +111,7 @@ In the app game, before each tap your child names the row of the tool chart they
 
 **You need:** paper, a pencil
 
-Make two columns: "Common numerator" and "Common denominator". For 3/4 and 3/8, count the steps each way takes: common numerator is 1 step (compare piece sizes), common denominator is 2 (rename 3/4 as 6/8, then compare). For 3/4 and 5/12, common denominator takes 2 steps (9/12, compare), but a common numerator would mean renaming both into fifteenths on top, which is long and messy. Try 1/2 and 4/10, where both take 2 steps. Then your child writes a rule for choosing.
+Make two columns: "Common numerator" and "Common denominator". For 3/4 and 3/8, count the steps each way takes: common numerator is 1 step (compare piece sizes), common denominator is 2 (rename 3/4 as 6/8, then compare). For 3/4 and 5/12, common denominator takes 2 steps (9/12, compare), but a common numerator would mean renaming both to have 15 on top (15/20 and 15/36), which is long and messy. Try 1/2 and 4/10, where both take 2 steps. Then your child writes a rule for choosing.
 
 > **Say:** "Both ways get the right answer. How do we decide which is better? Can you write a rule a computer could follow to pick one?"
 

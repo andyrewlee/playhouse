@@ -43,7 +43,7 @@ The standard asks your child to compare familiar stories, so read Poppy Rides a 
 
 ### Step 3. Listen: Benny Learns to Swim (4 min)
 
-**Do:** Read Benny's story. Pause twice: when Benny sits on the sand with his arms crossed, and when the turtle tells your child's trick. At the trick, they blow bubbles through the straw.
+**Do:** Read Benny's story. Pause twice: when Benny sits on the sand with his arms crossed, and when the turtle tells her trick. At the trick, they blow bubbles through the straw.
 
 > **Say:** “Show me how Benny feels right now. ... What's the turtle's trick? Try it!”
 
@@ -79,10 +79,10 @@ On day 2, reread both stories (or let your child retell Poppy's while you read B
 
 **What is on the page (with answers):**
 
-1. Match each character to their adventure. (left: rabbit (picture), bear (picture); right: swim (picture), bike (picture))
-2. Circle where Poppy's adventure happened. (pictures: lake, park, school)
-3. Circle where Benny's adventure happened. (pictures: park, farm, lake)
-4. Cut out the cards. Glue each one under Poppy, Benny or Both. (groups: Poppy / Benny / Both; cards: rode a bike, swam in the lake, wanted to give up, tried again and felt proud)
+1. Match each character to their adventure. (left: rabbit (picture), bear (picture); right: swim (picture), bike (picture)) Answer: rabbit to bike, bear to swim.
+2. Circle where Poppy's adventure happened. (pictures: lake, park, school) Answer: park.
+3. Circle where Benny's adventure happened. (pictures: park, farm, lake) Answer: lake.
+4. Cut out the cards. Glue each one under Poppy, Benny or Both. (groups: Poppy / Benny / Both; cards: rode a bike, swam in the lake, wanted to give up, tried again and felt proud) Answer: Poppy: rode a bike. Benny: swam in the lake. Both: wanted to give up, tried again and felt proud.
 5. Draw a hard thing you learned to do. Tell a grown-up how you are like Poppy or Benny.
 
 ## If your child needs more support

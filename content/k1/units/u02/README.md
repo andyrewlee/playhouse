@@ -6,7 +6,7 @@ Home is full of things to read, count and find. This month your child joins in n
 
 ## How a unit 2 week runs
 
-One short sitting a day, 10 to 15 minutes. The app's Today page gives you one part of a lesson from Monday to Thursday and a game to play again on Friday. Each lesson takes two days: **session A** (warm-up, hook, screen time, talk about it) and then **session B** (warm-up, play it, talk about it).
+One short sitting a day, 10 to 15 minutes. The app's Today page gives you one part of a lesson from Monday to Thursday and a game to play again on Friday. Each lesson takes two days: **session A** (warm-up, hook, screen time, a 3-minute first round of the game, talk about it) and then **session B** (warm-up, play it, talk about it).
 
 | When | What you do |
 |---|---|
@@ -66,7 +66,7 @@ The unit's one "How does she feel?" pause is in Owl Babies (week 6, below). No s
 - Put a toy in, on or under something when asked, and say where it is.
 - Count up to 3 objects, touching each once, and say how many with the last number.
 
-These are goals, not a test, and most will not be secure yet by week 8; that is expected. Keep "not yet" skills in daily play with the lesson's Scaffold moves. The unit check is in the unit check.
+These are goals, not a test, and most will not be secure yet by week 8; that is expected. Keep "not yet" skills in daily play with the lesson's Scaffold moves. The unit check is on the unit's page.
 
 ## Number Road: a review game from week 6
 
@@ -84,7 +84,7 @@ Read the week's book at least 3 times, with talk each time. Use the PEER loop: *
 | Week | Book | Target words | K1 prompt card |
 |---|---|---|---|
 | 5 | Goodnight Moon by Margaret Wise Brown | **hush**: a soft word that means "be very quiet" (whisper it). **mittens**: warm gloves with one pocket for all your fingers. | Completion: "Goodnight room. Goodnight..." (*moon*). Open-ended: "What do you see in this room?" and "What do you say goodnight to?" Who/what/where: "Who is in the big bed?" and "Where is the moon?" |
-| 6 | Owl Babies by Martin Waddell | **branch**: the part of a tree that sticks out like an arm, where birds sit. **swooped**: flew down fast and smooth (show it with your arm). | Completion: "I want my..." (*mommy*). Open-ended: "What is happening here?" and "What do you think the owl babies will do?" Who/what/where: "Who came back?" and "Where are the owl babies sitting?" **How does your child feel? pause:** when the babies wait in the dark, point to Sarah: "How does she feel?" Accept any answer, then name it: "She looks sad. She misses her mommy." When Mother Owl comes back: "How does she feel now?" |
+| 6 | Owl Babies by Martin Waddell | **branch**: the part of a tree that sticks out like an arm, where birds sit. **swooped**: flew down fast and smooth (show it with your arm). | Completion: "I want my..." (*mommy*). Open-ended: "What is happening here?" and "What do you think the owl babies will do?" Who/what/where: "Who came back?" and "Where are the owl babies sitting?" **"How does she feel?" pause:** when the babies wait in the dark, point to Sarah: "How does she feel?" Accept any answer, then name it: "She looks sad. She misses her mommy." When Mother Owl comes back: "How does she feel now?" |
 | 7 | Where's Spot? by Eric Hill | **hiding**: staying where nobody can see you. **under**: below something. **behind**: at the back of something. | Completion: "Where's..." (*Spot*). Open-ended: "Who do you think is hiding here?" (before each flap) and "What would you do to find Spot?" Who/what/where: "Who is looking for Spot?" and "Where is Spot hiding?" |
 | 8 | Goldilocks and the Three Bears (traditional tale) | **porridge**: a warm, soft breakfast, like oatmeal. **just right**: not too much and not too little. | Completion: "This porridge is just..." (*right*). Open-ended: "What is Goldilocks doing here?" and "What would you say to Baby Bear?" Who/what/where: "Who broke the little chair?" and "Where did Goldilocks fall asleep?" Count the 3 bears on each page. |
 
@@ -92,7 +92,7 @@ Any edition of the traditional tale is fine. If you cannot get a book, a library
 
 ## Review list
 
-Each review day, pick the two items in the cell and play each for a few minutes with the lesson's Play it game, a game from the unit's Activities, or the Check for understanding as a game. Your child should succeed most of the time. If the app is in use, it picks the items for you.
+On Friday, play the items in the Day 5 column. Days 3 and 4 are for a second sitting on another day, if your child wants one. Pick from the cell and play each for a few minutes with the lesson's Play it game, a game from the unit's Activities, or the Check for understanding as a game. Your child should succeed most of the time. If the app is in use, it picks the items for you.
 
 | Week | Day 3 | Day 4 | Day 5 |
 |---|---|---|---|

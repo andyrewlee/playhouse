@@ -72,7 +72,7 @@ Questions remain. Why do flies have such trouble landing on stripes? One idea is
 
 ### Step 3. Highlight: three colors, three kinds (10 min)
 
-**Do:** Give your child three highlighters: one for facts, one for reasoned judgment based on research, one for speculation. They highlight at least three sentences of each kind and write F, J or S in the margin.
+**Do:** Give your child three highlighters: one for facts, one for reasoned judgment based on research, one for speculation. They highlight at least three facts, three speculations and one or two judgments (this article has only a few), and write F, J or S in the margin.
 
 **Say:** "A fact can be checked by looking, measuring or counting. A judgment is a conclusion that researchers draw from findings, and it says what it rests on. Speculation is a possibility that hasn't been tested."
 
@@ -102,7 +102,7 @@ Questions remain. Why do flies have such trouble landing on stripes? One idea is
 
 **Say:** "Speculation isn't bad science. It's where new science starts. How would you turn this one into a judgment?"
 
-**Your child:** Often "Ask a zebra expert." Ask "What would the expert need to measure or count? What result would support the idea?" For the cattle idea: paint stripes on some cows, leave others plain, and count the flies that land on each.
+**Your child:** Often "Ask a zebra expert." Ask "What would the expert need to measure or count? What result would support the idea?" For the cattle idea: paint stripes on some cows, leave others plain, and count the flies that land on each. Then share the surprise: in 2019, researchers in Japan published just such a test on six cows, and the striped cows had about half as many biting flies. One small study, but the guess is on its way to becoming a judgment.
 
 ## Day 2: Practice
 
@@ -178,7 +178,7 @@ Read this pretend chatbot answer aloud and write it on the card: "Zebras have st
 
 ### Bet your beans (12 min)
 
-**You need:** 15 index cards, 20 dried beans for each player, a pencil
+**You need:** 15 index cards, 20 dried beans for each player and 20 more for the middle, a pencil
 
 Write these 15 statements on cards, without the headings:
 
@@ -186,7 +186,7 @@ Write these 15 statements on cards, without the headings:
 - **Judgment:** "Most doctors judge that sleep helps memory, from many studies." "Protection from flies is the best-supported reason for stripes." "Stripes don't seem to fool lions well, since lions catch plenty of zebras." "The clouds and falling air pressure tell forecasters to expect rain tonight." "Judging by its test scores and crash reports, this is a safe car."
 - **Speculation:** "Maybe there's life on a moon of Jupiter." "Perhaps stripes help zebras recognize one another." "Striped coats might one day protect cattle from flies." "Maybe people will live on Mars in a hundred years." "Perhaps dogs dream about the park."
 
-Shuffle. On each turn, the reader flips a card and reads it; every player secretly bets 1 to 3 beans on fact, judgment or speculation, then all reveal. Right bets win back double; wrong bets go to the middle. Then the reader must say what the statement is based on; if they can, they take one bean from the middle. The player with the most beans after all cards wins.
+Shuffle. On each turn, the reader flips a card and reads it; every player secretly bets 1 to 3 beans on fact, judgment or speculation, then all reveal. A right bet stays yours and wins the same number of beans from the middle; a wrong bet goes to the middle. Then the reader must say what the statement is based on; if they can, they take one bean from the middle. The player with the most beans after all cards wins.
 
 ### Science news sorting (12 min)
 

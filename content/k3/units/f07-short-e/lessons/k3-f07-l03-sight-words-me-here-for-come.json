@@ -133,8 +133,8 @@
         "type": "read-word",
         "say": "Tap the word: here.",
         "word": "here",
-        "options": [{"text": "here"}, {"text": "have"}, {"text": "the"}, {"text": "said"}],
-        "answer": 0,
+        "options": [{"text": "the"}, {"text": "have"}, {"text": "here"}, {"text": "said"}],
+        "answer": 2,
         "hints": [
           "Look at the first letter of each word. here starts with h. Which words start with h?",
           "Now check every letter, one at a time: h, e, r, e. Which word has all of them?"
@@ -155,8 +155,8 @@
         "type": "read-word",
         "say": "Tap the word: come.",
         "word": "come",
-        "options": [{"text": "come"}, {"text": "can"}, {"text": "like"}, {"text": "you"}],
-        "answer": 0,
+        "options": [{"text": "can"}, {"text": "come"}, {"text": "like"}, {"text": "you"}],
+        "answer": 1,
         "hints": [
           "Look at the first letter of each word. come starts with c. Which words start with c?",
           "Now look at the last letter. come ends with e. Which word ends that way too?"
@@ -216,8 +216,8 @@
         "type": "read-word",
         "say": "Quick check: listen. Tap the word I say. Tap the word: come.",
         "word": "come",
-        "options": [{"text": "come"}, {"text": "me"}, {"text": "here"}, {"text": "for"}],
-        "answer": 0,
+        "options": [{"text": "for"}, {"text": "me"}, {"text": "here"}, {"text": "come"}],
+        "answer": 3,
         "hints": [
           "Look at the first letter of each word. come starts with c. Which words start with c?",
           "Now look at the last letter. come ends with e. Which word ends that way too?"

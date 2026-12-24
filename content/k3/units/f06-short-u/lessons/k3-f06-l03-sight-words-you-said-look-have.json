@@ -188,7 +188,7 @@
       },
       {
         "type": "order",
-        "say": "Put the words in order: Look at the sun.",
+        "say": "Put the words in order: You have a pup.",
         "items": [{"text": "You"}, {"text": "have"}, {"letter": "a"}, {"text": "pup."}],
         "hints": [
           "Which word starts with a capital letter? That one goes first.",

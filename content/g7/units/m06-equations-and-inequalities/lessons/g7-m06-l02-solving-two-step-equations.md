@@ -12,7 +12,7 @@ In Grade 6 your child solved one-step equations such as x + 3.5 = 8.2 and (3/4)x
 
 About 10 minutes, done out of sight.
 
-- Put exactly 6 paper clips (or dry beans) in each of three envelopes and seal them. Keep about 30 more clips loose, and keep a fourth envelope empty for Step 5.
+- Put exactly 6 paper clips (or dry beans) in each of three envelopes and seal them. Keep 32 more clips loose, and keep a fourth envelope empty for Step 5.
 - On the table, lay a long paper strip down the middle as the "balance line" between a left side and a right side.
 - Write on index cards: 2.5x + 4 = 19; (2/3)x − 5 = 7; −4x + 9 = −11; 0.5x − 3.5 = −8.
 - Cut two long paper strips for tape diagrams. Have sticky notes, paper and a pencil.

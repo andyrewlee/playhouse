@@ -138,7 +138,7 @@ First, without looking at yesterday's picture, ask your child to tell you how Te
 
 **You need:** two small boxes with a string on each, two small toys, a coin, tape
 
-Put down 10 strips of tape, one step apart, from "Bed" to "Breakfast". Each player's toy rides in a box, starting at Bed. On your turn, choose. The *sure* way: push your taxi 1 strip forward. The *risky* way: flip the coin. Heads, push your taxi 3 strips forward. Tails, go around behind it, take the string, and pull it 1 strip back. Say "push!" or "pull!" as you do it. The first taxi to Breakfast wins. Ask along the way, "Are you feeling sure or risky? Why?"
+Put down 10 strips of tape, one step apart, from "Bed" to "Breakfast". Each player's toy rides in a box, starting at Bed. On your turn, choose. The *sure* way: push your taxi 1 strip forward. The *risky* way: flip the coin. Go around to the front of your taxi. Heads, take the string and pull it 3 strips forward. Tails, push it 1 strip back (or stay, if it's still at Bed). Say "push!" or "pull!" as you do it. The first taxi to Breakfast wins. Ask along the way, "Are you feeling sure or risky? Why?"
 
 ## Connect to life
 

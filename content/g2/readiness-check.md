@@ -2,25 +2,25 @@
 
 ## What this is for
 
-At the end of Grade 2, this check answers one question: is your child ready for 3rd grade, and if a few things are still wobbly, what should you go back to? It looks at all 90 Common Core Grade 2 standards (27 math and 63 English language arts) in 105 short items, played one-on-one over 7 days. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
+At the end of Grade 2, this check answers one question: is your child ready for 3rd grade, and if a few things are still wobbly, what should you go back to? It looks at all 90 Common Core Grade 2 standards (27 math and 63 English language arts) in 105 short items, played one-on-one over 7 days. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal. Science and history aren't in it: each of those units ends with its own check.
 
 **When:** after the last units, or whenever your child has finished Grade 2. Spread the 7 days over two weeks or so, one day of the check at a time.
 
 ## How to split it
 
-Today gives this check 7 days: 3 for the math, after the last math unit, and 4 for the English, after the last English unit. Each day below takes about 40 minutes or less.
+Today gives this check 7 days: 3 for the math, after the last math unit, and 4 for the English, after the last English unit. The math days and English day 2 take about 40 minutes or less each. The other English days are longer, so split each one into two sittings, as shown.
 
 - **Math day 1:** items 1 to 11 (facts, story problems and place value to 1,000).
 - **Math day 2:** items 12 to 24 (adding, subtracting and measuring).
 - **Math day 3:** items 25 to 36 (time, money, data, shapes and mixed items).
-- **English day 1:** items 37 to 55 (words, a story, a poem and two fables).
+- **English day 1:** items 37 to 55 (words, a story, a poem and two fables). Stop after item 47. At the next sitting, reread The Wobbly Bike together and do 48 to 55.
 - **English day 2:** items 56 to 69 (two fact texts and mixed items).
-- **English day 3:** items 70 to 76 (writing).
-- **English day 4:** items 77 to 105 (speaking, listening, language and mixed items).
+- **English day 3:** items 70 to 76 (writing). With the three pieces already written, do 71 and 74 at one sitting, and 75 and 76 at another.
+- **English day 4:** items 77 to 105 (speaking, listening, language and mixed items). Stop after item 90, and do 91 to 105 at another sitting.
 
 Do the English days in order, because later days use texts and writing from earlier ones.
 
-The three writing pieces for English day 3 (items 70, 72 and 73: an opinion, a true story and a piece that teaches facts) can be written ahead of time, during your usual writing time, and scored afterward.
+The three writing pieces for English day 3 (items 70, 72 and 73: an opinion, a true story and a piece that teaches facts) are too much for one day. Have your child write them ahead of time, one a day, during your usual writing time, and score them afterward.
 
 Some items are mixed (32 to 36, 65 to 69 and 99 to 105). They put skills from different lessons together, such as reading a story problem and then solving it, the way 3rd grade will ask your child to.
 

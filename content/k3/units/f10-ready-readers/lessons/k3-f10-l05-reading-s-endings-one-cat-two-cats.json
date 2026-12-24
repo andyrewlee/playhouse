@@ -31,7 +31,7 @@
       "id": "k3-f10-l05-c1",
       "prompt": "Show cats. 'Read it. One or more than one?'",
       "lookFor": "cats; more than one",
-      "ifNotYet": "Play One or More Store for a few minutes each day with real objects. Your child can go on to the book, which has -s words (sits, chips, ships) for more practice.",
+      "ifNotYet": "Play One or More Store for a few minutes each day with real objects. Your child can go on to the book, which has -s words (chips, ships) for more practice.",
       "standards": ["L.K.1.c", "L.K.4.b"],
       "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
     },
@@ -39,7 +39,7 @@
       "id": "k3-f10-l05-c2",
       "prompt": "'How did you know?'",
       "lookFor": "Because of the s at the end.",
-      "ifNotYet": "Play One or More Store for a few minutes each day with real objects. Your child can go on to the book, which has -s words (sits, chips, ships) for more practice.",
+      "ifNotYet": "Play One or More Store for a few minutes each day with real objects. Your child can go on to the book, which has -s words (chips, ships) for more practice.",
       "standards": ["L.K.1.c", "L.K.4.b"],
       "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
     },
@@ -47,7 +47,7 @@
       "id": "k3-f10-l05-c3",
       "prompt": "'One box, two...?'",
       "lookFor": "boxes",
-      "ifNotYet": "Play One or More Store for a few minutes each day with real objects. Your child can go on to the book, which has -s words (sits, chips, ships) for more practice.",
+      "ifNotYet": "Play One or More Store for a few minutes each day with real objects. Your child can go on to the book, which has -s words (chips, ships) for more practice.",
       "standards": ["L.K.1.c", "L.K.4.b"],
       "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
     },
@@ -55,7 +55,7 @@
       "id": "k3-f10-l05-c4",
       "prompt": "Show the sentence I see two ships. 'Read it.'",
       "lookFor": "I see two ships.",
-      "ifNotYet": "Play One or More Store for a few minutes each day with real objects. Your child can go on to the book, which has -s words (sits, chips, ships) for more practice.",
+      "ifNotYet": "Play One or More Store for a few minutes each day with real objects. Your child can go on to the book, which has -s words (chips, ships) for more practice.",
       "standards": ["L.K.1.c", "L.K.4.b"],
       "milestone": "4 of 4 correct, or 3 of 4 with quick self-correction."
     }
@@ -116,8 +116,8 @@
       {
         "type": "choose",
         "say": "Read the words. Which one means more than one? Tap the word that means more than one.",
-        "options": [{"text": "cat"}, {"text": "cats"}],
-        "answer": 1,
+        "options": [{"text": "cats"}, {"text": "cat"}],
+        "answer": 0,
         "hints": ["What is at the end of each word?", "Which one ends with an s?"]
       },
       {
@@ -147,7 +147,7 @@
           {"text": "hats", "bin": 1},
           {"text": "dog", "bin": 0},
           {"text": "dogs", "bin": 1},
-          {"text": "fish", "bin": 0},
+          {"text": "dish", "bin": 0},
           {"text": "chips", "bin": 1}
         ],
         "hints": [

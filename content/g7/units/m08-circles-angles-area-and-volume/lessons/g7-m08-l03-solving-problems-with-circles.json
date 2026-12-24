@@ -32,8 +32,8 @@
   "checks": [
     {
       "id": "g7-m08-l03-c1",
-      "prompt": "Say: 'A garden is a semicircle with a straight side 10 meters long. How much fence goes all the way around it? How much soil covers it, in square meters?'",
-      "lookFor": "Fence: the curve is half of 10π, about 15.7 m, plus the 10 m straight side, about 25.7 m. Soil: half of 25π, about 39.25 square meters. Your child finds the radius (5 m) and remembers the straight side.",
+      "prompt": "Say: 'A garden is a semicircle with a straight side 12 meters long. How much fence goes all the way around it? How much soil covers it, in square meters?'",
+      "lookFor": "Fence: the curve is half of 12π, about 18.84 m, plus the 12 m straight side, about 30.84 m. Soil: half of 36π, about 56.52 square meters. Your child finds the radius (6 m) and remembers the straight side.",
       "ifNotYet": "Cut a paper plate in half and run a finger around the whole edge of one half, naming the curve and the straight side. Do one half or quarter circle a day for a week, finding the perimeter and the area each time, then ask again.",
       "standards": ["7.G.B.4", "MP4"],
       "milestone": "All checks right on one day, with a labeled sketch for each."

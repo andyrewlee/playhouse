@@ -37,17 +37,17 @@
     },
     {
       "id": "g4-m08-l01-c2",
-      "prompt": "Say: 'A pan of corn bread is cut into 8 equal pieces. 7 pieces are left. We eat 3 of them. What fraction of the whole pan is left? Write the equation.'",
-      "lookFor": "7/8 - 3/8 = 4/8. Your child separates 3 eighths from 7 eighths and keeps eighths as the size.",
-      "ifNotYet": "Draw the pan with 8 parts, shade 7 and cross out 3. Ask 'How many shaded parts are not crossed out? What is each part called?' Try a new story with sixths, then ask again on a new day.",
+      "prompt": "Say: 'A pan of corn bread is cut into 12 equal pieces. 9 pieces are left. We eat 5 of them. What fraction of the whole pan is left? Write the equation.'",
+      "lookFor": "9/12 - 5/12 = 4/12. Your child separates 5 twelfths from 9 twelfths and keeps twelfths as the size.",
+      "ifNotYet": "Draw the pan with 12 parts, shade 9 and cross out 5. Ask 'How many shaded parts are not crossed out? What is each part called?' Try a new story with sixths, then ask again on a new day.",
       "standards": ["4.NF.B.3.a"],
       "milestone": "All checks right on one day, with a strip or a reason for each."
     },
     {
       "id": "g4-m08-l01-c3",
-      "prompt": "Say: 'Teddy says 1/4 + 1/4 = 2/8. Is Teddy right? Show me with strips.'",
-      "lookFor": "No. Two fourths make 2/4, half the strip. 2/8 is only a fourth of the strip, so Teddy's answer is smaller than the two pieces put together. Only the numerators are added.",
-      "ifNotYet": "Lay two 1/4 pieces end to end on a whole strip, then lay 2/8 beside them. Ask 'Which is longer? Can adding make something smaller?' Ask again on a new day.",
+      "prompt": "Say: 'Teddy says 1/6 + 1/6 = 2/12. Is Teddy right? Show me with a drawing or strips.'",
+      "lookFor": "No. Two sixths make 2/6. 2/12 is only one sixth of the strip, so Teddy's answer is smaller than the two pieces put together. Only the numerators are added.",
+      "ifNotYet": "Lay two 1/6 pieces end to end on a whole strip, then lay 2/12 beside them. Ask 'Which is longer? Can adding make something smaller?' Ask again on a new day.",
       "standards": ["4.NF.B.3.a"],
       "milestone": "All checks right on one day, with a strip or a reason for each."
     }
@@ -147,7 +147,7 @@
         "items": [
           {"text": "1/5 + 3/5", "bin": 0},
           {"text": "2/3 + 1/4", "bin": 1},
-          {"text": "5/12 - 2/12", "bin": 0},
+          {"text": "5/12 + 2/12", "bin": 0},
           {"text": "3/8 + 1/2", "bin": 1}
         ],
         "hints": [

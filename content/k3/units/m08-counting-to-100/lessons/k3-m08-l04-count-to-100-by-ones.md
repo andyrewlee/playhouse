@@ -59,7 +59,7 @@ Five minutes. Lay the hundred chart flat. Pick a small toy to be the elevator (a
 
 ### Step 4. Jump in: start just before a stuck floor (3 min)
 
-**Do:** Put the elevator on 57. Your child counts on out loud, sliding it, until you say "stop" a few floors past the next ten. Do 4 or 5 of these: 57, 77, 87, 97.
+**Do:** Put the elevator on 57. Your child counts on out loud, sliding it, until you say "stop" a few floors past the next ten. Do four of these: 37, 57, 77 and 87.
 
 > **Say:** "The elevator is already on 57. Ride it from here. Don't go back to 1!"
 

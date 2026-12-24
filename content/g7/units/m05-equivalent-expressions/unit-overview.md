@@ -28,6 +28,11 @@ Everything is household or paper:
 - Colored pencils in two or three colors
 - Store flyers, receipts or sale signs with prices
 - A die or two
+- 6 quarters and about 40 pennies (dried beans can stand in for pennies)
+- 12 envelopes, or squares of paper folded into pockets, and a few paper clips
+- Measuring cups (1 cup, 1/2, 1/3 and 1/4) and a bowl of dry rice (lesson 1)
+- A piece of string about 4 feet long and a ruler (lesson 4)
+- Sticky notes and a wall calendar or printed month page (lesson 5)
 - Scissors and tape
 - A calculator for checking
 - Paper and a pencil

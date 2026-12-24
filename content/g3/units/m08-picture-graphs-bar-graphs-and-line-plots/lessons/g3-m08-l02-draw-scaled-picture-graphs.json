@@ -27,8 +27,8 @@
   "checks": [
     {
       "id": "g3-m08-l02-c1",
-      "prompt": "Give your child this table: Red cars 8, Blue cars 5, White cars 12. Say: 'Draw a picture graph where each picture stands for 2 cars. Give it a title, labels and a key.'",
-      "lookFor": "A title, the three labels, the key 'each picture = 2 cars', and rows of 4 pictures, 2 and a half pictures, and 6 pictures.",
+      "prompt": "Give your child this table: Red cars 10, Blue cars 7, White cars 14. Say: 'Draw a picture graph where each picture stands for 2 cars. Give it a title, labels and a key.'",
+      "lookFor": "A title, the three labels, the key 'each picture = 2 cars', and rows of 5 pictures, 3 and a half pictures, and 7 pictures.",
       "ifNotYet": "Skip count by 2s to each number and make a tally mark for each count; each tally is one picture. Draw one small graph a day this way for a week, then ask again.",
       "standards": ["3.MD.B.3"],
       "milestone": "Both checks right on one day, with a key that fits the data."

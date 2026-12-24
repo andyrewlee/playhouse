@@ -50,13 +50,13 @@ About 10 minutes.
 
 **Do:** Your child draws a line across the strip at each pencil tick with the ruler: two lines on the thirds strip, five on the sixths strip.
 
-**Say:** "Try folding a strip into 3 equal parts first. Why is that so hard?"
+**Say:** "Before you draw, try folding a scrap of paper into 3 equal parts. Why is that so hard?"
 
 **Your child:** "You can't fold it in half to get three." Good. "That's why we measure. Every third is 8 centimeters."
 
 ### Step 4. Label: give one part its name (6 min)
 
-**Do:** Your child colors each strip a different color and writes the fraction on every part: 1/2 on each half, 1/3 on each third, then 1/4, 1/6 and 1/8. Show them how to write 1/4 first.
+**Do:** Your child draws a quick line of a different color along each strip and labels the parts: 1/2 on each half, 1/3 on each third, then 1/4, 1/6 and 1/8. Show them how to write 1/4 first. That is 23 small fractions, so share the writing: they label two parts of each strip and read the rest to you while you write.
 
 **Say:** "This strip has 4 equal parts. One part is one of 4. We write that 1/4 and say 'one fourth'. The bottom number, the denominator, tells how many equal parts make the whole."
 

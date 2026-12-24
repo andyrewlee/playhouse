@@ -116,7 +116,7 @@ Your child answers on the printed page, with the four sources beside them. Items
 2. A named reporter, a real newspaper, a date, a quoted witness and specific times, and its facts match Source A. A question: How did the reporter check the details 30 years later?
 3. A guess and a scare tactic. It gives no source, it comes from a company selling storm kits, and Source A says scientists cannot predict exactly. You would need a named expert or agency and evidence.
 4. (a) data (b) conclusion (c) data.
-5. It is copied from Source A with no quotation marks and no citation. A fix: "Quebec gets much of its power from dams far to the north, and that electricity has to travel hundreds of miles to reach the cities (Singh)."
+5. It is copied almost word for word from Source A with no quotation marks and no citation. A fix: "Quebec gets much of its power from dams far to the north, and that electricity has to travel hundreds of miles to reach the cities (Singh)."
 6. 6,000,000 × 9 = 54,000,000 person-hours. For example: "Using Singh's figures of about six million people and about nine hours, the blackout cost Quebec roughly 54 million person-hours without power." Credit goes to Singh for the data; the calculation is your child's own.
 7. Answers vary. Look for a second search that is more precise (an exact name in quotation marks, a year, a scientific word) and a clear reason it worked better.
 8. Answers vary. Look for specific reasons on the chart, one fact checked against another source, quotation marks around exact words, a true paraphrase, credit for every borrowed number and idea, and correct MLA entries in alphabetical order.

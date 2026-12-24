@@ -25,7 +25,7 @@ Five minutes. Pick a family photo your child likes (on paper, or on your phone) 
 - **Ask, don't tell:** "How many lines do you think your sentence needs? Why?" "What do we put at the end so the reader knows to stop?" Then a mistake to catch: Teddy writes "the hen is in a bed" with no capital and no period. Is Teddy right?
 - **If your child is stuck:** "Say your sentence again, and count it on your fingers." Then point to the first line: "What's the first word? What sound does it start with?" Show them, then let them do the next one themselves.
 - **When they get it right:** "Show me how you checked it: capital, spaces, period." Then try it somewhere new: "Write the label for the cereal box: what should it say?"
-- **Come back to it:** A few days later, your child writes one sentence in a thank-you card. do they check the capital and period without a reminder?
+- **Come back to it:** A few days later, your child writes one sentence in a thank-you card. Do they check the capital and period without a reminder?
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
@@ -93,7 +93,7 @@ Your child writes about something new on their own: a pet, a toy, a photo from t
 
 1. Picture: cat, 3 sound boxes (c-a-t)
 2. Picture: hen, 3 sound boxes (h-e-n)
-3. Trace: a capital starts a sentence, I is always a capital, a period ends it. T I. I.
+3. Trace: a capital starts a sentence, I is always a capital, a period ends it. T I . I .
 4. Draw a pet. Write: I see a \_\_\_.
 5. Draw anything you like. Write a sentence about it.
 6. Check it: Capital at the start? Spaces between words? Period at the end?

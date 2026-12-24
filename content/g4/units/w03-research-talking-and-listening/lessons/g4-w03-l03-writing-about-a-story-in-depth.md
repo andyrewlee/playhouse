@@ -185,7 +185,7 @@ Shuffle the trait cards face down and flip one. Both players race through the bo
 
 **You need:** two or three books you both know, paper and colored pencils for the winner
 
-Take turns as reader and guesser. The reader secretly picks a scene and reads one setting detail at a time (never the place's name). The guesser gets one guess after each detail. A right guess after the first detail scores the reader 3 points, after the second 2, after the third 1. So the reader's choice is which detail to read first. After three scenes each, most points wins, and the winner draws their favorite scene, labeled with the exact words that describe it.
+Take turns as reader and guesser. The reader secretly picks a scene and reads one setting detail at a time (never the place's name). The guesser gets one guess after each detail. A right guess after the first detail scores the guesser 3 points, after the second 2, after the third 1. The reader scores 2 whenever the scene is guessed by the third detail. So the reader picks details that are fair but not too easy, and saves the best one for last. After three scenes each, most points wins, and the winner draws their favorite scene, labeled with the exact words that describe it.
 
 ## Connect to life
 

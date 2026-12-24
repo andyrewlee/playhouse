@@ -12,8 +12,8 @@
   "checks": [
     {
       "id": "g4-m07-check-01",
-      "prompt": "Draw a rectangle split into fifths with 3 shaded. Say: 'Use the drawing to show why 3/5 = 6/10. Then write the equation with the multiplying in it.'",
-      "lookFor": "Each fifth split into 2 pieces: 10 pieces with 6 shaded, the shaded amount unchanged, and 3/5 = (2 × 3)/(2 × 5) = 6/10.",
+      "prompt": "Draw a rectangle split into sixths with 4 shaded. Say: 'Use the drawing to show why 4/6 = 8/12. Then write the equation with the multiplying in it.'",
+      "lookFor": "Each sixth split into 2 pieces: 12 pieces with 8 shaded, the shaded amount unchanged, and 4/6 = (2 × 4)/(2 × 6) = 8/12.",
       "ifNotYet": "Revisit g4-m07-l01. Play Fold and Write (in lesson 1) for a week, saying 'every part split, so both numbers multiply', then ask this item again on a new day.",
       "standards": ["4.NF.A.1"],
       "lessons": ["g4-m07-l01"]
@@ -28,16 +28,16 @@
     },
     {
       "id": "g4-m07-check-03",
-      "prompt": "Write 2/3 = ?/12 and 3/4 = 75/? on paper. Say: 'Fill in the missing numbers. What did you multiply by?'",
-      "lookFor": "8 (multiply by 4) and 100 (multiply by 25).",
+      "prompt": "Write 2/5 = ?/100 and 3/4 = 75/? on paper. Say: 'Fill in the missing numbers. What did you multiply by?'",
+      "lookFor": "40 (multiply by 20) and 100 (multiply by 25).",
       "ifNotYet": "Revisit g4-m07-l02. Play Equivalent Fraction Dominoes (in this unit's activities) for a week, naming the factor for every match, then ask again.",
       "standards": ["4.NF.A.1"],
       "lessons": ["g4-m07-l02"]
     },
     {
       "id": "g4-m07-check-04",
-      "prompt": "Write 5/6 and 7/12 on paper. Say: 'Compare them with a common denominator. Write the comparison with a sign.'",
-      "lookFor": "5/6 = 10/12, and 10/12 > 7/12, so 5/6 > 7/12.",
+      "prompt": "Write 1/4 and 2/6 on paper. Say: 'Compare them with a common denominator. Write the comparison with a sign.'",
+      "lookFor": "1/4 = 3/12 and 2/6 = 4/12, and 3/12 < 4/12, so 1/4 < 2/6.",
       "ifNotYet": "Revisit g4-m07-l04. Play Fraction War (in lesson 4) for a week, saying the common denominator for every win, then ask again.",
       "standards": ["4.NF.A.2"],
       "lessons": ["g4-m07-l04"]
@@ -52,16 +52,16 @@
     },
     {
       "id": "g4-m07-check-06",
-      "prompt": "Write 3/4 and 3/10 on paper. Say: 'Which is greater? Explain it with the size of the pieces.'",
-      "lookFor": "3/4 > 3/10. Both have 3 pieces, and fourths are much bigger pieces than tenths.",
-      "ifNotYet": "Revisit g4-m07-l05. Lay 1/4 and 1/10 strips side by side every day for a week and compare same-numerator pairs, then ask again.",
+      "prompt": "Write 5/12 and 5/6 on paper. Say: 'Which is greater? Explain it with the size of the pieces.'",
+      "lookFor": "5/6 > 5/12. Both have 5 pieces, and sixths are bigger pieces than twelfths.",
+      "ifNotYet": "Revisit g4-m07-l05. Lay 1/6 and 1/12 strips side by side every day for a week and compare same-numerator pairs, then ask again.",
       "standards": ["4.NF.A.2"],
       "lessons": ["g4-m07-l05"]
     },
     {
       "id": "g4-m07-check-07",
-      "prompt": "Write 8/12 on paper. Say: 'Is 8/12 equivalent to 2/3? Prove it with multiplication, and then with a drawing.'",
-      "lookFor": "Yes: 2/3 = (4 × 2)/(4 × 3) = 8/12, and a drawing of 2/3 with each third split into 4 pieces, or twelfths grouped in fours.",
+      "prompt": "Write 8/10 on paper. Say: 'Is 8/10 equivalent to 4/5? Prove it with multiplication, and then with a drawing.'",
+      "lookFor": "Yes: 4/5 = (2 × 4)/(2 × 5) = 8/10, and a drawing of 4/5 with each fifth split into 2 pieces, or tenths grouped in twos.",
       "ifNotYet": "Revisit g4-m07-l01 and g4-m07-l02. Draw one pair a day for a week, circling groups of small pieces to make the bigger ones, then ask again.",
       "standards": ["4.NF.A.1"],
       "lessons": ["g4-m07-l01", "g4-m07-l02"]
@@ -76,8 +76,8 @@
     },
     {
       "id": "g4-m07-check-09",
-      "prompt": "Say: 'Lin walked 2/5 of a trail. Max walked 3/10 of the same trail. Who walked farther? Write the comparison with a sign.'",
-      "lookFor": "Lin. 2/5 = 4/10, and 4/10 > 3/10, so 2/5 > 3/10.",
+      "prompt": "Say: 'Lin walked 4/5 of a trail. Max walked 9/10 of the same trail. Who walked farther? Write the comparison with a sign.'",
+      "lookFor": "Max. 4/5 = 8/10, and 8/10 < 9/10, so 4/5 < 9/10.",
       "ifNotYet": "Revisit g4-m07-l04 and g4-m07-l06. Solve one comparison story a day for a week, drawing both fractions on same-length strips, then ask again.",
       "standards": ["4.NF.A.2"],
       "lessons": ["g4-m07-l04", "g4-m07-l06"]
@@ -92,9 +92,9 @@
     },
     {
       "id": "g4-m07-check-m1",
-      "prompt": "Write 7/10 and 68/100 on paper. Say: 'Write 7/10 as hundredths. Then tell me which is greater, with a sign.'",
-      "lookFor": "7/10 = 70/100, and 70/100 > 68/100, so 7/10 > 68/100. Does your child make the equivalent fraction first and then compare?",
-      "ifNotYet": "Revisit g4-m07-l02 and g4-m07-l04. Shade 7 columns on a 10 by 10 grid and count the squares, then shade 68. Do one tenths-and-hundredths pair a day for a week, then ask again.",
+      "prompt": "Write 3/10 and 32/100 on paper. Say: 'Write 3/10 as hundredths. Then tell me which is greater, with a sign.'",
+      "lookFor": "3/10 = 30/100, and 30/100 < 32/100, so 3/10 < 32/100. Does your child make the equivalent fraction first and then compare?",
+      "ifNotYet": "Revisit g4-m07-l02 and g4-m07-l04. Shade 3 columns on a 10 by 10 grid and count the squares, then shade 32. Do one tenths-and-hundredths pair a day for a week, then ask again.",
       "standards": ["4.NF.A.1", "4.NF.A.2"],
       "lessons": ["g4-m07-l02", "g4-m07-l04"]
     },

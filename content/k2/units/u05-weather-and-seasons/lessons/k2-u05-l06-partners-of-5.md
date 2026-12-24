@@ -11,7 +11,7 @@ Five can be split into two parts in different ways: 4 and 1, 3 and 2, 5 and 0. Y
 
 ## Why it matters
 
-In Kindergarten, children "decompose numbers less than or equal to 10 into pairs in more than one way" (K.OA.3); partners of 5 are the first and most important set, and K3 grows them into partners of 10. Seeing 5 as "3 and 2" is the start of seeing numbers as made of parts, which is how children later add and subtract without counting everything [Clements 1999; CCSS Progressions 2011]. The part-whole mat matches the "put together, take apart" story type, the next type after add-to and take-from [CCSS Progressions 2011]. Concrete games like shake and spill fit what works for young children: hands-on, with an adult asking questions [Frye et al. 2013; Weisberg et al. 2016].
+In Kindergarten, children "decompose numbers less than or equal to 10 into pairs in more than one way" (K.OA.3); partners of 5 are the first and most important set, and Kindergarten grows them into partners of 10. Seeing 5 as "3 and 2" is the start of seeing numbers as made of parts, which is how children later add and subtract without counting everything [Clements 1999; CCSS Progressions 2011]. The part-whole mat matches the "put together, take apart" story type, the next type after add-to and take-from [CCSS Progressions 2011]. Concrete games like shake and spill fit what works for young children: hands-on, with an adult asking questions [Frye et al. 2013; Weisberg et al. 2016].
 
 ## Materials
 
@@ -67,7 +67,7 @@ In Kindergarten, children "decompose numbers less than or equal to 10 into pairs
 - **Warm-up:** Hold up 5 fingers, fold 2 down and ask "How many up? How many down? How many in all?" Says the parts and 5? Play shake and spill. Counts all 5 each time? Start with the part-whole mat.
 - **Ask, don't tell:** Before a spill, ask "What do you think, after I spill them, will there still be 5?" After a spill: "How do you know 4 and 1 make 5?" Then Teddy spills, one rolls under his paw, and he says "Now there are only 4!" Ask "Is Teddy right?"
 - **If your child is stuck:** "Count the red ones. Now the yellow. Now all of them together." Then put the 5 counters on the five frame and slide a few to the side: "These are one part. These are the other." Leave both parts in sight for the next spill.
-- **When they get it right:** Ask "Show me another way to make 5." Then try it at snack time: "5 grapes on two plates. How many here? How many there?"
+- **When they get it right:** Ask "Show me another way to make 5." Then try it at snack time: "5 crackers on two plates. How many here? How many there?"
 - **Come back to it:** In a day or two, hide some of 5 crackers under a napkin and ask "How many are hiding?" Later in the week, ask in the car: "5 fingers, 1 is down. How many up?"
 
 ## Day 2: practice in a new format

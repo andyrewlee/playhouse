@@ -43,8 +43,8 @@
     },
     {
       "id": "g4-m03-l03-c3",
-      "prompt": "Say: 'What number is 25 thousands and 4 hundreds? How many hundreds is 1,200?'",
-      "lookFor": "25,400, and 12 hundreds. Your child explains that 10 hundreds make a thousand.",
+      "prompt": "Say: 'What number is 18 thousands and 7 hundreds? How many hundreds is 1,600?'",
+      "lookFor": "18,700, and 16 hundreds. Your child explains that 10 hundreds make a thousand.",
       "ifNotYet": "Build 12 hundreds disks, trade 10 of them for a thousands disk and read the number. Do a few of these over the week, then ask again.",
       "standards": ["4.NBT.A.1"],
       "milestone": "All checks right on one day, with zeros handled correctly."

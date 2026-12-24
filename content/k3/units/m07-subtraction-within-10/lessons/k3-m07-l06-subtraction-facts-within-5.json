@@ -200,7 +200,7 @@
         "options": [2, 3, 4],
         "hints": [
           "Put your finger on 5. Don't count 5 again. Hop back one space at a time. How many hops will you make?",
-          "Count the hops out loud as you go: one, two... Which number are you on after 2 hops?"
+          "Say each number you land on, and put up one finger for each hop. Which number are you on after 2 hops?"
         ]
       },
       {
@@ -212,7 +212,7 @@
         "options": [2, 3, 4],
         "hints": [
           "Put your finger on 4. Don't count 4 again. Hop back one space at a time. How many hops will you make?",
-          "Count the hops out loud as you go: one, two... Which number are you on after 1 hop?"
+          "Say each number you land on, and put up one finger for each hop. Which number are you on after 1 hop?"
         ]
       },
       {
@@ -224,7 +224,7 @@
         "options": [0, 1, 2],
         "hints": [
           "Put your finger on 3. Don't count 3 again. Hop back one space at a time. How many hops will you make?",
-          "Count the hops out loud as you go: one, two... Which number are you on after 2 hops?"
+          "Say each number you land on, and put up one finger for each hop. Which number are you on after 2 hops?"
         ]
       },
       {
@@ -236,7 +236,7 @@
         "options": [0, 1, 2],
         "hints": [
           "Put your finger on 5. Don't count 5 again. Hop back one space at a time. How many hops will you make?",
-          "Count the hops out loud as you go: one, two... Which number are you on after 4 hops?"
+          "Say each number you land on, and put up one finger for each hop. Which number are you on after 4 hops?"
         ]
       },
       {
@@ -283,7 +283,7 @@
       },
       {
         "type": "build",
-        "say": "Fill the five frame. Take some away in your head. How many? Make 5.",
+        "say": "Fill the five frame. Make 5.",
         "target": 5,
         "container": "five-frame",
         "item": "counter",

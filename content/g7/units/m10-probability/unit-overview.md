@@ -25,9 +25,11 @@ Your child does a lot of the talking: predicting before experimenting, convincin
 Everything is household or paper. Keep the small things in a box or a zip bag for the whole unit:
 
 - Two number cubes, ideally in two different colors
-- A few coins
-- A paper cup and a plastic bottle cap
-- Paper bags or a bowl, and about 20 small objects in two or three colors (blocks, buttons or beans)
+- A few coins, and a few cookies or other small treats
+- A paper cup, a plastic bottle cap, a spoon and a LEGO brick
+- A plastic water bottle with a cap, and a towel to flip it over
+- Masking tape or a long string, and sticky notes
+- Three paper bags and a bowl, and about 40 small objects in two colors, 20 of each, plus a few in a third color (blocks, buttons or beans)
 - Index cards, scissors and a marker (for letter tiles, name slips and digit slips 0 to 9)
 - Paper plates, a paper clip and a pencil for spinners
 - Grid paper, a ruler and colored pencils

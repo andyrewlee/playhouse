@@ -6,7 +6,7 @@ Your child will look at the numbers before deciding how to add or subtract, and 
 
 ## Why it matters
 
-The Grade 3 standard asks for fluency using place value, properties of operations and how addition and subtraction relate. The column method from the last two lessons works for every problem, but it isn't always the fastest or safest: 702 - 695 needs three breaks the column way, yet it's only 7 by counting up. Children who look first and choose a strategy make fewer mistakes and understand numbers more deeply. Knowing that adding and subtracting undo each other is also the key to checking work, solving missing-number problems, and the multiplication and division fact families your child meets this year.
+The Grade 3 standard asks for fluency using place value, properties of operations and how addition and subtraction relate. The column method from the last two lessons works for every problem, but it isn't always the fastest or safest: 702 - 695 needs a hundred and a ten broken apart the column way, yet it's only 7 by counting up. Children who look first and choose a strategy make fewer mistakes and understand numbers more deeply. Knowing that adding and subtracting undo each other is also the key to checking work, solving missing-number problems, and the multiplication and division fact families your child meets this year.
 
 ## Prep
 
@@ -15,7 +15,7 @@ About 10 minutes.
 - Get out the coins or slips from lesson 3: at least 7 dollars, 15 dimes and 15 pennies.
 - Stick a long strip of masking tape on the table or floor, with no marks. It becomes an open number line.
 - Write these four problems on index cards, one per card: 498 + 267, 803 - 397, 645 - 283, 702 - 695. On two more cards write 602 - 198 and 358 + ? = 600.
-- For the game, write these on 12 more cards: 299 + 345, 512 + 367, 801 - 796, 645 - 283, 700 - 398, 598 + 237, 603 - 298, 125 + 250 + 75, 499 + 401, 760 - 245, 1,000 - 997, 438 + 199. Find a timer.
+- For the game, write these on 12 more cards: 299 + 345, 512 + 367, 801 - 796, 645 - 283, 700 - 398, 398 + 246, 603 - 298, 125 + 250 + 75, 499 + 401, 760 - 245, 1,000 - 997, 438 + 199. Find a timer.
 
 ## Questions to ask
 
@@ -156,7 +156,7 @@ Shuffle the cards face down. On your turn, flip one and announce your plan befor
 
 **You need:** paper, crayons, sticky notes
 
-Your child draws a house with a roof and two windows. The whole goes in the roof (800) and the parts in the windows (475 and 325). The four facts go on the door: 475 + 325 = 800, 325 + 475 = 800, 800 - 325 = 475, 800 - 475 = 325. Build a street of three houses, then cover one number on each house with a sticky note and trade streets with a family member to find the hidden numbers.
+Your child draws a house with a roof and two windows. The whole goes in the roof (700) and the parts in the windows (460 and 240). The four facts go on the door: 460 + 240 = 700, 240 + 460 = 700, 700 - 240 = 460, 700 - 460 = 240. Build a street of three houses, then cover one number on each house with a sticky note and trade streets with a family member to find the hidden numbers.
 
 ## Connect to life
 

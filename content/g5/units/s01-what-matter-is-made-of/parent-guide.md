@@ -20,9 +20,9 @@ So there are two kinds of change. In one, the particles only move closer, farthe
 
 ## See it worked
 
-**You weigh a bowl of water and a spoon of baking soda: 310 grams. You also have a cup of vinegar that weighs 200. You pour the vinegar into the bowl, it fizzes, and you weigh everything again, with the empty cup. The scale says 506.**
+**You weigh a bowl of water with a heaping tablespoon of baking soda in it: 310 grams. You also have a cup of vinegar that weighs 200. You pour the vinegar into the bowl, it fizzes, and you weigh everything again, with the empty cup. The scale says 503.**
 
-Think out loud: "I started with 310 and 200, so that's 510. Now I have 506. Four grams are missing. Matter doesn't vanish, so something got out. What did I see? Bubbles. Bubbles are gas, and the bowl was open. I think 4 grams of gas went off into the kitchen. How could I check? Do it in a sealed bag, where the gas can't leave."
+Think out loud: "I started with 310 and 200, so that's 510. Now I have 503. Seven grams are missing. Matter doesn't vanish, so something got out. What did I see? Bubbles. Bubbles are gas, and the bowl was open. I think 7 grams of gas went off into the kitchen. How could I check? Do it in a sealed bag, where the gas can't leave."
 
 **Was something new made?** "There's a gas that wasn't there before. That's a clue, but soda bottles fizz too. So I'll test what's left. Vinegar fizzes with baking soda. I add a pinch to the liquid in the bowl, and nothing happens. So it isn't vinegar anymore. Now I have two clues, and one is a property that changed. I'd say yes."
 

@@ -14,7 +14,7 @@
     "The flagpole diagram in this lesson, drawn on a sheet of paper",
     "An empty thread spool",
     "A pencil",
-    "Two pieces of string, each about 3 feet long",
+    "Two pieces of string, one about 6 feet long and one about 3 feet long",
     "A small paper cup",
     "A few coins",
     "A mug",
@@ -138,16 +138,16 @@
         "type": "choose",
         "say": "Why must the spool turn easily on the pencil?",
         "options": [
-          {"text": "So the string can slide over it as the wheel turns"},
+          {"text": "So the wheel can turn and the string can move easily"},
           {"text": "So the coins stay dry"},
           {"text": "So the cup looks nice"}
         ],
         "answer": 0,
         "hints": [
           "In the flagpole text, what does the wheel do when you pull the rope?",
-          "The wheel turns and the rope slides over it. What would happen if the spool were stuck?"
+          "The wheel turns and the rope moves over it. What would happen if the spool were stuck?"
         ],
-        "praise": "Right. The turning wheel lets the string slide, just like the flagpole."
+        "praise": "Right. The turning wheel helps the string move, just like the flagpole."
       },
       {
         "type": "choose",

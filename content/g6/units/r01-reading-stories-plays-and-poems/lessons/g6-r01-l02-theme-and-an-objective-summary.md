@@ -163,7 +163,7 @@ Your child reads the summary line by line against the story and marks three kind
 
 > **Say:** "This bot learned from thousands of summaries written by people. Where do you think it picked up the habit of adding opinions? Why should a reader still check its work?"
 
-**Look for:** Your child finds all three opinion words, both wrong facts and the missing drawing, and explains that a program that learns from examples copies their habits and can still be confidently wrong.
+**Look for:** Your child finds all three opinion words ("ruins" is a judgment too, so count it if your child marks it), both wrong facts and the missing drawing, and explains that a program that learns from examples copies their habits and can still be confidently wrong.
 
 ## Common mistakes and fixes
 

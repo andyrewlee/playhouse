@@ -38,7 +38,7 @@ by Lena
 
 **Two Railroads, One Line**
 
-Before 1869, a traveler going from New York to California faced a trip of many months by wagon or by ship. In 1862, Congress passed and President Abraham Lincoln signed the Pacific Railway Act, "An Act to aid in the Construction of a Railroad and Telegraph Line from the Missouri River to the Pacific Ocean." The law hired two companies to build one transcontinental railroad, a railroad that crosses a continent. The Central Pacific would build east from Sacramento, California, and the Union Pacific would build west from near Omaha, Nebraska. For each mile of track, the government gave the companies loans and land grants, large areas of public land along the route that they could sell to pay for construction.
+Before 1869, a traveler going from New York to California faced a trip of many months by wagon or by ship around South America. In 1862, Congress passed and President Abraham Lincoln signed the Pacific Railway Act, "An Act to aid in the Construction of a Railroad and Telegraph Line from the Missouri River to the Pacific Ocean." The law hired two companies to build one transcontinental railroad, a railroad that crosses a continent. The Central Pacific would build east from Sacramento, California, and the Union Pacific would build west from near Omaha, Nebraska. For each mile of track, the government gave the companies loans and land grants, large areas of public land along the route that they could sell to pay for construction.
 
 **Through the Mountains**
 

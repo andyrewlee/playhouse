@@ -77,7 +77,7 @@ Five minutes. On a scrap of paper write "Iseeacat." with no spaces and fold it l
 
 > **Say:** "Name, finger space, and I'll write the rest. Read it with me!"
 
-**Your child says or does:** They tap three words as you read "\[Her name\] can jump." If the gap is tiny, say "Can your finger fit? Then it's a space."
+**Your child says or does:** They tap three words as you read "\[Name\] can jump." If the gap is tiny, say "Can your finger fit? Then it's a space."
 
 ## Day 2: Practice
 
@@ -85,14 +85,14 @@ On day 2, open a favorite picture book and your child counts the words on one pa
 
 ### Worksheet: Space Detective
 
-**How to run it:** Read each sentence aloud to your child, pointing to each word. They color each space with a crayon dot (or draw a small star in it), then count the words and you write the number next to the sentence. On the last part, write a short sentence about them on the lines with them ('\[Name\] can jump.'): they write their name and make a finger space, and you write the rest.
+**How to run it:** Read each sentence aloud to your child, pointing to each word. They color each space with a crayon dot (or draw a small star in it), then count the words and you write the number next to the sentence. On the last part, write a short sentence about them together on the lines ('\[Name\] can jump.'): they write their name and make a finger space, and you write the rest.
 
 **What is on the page (with answers):**
 
-1. I see a cat.    (How many words? \_\_\_)
-2. The dog can run.    (How many words? \_\_\_)
-3. We like the big red bus.    (How many words? \_\_\_)
-4. Uh oh! No spaces: Icanhop.  Draw a line where each space should go.
+1. I see a cat.    (How many words? \_\_\_) Answer: 4.
+2. The dog can run.    (How many words? \_\_\_) Answer: 4.
+3. We like the big red bus.    (How many words? \_\_\_) Answer: 6.
+4. Uh oh! No spaces: Icanhop.  Draw a line where each space should go. Answer: Two lines: I | can | hop.
 5. Draw yourself doing something. Write your name, then a finger space.
 
 ## If your child needs more support

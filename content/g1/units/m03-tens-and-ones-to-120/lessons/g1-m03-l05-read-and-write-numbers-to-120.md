@@ -66,7 +66,7 @@ About 5 minutes.
 
 **Say:** "Write page one hundred sixteen. Now find it. Does the page match what you wrote?"
 
-**Your child:** Writes 116 and finds it. If they write 10016, send them to page 100: "Is this the page? Turn 16 more pages and look at the number there."
+**Your child:** Writes 116 and finds it. If they write 10016, send them to page 100: "Is this the page? Count on 16 more page numbers and look at the number there."
 
 ## Day 2: Practice
 

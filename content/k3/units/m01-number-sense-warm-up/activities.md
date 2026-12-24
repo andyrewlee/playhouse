@@ -75,7 +75,7 @@ These games are for play time, on top of the 15-minute lessons. This is the firs
 
 1. Set up a pretend cafe. Teddy is a very picky customer: he orders an exact number of bites (you say it for him, from 3 to 10) and he only eats if every bite gets its own number.
 2. Your child is the cook. They move one cereal piece from the bowl to the plate for each number they say, and stop at Teddy's number.
-3. Teddy asks, "How many bites did you give me?" If your child answers with the last number they said, he eats (you pretend) and pay their one cereal piece as a tip.
+3. Teddy asks, "How many bites did you give me?" If your child answers with the last number they said, he eats (you pretend) and pays your child one cereal piece as a tip.
 4. If your child counts again from 1, Teddy grumbles, "You already counted! What was the last number?"
 5. Swap: your child becomes Teddy and orders from you. Make one mistake as the cook (give them a bite too many) and let them send the plate back.
 
@@ -243,7 +243,7 @@ These games are for play time, on top of the 15-minute lessons. This is the firs
 2. Each time you spot one of yours, call out your next number ("Trucks, seven!").
 3. At each red light, both players say their numbers so far.
 4. The first to reach 20 wins, or whoever has the bigger number when you arrive.
-5. If your child loses track, say the last number you heard their call and let them carry on from there.
+5. If your child loses track, say the last number you heard them call and let them carry on from there.
 
 **What your child learns:** They practice the counting order to 20 and keep a running count over time, which strengthens their memory for the number sequence. (K.CC.A.1, K.CC.B.4a)
 

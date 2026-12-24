@@ -123,10 +123,10 @@ Write the program on the card together: "Set rows to 1. Repeat: if the squares f
 
 ## Quick check
 
-1. "Write all the factor pairs of 12." **Answer:** 1 × 12, 2 × 6, 3 × 4
+1. "Write all the factor pairs of 14." **Answer:** 1 × 14, 2 × 7
 2. "Is 5 a factor of 35? What is its partner?" **Answer:** yes, 5 × 7 = 35, so 7
 3. "Is 3 a factor of 20? How do you know?" **Answer:** no, 3 × 6 is 18 and 3 × 7 is 21, so nothing times 3 makes 20
-4. "A garden has 24 bean plants in equal rows. Write every factor pair the rows could show." **Answer:** 1 × 24, 2 × 12, 3 × 8, 4 × 6
+4. "A garden has 28 bean plants in equal rows. Write every factor pair the rows could show." **Answer:** 1 × 28, 2 × 14, 4 × 7
 
 **Mastery:** 3 of 4 correct, including item 4. If not yet, build two numbers a day with squares (14, 16, 18, 20) and try again in three days.
 

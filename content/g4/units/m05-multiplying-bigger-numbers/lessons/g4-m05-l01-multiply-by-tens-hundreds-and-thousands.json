@@ -30,7 +30,7 @@
       "id": "g4-m05-l01-c1",
       "prompt": "Say: 'What is 7 × 300? What is 7 × 3,000? Tell me how you know.'",
       "lookFor": "2,100, because 7 × 3 hundreds is 21 hundreds. 21,000, because 7 × 3 thousands is 21 thousands.",
-      "ifNotYet": "Build 7 groups of 3 hundreds disks, trade 10 hundreds for a thousand twice, and read what is left. Do one product a day this way for a week, then ask again.",
+      "ifNotYet": "Build 7 cups of 3 slips with the 100 side up, trade 10 hundreds for a thousand twice, and read what is left. Do one product a day this way for a week, then ask again.",
       "standards": ["4.NBT.B.5"],
       "milestone": "All checks right on one day, each explained in units."
     },

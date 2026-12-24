@@ -66,9 +66,9 @@
     "screens": [
       {
         "type": "show",
-        "say": "A square. Watch it turn. Still a square!",
+        "say": "A square. Now tip it. Still a square!",
         "parentCard": "Trace a square in the air with your child: straight, corner.",
-        "show": {"token": "square-turning"}
+        "show": [{"shape": "square"}, {"shape": "square", "rotate": 45}]
       },
       {
         "type": "choose",
@@ -93,7 +93,7 @@
         ],
         "praise": "You found the circle. Round, no corners!",
         "parentCard": "Say both names with your child: circle, square.",
-        "options": [{"shape": "circle"}, {"token": "square-small"}],
+        "options": [{"shape": "circle"}, {"shape": "square", "size": 0.5}],
         "answer": 0
       },
       {
@@ -107,8 +107,11 @@
         "praise": "The square is home with the squares!",
         "parentCard": "Name it as your child drags: square.",
         "items": [{"shape": "square", "name": "the square"}],
-        "spots": [{"picture": "house", "name": "the square house"}],
-        "answer": [0]
+        "spots": [
+          {"shape": "circle", "name": "the circle house"},
+          {"shape": "square", "name": "the square house"}
+        ],
+        "answer": [1]
       },
       {
         "type": "done",

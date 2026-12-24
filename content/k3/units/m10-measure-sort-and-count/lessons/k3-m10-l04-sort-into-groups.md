@@ -22,7 +22,7 @@ Five minutes. Put four things on a plate: a metal spoon, a red apple, a red bloc
 ## Questions to ask
 
 - **Warm-up:** "Which one doesn't belong on this plate? Why?" Every answer with a reason is right, so listen for the reason.
-- **Ask, don't tell:** "What is the rule for this bowl? How could a stranger tell, just by looking?" "Where does the toy cow go? What made you decide?" Then a mistake to catch: "Our rule is animals and food. Teddy put a red ladybug with the apples because they're red. Is Teddy right?"
+- **Ask, don't tell:** "What is the rule for this bowl? How could a stranger tell, just by looking?" "Where does the toy cow go? What made you decide?" Then a mistake to catch: "Our rule is animals and food. Teddy put the yellow chick with the banana because they're both yellow. Is Teddy right?"
 - **If your child is stuck:** Hold up one thing and ask the rule as a yes or no question: "Is it a food?" Then: "Which bowl is for food? Put it there." Show them, then let them do the next one themselves.
 - **When they get it right:** "Can you sort these same things a different way?" Then try something new: "Sort the shoes by the door. What rule will you use?"
 - **Come back to it:** In two days, your child sorts the clean forks, spoons and knives from the dishwasher. Next week, play Secret Sorter with their toy box.
@@ -55,11 +55,11 @@ Five minutes. Put four things on a plate: a metal spoon, a red apple, a red bloc
 
 > **Say:** "Same idea with pictures. Animals on this side, foods on that side."
 
-**Your child says or does:** They sort quickly. Watch for a red ladybug going next to a red apple. Ask "Is a ladybug a food?" and let them move it.
+**Your child says or does:** They sort quickly. Watch for the yellow chick going next to the yellow banana. Ask "Is a chick a food?" and let them move it.
 
 ### Step 4. You're the boss: your own rule (3 min)
 
-**Do:** Mix the real things back together. Your child sorts them any way they like into the bowls, then tell you their rule. Write their rule on a sticky note for each bowl.
+**Do:** Mix the real things back together. Your child sorts them any way they like into the bowls, then tells you their rule. Write their rule on a sticky note for each bowl.
 
 > **Say:** "Now you make the rule. Sort them however you want. Then tell me your rule so I can write it down."
 
@@ -96,7 +96,7 @@ Day 2 is laundry day: run the Laundry Sort (below) with real clothes, then the c
 
 ## If your child is ready for more
 
-- Sort by two rules at once into four spots: red animals, red food, other animals, other food.
+- Sort by two rules at once into four spots: yellow animals, yellow food, other animals, other food.
 - Ask your child to find one thing in the house that fits none of their groups, and make a group for it.
 - You sort secretly; your child guesses your rule.
 
@@ -108,9 +108,9 @@ Day 2 is laundry day: run the Laundry Sort (below) with real clothes, then the c
 
 **You need:** a sheet of paper folded into 4 boxes, the animal and food sorting cards, crayons
 
-Label the boxes with your child: red animals, red food, other animals, other food (a red dot and a little picture for each). They store every card in its box, saying both rules: "red and an animal." Then ask the store to find things: "Find me a red food." They go straight to one box instead of looking through everything. Change something: "Pretend this red apple turned green." They move it. Delete: "We ate the bread," and they take it out. Last, you store one card in the wrong box on purpose for them to find.
+Label the boxes with your child: yellow animals, yellow food, other animals, other food (a yellow dot and a little picture for each). They store every card in its box, saying both rules: "yellow and an animal." Then ask the store to find things: "Find me a yellow food." They go straight to one box instead of looking through everything. Change something: "Pretend this yellow banana turned brown." They move it. Delete: "We ate the strawberry," and they take it out. Last, you store one card in the wrong box on purpose for them to find.
 
-> **Say:** "This is our store, and every card has a labeled box. Find me a red animal. Where should you look? This apple turned green. Where does it live now?"
+> **Say:** "This is our store, and every card has a labeled box. Find me a yellow animal. Where should you look? This banana turned brown. Where does it live now?"
 
 **Look for:** Your child uses both rules to store each card, goes to the right box first when finding, moves the changed card, and spots the card in the wrong place.
 
@@ -124,7 +124,7 @@ Label the boxes with your child: red animals, red food, other animals, other foo
 
 ## Check for understanding
 
-- **How:** At the end of day 2, give your child 8 or 9 animal cards. First they sort by your rule ("lives in water" and "lives on land"). Then they sort them another way and tell you their rule.
+- **How:** At the end of day 2, give your child 9 or 10 mixed picture cards. First they sort by your rule ("we can eat it" and "we can't eat it"). Then they sort them another way and tell you their rule.
 - **Look for:** Your rule sorted correctly, then a second sort with a clear rule your child can say and sticks to.
 - **Mastery:** Your rule sorted with no more than one card misplaced, and a second sort with a stated rule.
 - **If not yet:** Sort real things every day this week (toys at clean-up, cutlery from the dishwasher) and say the rule together.
@@ -154,7 +154,7 @@ Dump the basket on the bed. First your child sorts by kind: socks, shirts, pants
 
 ### Teach the sorting robot (5 min)
 
-**You need:** 8 picture cards or toys: some food, some animals, some red
+**You need:** 8 picture cards or toys: some food, some animals, some red (draw a red bird or fish if you have no red animal)
 
 You are a robot that sorts by looking at color. Your child shows you 4 examples: two foods and two animals, none of them red. Then hold up a red toy animal and say "Beep! Red like an apple, so it's food." They explain what the robot looked at and what rule it should use, then show it one more example, like a red strawberry beside a red fish. Machines learn rules from the examples we show them.
 

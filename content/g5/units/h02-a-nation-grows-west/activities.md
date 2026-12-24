@@ -10,11 +10,11 @@ Use these on any day after the lessons they go with. The first two take less tha
 
 **Standards:** D2.Geo.7.3-5, D2.Geo.11.3-5
 
-**You need:** grid paper, 12 slips, a die, 10 beans for each player
+**You need:** grid paper, 12 slips, a die, about 45 beans
 
-Draw a road of 12 squares in a row. Square 1 is a river crossing, and a railroad station will be built on square 12. Write a good on each slip: flour, salmon, rope, boots, coffee, blankets, hay, boards, tools, horses, soap, tea. Each player puts a trading post on any two squares. Now turn over a slip and roll a die for the year: 1 to 3 is a trail year, 4 to 6 is a railroad year. In a trail year, the player whose post is nearest square 1 sells it for 2 beans. In a railroad year, the player whose post is nearest square 12 sells it for 3. In a tie, nobody sells. After every four slips you may pay 2 beans to move one post. When the slips run out, the most beans wins. When is it time to move, and when is it too late?
+Draw a road of 12 squares in a row. Square 1 is a river crossing, and a railroad station will be built on square 12. Write a good on each slip: flour, salmon, rope, boots, coffee, blankets, hay, boards, tools, horses, soap, tea. Each player starts with 4 beans; the rest are the bank. Secretly write down one square for your trading post, then show each other. Now turn over a slip and roll the die for the year. For the first four slips, only a 6 is a railroad year. For the next four, 4 or more is. For the last four, 2 or more is. Every other roll is a trail year. In a trail year, the post nearest square 1 sells the good for 2 beans. In a railroad year, the post nearest square 12 sells it for 3. In a tie, each of you gets 1. After the fourth and eighth slips, each of you may secretly pay 2 beans to move your post to any square. Show your choices together. When the slips run out, the most beans wins. When is it time to move, and when is it too late?
 
-**Make it easier:** Start with one post each and only six slips.
+**Make it easier:** Play with six slips, two for each stretch of years.
 
 **Make it harder:** Before each roll, both players secretly bet a bean on which kind of year it will be.
 
