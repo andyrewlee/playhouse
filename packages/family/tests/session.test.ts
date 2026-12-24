@@ -467,6 +467,21 @@ describe("FamilySession", () => {
 		expect(familyPicturesIn(s.edits())).toEqual(["rex"])
 	})
 
+	test("a changed lesson's preview names the parts still in the course's words", () => {
+		const still = () => /Still the course's own words and numbers: (.*)/.exec(s.preview(LESSON.id))
+		expect(still()).toBeNull()
+		s.editLesson(LESSON.id, { objective: "Your child hears dinosaur rhymes." })
+		expect(still()![1]).toContain("screens")
+		expect(still()![1]).not.toContain("objective,")
+		const { id } = LESSON.checks[0]!
+		expect(still()![1]).toContain(`check: ${id}`)
+		s.setScreens(LESSON.id, [
+			{ type: "show", say: "Look!", show: { picture: "dog" } },
+			{ type: "done", say: "Bye!" },
+		])
+		expect(still()![1]).not.toContain("screens")
+	})
+
 	test("says who changed what, and links to it in the app", () => {
 		expect(s.editLesson(LESSON.id, { title: "Dino Rhymes" })).toContain(
 			`https://playhouse.example/#/lesson/${LESSON.id}`,

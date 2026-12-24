@@ -461,6 +461,7 @@ export class FamilySession {
 			problems,
 			warnings,
 			changed: edit ? changedFields(edit) : [],
+			untouched: edit ? courseParts(l, edit) : [],
 			link: this.link("lesson", l.id),
 		})
 	}
@@ -1038,6 +1039,9 @@ export class FamilySession {
 				`Warnings (saved anyway; the program's own lessons keep these rules):\n- ${warnings.join("\n- ")}`,
 			)
 		lines.push(`See it with preview_lesson, or in the app at ${this.link("lesson", base.id)}.`)
+		lines.push(
+			"If you changed the story or the numbers, preview_lesson also lists the parts that still have the course's.",
+		)
 		return lines.join("\n")
 	}
 
@@ -1320,15 +1324,40 @@ function sectionsText(sections: TeacherSection[]): string {
 	return sections.map((s) => `### ${s.heading}\n${s.markdown.trim()}`).join("\n\n")
 }
 
+/** The parts of a changed lesson that a parent or child still reads in the course's own words. */
+export function courseParts(l: CourseLesson, edit: LessonEdit): string[] {
+	const parts: string[] = []
+	if (edit.objective === undefined) parts.push("objective")
+	if (l.objectiveChild && edit.objectiveChild === undefined) parts.push("objectiveChild")
+	if (l.materials.length && edit.materials === undefined) parts.push("materials")
+	if (l.interactive && edit.screens === undefined) parts.push("screens")
+	if (l.interactive?.parentIntro && edit.parentIntro === undefined) parts.push("parentIntro")
+	for (const { heading } of l.teacherEdition)
+		if (edit.sections?.[heading] === undefined) parts.push(`section: ${heading}`)
+	for (const { id } of l.checks) if (edit.checks?.[id] === undefined) parts.push(`check: ${id}`)
+	if (l.printablePdfs?.length && edit.worksheets?.coursePages !== "replace")
+		parts.push("course worksheets")
+	return parts
+}
+
 export function renderPreview(
 	l: CourseLesson,
-	info: { problems: string[]; warnings: string[]; changed: string[]; link: string },
+	info: {
+		problems: string[]
+		warnings: string[]
+		changed: string[]
+		untouched: string[]
+		link: string
+	},
 ): string {
 	const lines = [
 		`# ${l.title} (${l.id})`,
 		info.changed.length
 			? `Changed by the family: ${info.changed.join(", ")}`
 			: "The course's own lesson: the family hasn't changed it.",
+		info.untouched.length
+			? `Still the course's own words and numbers: ${info.untouched.join(", ")}. If you changed the lesson's story or numbers, read these and change any that no longer match.`
+			: "",
 		info.problems.length ? `Problems:\n- ${info.problems.join("\n- ")}` : "",
 		info.warnings.length ? `Warnings:\n- ${info.warnings.join("\n- ")}` : "",
 		"",
@@ -1348,6 +1377,10 @@ export function renderPreview(
 			: "No on-screen part.",
 		"",
 		`## Teacher's edition\n${sectionsText(l.teacherEdition)}`,
+		"",
+		l.checks.length
+			? `## Checks\n${l.checks.map((c) => `- ${c.id}: ${c.prompt}\n  Look for: ${c.lookFor}\n  If not yet: ${c.ifNotYet}`).join("\n")}`
+			: "",
 		"",
 		`In the app: ${info.link}`,
 	]
