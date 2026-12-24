@@ -2,7 +2,7 @@
 
 This is a simulation. One reader (an AI agent working on Playhouse) played both people: a parent who has never taught, and a child who starts the week they turn 3. No real child was taught. It shows where the lessons, plans and pages confuse a parent or lose a child. It can't show that children learn from them, and nothing here should be quoted as proof that they do.
 
-Each year says how many lessons were played right through (every line said aloud on paper, wrong answers tried, the practice page worked, the screens gone through in order), how many were read, and how many were only opened by a script that checks them. There are 1,542 lessons. Most of them were not played.
+Each year says how many lessons were played right through (every line said aloud on paper, wrong answers tried, the practice page worked, the screens gone through in order), how many were read, and how many were only opened by a script that checks them. There are 1,542 lessons. Most of them were not played in this story. A later pass read every one of them whole and worked its questions.
 
 ## The family
 

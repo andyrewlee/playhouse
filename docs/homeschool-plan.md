@@ -60,9 +60,10 @@ A parent has to bring some things that no website can: other children to play an
 
 ## What hasn't been tested
 
-- No child has gone through the program. It has been read, built, checked by machine and walked through as a story ([the whole journey](journey.md), and [year by year](journey) in more detail). The story taught a sample of each year's lessons, not all of them; it finds gaps and proves nothing about learning.
+- No child has gone through the program. It has been read, built, checked by machine and walked through as a story ([the whole journey](journey.md), and [year by year](journey) in more detail). The story taught a sample of each year's lessons. After it, AI readers read all 1,542 lessons whole, worked their questions and fixed what they found: a few wrong answers, questions with two right answers, games that couldn't be won, missing materials. Some of them could see the answers while they worked. That finds gaps and proves nothing about learning.
 - The lessons were written by an AI and checked against rules and sources, and no classroom teacher or subject specialist has reviewed them. That review would be the most valuable next step.
-- The weekly math mix was solved a second time from the questions alone, and the answers compared. The books a family has to borrow were checked against guides and summaries, not the books themselves. Some word origins and real-world facts in problems were not looked up.
+- The weekly math mix was solved a second time from the questions alone, and the answers compared. So were the science and history questions in the year-end checks. The books a family has to borrow were checked against guides and summaries, not the books themselves. Some word origins and real-world facts in problems were not looked up.
 - The health and safety ideas were checked against official pages, a few of them not at all. No doctor or safety expert has reviewed them.
+- How long lessons take is an estimate. So is whether the experiments work with what is in a family's kitchen: they were worked out on paper.
 - The camera games have not been tried by a child, and nothing has been deployed.
 - The national questions show how a child compares on twenty questions. They are not a full test, and a state that asks for one wants its own.

@@ -44,7 +44,7 @@ On the first day you teach it together with things you can touch. On later days 
 - **Quick checks** in each lesson and a check at the end of each unit. What your child misses tells you what to go back to.
 - **Secure** means they got it right on their own, on different days, in more than one way. Things that aren't secure come back by themselves in the Review game.
 - **Math facts**, a two-minute round from Kindergarten on.
-- **The year-end check** says whether the next grade makes sense.
+- **The year-end check** says whether the next grade makes sense, and looks back at the year's science and history.
 - **Compare with public school**, from Grade 3: real questions from the national test, beside how public school students did on them.
 
 ## The rest of an education
