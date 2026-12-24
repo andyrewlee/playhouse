@@ -9,17 +9,21 @@
  */
 import type { Holder, Move, PlayPlace, PlaySpec } from "@playhouse/curriculum"
 import * as stylex from "@stylexjs/stylex"
-import { Layer, Schema } from "effect"
-import { Component, Mount, Subscription, UiSchema } from "effect/ui"
+import { Effect, Layer, Schema } from "effect"
+import { AtomRegistry } from "effect/reactivity"
+import { Command, Component, Mount, Subscription, UiSchema } from "effect/ui"
 import { Html } from "effect/ui/html"
 import { courseLesson } from "../../course/data"
 import { askFrom } from "../../course/movinggames"
 import { ofLesson } from "../../course/practice"
+import { practiceAttempt } from "../../engine/mastery"
 import type { Visual } from "../../engine/types"
+import { REVIEW_NOTE } from "../../parent/plan"
 import type { Fit } from "../../play/bodies"
-import type { PlayEvent } from "../../play/engine"
+import type { Missed, PlayEvent } from "../../play/engine"
 import { questionsFor, type Question } from "../../play/questions"
 import { Snap, Stage, type StageReport } from "../../play/stage"
+import { addAttemptsAtom } from "../../state/atoms"
 import { MarkDone, Settings } from "../atoms"
 import {
 	hushOnClose,
@@ -108,6 +112,60 @@ export function playQuestions(props: PlayProps, seed: number): readonly Question
 	if (asked.size > 8) asked.clear()
 	asked.set(key, questions)
 	return questions
+}
+
+/** The lesson a game's questions are practice for. */
+const skillOf = ({ spec, lesson }: PlayProps): string | null =>
+	(spec.ask.from === "lesson" ? spec.ask.lesson : undefined) ?? lesson
+
+/**
+ * Whether a missed question is kept. By touch or keys, an answer is the child's own. The camera can
+ * take a move for one that wasn't meant, so there it has to go wrong again when it is asked again.
+ */
+export const isKept = (missed: Missed, camera: boolean): boolean => missed.again === camera
+
+/**
+ * Keeps a missed question as practice for its lesson: never scored, so no review box or mastery
+ * changes, but the lesson's next review comes sooner and starts with this question.
+ */
+export class KeepMiss extends Command.Service<KeepMiss>()("play/KeepMiss", {
+	args: {
+		skill: Schema.String,
+		game: Schema.String,
+		seed: Schema.Finite,
+		missed: Schema.Unknown as unknown as Schema.Codec<Missed>,
+	},
+}) {
+	static readonly layer = this.toLayer(
+		Effect.gen(function* () {
+			const registry = yield* AtomRegistry.AtomRegistry
+			return ({ skill, game, seed, missed }) =>
+				Effect.sync(() => {
+					const lesson = courseLesson(skill)
+					if (!lesson) return
+					const row = practiceAttempt({
+						skill,
+						standard: lesson.standards[0] ?? null,
+						session: `game-${seed}`,
+						note: `${REVIEW_NOTE}: missed in the game ${game}`,
+					})
+					registry.set(addAttemptsAtom, {
+						rows: [
+							{
+								...row,
+								prompt_type: "recognize_choice",
+								// she got there, unless the right one had to be lit up
+								result: missed.shown ? "no_response" : "correct",
+								asked: missed.asked,
+								chose: [...missed.chose],
+							},
+						],
+						skill,
+						level: lesson.level,
+					})
+				})
+		}),
+	)
 }
 
 const MOVE_WORDS: Readonly<Record<Move, string>> = {
@@ -282,8 +340,18 @@ export const PlayPageNoDeps = Html.component({
 						}).run(say(`All done${name ? `, ${name}` : ""}! You played ${props.spec.title}.`))
 						return props.done === null ? over : over.run(MarkDone.set(props.done))
 					}
-					if (event.t === "round")
-						return props.sound ? $.run(PlayCue.make({ cue: "yay", step: 0 })) : $.model
+					if (event.t === "round") {
+						const { missed } = event
+						const skill = skillOf(props)
+						const step = $.evolve({})
+						const kept =
+							missed && skill !== null && isKept(missed, model.camera)
+								? step.run(
+										KeepMiss.make({ skill, game: props.spec.title, seed: model.seed, missed }),
+									)
+								: step
+						return props.sound ? kept.run(PlayCue.make({ cue: "yay", step: 0 })) : kept
+					}
 					const words = wordsFor(event)
 					if (event.t !== "right")
 						return $.evolve({ caption: event.t === "asked" ? "" : words }).run(say(words))
@@ -466,9 +534,14 @@ function Game(
 			),
 			snap &&
 				sx(h.span, undefined, s.rounds)
-					.attr("aria-label", `Question ${snap.index + 1} of ${snap.total}`)
+					.attr(
+						"aria-label",
+						snap.again
+							? "A question from before, again"
+							: `Question ${snap.index + 1} of ${snap.total}`,
+					)
 					.attr("role", "img")
-					.children(`${snap.index + 1}/${snap.total}`),
+					.children(snap.again ? "🔁" : `${snap.index + 1}/${snap.total}`),
 			sx(h.button, undefined, s.voice, kidFocus.ring)
 				.attrs({ type: "button", "aria-label": "Say it again" })
 				.on("click", PlayMessage.ClickedSayAgain())
@@ -476,7 +549,7 @@ function Game(
 		),
 		snap?.show &&
 			sx(h.div, "play-show", s.show)
-				.key(`show-${snap.index}-${snap.got}`)
+				.key(`show-${snap.index}-${snap.again}-${snap.got}`)
 				.children(Face(h, snap.show, "4.6rem")),
 		sx(h.div, "play-stage", s.stage, places[place])
 			.key(`stage-${model.seed}-${model.camera}`)
@@ -963,5 +1036,7 @@ const places = stylex.create({
 })
 
 export const PlayPage = PlayPageNoDeps.pipe(
-	Component.provide(VoiceCommands.pipe(Layer.provideMerge(Voice.layer))),
+	Component.provide(
+		Layer.mergeAll(VoiceCommands.pipe(Layer.provideMerge(Voice.layer)), KeepMiss.layer),
+	),
 )

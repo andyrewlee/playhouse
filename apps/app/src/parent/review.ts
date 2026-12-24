@@ -7,7 +7,7 @@
  */
 import type { CourseLesson, LevelId, Screen } from "@playhouse/curriculum"
 import { courseLesson } from "../course/data"
-import { dayOf, type Attempt, type Seed } from "../engine/mastery"
+import { dayOf, missedInGame, type Attempt, type Seed } from "../engine/mastery"
 import type { Played } from "../engine/played"
 import { reviewGame as chooseItems, type ReviewGame as ReviewPlan } from "../engine/review"
 import { levelSeeds, planOrder, REVIEW_NOTE } from "./plan"
@@ -29,10 +29,17 @@ export interface ReviewGameOptions {
 	seed?: number
 }
 
-/** Whether the child has reviewed on a day: rows from the app on a lesson that wasn't itself played then. */
+/**
+ * Whether the child has reviewed on a day: rows from the app on a lesson that wasn't itself played then.
+ * A moving game isn't a review.
+ */
 export const reviewedOn = (attempts: readonly Attempt[], played: Played, day: string): boolean =>
 	attempts.some(
-		(a) => a.source === "app" && dayOf(a.timestamp) === day && played[a.skill_id]?.last !== day,
+		(a) =>
+			a.source === "app" &&
+			!missedInGame(a) &&
+			dayOf(a.timestamp) === day &&
+			played[a.skill_id]?.last !== day,
 	)
 
 /**

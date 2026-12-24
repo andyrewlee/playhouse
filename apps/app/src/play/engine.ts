@@ -124,11 +124,66 @@ export type PlayEvent =
 	  }
 	| { readonly t: "wrong"; readonly label: string; readonly say: string }
 	| { readonly t: "over"; readonly say: string }
-	| { readonly t: "round"; readonly first: boolean }
+	| {
+			readonly t: "round"
+			readonly first: boolean
+			/** What went wrong on the way, if anything did. */
+			readonly missed: Missed | null
+	  }
 	| { readonly t: "nudge"; readonly say: string }
 	| { readonly t: "done"; readonly firsts: number; readonly total: number }
 
+/** A question that was got wrong before it was got right. */
+export interface Missed {
+	readonly asked: string
+	/** The wrong answers, each once, the first time's among them when it was asked again. */
+	readonly chose: readonly string[]
+	/** It had been missed before, earlier in the game. */
+	readonly again: boolean
+	/** The right one had to be lit up. */
+	readonly shown: boolean
+}
+
 type Phase = "ask" | "play" | "cheer" | "done"
+
+/** One asking of a question. One that is missed the first time is asked again later in the game, once. */
+interface Turn {
+	readonly question: Question
+	readonly again: boolean
+	/** What was chosen wrongly the first time. */
+	readonly chose: readonly string[]
+}
+/** How many other questions come before one that was missed. */
+const BETWEEN = 2
+const MOST_CHOSEN = 6
+
+/**
+ * A missed question as it is asked again: only the things that went wrong, when it was about several
+ * one by one, and the choices in other places, so remembering where the right one was is no help.
+ */
+function askedAgain(q: Question, slipped: ReadonlySet<Item>): Question {
+	switch (q.aim) {
+		case "pick": {
+			const n = q.choices.length
+			const choices = q.choices.map((_, i) => q.choices[(i + 1) % n]!)
+			return { ...q, choices, answer: (q.answer + n - 1) % n }
+		}
+		case "sort":
+			return { ...q, items: q.items.filter((item) => slipped.has(item)) }
+		case "every":
+			return slipped.size === 0
+				? q
+				: {
+						...q,
+						fits: q.fits.filter((item) => slipped.has(item)),
+						others: q.others.filter((item) => slipped.has(item)),
+					}
+		case "order":
+		case "make":
+		case "do":
+			return q
+	}
+}
 
 interface Offer {
 	readonly key: string
@@ -204,7 +259,6 @@ export class Play {
 	readonly questions: readonly Question[]
 	width: number
 	time = 0
-	index = 0
 	phase: Phase = "ask"
 	things: Thing[] = []
 	bins: Bin[] = []
@@ -224,7 +278,12 @@ export class Play {
 	private events: PlayEvent[] = []
 	private since = 0
 	private quiet = 0
+	private readonly turns: Turn[]
+	private turn = 0
 	private misses = 0
+	/** What was chosen wrongly, and the things it was chosen for, when a question has several. */
+	private wrongs: string[] = []
+	private slipped = new Set<Item>()
 	/** Keys done with in this question. */
 	private gone = new Set<string>()
 	/** Wrong ones a hint has taken away. */
@@ -244,6 +303,7 @@ export class Play {
 		this.does = spec.do ?? "touch"
 		this.path = spec.things?.path ?? PATHS_FOR[spec.you][0]!
 		this.questions = questions
+		this.turns = questions.map((question) => ({ question, again: false, chose: [] }))
 		this.width = width
 		this.rng = makeRng(seed)
 		this.pace = PACE[spec.things?.speed ?? "steady"] * (calm ? 0.55 : 1)
@@ -254,7 +314,17 @@ export class Play {
 	}
 
 	get question(): Question | undefined {
-		return this.questions[this.index]
+		return this.turns[this.turn]?.question
+	}
+
+	/** Whether this question is being asked again, having been missed. */
+	get again(): boolean {
+		return this.turns[this.turn]?.again ?? false
+	}
+
+	/** How many of the game's own questions came before this one. */
+	get index(): number {
+		return Math.max(0, this.turns.slice(0, this.turn + 1).filter((turn) => !turn.again).length - 1)
 	}
 
 	/** True when heroes and bodies answer one thing at a time, where hands and pilots can carry. */
@@ -388,6 +458,8 @@ export class Play {
 		this.since = 0
 		this.quiet = 0
 		this.misses = 0
+		this.wrongs = []
+		this.slipped = new Set()
 		this.gone = new Set()
 		this.dropped = new Set()
 		this.sum = 0
@@ -406,7 +478,8 @@ export class Play {
 		if (q.aim === "sort" && !this.serial) this.layBins(q)
 		this.fill()
 		this.version++
-		this.events.push({ t: "asked", say: q.say, label: this.showLabel() })
+		const say = this.again ? `Here's this one again. ${q.say}` : q.say
+		this.events.push({ t: "asked", say, label: this.showLabel() })
 	}
 
 	/** Words for the thing shown beside the question, when it isn't in the question's own words. */
@@ -451,7 +524,10 @@ export class Play {
 					: q?.aim === "do"
 						? [this.seated && q.move === "jump" ? ("hands-up" as const) : q.move]
 						: MOVES_FOR[this.seated ? "seated" : "standing"][Math.min(4, offers.length)]!
-			this.options = this.some(offers, moves.length).map((offer, i) => ({
+			const some = this.some(offers, moves.length)
+			// the next in order is always the first offered, so its move has to change
+			const placed = q?.aim === "order" ? shuffle(this.rng, some) : some
+			this.options = placed.map((offer, i) => ({
 				...offer,
 				move: moves[i]!,
 				wrong: false,
@@ -937,7 +1013,10 @@ export class Play {
 		this.letGo(thing)
 		this.selected = null
 		if (this.binOf(thing.key) === bin) this.right(thing.key, thing.item.label, thing.item.label)
-		else this.miss(thing.key, thing.item.label, `Not ${q.bins[bin]?.label ?? "there"}.`)
+		else {
+			this.slip(q.items[Number(thing.key.slice(1))], q.bins[bin]?.label ?? "")
+			this.miss(thing.key, thing.item.label, `Not ${q.bins[bin]?.label ?? "there"}.`)
+		}
 	}
 
 	private get(key: string): void {
@@ -949,6 +1028,7 @@ export class Play {
 			const value = q.values[Number(base.slice(1))]!
 			const total = this.sum + value
 			if (total > q.target + 1e-6) {
+				this.wrongs.push(words(total))
 				this.miss(
 					key,
 					offer.item.label,
@@ -960,6 +1040,7 @@ export class Play {
 			if (total < q.target - 1e-6 && !reaches(q.target - total, q.values)) {
 				this.sum = 0
 				this.misses++
+				this.wrongs.push(words(total))
 				this.events.push({
 					t: "over",
 					say: `${words(total)}. Nothing here makes the rest. Start again from zero.`,
@@ -971,6 +1052,10 @@ export class Play {
 			return
 		}
 		if (!offer.right) {
+			if (q.aim === "sort") this.slip(this.nextOf(q.items), offer.item.label)
+			else if (q.aim === "every" && this.you === "body")
+				this.slip(this.judged(q)?.item, offer.item.label)
+			else this.wrongs.push(offer.item.label)
 			this.miss(key, offer.item.label, "")
 			return
 		}
@@ -993,8 +1078,9 @@ export class Play {
 			y: thing?.y ?? HEIGHT / 2,
 		})
 		const q = this.question!
-		// the same thing may come back where the hero is, and staying for it is the game
-		if (this.endless) for (const hero of this.heroes) if (hero.moved > 0) hero.moved = this.time
+		// the next right thing may come where the hero is, and staying for it is choosing it
+		for (const hero of this.heroes)
+			if (hero.moved > 0) hero.moved = Math.max(hero.moved, this.time - MOVED_SECONDS.wrong)
 		if (q.aim === "every" && this.you === "body") this.gone.add(`j${this.gone.size}`)
 		else if (q.aim === "sort" && this.serial) this.gone.add(`s${this.gone.size}`)
 		else if (!this.endless) this.gone.add(key)
@@ -1008,8 +1094,31 @@ export class Play {
 			return
 		}
 		this.since = 0
-		if (this.misses === 0) this.firsts++
-		this.events.push({ t: "round", first: this.misses === 0 })
+		const first = this.misses === 0
+		const { again, chose } = this.turns[this.turn]!
+		if (first && !again) this.firsts++
+		const missed: Missed | null = first
+			? null
+			: {
+					asked: q.say,
+					chose: [...new Set([...chose, ...this.wrongs])].slice(0, MOST_CHOSEN),
+					again,
+					shown: this.misses >= 3,
+				}
+		if (missed && !again)
+			this.turns.splice(this.turn + 1 + BETWEEN, 0, {
+				question: askedAgain(q, this.slipped),
+				again: true,
+				chose: missed.chose,
+			})
+		this.events.push({ t: "round", first, missed })
+	}
+
+	/** One of a question's several things was given a wrong answer. */
+	private slip(item: Item | undefined, answer: string): void {
+		if (item === undefined) return
+		this.slipped.add(item)
+		this.wrongs.push(`${item.label}: ${answer}`)
 	}
 
 	/** Takes what was got off the screen and puts out what comes next. */
@@ -1055,8 +1164,8 @@ export class Play {
 	}
 
 	private next(): void {
-		if (this.index + 1 < this.questions.length) {
-			this.index++
+		if (this.turn + 1 < this.turns.length) {
+			this.turn++
 			this.begin()
 			this.moveThings()
 			return

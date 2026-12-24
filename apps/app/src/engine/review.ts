@@ -23,7 +23,9 @@ import type { CourseLesson, LevelId, Screen } from "@playhouse/curriculum"
 import {
 	addDays,
 	dueToday,
+	gameMisses,
 	intervalDays,
+	missedInGame,
 	reviewState,
 	sittings,
 	type Attempt,
@@ -189,6 +191,7 @@ export function creditedDue(
 	if (!credit || !state.lastDay || !state.due || state.reteach || state.mastery === "slipping")
 		return state.due
 	if (credit.day <= state.lastDay) return state.due
+	if (state.missed !== undefined && state.missed >= credit.day) return state.due
 	const pushed = addDays(
 		credit.day,
 		Math.max(1, Math.round(intervalDays(state.box, level) * credit.weight)),
@@ -332,7 +335,15 @@ export function reviewGame(
 	const size = Math.max(5, Math.min(8, Math.round(opts.size ?? REVIEW_GAME_SIZE[level])))
 	const newCap = Math.max(0, Math.min(2, Math.round(opts.fresh ?? REVIEW_GAME_NEW[level])))
 	const byId = new Map(lessons.map((l) => [l.id, l]))
-	const screensOf = new Map(lessons.map((l) => [l.id, shuffle(rng, playable(l))]))
+	// A question missed in a game is asked before the lesson's others.
+	const missedFirst = (l: ReviewLesson, screens: number[]): number[] => {
+		const missed = new Set(gameMisses(attempts, l.id).map((a) => a.asked))
+		const wasMissed = (i: number) => missed.has(l.interactive?.screens[i]?.say)
+		return missed.size === 0
+			? screens
+			: [...screens.filter(wasMissed), ...screens.filter((i) => !wasMissed(i))]
+	}
+	const screensOf = new Map(lessons.map((l) => [l.id, missedFirst(l, shuffle(rng, playable(l)))]))
 	const ids = lessons.map((l) => l.id)
 
 	const used = new Map<string, number>()
@@ -365,8 +376,8 @@ export function reviewGame(
 	}
 
 	// 4, done first so review can fill the places new items leave empty. Met means any logged
-	// row, practice included; a seeded skill is review, not new.
-	const met = new Set(attempts.map((a) => a.skill_id))
+	// row, practice included, but not a game played before the lesson; a seeded skill is review, not new.
+	const met = new Set(attempts.filter((a) => !missedInGame(a)).map((a) => a.skill_id))
 	const fresh: ReviewItem[] = []
 	for (const l of lessons) {
 		if (fresh.length >= newCap) break

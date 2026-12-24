@@ -13,7 +13,7 @@ import type { View } from "effect/ui"
 import { Html } from "effect/ui/html"
 import { ps } from "../../components/parentStyles"
 import { courseLevel, courseUnit } from "../../course/data"
-import { reviewState } from "../../engine/mastery"
+import { missedInGame, reviewState } from "../../engine/mastery"
 import { warmupGame, warmupSummary, type WarmupRecord } from "../../engine/warmup"
 import { isExtra, isExtraUnit } from "../../parent/extras"
 import { levelSeeds } from "../../parent/plan"
@@ -156,7 +156,7 @@ export const UnitPage = Html.component({
 						// Review mixes in a question from lessons ahead: that isn't having been taught.
 						const onlyMet =
 							!played[l.id] &&
-							attempts.some((a) => a.skill_id === l.id) &&
+							attempts.some((a) => a.skill_id === l.id && !missedInGame(a)) &&
 							attempts.every((a) => a.skill_id !== l.id || a.source === "app")
 						return sx(h.li, "lesson-link", ps.card, ps.lessonRow, styles.row)
 							.key(l.id)

@@ -69,6 +69,24 @@ export function isPracticeOnly(a: Attempt): boolean {
 	return a.practice === true
 }
 
+/**
+ * A question missed in a moving game: practice, so it is never scored, but its lesson comes back for
+ * review the next day (`reviewState`).
+ */
+export function missedInGame(a: Attempt): boolean {
+	return isPracticeOnly(a) && a.chose !== undefined
+}
+
+/** The questions of a skill missed in a game since its last sitting, oldest first. */
+export function gameMisses(attempts: Attempt[], skill: string): Attempt[] {
+	const missed = attempts.filter((a) => a.skill_id === skill && missedInGame(a))
+	if (missed.length === 0) return missed
+	const last = sittings(attempts, skill).at(-1)?.time ?? 0
+	return missed
+		.filter((a) => Date.parse(a.timestamp) > last)
+		.sort((a, b) => Date.parse(a.timestamp) - Date.parse(b.timestamp))
+}
+
 /** Days until the next review for each box (0 to 7). Box 7 depends on the level. */
 export function intervalDays(box: number, level: LevelId): number {
 	const table = [0, 1, 1, 3, 7, 14, 30]
@@ -162,6 +180,8 @@ export interface ReviewState {
 	/** Two misses in a row on separate days: the parent guide's re-teach is suggested. */
 	reteach: boolean
 	mastery: MasteryState
+	/** The day a question of it was last missed in a game, when no review has followed. */
+	missed?: string
 }
 
 /** The box after one sitting, by the research note's rules (without the separate-days rule). */
@@ -260,7 +280,14 @@ export function reviewState(
 	// floor goes once she misses on two separate days in a row (the re-teach flag).
 	if (seed && !reteach && (mastery === "not-started" || mastery === "emerging"))
 		mastery = seed.state
-	return { skill_id: skill, box, due, lastDay, reteach, mastery }
+	// A question missed in a game moves no box; it only brings the next review of a lesson she has
+	// had forward, to the day after.
+	const missed = due === "" ? undefined : gameMisses(attempts, skill).at(-1)?.timestamp
+	if (missed === undefined) return { skill_id: skill, box, due, lastDay, reteach, mastery }
+	const day = dayOf(missed)
+	const back = addDays(day, 1)
+	if (back < due) due = back
+	return { skill_id: skill, box, due, lastDay, reteach, mastery, missed: day }
 }
 
 /** Mastery state from a list of sittings, oldest first, ignoring slipping. */

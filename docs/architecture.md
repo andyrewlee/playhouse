@@ -72,6 +72,8 @@ A moving game is data, never code: a `PlaySpec` (`packages/curriculum/src/play.t
 
 The camera (`camera.ts`, `bodies.ts`) runs a pose model kept in `apps/app/public/pose` on the device. No frame is recorded or sent. It loads only when someone turns the camera on, goes off the moment they leave, and every game also plays without it. `bodies.ts` measures everybody by their own size and counts only what is meant: a resting, folded or scratching arm answers nothing, and neither does standing still. `motion.test.ts` plays drawn-up bodies through it, so add a case there with every change to it. Before a camera game the player is helped to a good spot, out loud; a raised hand or the button starts it. Played sitting down (`Settings.seated`), leaning, raised hands and ducking stand in for stepping, jumping and squatting.
 
+A question missed in a game is asked again later in it, once. By touch or keys the miss is then kept as a practice row for the lesson (`KeepMiss` in `PlayPage.ts`); with the camera, only if it went wrong both times. Nothing from a game is ever scored: a kept miss moves no box, and only brings the lesson's next review forward to the day after, starting with that question (`gameMisses` in `engine/mastery.ts`).
+
 ## Data flow in detail
 
 1. **Source.** Every level is in the shared content format. The levels are K1, K2 and K3, then G1 to G5 (Grade 1 to Grade 5), all written; `LEVEL_IDS` in `packages/curriculum/src/levels.ts` lists them in order, and everything that means "every level" loops over it:

@@ -24,6 +24,8 @@ const Named = { key: Schema.String, label: Schema.String, visual: Drawn }
 export const Snap = Schema.Struct({
 	index: Schema.Finite,
 	total: Schema.Finite,
+	/** Asked before in this game, and missed. */
+	again: Schema.Boolean,
 	say: Schema.String,
 	show: Schema.NullOr(Drawn),
 	aim: Schema.String,
@@ -67,6 +69,7 @@ export const snapOf = (play: Play): Snap => {
 	return {
 		index: play.index,
 		total: play.questions.length,
+		again: play.again,
 		say: play.question?.say ?? "",
 		show: play.show ?? null,
 		aim: play.question?.aim ?? "pick",
@@ -215,9 +218,10 @@ export const Stage = Mount.makeStream(
 				}
 				/** Pressed without a pointer: a keyboard, a switch or a screen reader. */
 				const click = (e: MouseEvent) => {
-					if (named(e, "data-begin") !== null) return begin()
+					const skipped = named(e, "data-begin") !== null
+					if (skipped || e.detail === 0) touched = performance.now() / 1000
+					if (skipped) return begin()
 					if (e.detail !== 0) return
-					touched = performance.now() / 1000
 					const key = named(e, "data-act")
 					if (key !== null) play.act(key)
 					else press(e)

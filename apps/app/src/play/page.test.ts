@@ -132,6 +132,71 @@ describe("the moving games", () => {
 		}
 	}, 60_000)
 
+	test("a miss by touch is kept as practice; with the camera only one missed again is", async () => {
+		const { COURSE } = await import("../course/data")
+		const { fromScreens, ROUNDS_PER_GAME } = await import("./questions")
+		const picks = (id: string) =>
+			new Map(
+				fromScreens(COURSE.lessons.get(id)!).flatMap((q) =>
+					q.aim === "pick" ? [[q.say, q.choices[q.answer]!.label] as const] : [],
+				),
+			)
+		const found = [...COURSE.lessons.values()].find((each) => {
+			const own = fromScreens(each)
+			return (
+				each.level === "k3" && own.length >= ROUNDS_PER_GAME && picks(each.id).size === own.length
+			)
+		})!
+		const rights = picks(found.id)
+		const real = { frame: window.requestAnimationFrame, now: performance.now }
+		seeing = []
+		/** Misses the first question once, and again when it comes back if `twice`. */
+		const game = async (button: string, twice: boolean) => {
+			await open(`game/pop/${found.id}`)
+			frames = []
+			const hold = (frame: FrameRequestCallback) => frames.push(frame)
+			window.requestAnimationFrame = globalThis.requestAnimationFrame = hold
+			performance.now = () => clock
+			await T.act(async () => named(button)!.click())
+			await T.act(async () => named("Start now")?.click())
+			said.length = 0
+			const missed = new Set<string>()
+			let first = ""
+			for (let i = 0; i < 150 && !named("Play again"); i++) {
+				// long enough for the cheer and the next question
+				await turn(3)
+				const say = host().querySelector(".prompt-text")?.textContent ?? ""
+				const again = all("[role=img]").some((el) => el.textContent === "🔁")
+				if (rights.has(say)) first ||= say
+				const time = `${say} ${again}`
+				const miss = say === first && !missed.has(time) && (!again || twice)
+				const get = all("[data-act]").find(
+					(el) => (el.getAttribute("aria-label") === rights.get(say)) !== miss,
+				)
+				if (miss && get) missed.add(time)
+				await T.act(async () => get?.click())
+			}
+			window.requestAnimationFrame = globalThis.requestAnimationFrame = real.frame
+			performance.now = real.now
+			expect(said.filter((line) => line.startsWith("Here's this one again."))).toHaveLength(1)
+			expect(named("Play again")).toBeDefined()
+			const rows = JSON.parse(localStorage.getItem("playhouse-attempts-v1") ?? "[]") as object[]
+			return { rows, first }
+		}
+		const touch = await game("Play", false)
+		expect(touch.rows).toHaveLength(1)
+		expect(touch.rows[0]).toMatchObject({
+			skill_id: found.id,
+			practice: true,
+			asked: touch.first,
+			note: "review: missed in the game Bubble pop",
+		})
+		expect((await game("Play with the camera", false)).rows).toEqual([])
+		const twice = await game("Play with the camera", true)
+		expect(twice.rows).toHaveLength(1)
+		expect(twice.rows[0]).toMatchObject({ practice: true, asked: twice.first })
+	}, 60_000)
+
 	/** Real time, for the camera. */
 	const wait = (ms: number) =>
 		T.act(async () => {
