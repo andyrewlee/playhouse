@@ -1328,7 +1328,7 @@
     {
       "id": "g3-ready-143",
       "prompt": "Write this table: January 2, April 9, July 20, October 6. 'Imagine a town. This is how many rainy days it usually has in each of these months, from 30 years of records. The town wants to hold an outdoor fair. Which of these months would you choose, and why? Then somebody says, It rained at last year's January fair, so your table is wrong. What would you tell them?'",
-      "lookFor": "January, because it usually has only 2 rainy days, the fewest. The table isn't wrong: it shows what usually happens over many years. One rainy day is weather, and even January has about 2 of them. The table can't promise that a certain day will be dry. The usual wrong idea is that one odd day proves the pattern false.",
+      "lookFor": "January, because it usually has only 2 rainy days, the fewest. (If your child says January has the least rain but might be too cold, and picks another month for that reason, that's fine too.) The table isn't wrong: it shows what usually happens over many years. One rainy day is weather, and even January has about 2 of them. The table can't promise that a certain day will be dry. The usual wrong idea is that one odd day proves the pattern false.",
       "ifNotYet": "Go back to unit S04, lesson 1 (Graph the season). Each morning for a week, say what is usual for this time of year, then look outside. Ask 'Is today a usual day or an odd one?'",
       "standards": [
         "3-ESS2-1"
@@ -1336,7 +1336,7 @@
     },
     {
       "id": "g3-ready-144",
-      "prompt": "'Imagine a town by the sea that builds 20 houses on tall, strong posts, so that the floors are 10 feet above the ground. A big storm comes. The water rises 6 feet, and no house gets wet inside. But the wind tears the roofs off 5 of them. What was this design good at? What was its weak point? What would you change? Should people stay in these houses during the next big storm?'",
+      "prompt": "'Imagine a town by the sea that builds 20 houses on tall, strong posts, so that the floors are 10 feet above the ground. A big storm comes. The water rises 6 feet, and it doesn't get into any of the houses. But the wind tears the roofs off 5 of them. What was this design good at? What was its weak point? What would you change? Should people stay in these houses during the next big storm?'",
       "lookFor": "It was good at keeping out floodwater: 6 feet of water stayed below floors that were 10 feet up. Its weak point was wind, because 5 of the 20 houses lost their roofs. A change should fit that problem, such as fastening the roofs down with strong metal straps. People should still leave if they're told to, because the next storm could bring stronger wind or higher water. The usual wrong idea is that a good design keeps you safe from everything.",
       "ifNotYet": "Go back to unit S04, lesson 3 (Weather that can hurt). Look at one thing that protects your home, such as a gutter or a storm door. Ask 'What does it stop? What wouldn't it stop?'",
       "standards": [

@@ -141,7 +141,7 @@ These two games put two skills from this unit into one task. Play them last, wit
 
 ### k2-u04-m2: Gives an opinion with a reason and counts the votes on a ten frame
 **Lessons:** k2-u04-l09, k2-u04-l07 **Builds toward:** W.K.1, K.CC.4b, K.CC.5
-**Game:** "Food Vote." A ten frame, counters in two colors, and pictures of two foods.
+**Game:** "Food Vote." A ten frame, counters in two colors, and pictures of two foods. Get 5 to 10 votes; toys can vote too.
 **Say:** "Which one do you like best, and why? Now let's ask the family: put a counter for each vote. How many votes for each?"
 - **Got it:** Says which one and gives a reason ("I like apples because they crunch"), and tells both counts from the frame.
 - **Almost:** Says a favorite with no reason until you ask "Why?", or counts the votes one by one instead of seeing 5 and some more.

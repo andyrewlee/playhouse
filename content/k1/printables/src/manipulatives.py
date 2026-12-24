@@ -21,7 +21,7 @@ from k1print import (new_pdf, page_header, footer, picture, cut_box, scissors_no
                      page_size, MARGIN, INK, SOFT, LIGHT)
 
 OUT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "manipulatives"))
-BOTTOM = 34          # lowest y any card may reach (footer sits below this)
+BOTTOM = 42          # lowest y any card may reach (footer text tops out at 38)
 WARN = []            # layout warnings collected while drawing
 
 # One picture not in the shared library: the troll for Billy Goats Gruff.
@@ -262,7 +262,8 @@ def build_name_cards(child=None):
     strip_w, strip_h = 7.4 * inch, 1.95 * inch
 
     def strips(c, top, n):
-        return [(c._pagesize[0] / 2 - strip_w / 2, top - (i + 1) * strip_h - i * 12, strip_w, strip_h) for i in range(n)]
+        sh = min(strip_h, (top - BOTTOM - 12 * (n - 1)) / n)
+        return [(c._pagesize[0] / 2 - strip_w / 2, top - (i + 1) * sh - i * 12, strip_w, sh) for i in range(n)]
 
     if not child:
         def p1(c, top):
@@ -2231,13 +2232,14 @@ def build_dialogic_prompt_card():
                 ("E", "Expand:", "say it back with a little more."), ("R", "Repeat:", "your child says the bigger version.")]
         from reportlab.lib.utils import simpleSplit
         ty = by + bh - 44
+        step = min(52, (bh - 122) / 3)   # leaves room for the small lines at the bottom of the box
         for letter, head, body in peer:
             c.setFont("K1-Bold", 16); c.drawString(bx + 10, ty - 4, letter)
             c.setFont("K1-Bold", 9); c.drawString(bx + 30, ty, head)
             c.setFont("K1", 9)
             for j, ln in enumerate(simpleSplit(body, "K1", 9, bw - 40)):
                 c.drawString(bx + 30, ty - 12 - 11 * j, ln)
-            ty -= 52
+            ty -= step
         c.setFont("K1", 8); c.setFillColor(SOFT)
         for j, ln in enumerate(simpleSplit("Read it 3 times this week. Wait 5 seconds for an answer. "
                                            "Follow your child's lead; stop while it is fun.", "K1", 8, bw - 20)):
@@ -2254,8 +2256,7 @@ def build_dialogic_prompt_card():
     def page(fills):
         def draw(c, top):
             w, _ = c._pagesize
-            # keep the lower card's cut line clear of the footer text
-            h = (top - (BOTTOM + 12) - 14) / 2
+            h = (top - BOTTOM - 14) / 2
             for i, f in enumerate(fills):
                 card(c, MARGIN, top - (i + 1) * h - i * 14, w - 2 * MARGIN, h, f)
         return draw

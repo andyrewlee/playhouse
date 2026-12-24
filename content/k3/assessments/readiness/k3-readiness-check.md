@@ -1318,7 +1318,7 @@ Draw two rows of five boxes. In the top row draw rain, rain, cloud, rain, rain. 
 'A flat board was left lying on some green grass for a week. When we lift it, the grass under it is pale and yellow. The ground there is damp, just like the ground all around. What didn't that grass get? What should we do for it?' Then: 'A worm was living under the board, and it was fine. What does a worm need that grass doesn't?'
 - *You need:* nothing
 - *Your child:* Works out from clues what a plant is missing, and how animals are different.
-- *Answer:* Light. The ground was damp, so the grass had water. Take the board away so that the sun can reach the grass. The worm needs food to eat; grass makes its own food with light. The usual first guess is water, so ask 'Was the ground dry?'
+- *Answer:* Light. The ground was damp, so the grass had water. Take the board away so that the sun can reach the grass. The worm needs food to eat; grass makes its own food with light. If they say 'the dark', that's true of worms too, so ask 'And what does it eat?' The usual first guess is water, so ask 'Was the ground dry?'
 - *Score (tick one):*
   - ☐ **2**: Says light, says to take the board off and says the worm needs food.
   - ☐ **1**: Two of the three, or all three with one hint.
@@ -1342,7 +1342,7 @@ Draw two rows of five boxes. In the top row draw rain, rain, cloud, rain, rain. 
 Sit three toys in a circle. 'Bear and Duck want to play hide-and-seek. Rabbit wants to play tag, because his long ears always stick out when he hides. Bear says, "Let's just start!" What should they do first? How could they decide? How can they make it good for Rabbit too?'
 - *You need:* 3 stuffed animals or toys
 - *Your child:* Helps a group listen, then decide together.
-- *Answer:* First everyone gets a turn to talk, and the others listen to Rabbit's reason. Then any fair way: a vote (hide-and-seek wins, 2 to 1), taking turns with both games, or a new game they all like. For Rabbit: play tag next, or find him a bigger hiding place. If they stop at 'Hide-and-seek won', ask 'And how does Rabbit feel?'
+- *Answer:* First they stop and talk: everyone gets a turn, and the others listen to Rabbit's reason. ('Choose the game together' is a right start too.) Then any fair way: a vote (hide-and-seek wins, 2 to 1), taking turns with both games, or a new game they all like. For Rabbit: play tag next, or find him a bigger hiding place. If they stop at 'Hide-and-seek won', ask 'And how does Rabbit feel?'
 - *Score (tick one):*
   - ☐ **2**: Has them listen first, gives a fair way and thinks of something for Rabbit.
   - ☐ **1**: Two of the three, or all three with one hint.

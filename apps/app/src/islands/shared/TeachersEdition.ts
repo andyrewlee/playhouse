@@ -15,6 +15,7 @@ import type { Html } from "effect/ui/html"
 import { ps } from "../../components/parentStyles"
 import { STATUS_LABEL, type Status } from "../../engine/progress"
 import { sortCodes, standardInfo } from "../../engine/standards"
+import { stepLines } from "../../parent/steps"
 import { sx } from "../sx"
 import { Inline } from "./Markdown"
 
@@ -59,7 +60,7 @@ export const CheckGuide = <M>(h: Html.H<M>, item: CheckItem) =>
 	DescriptionList(h, {
 		style: styles.guide,
 		items: [
-			{ term: "Try this", value: h.span.children(...Inline(h, item.prompt)) },
+			{ term: "Try this", value: h.span.children(...Inline(h, stepLines(item.prompt))) },
 			{ term: "Look for", value: h.span.children(...Inline(h, item.lookFor)) },
 			{ term: "If not yet", value: h.span.children(...Inline(h, item.ifNotYet)) },
 			...(item.ifEasy

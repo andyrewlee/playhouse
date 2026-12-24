@@ -35,7 +35,7 @@ This is not a test. It is six short games, played at the end of the unit or a fe
 **Lessons:** k2-u09-l03 · **CCSS:** PK.CS, MP.7, K.CC.5
 **Play:** Loop Dance Party.
 **You need:** numeral-cards 2 to 4, music
-**Say:** "Say 'hop, hop, hop' the short way. Now do this loop: clap, repeat 4 times."
+**Say:** "Say 'hop, hop, hop' the short way. Now do this loop: clap, repeat 4 times. Now this one: clap, stomp, repeat 2 times."
 - **Got it:** says "hop, repeat 3 times" and does a given loop with the right count, including a two-step loop. **Next:** two loops in a row, or loops in a tile pattern.
 - **Almost:** does the loop with counting help, or says the short way with a hint. **Next:** use fingers to count repeats; play with 2 and 3 only.
 - **Not yet:** repeats without stopping or doesn't link the number to the times. **Next:** count claps together slowly each day; go back to AB patterns (k2-u02-l08).

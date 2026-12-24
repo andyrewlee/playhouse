@@ -31,7 +31,7 @@ Spread a blanket on the floor with Rhyme Bear, a basket of picture and letter ca
 **Task:** Pack the letter cards: name each and say its sound.
 **Materials:** letter cards P, p, I, i mixed with m and s.
 **Say:** (pointing to one card at a time, in mixed order) "What letter is this? What sound does it make?" Then show the pig and iguana picture cards: "Which letter does pig start with? Iguana?"
-- **Got it:** names P, p, I, i and says /p/ and /i/ for 4 of 5 cards, and matches pig to p. **Next:** spot p and i in signs and books; keep both in the letter bag warm-ups.
+- **Got it:** right name and sound for at least 5 of the 6 cards, and matches pig to p. **Next:** spot p and i in signs and books; keep both in the letter bag warm-ups.
 - **Almost:** names them but needs the tissue (puff) or itch cue for a sound, or says "eye" for i and fixes it with the cue. **Next:** Letter Bakery with p and i; cue first, then wait before cueing.
 - **Not yet:** mixes up the letters or gives no sounds. **Next:** two-choice pointing ("Which one says /p/?") each day for a week, one letter at a time, starting with P.
 
@@ -40,7 +40,7 @@ Spread a blanket on the floor with Rhyme Bear, a basket of picture and letter ca
 **Task:** Pack more letter cards.
 **Materials:** letter cards N, n, C, c mixed with p and i; picture cards nest and cat.
 **Say:** "What letter is this? What sound does it make?" Then: "Which letter does nest start with? Cat?"
-- **Got it:** names N, n, C, c and says /n/ and /k/ for 4 of 5 cards, without saying /s/ for C. **Next:** Pantry Letter Hunt for all eight unit letters.
+- **Got it:** right name and sound for at least 5 of the 6 cards, without saying /s/ for C. **Next:** Pantry Letter Hunt for all eight unit letters.
 - **Almost:** names them but needs the nose or cookie cue, or says /s/ for C and fixes it with the cue. **Next:** use the cookie-bite cue every time C comes up; play the Sound Jump game from l03 Day 2.
 - **Not yet:** mixes n with m or gives no sounds. **Next:** one letter at a time (N first), two-choice pointing, and dough letters for a week.
 
@@ -99,7 +99,7 @@ Invite the whole family. Set out the snack shop (snacks and plates), numeral car
 **Lessons:** k2-u02-l05 · **Standard:** K.CC.5
 **Task:** Snack Shop customer orders.
 **Materials:** a pile of 12 crackers or blocks, a plate.
-**Say:** "I'd like 5 crackers, please." Then: "How many did you give me?" Then order 7 (or 8).
+**Say:** "I'd like 5 crackers, please." Then: "How many did you give me?" Then order 7.
 - **Got it:** counts out exactly 5 and exactly 7 from a bigger pile, stops, and answers "How many?" without recounting. **Next:** orders up to 10; two-part orders ("2 and 3").
 - **Almost:** gets 5 but goes past 7, or recounts to answer "How many?" **Next:** count into a ten frame to see the stopping place; ask "How many?" after every count.
 - **Not yet:** grabs a handful or gives a different number. **Next:** "Give me 2" and "Give me 3" with every meal and toy clean-up for a week, moving each one as you count.

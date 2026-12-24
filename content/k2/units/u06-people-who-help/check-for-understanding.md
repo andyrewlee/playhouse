@@ -92,7 +92,7 @@ This is not a test. It is a few short games in week 24 (and moments you notice d
 **Play:** Climb the number path, or count jumps on the stairs.
 **You need:** the 1-50 number path (or nothing)
 **Say:** "Let's count as high as you can! Start at 1. I'll jump when you get to the change-overs."
-- **Got it:** counts from 1 to 50 with no more than one slip. **Next:** count on from other numbers ("Start at 34") on the calendar and the number path.
+- **Got it:** counts from 1 to 50 with no more than one slip (a number skipped, said twice or out of order). **Next:** count on from other numbers ("Start at 34") on the calendar and the number path.
 - **Almost:** counts to 30 or 40 steadily, or needs help at a change-over (29 to 30, 39 to 40). Counting to 30 is right on track for this age. **Next:** practice the change-overs with the jump game a few times a week.
 - **Not yet:** counts steadily only to 20 or below. **Next:** sing counting songs to 30 daily and point along the number path; come back to 50 in Unit 8.
 
@@ -126,10 +126,10 @@ This is not a test. It is a few short games in week 24 (and moments you notice d
 ### c11. Heavier and lighter
 **Lessons:** k2-u06-l08 · **CCSS:** K.MD.1, K.MD.2
 **Play:** Mail Carrier Package Sort.
-**You need:** the hanger balance; 3 pairs: a can and a sponge, a shoe and a sock, a big balloon (or an empty cereal box) and a potato
+**You need:** the hanger balance; 3 pairs: a can and a sponge, a shoe and a sock, a big empty cereal box and a potato
 **Say:** "Which package is heavier? Which is lighter? How can you check?"
-- **Got it:** compares all 3 pairs by hefting or with the balance, including the big-but-light balloon, and says "heavier" and "lighter." **Next:** order 3 things from lightest to heaviest.
-- **Almost:** compares correctly but says "bigger" for heavier, or gets the balloon wrong until testing. **Next:** echo the exact word ("Yes, and it's heavier") and play the package sort again with a surprise package.
+- **Got it:** compares all 3 pairs by hefting or with the balance, including the big-but-light box, and says "heavier" and "lighter." **Next:** order 3 things from lightest to heaviest.
+- **Almost:** compares correctly but says "bigger" for heavier, or gets the cereal box wrong until testing. **Next:** echo the exact word ("Yes, and it's heavier") and play the package sort again with a surprise package.
 - **Not yet:** answers by size alone, or thinks the side that goes up is heavier. **Next:** pairs with a big difference (a book and a tissue), one hand at a time, and push down on the balance bag: "Heavy pulls down."
 
 ### c12. Holds more
@@ -147,9 +147,9 @@ These two games put two skills from this unit into one task. Play them last, wit
 
 ### k2-u06-m1: Asks a question to find out what is missing, then solves the story
 **Lessons:** k2-u06-l09, k2-u06-l07 **Builds toward:** SL.K.3, K.OA.1, K.OA.2
-**Game:** "Mystery Story." Toy firefighters (or blocks) and a box for the fire station. Hide how many are inside.
+**Game:** "Mystery Story." Toy firefighters (or blocks) and a box for the fire station. Put 5 in the box without your child seeing, and don't say how many.
 **Say:** "Some firefighters are at the station. 2 go out to help. How many are left? (Wait. If your child needs to know, they can ask.)"
-- **Got it:** Asks a real question ("How many were there?"), then acts out the story and says how many are left.
+- **Got it:** Asks a real question ("How many were there?"), then acts out the story and says 3 are left.
 - **Almost:** Asks after you say "Is there something you need to know?", or solves it after you show the toys.
 - **Not yet:** Guesses a number without asking, even after a hint.
 - **Next step:** Play Ask to Find Out with toys hidden in a bag, and act out take-from stories with real things for a week.

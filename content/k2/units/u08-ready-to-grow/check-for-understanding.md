@@ -84,7 +84,7 @@ This page has two parts, and a third page goes with them:
 - **Next:** Got it: try stories within 10 on the ten frame. Almost: tell 2 stories a day in daily life (snack, bath), always asking "more or fewer?" first. Not yet: repeat add-to stories (k2-u06-l06), then take-from stories (k2-u06-l07), one kind at a time, before mixing again.
 
 ### k2-u08-c08 Sorts, counts and graphs (l07)
-- **Play:** Sock Drawer Graph or Snack Graph (in the unit's Activities) with a new set of things.
+- **Play:** Sock Drawer Graph or Snack Graph (in the unit's Activities) with a new set of things, such as 6 crayons, 4 forks and 2 spoons (put one counter on the graph for each thing).
 - **Say:** "Sort these. Now make a graph: one in each box, starting at the bottom. Which has the most? The fewest? How do you know?"
 - **Got it:** sorts correctly, one per box from the bottom, counts each column, names the most and fewest with a reason.
 - **Almost:** needs a reminder to start at the bottom or not to skip boxes, or names the most but not the fewest.
@@ -116,7 +116,7 @@ These two games put two skills from this unit into one task. Play them last, wit
 
 ### k2-u08-m2: Makes a book page with a picture graph and tells what it shows
 **Lessons:** k2-u08-l04, k2-u08-l07 **Builds toward:** W.K.2, K.MD.3
-**Game:** "Graph Page." Paper with 2 columns of 5 boxes, crayons, and two kinds of toys (cars and balls).
+**Game:** "Graph Page." Paper with 2 columns of 5 boxes, crayons, 4 toy cars and 2 balls.
 **Say:** "Make a page for your book: color a box for each car and each ball. Tell me what your page shows."
 - **Got it:** Colors one box per toy from the bottom up and tells a fact ("There are more cars").
 - **Almost:** Makes the graph after you color the first box, or tells after you ask "Which has more?"
@@ -315,7 +315,7 @@ Only the 21 Secure skills count. Part 2 skills never hold back Kindergarten.
 
 **k2-exit-19 Names triangles and other flat shapes in any turn** (K.G.2)
 - **Game: Shape Detective.** Spread out shape-cards, including turned, skinny and upside-down ones and the "not" cards.
-- **Say:** "Find me a triangle. Find another triangle that looks different. Is this one a triangle?" (point to an upside-down or long skinny one) Then: "Find a circle. A square. A rectangle."
+- **Say:** "Find me a triangle. Find another triangle that looks different. Is this one a triangle?" (point to an upside-down or long skinny one) Then: "Find a circle. A square. A rectangle." Last, point to a circle, a turned square and a rectangle standing up: "What is this one?"
 - **Got it:** finds triangles of any size or turn and names circle, square and rectangle, even when they are turned.
 - **Almost:** names shapes standing "the right way up", but says a turned triangle or a tilted square is "not one" (or "a diamond").
 - **Not yet:** mixes up triangle, square and rectangle even standing straight.

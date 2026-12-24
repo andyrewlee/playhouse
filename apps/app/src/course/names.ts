@@ -69,9 +69,12 @@ export function named(text: string): string {
 				last = after
 				continue
 			}
-			if (bare.toLowerCase().endsWith(title.toLowerCase())) {
-				const said = bare.slice(-title.length)
-				out += bare.slice(0, -title.length) + link(said, id!) + mark
+			// "Tricky Twins" stands for "Tricky Twins: b d p q".
+			const short = title.split(/[:;] /)[0]!
+			const known = [title, short].find((t) => bare.toLowerCase().endsWith(t.toLowerCase()))
+			if (known) {
+				const said = bare.slice(-known.length)
+				out += bare.slice(0, -known.length) + link(said, id!) + mark
 				last = after
 				continue
 			}

@@ -830,7 +830,7 @@
     {
       "id": "k3-ready-5-05",
       "prompt": "'A flat board was left lying on some green grass for a week. When we lift it, the grass under it is pale and yellow. The ground there is damp, just like the ground all around. What didn't that grass get? What should we do for it?' Then: 'A worm was living under the board, and it was fine. What does a worm need that grass doesn't?'",
-      "lookFor": "Light. The ground was damp, so the grass had water. Take the board away so that the sun can reach the grass. The worm needs food to eat; grass makes its own food with light. The usual first guess is water, so ask 'Was the ground dry?'",
+      "lookFor": "Light. The ground was damp, so the grass had water. Take the board away so that the sun can reach the grass. The worm needs food to eat; grass makes its own food with light. If they say 'the dark', that's true of worms too, so ask 'And what does it eat?' The usual first guess is water, so ask 'Was the ground dry?'",
       "ifNotYet": "Go back to What living things need, lesson 2, What plants and animals need (k3-s03-l02). Then play for a few minutes most days: Room service: name a plant or an animal, and your child takes its order: water, air, food to eat, light. Try this one again in about three weeks.",
       "standards": ["K-LS1-1"]
     },
@@ -844,7 +844,7 @@
     {
       "id": "k3-ready-5-07",
       "prompt": "Sit three toys in a circle. 'Bear and Duck want to play hide-and-seek. Rabbit wants to play tag, because his long ears always stick out when he hides. Bear says, \"Let's just start!\" What should they do first? How could they decide? How can they make it good for Rabbit too?'",
-      "lookFor": "First everyone gets a turn to talk, and the others listen to Rabbit's reason. Then any fair way: a vote (hide-and-seek wins, 2 to 1), taking turns with both games, or a new game they all like. For Rabbit: play tag next, or find him a bigger hiding place. If they stop at 'Hide-and-seek won', ask 'And how does Rabbit feel?'",
+      "lookFor": "First they stop and talk: everyone gets a turn, and the others listen to Rabbit's reason. ('Choose the game together' is a right start too.) Then any fair way: a vote (hide-and-seek wins, 2 to 1), taking turns with both games, or a new game they all like. For Rabbit: play tag next, or find him a bigger hiding place. If they stop at 'Hide-and-seek won', ask 'And how does Rabbit feel?'",
       "ifNotYet": "Go back to Rules and helpers, lesson 4, Deciding together (k3-h01-l04). Then play for a few minutes most days: Talking spoon supper: whoever holds the spoon says what they'd like to do tomorrow and why, the next person says it back, and then you decide together. Try this one again in about three weeks.",
       "standards": ["D2.Civ.9.K-2", "D2.Civ.11.K-2"]
     },

@@ -1004,8 +1004,8 @@
     },
     {
       "id": "g2-ready-107",
-      "prompt": "'A stick of lip balm melted in a hot car. Cake batter was baked in a hot oven. Heat changed both of them. Which one could you get back by cooling it down? How do you know?'",
-      "lookFor": "The lip balm. It only melted, so it turns solid again when it cools, though its shape may be different. The batter has turned into cake, something new, and cooling it only makes cold cake. A common wrong idea is that every change from heat can be undone, or that none can.",
+      "prompt": "'A stick of lip balm melted in a hot car. A raw potato was baked in a hot oven. Heat changed both of them. Which one could you get back by cooling it down? How do you know?'",
+      "lookFor": "The lip balm. It only melted, so it turns solid again when it cools, though its shape may be different. The potato has cooked and turned soft, and cooling it only makes a cold baked potato, not a raw one. A common wrong idea is that every change from heat can be undone, or that none can.",
       "ifNotYet": "Go back to unit S01, lesson 4 (Can you change it back?). Melt an ice cube and toast some bread, put both in the freezer, and look at them together an hour later.",
       "standards": [
         "2-PS1-4"
@@ -1013,8 +1013,8 @@
     },
     {
       "id": "g2-ready-108",
-      "prompt": "Write this table. Pot 1: sunny window, watered, 9 cm, green. Pot 2: sunny window, no water, 2 cm, brown. 'These are two pots of radishes. What does this test show? My neighbor says it also shows that radishes need light. Is that right?'",
-      "lookFor": "It shows that radishes need water, because water was the only thing that was different. It doesn't show anything about light, because both pots had the same light. To find out about light, give two pots the same water and put one in the dark. Many children agree with the neighbor because it's true that plants need light. Ask, 'But did this test show it?'",
+      "prompt": "Write this table. Plant 1: sunny porch, watered, 24 leaves, green. Plant 2: sunny porch, no water, 6 leaves, brown. 'These are two mint plants. They were the same size when the test began. What does this test show? My neighbor says it also shows that mint needs light. Is that right?'",
+      "lookFor": "It shows that mint needs water, because water was the only thing that was different. It doesn't show anything about light, because both plants had the same light. To find out about light, give two plants the same water and put one in the dark. Many children agree with the neighbor because it's true that plants need light. Ask, 'But did this test show it?'",
       "ifNotYet": "Go back to unit S02, lesson 1 (What does a plant need?). Set up two cups of beans, and before you start ask 'What is the one thing that's different?'",
       "standards": [
         "2-LS2-1"
@@ -1098,7 +1098,7 @@
     {
       "id": "g2-ready-117",
       "prompt": "'Imagine a town where the library is closed every Saturday. Many families would like it to be open. Who decides? Who would do the work if the answer is yes? What could the families do?'",
-      "lookFor": "The people chosen to decide for the town, such as the council, make the choice, because it takes town money. Librarians and other workers would do the work. Families can write, go to a meeting, get neighbors to join in, or vote. Look for three different jobs: deciding, doing and speaking up. The usual slip is to have the librarian or the mayor do everything.",
+      "lookFor": "The people chosen to decide for the town, such as the council, make the choice, because it takes town money. (In some towns a library board decides, and that's right too.) Librarians and other workers would do the work. Families can write, go to a meeting, get neighbors to join in, or vote. Look for three different jobs: deciding, doing and speaking up. The usual slip is to have the librarian or the mayor do everything.",
       "ifNotYet": "Go back to unit H01, lesson 2 (Running a town). Pick something in your town, such as a park, and take turns saying 'Who decides? Who does it? Who can speak up?'",
       "standards": [
         "D2.Civ.6.K-2"
@@ -1185,8 +1185,8 @@
     },
     {
       "id": "g2-ready-126",
-      "prompt": "'Imagine that a flood ruins a street and the bakery on it. The street needs fixing, and the baker needs money for a new oven. Who would pay to fix the street, and where does that money come from? How could a bank help the baker? What does the baker have to do later?' Then: 'Name one more way that the flood could change people's days.'",
-      "lookFor": "The town fixes the street with tax money, because everybody shares it. A bank can lend the baker money for the oven. The baker has to pay the loan back over time, with a little extra. One more change: such as no bread to buy, a longer way to school, or bakery workers with no work. The usual slip is to think that the bank gives the money away.",
+      "prompt": "'Imagine that a flood ruins a street and the barber shop on it. The street needs fixing, and the barber needs money for new chairs. Who would pay to fix the street, and where does that money come from? How could a bank help the barber? What does the barber have to do later?' Then: 'Name one more way that the flood could change people's days.'",
+      "lookFor": "The town fixes the street with tax money, because everybody shares it. A bank can lend the barber money for the chairs. The barber has to pay the loan back over time, with a little extra. One more change: such as nowhere close by to get a haircut, a longer way to school, or shop workers with no work. The usual slip is to think that the bank gives the money away.",
       "ifNotYet": "If the street was hard, go back to unit H01, lesson 3 (Things we pay for together); if the loan was, go back to unit H04, lesson 4 (Banks, money and a storm). Use a jar and coins to lend a toy baker 6, and have the baker pay back 7.",
       "standards": [
         "D2.Eco.12.K-2",

@@ -22,7 +22,7 @@
     {
       "id": "k1-u04-check-k1-u04-l1",
       "prompt": "You need: rhyme cards (to show after each pair); a teddy. One try: 5 word pairs, mixed, for example cat-hat, frog-sun, cake-snake, mouse-fish, goat-boat. Change the pairs each try. Game: Teddy's rhyme game. Teddy says two words; thumbs up if they rhyme, thumbs down if they don't. 1. Warm up together: \"Cat, hat. They sound the same at the end! Thumbs up.\" 2. Say: \"Teddy says... frog, sun. Do they rhyme?\" (Thumbs down.) 3. After each pair, show the cards and say both words again. 4. Say: \"You listened to the ends. Cake and snake rhyme!\"",
-      "lookFor": "On their own: 4 of 5 pairs. The research pass mark is 8 of 10; the end-of-level game uses 10 pairs. A little help: 4 of 5 after you say a pair again slowly, stretching the ends.",
+      "lookFor": "On their own: 4 of 5 pairs. A little help: 4 of 5 after you say a pair again slowly, stretching the ends.",
       "ifNotYet": "Not yet looks like: thumbs up for everything, or random thumbs, even with slow repeats. Secure: play it in the car. Not yet twice: use only pairs that are very different for \"not\" (cat, banana) and say the rhyming pairs in a sing-song. If still not yet, step back to clapping syllables for a week.",
       "milestone": "Says whether two spoken words rhyme with a thumbs up or down.",
       "skills": ["pa-rhyme-recognize"],
@@ -92,7 +92,7 @@
     {
       "id": "k1-u04-check-k1-u04-m4",
       "prompt": "You need: counters (a pile of about 10); counting mats plate mat; a teddy. One try: 2 \"give me 3\" asks. Then 1 \"give me 4\" for the notes (emerging). Game: Feed the bear. 1. Say: \"Teddy is hungry. Can you put 3 apples on Teddy's plate?\" (Your child counts out 3 and stops.) 2. Put them back and ask once more. 3. Say: \"Now Teddy wants 4.\" Note what your child does. 4. Say: \"You stopped right at 3. Teddy says thank you!\"",
-      "lookFor": "On their own: gives exactly 3 and stops, 2 of 2. The research check lists 4 for K1; this program's K1 benchmark is 3 with 4 emerging, so the 4 goes in the notes. A little help: exactly 3 after you count with your child as they put each one down.",
+      "lookFor": "On their own: gives exactly 3 and stops, 2 of 2. Giving 4 is still coming at this age, so just note it. A little help: exactly 3 after you count with your child as they put each one down.",
       "ifNotYet": "Not yet looks like: grabs a handful or gives them all. That is a normal earlier level. Secure: ask for 3 things at the table. Not yet twice: ask for 2 first, and draw 3 circles on the plate to fill.",
       "milestone": "Counts out a set of 3, then 4, from a larger pile when asked.",
       "skills": ["cc-count-out"],

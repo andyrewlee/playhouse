@@ -42,7 +42,7 @@
 ### k2-u03-c03: Says the sounds /o/, /d/, /g/, /h/
 **Lessons:** k2-u03-l02, k2-u03-l03 **Builds toward:** RF.K.3a, RF.K.3b
 **Game:** "What Does It Say?" Use the same fish or cards, lowercase only: o, d, g, h. Then show 2 pictures at a time (goat and hen; dog and octopus).
-**Say:** "What sound does this letter make?" Then: "Which picture starts with /h/?"
+**Say:** "What sound does this letter make?" Then, with the goat and hen: "Which picture starts with /h/?" With the dog and octopus: "Which picture starts with /d/?"
 - **Got it:** Gives all 4 sounds without the picture side of the card (/o/ as in *octopus*, not "oh"; /h/ as a breath), and picks the right pictures.
 - **Next step:** Use the sounds in play: "I'm thinking of an animal that starts with /g/..." Write *dog* and *hog* and say the sounds as you point (preview only).
 - **Almost:** Needs the key picture for 1 or 2 sounds, or says the name first ("aitch," "jee") and then corrects.
@@ -133,9 +133,9 @@
 
 ### k2-u03-c11: First and last
 **Lessons:** k2-u03-l09 **Builds toward:** K.G.1 (New York pre-K NY-PK.CC.6; no K standard names first and last)
-**Game:** "Animal Parade." Line up 4 toy animals walking toward a box (the barn). Then a sock, a shoe and a hat in a jumble.
-**Say:** "Who is first? Who is last?" Turn the line around: "Now who is first? Who is last?" Then: "Show me what goes on first and what goes on last."
-- **Got it:** Names the first and last animal both ways, and puts the sock first and the hat or shoe last, using the words first and last.
+**Game:** "Animal Parade." Line up 4 toy animals walking toward a box (the barn). Then a sock and a shoe in a jumble.
+**Say:** "Who is first? Who is last?" Turn the line around: "Now who is first? Who is last?" Then: "Show me what goes on your foot first and what goes on last."
+- **Got it:** Names the first and last animal both ways, and puts the sock first and the shoe last, using the words first and last.
 - **Next step:** Add next and second, and count the parade from first to last and back.
 - **Almost:** Gets first and last one way but not after the line turns, or points without saying the words.
 - **Next step:** Play the family line-up (lesson Day 2) with a clear goal at the front, like the door.

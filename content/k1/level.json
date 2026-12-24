@@ -34,8 +34,8 @@
   "readiness": [
     {
       "id": "k1-exit-l1",
-      "prompt": "Game: Cozy reading. Read the book of the week the way you always do, with lots of talk. Pause on busy pictures: Say: \"Who is this?\" \"What is she doing?\" \"Where is she now?\" Answer your child's comments and add a little. Watch the clock without them seeing it.",
-      "lookFor": "On their own: L1A: stays with the book (looking, listening, talking) for at least 5 minutes with your back-and-forth. L1B: 3 of 4 who, what and where questions answered with words or by pointing. A little help: answers after a choice (\"In the garden or in bed?\"). Not yet: wanders off after a page or two, or doesn't answer even with a choice. A tired day can do this: try another day.",
+      "prompt": "You need: a picture book your child likes. One try: 1 reading of 5 to 10 minutes with 4 questions. Game: Cozy reading. Read the way you always do, with lots of talk, and watch the clock without your child seeing. 1. Stop at a busy picture. Say: \"Who is this?\" 2. On the next one, say: \"What are they doing?\" 3. Then say: \"Where are they now?\" 4. Ask one more who, what or where question later on. Answer your child's own comments and add a little.",
+      "lookFor": "On their own: (a) stays with the book (looking, listening, talking) for at least 5 minutes with your back-and-forth. (b) 3 of 4 who, what and where questions answered with words or by pointing. A little help: answers after a choice (\"In the garden or in bed?\"). Not yet: wanders off after a page or two, or doesn't answer even with a choice. A tired day can do this: try another day.",
       "ifNotYet": "Read shorter books, twice a day, and let your child hold the book and turn the pages. Ask one question a page and take pointing as an answer. Most 4-year-olds get there in a few weeks of this.",
       "milestone": "Stays engaged in a 5 to 10 minute shared book with talk; answers simple who, what and where questions about pictures.",
       "standards": [
@@ -47,8 +47,8 @@
     },
     {
       "id": "k1-exit-l2",
-      "prompt": "Game: Silly Teddy reads again. Teddy holds a book upside down and back to front. Say: \"Can you help Teddy?\" Then: \"Where are the words I read? Where do I start? Which way do I go?\"",
-      "lookFor": "On their own: L2A: right side up, front cover, pages turned one at a time from front to back. L2B: points to the print (not the picture) on 3 of 3 pages and shows or follows left to right. A little help: after you point or cover the words. Not yet: points to the pictures, or opens from the back, even with a hint.",
+      "prompt": "You need: a picture book; a teddy. One try: 3 book moves, then the words on 3 pages. Game: Silly Teddy reads again. Teddy holds the book upside down and back to front. 1. Say: \"Can you help Teddy?\" (Your child turns it the right way up, finds the front cover and turns the pages one at a time.) 2. On 3 pages, say: \"Where are the words I read?\" (Your child points to the print, not the picture.) 3. On one of them, say: \"Where do I start? Which way do I go?\" (They start at the left and slide to the right.)",
+      "lookFor": "On their own: (a) right side up, front cover, pages turned one at a time from front to back. (b) points to the print (not the picture) on 3 of 3 pages and shows or follows left to right. A little help: after you point or cover the words. Not yet: points to the pictures, or opens from the back, even with a hint.",
       "ifNotYet": "Hand over a book upside down now and then and let your child fix it. Run your finger under the words of one title a day. The first Pre-K 4 lessons go over this again.",
       "milestone": "Holds a book right side up, turns pages front to back, knows print \"says\" something and follows a finger left to right.",
       "standards": [
@@ -59,8 +59,8 @@
     },
     {
       "id": "k1-exit-l3",
-      "prompt": "Game: Teddy's big rhyme game. 10 pairs, 5 that rhyme and 5 that don't, mixed: cat-hat, cat-dog, bee-tree, frog-sun, cake-snake, mouse-fish, goat-boat, boat-cup, frog-log, house-bed. Thumbs up or down. Then sing two familiar rhymes and pause at 4 rhyming words.",
-      "lookFor": "On their own: L3A: 8 of 10 pairs. 7 of 10 is close: mark it ~ and write \"close\". L3B: 3 of 4 rhyming words filled in. A rhyming word that fits counts. A little help: after slow repeats, or after you start the word. Not yet: thumbs up for everything, or quiet at the pauses, even with help.",
+      "prompt": "You need: nothing, just you two (the rhyme cards are nice to have). One try: 10 pairs, then 4 missing words. Game: Teddy's big rhyme game. 1. Say each pair and ask: \"Do they rhyme? Thumbs up or thumbs down?\" These rhyme: cat and hat, bee and tree, cake and snake, goat and boat, frog and log. These don't: cat and dog, frog and sun, mouse and fish, boat and cup, house and bed. Mix them up. 2. Sing two rhymes your child knows and stop before a rhyming word, 4 times in all: \"Twinkle, twinkle, little star, how I wonder what you...\" (are!)",
+      "lookFor": "On their own: (a) 8 of 10 pairs. 7 of 10 is close: mark it ~ and write \"close\". (b) 3 of 4 rhyming words filled in. A rhyming word that fits counts. A little help: after slow repeats, or after you start the word. Not yet: thumbs up for everything, or quiet at the pauses, even with help.",
       "ifNotYet": "Say nursery rhymes in the car and stop before the last word. Rhyme usually clicks between 4 and 5, and Pre-K 4 starts with it, so go on.",
       "milestone": "Says whether two words rhyme (8 of 10 to pass, about 7 of 10 is close); fills in a rhyming word in a familiar line.",
       "standards": [
@@ -69,7 +69,7 @@
     },
     {
       "id": "k1-exit-l4",
-      "prompt": "Game: Clap train. Your child's name, then 4 words: dog, monkey, pumpkin, rocket. Say: \"How many train cars? Clap it!\"",
+      "prompt": "You need: nothing, just your hands. One try: your child's name and 4 words. Game: Clap train. Each clap is one train car. 1. Say: \"{{child_name}}! How many train cars? Clap it!\" 2. Do the same with dog (1 clap), monkey (mon-key, 2), pumpkin (pump-kin, 2) and rocket (rock-et, 2). Say each word the normal way first, and let your child clap it alone.",
       "lookFor": "On their own: 4 of 5 with the right number of claps, including your child's name. A little help: after you say the parts slowly. Not yet: one clap per word or many fast claps, even with slow parts.",
       "ifNotYet": "Clap the names of your family at breakfast: one clap for Sam, two for Ma-ma. Do it with your child, hands together, for two weeks.",
       "milestone": "Claps the syllables in your child's name and in 2-syllable words (4 of 5).",
@@ -79,8 +79,8 @@
     },
     {
       "id": "k1-exit-l5",
-      "prompt": "Game: Name hunt, then letter parade. Your child's name among 4 cards. Say: \"Which one says {{child_name}}?\" Then point to their first letter: \"What's this letter called?\" Then the parade of their name letters and M, S, A, T, P, I, shuffled. Say name, sound and keyword back to them; only the name is noted.",
-      "lookFor": "On their own: L5A: finds your child's name among 4 cards, 3 of 3 times (shuffled). L5B: names their first letter. L5C: names at least 6 letters, including their first letter and at least 4 of M, S, A, T, P, I. Write down every letter they knew: that list goes to Pre-K 4. A little help: with the keyword (\"the moon letter\"). Not yet: fewer letters, or picks a decoy name, even with a hint.",
+      "prompt": "You need: your child's name card and 3 other name cards; letter cards for your child's name and M, S, A, T, P, I. One try: 3 name finds, the first letter, then each letter card once. Game: Name hunt, then letter parade. 1. Lay out the 4 names. Say: \"Which one says {{child_name}}?\" Shuffle and ask again, 3 times in all. 2. Point to the first letter of their name. Say: \"What's this letter called?\" 3. Shuffle the letter cards and march them by, one at a time. Say: \"Who's this?\" Say the name, sound and keyword back (\"M, /mmm/, moon\"). Only the name counts.",
+      "lookFor": "On their own: (a) finds your child's name among 4 cards, 3 of 3 times (shuffled). (b) names their first letter. (c) names at least 6 letters, including their first letter and at least 4 of M, S, A, T, P, I. Write down every letter they knew: that list goes to Pre-K 4. A little help: with the keyword (\"the moon letter\"). Not yet: fewer letters, or picks a decoy name, even with a hint.",
       "ifNotYet": "Put the name card where your child sees it daily (the door, the cup). Play with only the letters of their name, one new letter a week. Pre-K 4 teaches every letter from the beginning, so go on.",
       "milestone": "Finds their name among 3 or 4 name cards; names the first letter of their name and about 6 to 10 uppercase letters, including their name letters and M, S, A, T, P, I.",
       "standards": [
@@ -90,7 +90,7 @@
     },
     {
       "id": "k1-exit-l6",
-      "prompt": "Game: Tell it to Teddy. Use the story your child knows best, with story-props. Tell it the day before. Say: \"Teddy missed the story! What happened?\"",
+      "prompt": "You need: the story your child knows best, told or read the day before; the story puppets (story props), or toys. One try: 1 telling or acting out. Game: Tell it to Teddy. 1. Put the toys within reach. Say: \"Teddy missed the story! What happened?\" 2. Wait. Your child can tell, show with the toys, or both. 3. If they stop, say: \"What else happened?\" 4. Say back what they told: \"You told Teddy the goats crossed the bridge. That's what happened!\"",
       "lookFor": "On their own: tells or acts out 1 or 2 things that happened, with only an open prompt. Order doesn't matter at Pre-K 3. A little help: after you show a prop or picture from that part. Not yet: names characters only, even with a prop.",
       "ifNotYet": "Read one story every night for a week, then act it out with toys. Ask only \"What happened?\" and wait. Say one part yourself and let them add one.",
       "milestone": "Tells 1 or 2 things that happened in a familiar story, or acts it out with props.",
@@ -103,8 +103,8 @@
     },
     {
       "id": "k1-exit-l7",
-      "prompt": "Game: Picture and signature. On big paper: you make rain, a road and a ball; your child makes theirs next to yours. Then they draw anything and tell you about it. Then they sign it their way.",
-      "lookFor": "On their own: L7A: a mostly vertical line, a mostly horizontal line and a closed circle, after your model. The cross is not checked: it usually comes around age 4. L7B: tells you at least one thing about your child's drawing. L7C: makes marks and says they are their name. Any marks count; they are never asked to copy or correct them. A little help: after a finger trace on stroke-cards, or a choice question. Not yet: the line, circle or name marks aren't there yet, even with help. Keep the page in their folder either way.",
+      "prompt": "You need: big paper; crayons. One try: 3 shapes to copy, 1 drawing to tell about and 1 signature. Game: Picture and signature. 1. Draw a line going down. Say: \"Here's my rain. Can you make rain next to it?\" 2. Draw a line going across. Say: \"Here's my road. Can you make a road?\" 3. Draw a circle. Say: \"Here's my ball. Can you make a ball?\" 4. Say: \"Now draw anything you like, and tell me about it.\" 5. Say: \"Artists sign their pictures. Can you put your name on it, your way?\" Then: \"What does it say?\"",
+      "lookFor": "On their own: (a) a mostly vertical line, a mostly horizontal line and a closed circle, after your model. The cross is not checked: it usually comes around age 4. (b) tells you at least one thing about their drawing. (c) makes marks and says they are their name. Any marks count; they are never asked to copy or correct them. A little help: after a finger trace on stroke-cards, or a choice question. Not yet: the line, circle or name marks aren't there yet, even with help. Keep the page in their folder either way.",
       "ifNotYet": "Draw big: chalk on the ground, water on a wall, a finger in flour. Lines come first and circles after. No name writing yet; Pre-K 4 begins that.",
       "milestone": "Draws vertical and horizontal lines and a closed circle from a model; tells about their drawings; makes their own marks for their name.",
       "standards": [
@@ -115,7 +115,7 @@
     },
     {
       "id": "k1-exit-m1",
-      "prompt": "Game: Rocket launch. Say: \"Count as high as you can, and then we jump!\" Don't join in unless your child stops.",
+      "prompt": "You need: room to jump. One try: 1 count aloud. Game: Rocket launch. 1. Say: \"Count as high as you can, and then we jump!\" (1, 2, 3 and on to 10.) 2. Don't join in unless your child stops. 3. When they finish, jump together. Say: \"Blast off! You counted all the way to 10!\"",
       "lookFor": "On their own: reaches 10 in order with at most one slip your child fixes themselves. Past 10 is a bonus: note how far. A little help: after you count the first number with them. Not yet: skips or loops back before 10.",
       "ifNotYet": "Count out loud every day on stairs, jumps and buttons. Start again from 1 each time, and say the tricky part together.",
       "milestone": "Recites 1 to 10 reliably (toward 20).",
@@ -125,8 +125,8 @@
     },
     {
       "id": "k1-exit-m2",
-      "prompt": "Game: Animals on the bus. 5 toy animals in a line. Say: \"Count them. Touch each one.\" Right away: \"So how many animals?\"",
-      "lookFor": "On their own: M2A: touches each of the 5 once with one number per touch. M2B: says \"five\" without counting again. A little help: after you slow your child's hand once, or say the last number big. Not yet: skips or recounts, even with help.",
+      "prompt": "You need: 5 toy animals (or blocks) in a line. One try: 1 count of 5 and 1 \"how many?\" Game: Animals on the bus. 1. Say: \"Count them. Touch each one.\" (1, 2, 3, 4, 5.) 2. Right away, say: \"So how many animals?\" (Five!) 3. Say: \"Five animals on the bus. Off we go!\"",
+      "lookFor": "On their own: (a) touches each of the 5 once with one number per touch. (b) says \"five\" without counting again. A little help: after you slow your child's hand once, or say the last number big. Not yet: skips or recounts, even with help.",
       "ifNotYet": "Count real things while your child moves each one into a cup. The moving keeps the count honest. Then ask, \"So how many?\"",
       "milestone": "Counts 5 objects in a line touching each once and answers \"how many?\" with the last number.",
       "standards": [
@@ -137,7 +137,7 @@
     },
     {
       "id": "k1-exit-m3",
-      "prompt": "Game: Feed the bear. A pile of about 10 counters. Say: \"Teddy wants 3 apples.\" Then, for the notes: \"Now 4.\"",
+      "prompt": "You need: about 10 counters or blocks for apples; a plate; a teddy. One try: 1 \"give 3\". The \"give 4\" is only for your notes. Game: Feed the bear. 1. Say: \"Teddy wants 3 apples. Can you put them on the plate?\" (Your child puts on 3 and stops.) 2. Put the apples back in the pile. For your notes, say: \"Now Teddy wants 4.\"",
       "lookFor": "On their own: gives exactly 3 and stops. Write down what your child did for 4: it is emerging at Pre-K 3. A little help: after you count along as they place them. Not yet: grabs a handful or gives them all.",
       "ifNotYet": "Ask for 2 or 3 of something at every snack: \"Please give me 2 crackers.\" Count them into your hand together. Pre-K 4 works on this again.",
       "milestone": "Gives 3 when asked (4 emerging).",
@@ -147,7 +147,7 @@
     },
     {
       "id": "k1-exit-m4",
-      "prompt": "Game: Flash and say. dot-cards 1, 2, 3 (and a 4 for the notes), flashed for 1 to 2 seconds each.",
+      "prompt": "You need: dot cards 1, 2, 3 and 4. One try: the 1, 2 and 3 cards, once each, in mixed order. The 4 is only for your notes. Game: Flash and say. 1. Say: \"Look fast! How many dots?\" 2. Show a card for 1 to 2 seconds, then hide it. (Your child says the number without counting.) 3. Do the other two, then the 4.",
       "lookFor": "On their own: 1, 2 and 3 named without counting aloud. Note the 4. A little help: after a second flash. Not yet: guesses or counts each dot.",
       "ifNotYet": "Play with 1 and 2 only until those are quick. Flash fingers, dice and spoons, and say the number yourself after a miss.",
       "milestone": "Names dot groups of 1 to 3 instantly (4 emerging).",
@@ -158,7 +158,7 @@
     },
     {
       "id": "k1-exit-m5",
-      "prompt": "Game: Parking cars. numeral-cards 1 to 5 in a row, shuffled. Say: \"Park the car on 4.\" Do all five, mixed.",
+      "prompt": "You need: number cards 1 to 5; a toy car. One try: all 5 numbers, in mixed order. Game: Parking cars. 1. Shuffle the cards and lay them in a row. They are parking spots. Say: \"Park the car on 4.\" 2. Do the same for 2, 5, 1 and 3. 3. Say: \"You parked on every number!\"",
       "lookFor": "On their own: 5 of 5 found. Matching to dot cards is fine too. A little help: after you count the matching dots with your child. Not yet: picks at random.",
       "ifNotYet": "Keep to 1, 2 and 3 until those are sure. Look for them on doors, buses and pages. Pre-K 4 teaches them all again.",
       "milestone": "Recognizes numerals 1 to 5 (no writing yet).",
@@ -168,7 +168,7 @@
     },
     {
       "id": "k1-exit-m6",
-      "prompt": "Game: Which plate has more?. Two pairs that clearly differ (2 and 6, 1 and 5). Then match one to one together to check.",
+      "prompt": "You need: 2 plates; 8 blocks or crackers, all the same. One try: 2 \"more\" questions. Game: Which plate has more? 1. Put 2 on one plate and 6 on the other. Say: \"Which plate has more?\" (The 6.) 2. Change to 5 and 1, with the bigger group on the other side. Say: \"Which plate has more?\" (The 5.) 3. Check together: line the two groups up side by side, one across from one. Say: \"Look, this line goes on longer. It has more.\"",
       "lookFor": "On their own: 2 of 2 \"more\" picks right. The matching is yours together and isn't scored. A little help: after you spread the groups out. Not yet: always the same side, even spread out.",
       "ifNotYet": "Use snack plates with a big difference, such as 1 and 6. Put the food in two lines side by side and look at which line goes on longer.",
       "milestone": "Picks \"more\" when groups clearly differ (2 vs 6); matching one to one is with your help.",
@@ -178,7 +178,7 @@
     },
     {
       "id": "k1-exit-m7",
-      "prompt": "Game: Garage. 2 cars, one more drives in: \"More or fewer now?\" Then one drives away: \"More or fewer?\"",
+      "prompt": "You need: 3 toy cars (or blocks); a box or a cloth for a garage. One try: 2 questions. Game: Garage. 1. Park 2 cars. Say: \"Two cars.\" Drive one more in. Say: \"More or fewer now?\" (More.) 2. Drive one away. Say: \"More or fewer now?\" (Fewer.) If your child says \"less\", that counts.",
       "lookFor": "On their own: 2 of 2 right. A little help: after you do it again slowly. Not yet: guesses, even slowly.",
       "ifNotYet": "Put 2 toys in a box, add one while your child watches, and look inside together. Songs like Five Little Ducks do the same work.",
       "milestone": "Shows one more or one fewer with a set of 1 to 3 and says which has more.",
@@ -189,8 +189,8 @@
     },
     {
       "id": "k1-exit-m8",
-      "prompt": "Game: Shape safari. Hold up a circle, a square and a triangle, one at a time, in their usual position. Say: \"What's this one called?\" Then a rectangle and a square: \"Show me the rectangle.\" Turned shapes and not-shapes are for talk only.",
-      "lookFor": "On their own: M8A: names all 3. M8B: points to the rectangle when you name it. A little help: after you touch the corners with your child. Not yet: mixes them up, even with corners.",
+      "prompt": "You need: shape cards: a circle, a square, a triangle and a rectangle in their usual position. One try: 3 names and 1 find. Game: Shape safari. 1. Hold up the circle. Say: \"What's this one called?\" Do the same with the square and the triangle. 2. Lay the rectangle and the square side by side. Say: \"Show me the rectangle.\" 3. Just for talk, turn the square on its corner. Say: \"Is it still a square?\" (Yes. Any answer is fine.)",
+      "lookFor": "On their own: (a) names all 3. (b) points to the rectangle when you name it. A little help: after you touch the corners with your child. Not yet: mixes them up, even with corners.",
       "ifNotYet": "Choose one shape a week and find it around the house. Trace its sides and corners with a finger while you say its name.",
       "milestone": "Names circle, square and triangle in usual orientation; knows the word rectangle.",
       "standards": [
@@ -199,8 +199,8 @@
     },
     {
       "id": "k1-exit-m9",
-      "prompt": "Game: Copy my tower, then fix the picture. A 3-block model with on top and next to, then a 4 to 6 piece puzzle.",
-      "lookFor": "On their own: M9A: your child's blocks match your model. M9B: finishes the puzzle (turning pieces to try is part of it). A little help: after you point to your model or place one piece. Not yet: their own tower, or the puzzle stays apart, even with help.",
+      "prompt": "You need: 6 blocks, 3 for each of you, in the same 3 colors; a puzzle of 4 to 6 pieces. One try: 1 model to copy and 1 puzzle. Game: Copy my tower, then fix the picture. 1. Put one block on top of another and the third next to them, while your child watches. Say: \"Red is on top of blue. Yellow is next to blue. Can you make one just like mine?\" Leave yours standing. 2. Take the puzzle apart. Say: \"Oh no, the picture fell apart! Can you fix it?\"",
+      "lookFor": "On their own: (a) your child's blocks match your model. (b) finishes the puzzle (turning pieces to try is part of it). A little help: after you point to your model or place one piece. Not yet: their own tower, or the puzzle stays apart, even with help.",
       "ifNotYet": "Build with 2 blocks first, then 3, one block at a time after you. For puzzles, start with all but one piece in place.",
       "milestone": "Copies a 3-block model and does a 4 to 6 piece puzzle.",
       "standards": [
@@ -210,8 +210,8 @@
     },
     {
       "id": "k1-exit-m10",
-      "prompt": "Game: Tidy-up, then pattern train. Sort 8 things into 2 groups by color or shape. Then copy your 6-piece AB row, add the next 2 to a row, and fill a gap.",
-      "lookFor": "On their own: M10A: at least 7 of 8 sorted. M10B: an exact copy (fixes your child makes themselves count). M10C: adds the next 2 correctly. M10D: fills the gap correctly. A little help: after you chant the pattern with them. Not yet: a pile or a random row, even with the chant. Naming the repeating part is not a Pre-K 3 goal.",
+      "prompt": "You need: 12 blocks, 6 red and 6 blue; 2 bowls. One try: 1 sort, 1 copy, 1 \"what comes next?\" and 1 gap. Game: Tidy-up, then pattern train. 1. Mix 4 red and 4 blue. Say: \"Reds in this bowl, blues in that one.\" 2. Make a row of 6: red, blue, red, blue, red, blue. Say: \"Copy my train.\" (Your child makes the same row under yours.) 3. Clear their row away. Point to the end of yours. Say: \"What comes next? And next?\" (Red, then blue.) 4. While your child covers their eyes, take one block from the middle. Say: \"Uh oh, a car is missing! Which one goes here?\" (The right color goes back in the gap.)",
+      "lookFor": "On their own: (a) at least 7 of 8 sorted. (b) an exact copy (fixes your child makes themselves count). (c) adds the next 2 correctly. (d) fills the gap correctly. A little help: after you chant the pattern with them. Not yet: a pile or a random row, even with the chant. Naming the repeating part is not a Pre-K 3 goal.",
       "ifNotYet": "Sort laundry or cutlery into 2 piles each day. For patterns, clap and stamp them before you build them: clap, stamp, clap, stamp.",
       "milestone": "Sorts by one attribute; copies, extends and fixes AB patterns.",
       "standards": [
@@ -221,8 +221,8 @@
     },
     {
       "id": "k1-exit-m11",
-      "prompt": "Game: Compare challenge. One pair each: \"Which is bigger?\" \"Which is longer?\" \"Which is heavier?\" Remind your child to line them up or hold them.",
-      "lookFor": "On their own: M11A, M11B, M11C: each pair right (2 of 2 if you ask both ways). A little help: after you line them up or hold them with your child. Not yet: picks at random.",
+      "prompt": "You need: 3 pairs: a big and a little shoe; two ribbons or straws, one longer; a full can and a sock. One try: 1 question for each pair. Game: Compare challenge. 1. Show the shoes. Say: \"Which is bigger?\" 2. Show the ribbons. Say: \"Which is longer? Line them up to see.\" 3. Hand over the can and the sock, one in each hand. Say: \"Which is heavier?\" (The can.) 4. To be sure, ask the other way round: \"Which is littler? Shorter? Lighter?\"",
+      "lookFor": "On their own: each pair right (2 of 2 if you ask both ways). A little help: after you line them up or hold them with your child. Not yet: picks at random.",
       "ifNotYet": "Line up two socks, two spoons, two shoes, and say the words yourself: longer, shorter. Hold one thing in each hand for heavier.",
       "milestone": "Compares two objects directly: bigger/littler, longer/shorter, heavier/lighter.",
       "standards": [
@@ -232,8 +232,8 @@
     },
     {
       "id": "k1-exit-m12",
-      "prompt": "Game: Teddy's photo shoot. Say: \"Put Teddy in the box... under... on... next to... behind... in front of.\" Mix the order. Then hide Teddy: \"Where is Teddy?\"",
-      "lookFor": "On their own: M12A: in, on and under right, and says one word. M12B: next to, behind and in front of right, judged from where your child sits. A little help: after you show it once. Not yet: puts Teddy anywhere, even after a model.",
+      "prompt": "You need: a teddy; an open box big enough for Teddy. One try: 6 placements and 1 \"where is Teddy?\" Sit beside your child, so behind and in front look the same to you both. Game: Teddy's photo shoot. 1. Say: \"Put Teddy in the box.\" Then, in mixed order: \"under the box\", \"on the box\", \"next to the box\", \"behind the box\", \"in front of the box\". Turn the box upside down for \"on\" and \"under\". Take a pretend photo each time. 2. Hide Teddy under or behind something your child can find. Say: \"Where is Teddy?\" (Under the chair!)",
+      "lookFor": "On their own: (a) in, on and under right, and says one word. (b) next to, behind and in front of right, judged from where your child sits. A little help: after you show it once. Not yet: puts Teddy anywhere, even after a model.",
       "ifNotYet": "Hide Teddy and tell your child where: \"He is behind the chair.\" Then swap, and let them tell you. Two words a week is plenty.",
       "milestone": "Uses in, on, under, next to, behind and in front of.",
       "standards": [
@@ -243,7 +243,7 @@
     },
     {
       "id": "k1-exit-x1",
-      "prompt": "Game: Story count. Hand your child a picture book they know, upside down. Choose a page with 3 to 5 animals or people. Say: \"Can you get the book ready for me?\"",
+      "prompt": "You need: a picture book your child knows, with a page that shows 3 to 5 animals or people. One try: 1 book to get ready, 1 question and 1 count. Game: Story count. Hand your child the book upside down. 1. Say: \"Can you get the book ready for me?\" (They turn it the right way up and open it at the front.) 2. On the page you chose, say: \"Who is this?\" (They name or point.) 3. Say: \"How many animals are on this page?\" (They count and tell you the last number.)",
       "lookFor": "On their own: book the right way up and front first, answers who, and counts 3 to 5 with the right last number. A little help: after you point to the front, give a choice of two, or slow your child's counting hand.",
       "ifNotYet": "Not yet looks like: upside down or back to front, no answer, or skips when counting, even with help. Next, play the two halves on their own: hold the book the right way one day, count to 10 on another.",
       "milestone": "Holds a book the right way, answers a question about a picture, and counts the animals on a page.",
@@ -263,7 +263,7 @@
     },
     {
       "id": "k1-exit-x2",
-      "prompt": "Game: Puddle word. Use a book with a word your child learned this year (puddle, umbrella, nest, seed). Have a small toy and a cup ready. Say: \"Here's the word puddle. What's a puddle?\"",
+      "prompt": "You need: a book with a word your child learned this year (puddle, umbrella, nest or seed); a small teddy or toy; a cup big enough to hide it. One try: 1 word to explain, 1 link to real life and 2 placements. Game: Puddle word. This uses puddle: change it to fit your book. 1. Show the picture. Say: \"Here's the word puddle. What's a puddle?\" (Water on the ground!) Any way of telling or showing counts. 2. Say: \"Where have we seen a puddle?\" (By the slide!) 3. Say: \"Put Teddy under the cup.\" Then: \"Now put Teddy next to the cup.\"",
       "lookFor": "On their own: tells or shows what the word means, links it to something real, and places Teddy right for both words. A little help: after you show the picture again, or after you model one placement.",
       "ifNotYet": "Not yet looks like: no meaning even with the picture, or places Teddy anywhere. Next, use the word yourself in daily life for a week, and play the hiding game with in, on and under only.",
       "milestone": "Talks about a new word from a book, links it to real life, and places a toy using a position word.",
@@ -284,7 +284,7 @@
     },
     {
       "id": "k1-exit-x3",
-      "prompt": "Game: Clap and number. numeral-cards 1, 2, 3 on the table. Say: \"Clap monkey.\"",
+      "prompt": "You need: number cards 1, 2 and 3 on the table. One try: 2 words to clap, 2 numbers to find and 2 rhyme questions. Game: Clap and number. 1. Say: \"Clap monkey.\" (Mon-key.) \"How many claps? Find the number.\" (Your child picks 2.) 2. Say: \"Clap dog. Find its number.\" (Your child picks 1.) 3. Say: \"Dog, log. Do they rhyme?\" (Thumbs up.) \"Dog, cup?\" (Thumbs down.)",
       "lookFor": "On their own: both words clapped right with the right numeral, and both rhyme answers right. A little help: after you say the parts slowly, or after you count the claps with your child.",
       "ifNotYet": "Not yet looks like: one clap per word, a random numeral, or thumbs up for everything. Next, clap names without the numbers, and find the numbers without the clapping, on different days.",
       "milestone": "Claps the syllables in a word, finds the numeral for the number of claps, and says whether two words rhyme.",
@@ -301,7 +301,7 @@
     },
     {
       "id": "k1-exit-x4",
-      "prompt": "Game: Name count. Your child's name card among 3 other name cards. Say: \"Which one says {{child_name}}?\"",
+      "prompt": "You need: your child's name card and 3 other name cards. One try: 1 name find, 1 first letter, 1 letter count and 1 count to 10. Game: Name count. 1. Say: \"Which one says {{child_name}}?\" (They point.) \"What's the first letter?\" 2. Say: \"How many letters are in your name? Touch each one.\" If the name is longer than 5 letters, count it together and note only that they touched each letter once. 3. Say: \"Now count all the way to 10, and we'll jump!\"",
       "lookFor": "On their own: finds your child's name, names the first letter, touches each letter once, and reaches 10. A little help: after you say the first letter's keyword, slow their hand, or count the first number with them.",
       "ifNotYet": "Not yet looks like: picks another name, skips letters, or loops back before 10. Next, point to each letter of the name while you say it, and count stairs together every day.",
       "milestone": "Finds their name, names its first letter, touch-counts its letters and counts aloud past them to 10.",
@@ -320,7 +320,7 @@
     },
     {
       "id": "k1-exit-x5",
-      "prompt": "Game: Shape houses. shape-cards: 5 circles and 2 squares, mixed, plus a ball. Say: \"Circles live in this house, squares in that one. Can you put them home?\"",
+      "prompt": "You need: shape cards or paper shapes: 5 circles and 2 squares, mixed; 2 sheets of paper for houses; a ball. One try: 1 sort of 7, 2 names, 1 \"which has more?\" and 1 flat or rolls question. Game: Shape houses. 1. Say: \"Circles live in this house, squares in that one. Can you put them home?\" 2. Point to one of each. Say: \"What shape is this one?\" (Circle. Square.) 3. Say: \"Which house has more?\" (The circle house!) 4. Hold up the ball and a circle. Say: \"Which one is flat, and which one rolls?\" (The circle is flat. The ball rolls.)",
       "lookFor": "On their own: all 7 sorted, both shapes named, picks the circle house, and knows the card is flat and the ball rolls. A little help: after you start each house with one card, touch the corners, or spread the groups out.",
       "ifNotYet": "Not yet looks like: one mixed pile, shapes mixed up, or picks a house at random. Next, sort only circles and squares, by touching the corners, before you add counting.",
       "milestone": "Names shapes, sorts them into two groups, tells which group has more, and tells a flat card from a ball.",
@@ -338,7 +338,7 @@
     },
     {
       "id": "k1-exit-x6",
-      "prompt": "Game: Snack train. Crackers and grape pieces, each grape cut lengthwise into quarters. Say: \"What comes next? And next?\"",
+      "prompt": "You need: 3 crackers; 6 grape pieces (cut each grape lengthwise into quarters); a plate. One try: 1 pattern to go on with, 1 \"more or fewer?\" and 1 \"how many?\" Game: Snack train. 1. Make cracker, grape, cracker, grape. Say: \"What comes next? And next?\" (Your child adds a cracker and a grape piece.) 2. Put 2 grape pieces on the plate, then add one while your child watches. Say: \"One more piece comes. More or fewer now?\" (More!) 3. Say: \"How many now?\" (Three!)",
       "lookFor": "On their own: adds the next 2 right, says more, and says three. A little help: after you chant the pattern with your child, or after you add the grape piece again slowly.",
       "ifNotYet": "Not yet looks like: a random row, or guesses more or fewer. Next, chant a two-snack pattern together before you build it, and compare two very different plates.",
       "milestone": "Extends an AB snack pattern, then says what happens when one more joins.",
@@ -355,7 +355,7 @@
     },
     {
       "id": "k1-exit-x7",
-      "prompt": "Game: Puppet show. Use the story your child knows best, with story-props or toys, one big and one little. Say: \"Teddy missed the story! Can you tell it with the toys?\"",
+      "prompt": "You need: the story your child knows best; the story puppets (story props) or toys for it, one big and one little. One try: 1 telling, 1 \"who?\" and 2 size questions. Game: Puppet show. 1. Say: \"Teddy missed the story! Can you tell it with the toys?\" (Your child tells or acts out part of it.) 2. Say: \"Who was in the story?\" (They name someone.) 3. Hold up the big and the little toy. Say: \"Which one is bigger? Which one is littler?\"",
       "lookFor": "On their own: tells or acts out 1 or 2 things that happened, names a character, and both size answers are right. A little help: after you show a prop from that part, or after you hold the toys side by side.",
       "ifNotYet": "Not yet looks like: names toys only, or picks big and little at random. Next, tell the story yourself with the toys, and stop to let your child do the next part.",
       "milestone": "Tells or acts out a familiar story with toys, says who was in it, then compares two of the toys by size.",
@@ -376,7 +376,7 @@
     },
     {
       "id": "k1-exit-x8",
-      "prompt": "Game: My page. Big paper and crayons. Don't draw on your child's paper. Say: \"Draw something we did this week. Tell me about it and I'll write your words.\"",
+      "prompt": "You need: big paper; crayons; a pen for you. One try: 1 drawing with telling, 1 reading back and 1 count. Game: My page. Don't draw on your child's paper. 1. Say: \"Draw something we did this week. Tell me about it and I'll write your words.\" Write their exact words under the picture. 2. A little later, say: \"Can you read me your page?\" (They \"read\" it from the picture.) 3. Say: \"How many people did you draw?\" Ask about any things you see, and let your child touch and count them.",
       "lookFor": "On their own: tells at least one thing, \"reads\" it back about the same way, and counts what your child drew. A little help: after a choice question, or after you point to the picture, or slow their hand.",
       "ifNotYet": "Not yet looks like: no telling, no reading back, or skips when counting. Keep the page in your child's folder either way. Next, draw side by side and talk about your own picture first. Then ask about theirs.",
       "milestone": "Draws about something they did, tells about it, \"reads\" it back to you, and counts the things they drew.",
@@ -395,7 +395,7 @@
     },
     {
       "id": "k1-exit-x9",
-      "prompt": "Game: Build a house. A paper square and a triangle (from shape-cards), and a small circle for a sun. Say: \"Can you make a house with these shapes?\"",
+      "prompt": "You need: a paper square, a paper triangle for a roof and a small paper circle for a sun. One try: 1 picture to build, 1 \"where?\" and 1 placement. Game: Build a house. 1. Say: \"Can you make a house with these shapes?\" (Your child puts the triangle on top of the square.) 2. Say: \"Where did the triangle go?\" (On top!) 3. Say: \"Put the sun next to the house.\"",
       "lookFor": "On their own: builds the house, says on top (or above), and puts the sun next to it. A little help: after you show the house picture, or after you model one placement.",
       "ifNotYet": "Not yet looks like: the shapes stay apart, or no position word, even with a model. Next, build it once together, saying \"on top\" and \"next to\" as you go, then let your child copy it.",
       "milestone": "Puts shapes together to make a picture and tells where the parts go with position words.",
@@ -412,7 +412,7 @@
     },
     {
       "id": "k1-exit-x10",
-      "prompt": "Game: Robot learns to tidy. 4 pieces of fruit and 2 toys (or pictures), 2 baskets, a toy robot. The robot is a toy that learns from the examples your child shows it. Say: \"Robot is learning to tidy. Show Robot: fruit here, toys there.\"",
+      "prompt": "You need: 4 pieces of fruit and 2 toys (or pictures of them); 2 baskets; a toy robot, or a box with eyes. One try: 1 sort of 6, 2 counts and 1 \"which has more?\" Game: Robot learns to tidy. The robot learns from the examples your child shows it. 1. Say: \"Robot is learning to tidy. Show Robot: fruit here, toys there.\" (Your child sorts all 6.) 2. Say: \"How many fruits?\" (Four.) \"How many toys?\" (Two.) 3. Say: \"Which basket has more?\" (The fruit basket!)",
       "lookFor": "On their own: sorts all 6, counts both, and says the fruit basket has more. A little help: after you place one of each, or touch the first one with your child.",
       "ifNotYet": "Not yet looks like: one mixed pile, or picks at random. Next, sort with real things at tidy-up time, one rule at a time, and let your child put the first one down.",
       "milestone": "Shows a toy robot how to sort, counts each group, and tells which has more.",

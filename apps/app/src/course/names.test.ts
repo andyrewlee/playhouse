@@ -18,6 +18,13 @@ describe("course prose names lessons, not ids", () => {
 		expect(named(`k2-u01-l01 ${name}`)).toBe(link)
 	})
 
+	test("so is the first part of a longer name", () => {
+		expect(title("k2-u07-l03")).toBe("Tricky Twins: b d p q")
+		expect(named("Go back to Tricky Twins (k2-u07-l03).")).toBe(
+			"Go back to [Tricky Twins](#/lesson/k2-u07-l03).",
+		)
+	})
+
 	test("a second lesson named only by its number is named too", () => {
 		expect(named("Revisit g7-h02-l03 and l04.")).toBe(
 			`Revisit [${title("g7-h02-l03")}](#/lesson/g7-h02-l03) and [${title("g7-h02-l04")}](#/lesson/g7-h02-l04).`,
